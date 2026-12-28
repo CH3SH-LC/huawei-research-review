@@ -1,0 +1,167 @@
+[
+  {
+    "n": 97,
+    "project": "Vchitect/VBench",
+    "commit": "fd18b3d055cb0fc6f066ca90fe2c3c8cbb698490",
+    "license": "Apache-2.0",
+    "path": "scripts/cal_i2v_final_score.py",
+    "url": "https://github.com/Vchitect/VBench/blob/fd18b3d055cb0fc6f066ca90fe2c3c8cbb698490/scripts/cal_i2v_final_score.py",
+    "bytes": 3542,
+    "sha256": "fd9e92b5d1bb3eb3413516e26c48f3e923516a70c2c9ecf1b17598fc94f7770e",
+    "archived": "upstream/97/scripts/cal_i2v_final_score.py"
+  },
+  {
+    "n": 97,
+    "project": "Vchitect/VBench",
+    "commit": "fd18b3d055cb0fc6f066ca90fe2c3c8cbb698490",
+    "license": "Apache-2.0",
+    "path": "scripts/constant.py",
+    "url": "https://github.com/Vchitect/VBench/blob/fd18b3d055cb0fc6f066ca90fe2c3c8cbb698490/scripts/constant.py",
+    "bytes": 4177,
+    "sha256": "c265be4cb51f95257e0b9dfbcb95453d39edca47ee14cb3f7b11e6f20f165e17",
+    "archived": "upstream/97/scripts/constant.py"
+  },
+  {
+    "n": 97,
+    "project": "Vchitect/VBench",
+    "commit": "fd18b3d055cb0fc6f066ca90fe2c3c8cbb698490",
+    "license": "Apache-2.0",
+    "path": "vbench2_beta_i2v/README.md",
+    "url": "https://github.com/Vchitect/VBench/blob/fd18b3d055cb0fc6f066ca90fe2c3c8cbb698490/vbench2_beta_i2v/README.md",
+    "bytes": 29010,
+    "sha256": "5e54d6e3bc67057848416e1e7fd0f20cd13d4c67cc74e10de78047cf6431d895",
+    "archived": "upstream/97/vbench2_beta_i2v/README.md.txt"
+  },
+  {
+    "n": 97,
+    "project": "Vchitect/VBench",
+    "commit": "fd18b3d055cb0fc6f066ca90fe2c3c8cbb698490",
+    "license": "Apache-2.0",
+    "path": "LICENSE",
+    "url": "https://github.com/Vchitect/VBench/blob/fd18b3d055cb0fc6f066ca90fe2c3c8cbb698490/LICENSE",
+    "bytes": 11356,
+    "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1",
+    "archived": "upstream/97/LICENSE"
+  },
+  {
+    "n": 114,
+    "project": "WenOOI/RelayFormer",
+    "commit": "23c973fc956195537d85148d124d6a146243f6c9",
+    "license": "MIT",
+    "path": "datasets/hybrid_dataset.py",
+    "url": "https://github.com/WenOOI/RelayFormer/blob/23c973fc956195537d85148d124d6a146243f6c9/datasets/hybrid_dataset.py",
+    "bytes": 35307,
+    "sha256": "f7c9622d54ddabb3b254f741bc3f2de7ce95b4235f8049c752197ac73c0fadb6",
+    "archived": "upstream/114/datasets/hybrid_dataset.py"
+  },
+  {
+    "n": 114,
+    "project": "WenOOI/RelayFormer",
+    "commit": "23c973fc956195537d85148d124d6a146243f6c9",
+    "license": "MIT",
+    "path": "models/RelayFormer.py",
+    "url": "https://github.com/WenOOI/RelayFormer/blob/23c973fc956195537d85148d124d6a146243f6c9/models/RelayFormer.py",
+    "bytes": 32822,
+    "sha256": "c6dabe3c2ca692b8bce85090a668d2e2c8a75b154c02500b333965f51d418abc",
+    "archived": "upstream/114/models/RelayFormer.py"
+  },
+  {
+    "n": 114,
+    "project": "WenOOI/RelayFormer",
+    "commit": "23c973fc956195537d85148d124d6a146243f6c9",
+    "license": "MIT",
+    "path": "LICENSE",
+    "url": "https://github.com/WenOOI/RelayFormer/blob/23c973fc956195537d85148d124d6a146243f6c9/LICENSE",
+    "bytes": 1063,
+    "sha256": "49b8601bc931cb5cff60edc3204b342519dc6436d7f3d1aeb13da594006aa97a",
+    "archived": "upstream/114/LICENSE"
+  },
+  {
+    "n": 128,
+    "project": "MIRALab-USTC/CGPO",
+    "commit": "49967f7df4426e8afa2eea23ff8c29acab7c731a",
+    "license": "Apache-2.0",
+    "path": "README.md",
+    "url": "https://github.com/MIRALab-USTC/CGPO/blob/49967f7df4426e8afa2eea23ff8c29acab7c731a/README.md",
+    "bytes": 937,
+    "sha256": "dbb1b3490ee8f4e1f193841611d7ce12b0d12cca235867413c773813c0c4e7a3",
+    "archived": "upstream/128/README.md.txt"
+  },
+  {
+    "n": 128,
+    "project": "MIRALab-USTC/CGPO",
+    "commit": "49967f7df4426e8afa2eea23ff8c29acab7c731a",
+    "license": "Apache-2.0",
+    "path": "evaluation/eval_supergpqa.py",
+    "url": "https://github.com/MIRALab-USTC/CGPO/blob/49967f7df4426e8afa2eea23ff8c29acab7c731a/evaluation/eval_supergpqa.py",
+    "bytes": 4584,
+    "sha256": "789f839a524d1f5e4aa7f9d67a277b9e74899d9237848f52993a4ed2f3df4385",
+    "archived": "upstream/128/evaluation/eval_supergpqa.py"
+  },
+  {
+    "n": 128,
+    "project": "MIRALab-USTC/CGPO",
+    "commit": "49967f7df4426e8afa2eea23ff8c29acab7c731a",
+    "license": "Apache-2.0",
+    "path": "LICENSE",
+    "url": "https://github.com/MIRALab-USTC/CGPO/blob/49967f7df4426e8afa2eea23ff8c29acab7c731a/LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "archived": "upstream/128/LICENSE"
+  },
+  {
+    "n": 250,
+    "project": "NESA-Lab/Contextual-and-Seasonal-LSTMs-for-TSAD",
+    "commit": "e874e30f1c74350e283c7c80e46b3fe6b9ccda6e",
+    "license": "unspecified",
+    "path": "CS-LSTMs/get_f1_score.py",
+    "url": "https://github.com/NESA-Lab/Contextual-and-Seasonal-LSTMs-for-TSAD/blob/e874e30f1c74350e283c7c80e46b3fe6b9ccda6e/CS-LSTMs/get_f1_score.py",
+    "bytes": 5948,
+    "sha256": "64272b08e3b9064772605c0e816c96dd6fbf1da098a518bbab37c5a436e87741",
+    "archived": null
+  },
+  {
+    "n": 250,
+    "project": "NESA-Lab/Contextual-and-Seasonal-LSTMs-for-TSAD",
+    "commit": "e874e30f1c74350e283c7c80e46b3fe6b9ccda6e",
+    "license": "unspecified",
+    "path": "CS-LSTMs/model.py",
+    "url": "https://github.com/NESA-Lab/Contextual-and-Seasonal-LSTMs-for-TSAD/blob/e874e30f1c74350e283c7c80e46b3fe6b9ccda6e/CS-LSTMs/model.py",
+    "bytes": 8537,
+    "sha256": "3107eff54024cd37a6b696bbcc1ed231813808c525f1b8f2d06185a602b8aea0",
+    "archived": null
+  },
+  {
+    "n": 250,
+    "project": "NESA-Lab/Contextual-and-Seasonal-LSTMs-for-TSAD",
+    "commit": "e874e30f1c74350e283c7c80e46b3fe6b9ccda6e",
+    "license": "unspecified",
+    "path": "CS-LSTMs/run_all.sh",
+    "url": "https://github.com/NESA-Lab/Contextual-and-Seasonal-LSTMs-for-TSAD/blob/e874e30f1c74350e283c7c80e46b3fe6b9ccda6e/CS-LSTMs/run_all.sh",
+    "bytes": 769,
+    "sha256": "c434480ad871e7e453e032dc0c4e35daba4493a242d4b9a9d2db1cf9dfb030e8",
+    "archived": null
+  },
+  {
+    "n": 358,
+    "project": "xywen97/ReasoningScaffolding",
+    "commit": "d9f08d69d76b6540db6fffedeedf238cd72c09b7",
+    "license": "unspecified",
+    "path": "combined_reasoning.py",
+    "url": "https://github.com/xywen97/ReasoningScaffolding/blob/d9f08d69d76b6540db6fffedeedf238cd72c09b7/combined_reasoning.py",
+    "bytes": 19070,
+    "sha256": "f26101e35bcf96b0fbccd7e6c25e268b905316bf5f2cb4c4dfba53be6a143b3b",
+    "archived": null
+  },
+  {
+    "n": 358,
+    "project": "xywen97/ReasoningScaffolding",
+    "commit": "d9f08d69d76b6540db6fffedeedf238cd72c09b7",
+    "license": "unspecified",
+    "path": "eval_signalcontrol.py",
+    "url": "https://github.com/xywen97/ReasoningScaffolding/blob/d9f08d69d76b6540db6fffedeedf238cd72c09b7/eval_signalcontrol.py",
+    "bytes": 14233,
+    "sha256": "f4a73aa95740632958ccd8cad10a2aa53af0faafdbb6b12986e675670a50b07f",
+    "archived": null
+  }
+]

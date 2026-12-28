@@ -1,0 +1,60 @@
+ICLR 2026 · 2026-12-28 · 90 篇复核档案 / Archive verification, 90 papers
+Python 3.13.13 | PyMuPDF 1.27.2.3 | PyTorch 2.15.0
+python verify.py --torch-check --relay
+
+Original PDFs / 论文原件 90 pages / 页 2545 bytes / 字节 662443788
+Tiers / 各级 [4, 81, 5] excerpts / 截图 188 worksheets / 复算表 35
+103 accuracy certificate minimum / 最小列和 1.3189455944643877
+112 LongBench certificate minimum / 最小列和 0.14233813215534483
+116 fine certificate minimum / 最小列和 0.4188544447678964
+116 transfer certificate minimum / 最小列和 0.040941381713957614
+Additional worksheets checked / 另核附表 24
+97 conflicting rows, score from subscores / 不相容行、按分项复算 [[16, 8], [16, 24]] 79.0949145 92.8688741 85.9818943
+97 vbench.csv rows / 行 78
+118 exact t=2 ratio squared / 两步更新倍率的平方 296595/296381
+PyTorch 2.15.0+cpu
+118 torch maximum difference / 逐步最大差 1E-8 0 6.938893903907228e-18
+118 torch maximum difference / 逐步最大差 0 0 1.0408340855860843e-17
+118 torch maximum difference / 逐步最大差 1E-8 0.01 9.020562075079397e-17
+118 torch maximum difference / 逐步最大差 0 0.01 1.1102230246251565e-16
+118 step 100 / 第 100 步 100 -1 -0.91000239052590 0.69366128878477 1.19381658476806 1.08940881963326 1.00294683417248 0.03141198223728 0.0300 1 1
+118 adam-100.csv rows / 行 100
+118 adam-settings.csv rows / 行 4
+452 inner products / 交叉项及内积下界反例 1/2 -1/2 -3/8
+272 nodes (5), mixed (6), time (6), time pooled / 节点、混合、耗时等权、总耗时 % 2.296 6.951666666666666666666666667 27.22166666666666666666666667 38.60078406609308811534717289
+272 circuits.csv rows / 行 6
+358 original, main, predictor % / 原模型、主表、预测 65.36666666666666666666666667 79.70666666666666666666666667 77.37333333333333333333333333
+358 versus strongest row / 对最强基线 Counter({'win': 12, 'loss': 2, 'tie': 1})
+358 comparison.csv rows / 行 15
+TAPPA, Qwen2.5-7B 512 SnapKV sum / 合计 744.20 mean / 均分 46.5125 printed / 原表 45.51
+TAPPA, Qwen2.5-7B 512 TAPPA sum / 合计 732.49 mean / 均分 45.780625 printed / 原表 45.78
+TAPPA, Qwen2.5-7B 1024 SnapKV sum / 合计 756.25 mean / 均分 47.265625 printed / 原表 47.27
+TAPPA, Qwen2.5-7B 1024 TAPPA sum / 合计 763.48 mean / 均分 47.7175 printed / 原表 47.72
+TAPPA, Qwen2.5-7B 2048 SnapKV sum / 合计 776.19 mean / 均分 48.511875 printed / 原表 48.12
+TAPPA, Qwen2.5-7B 2048 TAPPA sum / 合计 775.31 mean / 均分 48.456875 printed / 原表 48.46
+35 SnapKV - H2O - 34 PyramidKV 56.85 96.97 9.65 7.38 0.00 29.15 72.97 31.31 51.06 23.00 8.69 13.58 0.00 21.00 53.78 71.98 -0.94
+484 longbench.csv rows / 行 38
+484 weights.csv rows / 行 17
+TrimR, (old-new)/old, (old-new)/new, total time saving %, 降幅、反向增幅、总耗时降幅 33.37851917410739292636201701 50.10173709788622261085980460 21.995744972891362
+PPE, Table 9 / 表 9 1.70
+PPE, Table 10 deviations / 表 10 复算差异 [('35.82', '63.44', '+27.42', '27.62'), ('84.64', '85.02', '+0.40', '0.38'), ('19.92', '46.72', '+29.90', '26.80'), ('86.14', '87.24', '+0.16', '1.10')]
+261 table10.csv rows / 行 24
+PASER 458.48 exceeds 100 / 超出百分制上限
+486 deltas in pp / 百分点差 2.68 -2.14 -6.14
+DRIFT compatible counts / 相容题数 224 []
+DRIFT compatible counts / 相容题数 225 [(60, '26.67'), (210, '93.33')]
+ComGS: 3/3 errors decrease in Table 6 / 表 6 三项误差都下降
+119 gap beyond rounding / 扣除舍入后至少差 3.80
+373 models.csv rows / 行 5
+396 cubes.csv rows / 行 81
+1529 tested, printed mismatches, shifted mismatches / 枚举、原切分不符、右移后不符 [14756, 4856, 0]
+1529 insertion.csv rows / 行 6
+RelayFormer 512 training True Alg. 1 0 /16
+RelayFormer 512 training True Code 4 /16
+RelayFormer 512 training False Alg. 1 0 /16
+RelayFormer 512 training False Code 4 /16
+RelayFormer 1024 training True Alg. 1 0 /16
+RelayFormer 1024 training True Code 4 /16
+RelayFormer 1024 training False Alg. 1 0 /16
+RelayFormer 1024 training False Code 4 /16
+Completed all requested checks / 已通过所选检验

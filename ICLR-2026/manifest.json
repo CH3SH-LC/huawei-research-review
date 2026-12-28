@@ -1,0 +1,4475 @@
+[
+  {
+    "n": 118,
+    "uid": "H908A2B900950F8",
+    "title": "MOSS: Efficient and Accurate FP8 LLM Training with Microscaling and Automatic Scaling",
+    "tier": 1,
+    "hash": "52a9d0a367688af04b53809ca33ab1e80561a069930342408c3ef9be769e18a0",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/86e280063b321f3babc606ecc5224cd9-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:48Z",
+    "file": "papers/118.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10006856",
+    "pages": 16,
+    "pg": 6,
+    "report": "reports/118.html",
+    "clips": [
+      {
+        "page": 3,
+        "file": "evidence/118/118-1-p3.png",
+        "sha256": "f9919c0f6d62adeffb9a8e3d622471be26e7b6e1e53856d14a9ae0e1a86fcdb0"
+      },
+      {
+        "page": 6,
+        "file": "evidence/118/118-2-p6.png",
+        "sha256": "c1de7af8235787f4fdd4553e65bfb7d920cd34ecdea5ea04b12b2018910a4287"
+      },
+      {
+        "page": 7,
+        "file": "evidence/118/118-3-p7.png",
+        "sha256": "ce00dbcc86f7ee76193bbb9aa1a9cb85839d384559ba1178b4b8872a60fbdf8e"
+      },
+      {
+        "page": 11,
+        "file": "evidence/118/118-4-p11.png",
+        "sha256": "81110eb47a630be4d0ef2cb0b531b14276f1ffa4d804ba11174d0afbeb86926e"
+      },
+      {
+        "page": 9,
+        "file": "evidence/118/118-5-p9.png",
+        "sha256": "d676357a50045c1cec953eaf7707278fd0adb757e7480aa1e8aa487533ac999d"
+      },
+      {
+        "page": 10,
+        "file": "evidence/118/118-6-p10.png",
+        "sha256": "03a9e6f011ff068a3454f4907c74c627060e5535e1a44fdf6ea92e3a686a53f3"
+      }
+    ],
+    "sheets": [
+      "evidence/118/adam-100.csv",
+      "evidence/118/adam-settings.csv",
+      "evidence/118/GEMM.csv",
+      "evidence/118/SNR.csv"
+    ],
+    "markdown": "reports/118.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/86e280063b321f3babc606ecc5224cd9-Abstract-Conference.html",
+    "authors": [
+      "Zhang, Yu",
+      "Zhen, Huiling",
+      "Yuan, Mingxuan",
+      "Yu, Bei"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "moss",
+      "supplements"
+    ],
+    "bytes": 1101769,
+    "headline": [
+      "自动缩放依赖的更新上界存在反例",
+      "An update bound behind automatic scaling fails"
+    ]
+  },
+  {
+    "n": 272,
+    "uid": "H7BA2092A069644",
+    "title": "A Hierarchical Circuit Symbolic Discovery Framework for Efficient Logic Optimization",
+    "tier": 1,
+    "hash": "263850c908e0e975206e30546efb1336ac0f0153648171509a7723ab70a8ba73",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/97a3ee31ab7108ad3fa5fe96d042e20b-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:27Z",
+    "file": "papers/272.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10008882",
+    "pages": 21,
+    "pg": 8,
+    "report": "reports/272.html",
+    "clips": [
+      {
+        "page": 1,
+        "file": "evidence/272/272-1-p1.png",
+        "sha256": "11355cbda281bd986d5537a1e07c3c70148e042adc629350e1fa700ac20008e7"
+      },
+      {
+        "page": 8,
+        "file": "evidence/272/272-2-p8.png",
+        "sha256": "d384de0de0e26bcacd91b73e3faf08f73a68d0bf1d24c81735049bd625168d10"
+      },
+      {
+        "page": 9,
+        "file": "evidence/272/272-3-p9.png",
+        "sha256": "162bc3fef29d0030a5704c0c7fc848c1c1fd08c72d665ab248960655fbffbb90"
+      },
+      {
+        "page": 13,
+        "file": "evidence/272/272-4-p13.png",
+        "sha256": "8e2c1cc7c3417fe8d885204c592d7fd3c79432bedb0cdff233fb03c0ee61eba3"
+      }
+    ],
+    "sheets": [
+      "evidence/272/circuits.csv"
+    ],
+    "markdown": "reports/272.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/97a3ee31ab7108ad3fa5fe96d042e20b-Abstract-Conference.html",
+    "authors": [
+      "Bai, Yinqi",
+      "Wang, Jie",
+      "Xialiang, Tong",
+      "Pan, Longdi",
+      "Pan, Jilai",
+      "Yuan, Mingxuan",
+      "Hao, Jianye"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "circuits"
+    ],
+    "bytes": 660650,
+    "headline": [
+      "电路规模降幅混入了一项深度降幅",
+      "Depth enters a headline circuit-size reduction"
+    ]
+  },
+  {
+    "n": 358,
+    "uid": "H18B47440502F27",
+    "title": "Reasoning Scaffolding: Distilling the Flow of Thought from LLMs",
+    "tier": 1,
+    "hash": "87e76a7477b469bf4c3b6c6737fb1dc62a40f18e43f612f4799f5363b77dea4a",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/8248b1ded388fcdbbd121bcdfea3068c-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:54Z",
+    "file": "papers/358.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10010581",
+    "pages": 27,
+    "pg": 7,
+    "report": "reports/358.html",
+    "clips": [
+      {
+        "page": 6,
+        "file": "evidence/358/358-1-p6.png",
+        "sha256": "b8cc2af9dc983799ffd6eba146bd8c88d90613e1d46e7a629caa68e53c5b0353"
+      },
+      {
+        "page": 7,
+        "file": "evidence/358/358-2-p7.png",
+        "sha256": "631e6bed5a4f9379e56a891f5252622b6a5d61dfd1ed604b8023df284d379ec3"
+      },
+      {
+        "page": 9,
+        "file": "evidence/358/358-3-p9.png",
+        "sha256": "b548c4d432aa3b3aeefee53f9e8a0c7b73fb40d7aab6b4aad02d499854ee7b53"
+      },
+      {
+        "page": 19,
+        "file": "evidence/358/358-4-p19.png",
+        "sha256": "18123afc86360ae4159c6899196113d28f220008707766412a72d9a14711d056"
+      },
+      {
+        "page": 20,
+        "file": "evidence/358/358-5-p20.png",
+        "sha256": "bf9f73c5bde46fb7c2ecba2110431a4ec6db7a41afa32917e0b22819802ffc92"
+      },
+      {
+        "page": 16,
+        "file": "evidence/358/358-6-p16.png",
+        "sha256": "a26ec9eec63f90023f4e4f728378e443ace2ca2c53047f131e5dffbc07dcf176"
+      },
+      {
+        "page": 8,
+        "file": "evidence/358/358-7-p8.png",
+        "sha256": "44720dfb8e5d6efa7652be6b2f57055608e70f0c00c3ff2b7adc9a7035180f54"
+      }
+    ],
+    "sheets": [
+      "evidence/358/comparison.csv"
+    ],
+    "markdown": "reports/358.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/8248b1ded388fcdbbd121bcdfea3068c-Abstract-Conference.html",
+    "authors": [
+      "Wen, Xiangyu",
+      "Huang, Junhua",
+      "LI, Zeju",
+      "Li, Min",
+      "Zhong, Jianyuan",
+      "Xu, Zhijian",
+      "Yuan, Mingxuan",
+      "Huang, Yongxiang",
+      "Xu, Qiang"
+    ],
+    "additional_sources": [
+      [
+        "置信度预测 / Predictor",
+        "https://github.com/xywen97/ReasoningScaffolding/blob/d9f08d69d76b6540db6fffedeedf238cd72c09b7/combined_reasoning.py#L397-L427"
+      ],
+      [
+        "外部信号 / External signals",
+        "https://github.com/xywen97/ReasoningScaffolding/blob/d9f08d69d76b6540db6fffedeedf238cd72c09b7/eval_signalcontrol.py#L301-L342"
+      ]
+    ],
+    "checks": [
+      "signals"
+    ],
+    "bytes": 2045359,
+    "headline": [
+      "主表成绩与参考信号列一致，换成预测信号后两项胜负变化",
+      "Main scores match golden signals and two comparisons flip with predicted signals"
+    ]
+  },
+  {
+    "n": 484,
+    "uid": "H80815732E311D0",
+    "title": "Why Attention Patterns Exist: A Unifying Temporal Perspective Analysis",
+    "tier": 1,
+    "hash": "85fa5631ca6b81c76f2910b631b1925f1b31c81d9559feab1cb6987a2b4078c3",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/5f3ebdc66dd46b217cbcc7e21c6ef156-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:27:55Z",
+    "file": "papers/484.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10008946",
+    "pages": 29,
+    "pg": 9,
+    "report": "reports/484.html",
+    "clips": [
+      {
+        "page": 9,
+        "file": "evidence/484/484-1-p9.png",
+        "sha256": "b648b9bddd1eb32642531dfe055e55daff69c7bb40c1c464c959e01bb911c03d"
+      },
+      {
+        "page": 10,
+        "file": "evidence/484/484-2-p10.png",
+        "sha256": "08236f7b4cdae5d15067c3337c85b1a5e26211d79a8b629f73ca2917818356f9"
+      }
+    ],
+    "sheets": [
+      "evidence/484/longbench.csv",
+      "evidence/484/weights.csv"
+    ],
+    "markdown": "reports/484.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/5f3ebdc66dd46b217cbcc7e21c6ef156-Abstract-Conference.html",
+    "authors": [
+      "Yang, Qingyue",
+      "Wang, Jie",
+      "Li, Xing",
+      "Bai, Yinqi",
+      "Xialiang, Tong",
+      "Zhen, Huiling",
+      "Hao, Jianye",
+      "Yuan, Mingxuan",
+      "Li, Bin"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "longbench"
+    ],
+    "bytes": 2830970,
+    "headline": [
+      "两档缓存预算的榜首反转",
+      "Two cache budgets change winners"
+    ]
+  },
+  {
+    "n": 11,
+    "uid": "H5E2DAC539CE128",
+    "title": "TianQuan-S2S: A Subseasonal-to-Seasonal Global Weather Model via Incorporate Climatology State",
+    "tier": 2,
+    "hash": "65165d4ec68098ae9e06d8a622f702b6a2a13c6ce3af1de69e9dad078e4ef5e6",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ad15848baa3932c0d2deabf0e11d1dcd-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:26Z",
+    "file": "papers/11.pdf",
+    "poster": "https://dblp.org/rec/conf/iclr/LiLLCCWZZLZWJCF26",
+    "pages": 26,
+    "pg": 21,
+    "report": "reports/11.html",
+    "clips": [
+      {
+        "page": 20,
+        "file": "evidence/11/11-1-p20.png",
+        "sha256": "71dc91b2b060df11e7d9cf31b9819311e12b1b79ba44ddcada06140b66134aaf"
+      },
+      {
+        "page": 21,
+        "file": "evidence/11/11-2-p21.png",
+        "sha256": "8d75f100599f8f3838dc2d17f29ca24812dd3cea60f94307aec733eebb4656e8"
+      },
+      {
+        "page": 25,
+        "file": "evidence/11/11-3-p25.png",
+        "sha256": "9de49f61e5c67c24d6734b1df7120e7b953931f2faf87a885e0e125800e77608"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/11.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ad15848baa3932c0d2deabf0e11d1dcd-Abstract-Conference.html",
+    "authors": [
+      "Li, Guowen",
+      "Liu, Xintong",
+      "Liu, Yang",
+      "Chen, Mengxuan",
+      "Cao, Shilei",
+      "Wang, Xuehe",
+      "Zheng, Juepeng",
+      "Zhang, Jinxiao",
+      "Liang, Haoyuan",
+      "Zhang, Lixian",
+      "Wang, Jiuke",
+      "Jin, Meng",
+      "Cheng, Hong",
+      "Fu, Haohuan"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 16683636,
+    "headline": [
+      "每日取四个时次，公式却平均 24 项",
+      "Four samples per day versus 24 terms in the formula"
+    ]
+  },
+  {
+    "n": 88,
+    "uid": "HBCFEC1850CCD96",
+    "title": "V2P-Bench: Evaluating Video-Language Understanding with Visual Prompts for Better Human-Model Interaction",
+    "tier": 2,
+    "hash": "7eb930ea10b5d1dea44f3cfdeb13f9f8a9412639f4e9c9624919c4fb59d4222d",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/2f23bf7068a2f45afa285353894fb5b0-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:23Z",
+    "file": "papers/88.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10007714",
+    "pages": 30,
+    "pg": 7,
+    "report": "reports/88.html",
+    "clips": [
+      {
+        "page": 7,
+        "file": "evidence/88/88-1-p7.png",
+        "sha256": "2cfae6e66c7ddb96d9a4d23705f5deeaed47a0e63a2d15915ce8d27a74636f41"
+      },
+      {
+        "page": 7,
+        "file": "evidence/88/88-2-p7.png",
+        "sha256": "5619710379df9e2e55ec82774f0a80f6d8373ab5cbfe7502f7105724f1c9ff31"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/88.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/2f23bf7068a2f45afa285353894fb5b0-Abstract-Conference.html",
+    "authors": [
+      "Zhao, Yiming",
+      "Zeng, Yu",
+      "Qi, Yukun",
+      "Liu, YaoYang",
+      "Bao, Xikun",
+      "Chen, Lin",
+      "Chen, Zehui",
+      "Miao, Qing",
+      "Liu, Chenxi",
+      "Zhao, Jie",
+      "Zhao, Feng"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 35057823,
+    "headline": [
+      "节省时间和满意度差值都被高报",
+      "Time savings and satisfaction gains are overstated"
+    ]
+  },
+  {
+    "n": 89,
+    "uid": "HC10E86273D587E",
+    "title": "Making Slow Thinking Faster: Compressing LLM Chain-of-Thought via Step Entropy",
+    "tier": 2,
+    "hash": "e26ba53459e41f1cad8fe2523d30f75f3d84fc048a16640d2a2b186874bebc6d",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/40b2844d3c1451a90e0afb193bd735fc-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:20Z",
+    "file": "papers/89.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10008526",
+    "pages": 19,
+    "pg": 9,
+    "report": "reports/89.html",
+    "clips": [
+      {
+        "page": 9,
+        "file": "evidence/89/89-1-p9.png",
+        "sha256": "12f81b2dfbc14728c70ebdcf127dfa53686aeda26296b1cc7e968ac871ff715b"
+      },
+      {
+        "page": 9,
+        "file": "evidence/89/89-2-p9.png",
+        "sha256": "3e9226856c3d825c1ce453bf4ca42d274675af109976fcd5e6e3feeae080f5ea"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/89.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/40b2844d3c1451a90e0afb193bd735fc-Abstract-Conference.html",
+    "authors": [
+      "LI, Zeju",
+      "Zhong, Jianyuan",
+      "Zheng, Ziyang",
+      "Wen, Xiangyu",
+      "Xu, Zhijian",
+      "Cheng, Yingying",
+      "Zhang, Fan",
+      "Xu, Qiang"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 854055,
+    "headline": [
+      "长度降幅与精度变化口径有误",
+      "Length reduction and accuracy changes use inconsistent figures"
+    ]
+  },
+  {
+    "n": 95,
+    "uid": "H16A59D5F5748ED",
+    "title": "AutoTool: Automatic Scaling of Tool-Use Capabilities in RL via Decoupled Entropy Constraints",
+    "tier": 2,
+    "hash": "bbaec47d0331970c11bd938ded3fd7a13ccc3a8f992b2affcd9e0d0c905e3ef5",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/65ea878cb90b440e8b4cd34fe0959914-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:26Z",
+    "file": "papers/95.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10006467",
+    "pages": 20,
+    "pg": 9,
+    "report": "reports/95.html",
+    "clips": [
+      {
+        "page": 9,
+        "file": "evidence/95/95-1-p9.png",
+        "sha256": "6578af6c03f20bd1e69c307018dc4bfd832c5aa14ae2ff0d5fe9c6331c83dc82"
+      },
+      {
+        "page": 9,
+        "file": "evidence/95/95-2-p9.png",
+        "sha256": "58e0df78900a061200eafd05941cdde77c9b26e13e6dd23241e980168c60bf8b"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/95.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/65ea878cb90b440e8b4cd34fe0959914-Abstract-Conference.html",
+    "authors": [
+      "Zeng, Yirong",
+      "Ding, Xiao",
+      "Liu, Yufei",
+      "Wang, Yuxian",
+      "Du, Qunyao",
+      "Hou, Yutai",
+      "Ning, Wu",
+      "Song, Haonan",
+      "Tang, Duyu",
+      "Tu, Dandan",
+      "Qin, Bing",
+      "Liu, Ting"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 883530,
+    "headline": [
+      "两项消融的损失对调",
+      "The text swaps two ablation effects"
+    ]
+  },
+  {
+    "n": 96,
+    "uid": "H44131773707B06",
+    "title": "Astraea: A Token-wise Acceleration Framework for Video Diffusion Transformers",
+    "tier": 2,
+    "hash": "ac6dfce4940683e47982871fc1cd764c6400ee78a9f33786a60625e3eb6ff425",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/921ac785fa9edc73cacaf2664f43d234-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:31Z",
+    "file": "papers/96.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10008349",
+    "pages": 25,
+    "pg": 8,
+    "report": "reports/96.html",
+    "clips": [
+      {
+        "page": 8,
+        "file": "evidence/96/96-1-p8.png",
+        "sha256": "e4b4b706c8040f7cd40b69d30d161692b868374040491784a7a79fa4fe75ae57"
+      },
+      {
+        "page": 8,
+        "file": "evidence/96/96-2-p8.png",
+        "sha256": "c95114b2ae883e38ec82aceb7717b88cefdfc4032ffd537da7d973dd55db09e4"
+      }
+    ],
+    "sheets": [
+      "evidence/96/latency.csv"
+    ],
+    "markdown": "reports/96.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/921ac785fa9edc73cacaf2664f43d234-Abstract-Conference.html",
+    "authors": [
+      "Liu, Haosong",
+      "Cheng, Yuge",
+      "Miao, Wenxuan",
+      "Liu, Zihan",
+      "Chen, Aiyue",
+      "Lin, Jing",
+      "Yao, Yiwu",
+      "Chen, Chen",
+      "Leng, Jingwen",
+      "Guo, Minyi",
+      "Feng, Yu"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "supplements"
+    ],
+    "bytes": 46351083,
+    "headline": [
+      "加速倍数与时延比不符",
+      "Reported speedups differ from latency ratios"
+    ]
+  },
+  {
+    "n": 97,
+    "uid": "H10ABCAFB2129C2",
+    "title": "Pusa V1.0: Unlocking Temporal Control in Pretrained Video Diffusion Models via Vectorized Timestep Adaptation",
+    "tier": 2,
+    "hash": "aa54d6d4ae0b6045bfeee41d6d318b8b0870fef05b9fcd89520f927833aa0f98",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/1b4091655e0bb335d99dac69925ca8cc-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:32Z",
+    "file": "papers/97.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10011540",
+    "pages": 27,
+    "pg": 16,
+    "report": "reports/97.html",
+    "clips": [
+      {
+        "page": 6,
+        "file": "evidence/97/97-1-p6.png",
+        "sha256": "3784b57b9170bbe18a4c74e6227bf066555f51c162a2f1f9b4e16f680b332dea"
+      },
+      {
+        "page": 16,
+        "file": "evidence/97/97-2-p16.png",
+        "sha256": "2fc445594d7c2e21bd21c91b4b6153c640e6374b56e90e0bd6904533d5b8cff7"
+      },
+      {
+        "page": 16,
+        "file": "evidence/97/97-3-p16.png",
+        "sha256": "2f210750a60a844fef5b82f013cb5e901da6105250598399c90265a7d56527e6"
+      }
+    ],
+    "sheets": [
+      "evidence/97/vbench.csv"
+    ],
+    "markdown": "reports/97.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/1b4091655e0bb335d99dac69925ca8cc-Abstract-Conference.html",
+    "authors": [
+      "Liu, Yaofang",
+      "REN, Yumeng",
+      "Artola, Aitor",
+      "Hu, Yuxuan",
+      "Cun, Xiaodong",
+      "Zhao, Xiaotong",
+      "Zhao, Alan",
+      "Chan, Raymond",
+      "Zhang, Suiyun",
+      "Liu, Rui",
+      "Tu, Dandan",
+      "Morel, Jean-michel"
+    ],
+    "additional_sources": [
+      [
+        "基准说明 / Scoring protocol",
+        "https://github.com/Vchitect/VBench/blob/fd18b3d055cb0fc6f066ca90fe2c3c8cbb698490/vbench2_beta_i2v/README.md#L443-L470"
+      ],
+      [
+        "归一化和权重 / Scaling and weights",
+        "https://github.com/Vchitect/VBench/blob/fd18b3d055cb0fc6f066ca90fe2c3c8cbb698490/scripts/constant.py#L51-L98"
+      ],
+      [
+        "计分公式 / Scorer",
+        "https://github.com/Vchitect/VBench/blob/fd18b3d055cb0fc6f066ca90fe2c3c8cbb698490/scripts/cal_i2v_final_score.py#L43-L84"
+      ]
+    ],
+    "checks": [
+      "pusa"
+    ],
+    "bytes": 49979765,
+    "headline": [
+      "两次列出的 I2V 分数与官方计分规则不符",
+      "A repeated I2V score conflicts with benchmark scoring"
+    ]
+  },
+  {
+    "n": 98,
+    "uid": "H68EF987BFC6AAC",
+    "title": "Influence without Confounding: Causal Discovery from Temporal Data with Long-term Carry-over Effects",
+    "tier": 2,
+    "hash": "0f4a98014d683c07ba9e8ce73476c4c5de552a2e5b09346e9f68793df77fee2c",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/4a1c2df5dbab3845f6c7a6ae14d8171c-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:29Z",
+    "file": "papers/98.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10007097",
+    "pages": 22,
+    "pg": 7,
+    "report": "reports/98.html",
+    "clips": [
+      {
+        "page": 1,
+        "file": "evidence/98/98-1-p1.png",
+        "sha256": "f82f0e1973e31e61accc909828a2a3b77bcaf915574824aaa86870564c2e250d"
+      },
+      {
+        "page": 7,
+        "file": "evidence/98/98-2-p7.png",
+        "sha256": "26599efb04b3d8ed0fd38f08a7d3ee71911201262a5e545f47cc2393f1f927e0"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/98.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4a1c2df5dbab3845f6c7a6ae14d8171c-Abstract-Conference.html",
+    "authors": [
+      "Li, Fan",
+      "Liu, Zixuan",
+      "Zhao, Yi",
+      "Tan, Qi",
+      "Li, Jinyang",
+      "Xu, Ke",
+      "Hu, Shuihai",
+      "Zhou, Jingbin",
+      "Kun, TAN"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 1431223,
+    "headline": [
+      "摘要给出的最低降幅过高",
+      "The abstract overstates the minimum reduction"
+    ]
+  },
+  {
+    "n": 103,
+    "uid": "HC7295A6F73D8DD",
+    "title": "Spatial Reasoning with Vision-Language Models in Ego-Centric Multi-View Scenes",
+    "tier": 2,
+    "hash": "c2186dbc65ec914f3932b18177d0527185ff0a37c9035b0d43de63fbc6e137a8",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a72796cf8d02f11e8a0269cedb0af6fc-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:34Z",
+    "file": "papers/103.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10008200",
+    "pages": 33,
+    "pg": 16,
+    "report": "reports/103.html",
+    "clips": [
+      {
+        "page": 16,
+        "file": "evidence/103/103-1-p16.png",
+        "sha256": "2703e56921052851526e4a4afe6c8924d0f3201b2ac5244169524216a8b7eaad"
+      },
+      {
+        "page": 18,
+        "file": "evidence/103/103-2-p18.png",
+        "sha256": "3e773ba9797e123f2673df46d10afaad6a25661da7aee508a92d7508279cf88f"
+      }
+    ],
+    "sheets": [
+      "evidence/103/accuracy.csv"
+    ],
+    "markdown": "reports/103.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/a72796cf8d02f11e8a0269cedb0af6fc-Abstract-Conference.html",
+    "authors": [
+      "Gholami, Mohsen",
+      "Rezaei, Ahmad",
+      "Weimin, Zhou",
+      "Mao, Sitong",
+      "Zhou, Shunbo",
+      "Zhang, Yong",
+      "Akbari, Mohammad"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "supplements"
+    ],
+    "bytes": 31663828,
+    "headline": [
+      "时延和显存开销比例不符",
+      "Latency and memory overheads do not match the table"
+    ]
+  },
+  {
+    "n": 104,
+    "uid": "H3D931F58894E73",
+    "title": "Memory-T1: Reinforcement Learning for Temporal Reasoning in Multi-session Agents",
+    "tier": 2,
+    "hash": "d00545d413df3343956d019b6aef6da84eb0743d0d42767e8982f0892b6bb639",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6010a57158b77359f5f531d9af69181c-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:34Z",
+    "file": "papers/104.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10006811",
+    "pages": 31,
+    "pg": 8,
+    "report": "reports/104.html",
+    "clips": [
+      {
+        "page": 8,
+        "file": "evidence/104/104-1-p8.png",
+        "sha256": "d16e26d94d01d23e75d40683970ec2a758b6650270ffd70a9d9c9b800ec89c43"
+      },
+      {
+        "page": 9,
+        "file": "evidence/104/104-2-p9.png",
+        "sha256": "bad811656c00e80f36c329eb9d009acfce00f26385e5c4e242137f41239e0b5e"
+      }
+    ],
+    "sheets": [
+      "evidence/104/ablation.csv"
+    ],
+    "markdown": "reports/104.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6010a57158b77359f5f531d9af69181c-Abstract-Conference.html",
+    "authors": [
+      "Du, Yiming",
+      "Wang, Baojun",
+      "Xiang, Yifan",
+      "Wang, Zhaowei",
+      "Huang, Wenyu",
+      "XUE, Boyang",
+      "Liang, Bin",
+      "Zeng, Xingshan",
+      "Mi, Fei",
+      "Bai, Haoli",
+      "Shang, Lifeng",
+      "Pan, J",
+      "Jiang, Yuxin",
+      "Wong, Kam-Fai"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "supplements"
+    ],
+    "bytes": 1196794,
+    "headline": [
+      "开启检索的结果被归到关闭检索",
+      "Retrieval-on results are assigned to retrieval-off"
+    ]
+  },
+  {
+    "n": 106,
+    "uid": "H816E967A3DE67B",
+    "title": "Constraint Matters: Multi-Modal Representation for Reducing Mixed-Integer Linear programming",
+    "tier": 2,
+    "hash": "2fa7d0202cd2ee2691400d1c402bae38ffbdef44fc4bd96ef13bd75a7bbb5e46",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/25dd41a34a3fee27ca94ebd34186d22c-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:36Z",
+    "file": "papers/106.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10006774",
+    "pages": 27,
+    "pg": 9,
+    "report": "reports/106.html",
+    "clips": [
+      {
+        "page": 9,
+        "file": "evidence/106/106-1-p9.png",
+        "sha256": "27dd088e8e8b3e04235c933042754374679454bde145c0e0f893b453ebcade41"
+      },
+      {
+        "page": 9,
+        "file": "evidence/106/106-2-p9.png",
+        "sha256": "a11e545e7d1b321f559e401b9a4b8de758068364cb30c53d604702dacec33682"
+      }
+    ],
+    "sheets": [
+      "evidence/106/gaps.csv"
+    ],
+    "markdown": "reports/106.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/25dd41a34a3fee27ca94ebd34186d22c-Abstract-Conference.html",
+    "authors": [
+      "li, jiajun",
+      "Li, Yixuan",
+      "Hou, Ran",
+      "Ding, Yu",
+      "Guan, Shisi",
+      "Duan, Jiahui",
+      "Han, Xiongwei",
+      "Zhong, Tao",
+      "Chau, Vincent",
+      "Wu, Weiwei",
+      "Liu, Zhiyuan",
+      "Wang, Wanyuan"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "supplements"
+    ],
+    "bytes": 1602940,
+    "headline": [
+      "对求解器的两项相对降幅低报",
+      "Two relative reductions against the solver are understated"
+    ]
+  },
+  {
+    "n": 107,
+    "uid": "HAAD5418002BEEF",
+    "title": "Semantic Parallelism: Redefining Efficient MoE Inference via Model-Data Co-Scheduling",
+    "tier": 2,
+    "hash": "0aeda5aec72de4a52ad0d11937def079ce91eb49c5a53c832b954dd9208ce90b",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/f0552f14388d95b19740dee809f5cad1-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:37Z",
+    "file": "papers/107.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10009943",
+    "pages": 20,
+    "pg": 5,
+    "report": "reports/107.html",
+    "clips": [
+      {
+        "page": 5,
+        "file": "evidence/107/107-1-p5.png",
+        "sha256": "2169b6a06512dbde4919b85b07128960fce512e0e3a2b770f94efa30c6209f60"
+      },
+      {
+        "page": 6,
+        "file": "evidence/107/107-2-p6.png",
+        "sha256": "bc4e3c99f1cd31f6b644733f2ebce0ef79c0a017d09516c3aa6913f9aab5b335"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/107.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/f0552f14388d95b19740dee809f5cad1-Abstract-Conference.html",
+    "authors": [
+      "Li, Yan",
+      "Zhang, Zhenyu",
+      "Wang, Zhengang",
+      "chen, Pengfei",
+      "Zheng, Pengfei"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 827596,
+    "headline": [
+      "表中第一层已超过所说的上限",
+      "The first layer exceeds the stated upper bound"
+    ]
+  },
+  {
+    "n": 108,
+    "uid": "H1BA531B5AE1A23",
+    "title": "UniUGG: Unified 3D Understanding and Generation via Geometric-Semantic Encoding",
+    "tier": 2,
+    "hash": "65d5715ca5906c0c825a2f1712fcd83cef27ec39eaf4fb203a12a8fe32a56452",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/58a81d782953f8df6b4c7f2a79d11695-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:38Z",
+    "file": "papers/108.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10008957",
+    "pages": 23,
+    "pg": 8,
+    "report": "reports/108.html",
+    "clips": [
+      {
+        "page": 8,
+        "file": "evidence/108/108-1-p8.png",
+        "sha256": "88fd084eda0641070b5303f291053a12d3a0bf7688c1cf1c10320d359fb695d5"
+      },
+      {
+        "page": 18,
+        "file": "evidence/108/108-2-p18.png",
+        "sha256": "713fc65cb3207027139369f1edb125783b50eb3050525fd5462fe3b07b5531eb"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/108.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/58a81d782953f8df6b4c7f2a79d11695-Abstract-Conference.html",
+    "authors": [
+      "Xu, Yueming",
+      "Zhang, Jiahui",
+      "Huang, Ze",
+      "Chen, Yurui",
+      "Zhou, Yanpeng",
+      "Chen, Dave",
+      "Yuan, Yu-Jie",
+      "Xia, Pengxiang",
+      "Huang, Guowei",
+      "Cai, Xinyue",
+      "Qi, Zhongang",
+      "Quan, Xingyue",
+      "Hao, Jianye",
+      "Xu, Hang",
+      "Zhang, Li"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 11395105,
+    "headline": [
+      "同一 BLINK 总分出现两个值",
+      "Two scores for the same BLINK result"
+    ]
+  },
+  {
+    "n": 110,
+    "uid": "H885E93DDFA8482",
+    "title": "Uncertainty-Aware Gaussian Map for Vision-Language Navigation",
+    "tier": 2,
+    "hash": "49c75b73c3c42b3c4a76f8e59e7b24ce960093457db11eb80bce020997a98a87",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/cd830afc6208a346e4ec5caf1b08b4b4-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:41Z",
+    "file": "papers/110.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10010039",
+    "pages": 24,
+    "pg": 7,
+    "report": "reports/110.html",
+    "clips": [
+      {
+        "page": 7,
+        "file": "evidence/110/110-1-p7.png",
+        "sha256": "0231ee563c97257221ae476e6f62c02a8da3b5d006ca462965e7cfba651d484e"
+      },
+      {
+        "page": 7,
+        "file": "evidence/110/110-2-p7.png",
+        "sha256": "673325b742e066af6b2edb683daaf0ea5e0f9fc3e15344ad723777fa6bb1507d"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/110.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/cd830afc6208a346e4ec5caf1b08b4b4-Abstract-Conference.html",
+    "authors": [
+      "Gao, Jianzhe",
+      "Liu, Rui",
+      "Xu, Yuxuan",
+      "Cao, Tongtong",
+      "Zhang, Yingxue",
+      "Zhang, Zhanguang",
+      "Peng, Sida",
+      "Yang, Yi",
+      "Wang, Wenguan"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 9238191,
+    "headline": [
+      "文字使用了另一条基线的分数",
+      "The reported gain uses a different comparator"
+    ]
+  },
+  {
+    "n": 111,
+    "uid": "H50892B531E3BB1",
+    "title": "CauKer: Classification Time Series Foundation Models Can Be Pretrained on Synthetic Data",
+    "tier": 2,
+    "hash": "eda67f8b52161e046362a0a305f6843a1a4e28d90bbd2e6acfd313dfc18d95f2",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/702b67152ec4435795f681865b67999c-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:42Z",
+    "file": "papers/111.pdf",
+    "poster": "https://iclr.cc/virtual/2026/oral/10006663",
+    "pages": 29,
+    "pg": 9,
+    "report": "reports/111.html",
+    "clips": [
+      {
+        "page": 16,
+        "file": "evidence/111/111-1-p16.png",
+        "sha256": "29ab1784ddeeda0b09d76769bad9f03baaa5f843239b13f6e964608a95fd108f"
+      },
+      {
+        "page": 9,
+        "file": "evidence/111/111-2-p9.png",
+        "sha256": "c6d1b5133a77f52bbd6d91fa5d08e9d30f24aacb88c81447248db4f0311fdd55"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/111.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/702b67152ec4435795f681865b67999c-Abstract-Conference.html",
+    "authors": [
+      "Xie, Shifeng",
+      "Feofanov, Vasilii",
+      "Zhang, Jianfeng",
+      "Palpanas, Themis",
+      "Redko, Ievgen"
+    ],
+    "additional_sources": [
+      [
+        "Mantis 仓库作者回复 / Repository owner’s reply",
+        "https://github.com/vfeofanov/mantis/issues/2#issuecomment-2700962386"
+      ]
+    ],
+    "checks": [],
+    "bytes": 6788046,
+    "headline": [
+      "训练量与所引作者说明不符",
+      "Training count differs from the cited clarification"
+    ]
+  },
+  {
+    "n": 112,
+    "uid": "HBB9C233B84F027",
+    "title": "FreqKV: Key-Value Compression in Frequency Domain for Context Window Extension",
+    "tier": 2,
+    "hash": "49ea1df497179c61acf9c7c1122e91ebc55f24f26ab7497d856ff36534ae7cf6",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ac4c13a5c6ec1bba68c9ce1d908321d2-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:42Z",
+    "file": "papers/112.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10006748",
+    "pages": 20,
+    "pg": 8,
+    "report": "reports/112.html",
+    "clips": [
+      {
+        "page": 8,
+        "file": "evidence/112/112-1-p8.png",
+        "sha256": "d1f07be37e88d76e36bf00fc0e1e5d50cb348ec6f47c1b4197877a12874b9d82"
+      }
+    ],
+    "sheets": [
+      "evidence/112/LongBench.csv"
+    ],
+    "markdown": "reports/112.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ac4c13a5c6ec1bba68c9ce1d908321d2-Abstract-Conference.html",
+    "authors": [
+      "Kai, Jushi",
+      "Wang, Yixuan",
+      "Zeng, Boyi",
+      "Bai, Haoli",
+      "Jiang, Bo",
+      "He, Ziwei",
+      "Lin, Zhouhan"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "supplements"
+    ],
+    "bytes": 2067469,
+    "headline": [
+      "重算后两条外部基线次序互换",
+      "Recalculation reverses two baselines"
+    ]
+  },
+  {
+    "n": 113,
+    "uid": "HDA924083CCE602",
+    "title": "Panoptic Pairwise Distortion Graph",
+    "tier": 2,
+    "hash": "8c229d2a0074cc10a8183d86534cfe96463392927bbc5f2154389bcda5adf69a",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/9dfcc83c01e94d02c751c47517855c9f-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:45Z",
+    "file": "papers/113.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10009163",
+    "pages": 26,
+    "pg": 7,
+    "report": "reports/113.html",
+    "clips": [
+      {
+        "page": 9,
+        "file": "evidence/113/113-1-p9.png",
+        "sha256": "21ecebfac14b78e6f3f12d048a1bc06a1e55b6225236b74ccf775cbdfbaa8adb"
+      },
+      {
+        "page": 7,
+        "file": "evidence/113/113-2-p7.png",
+        "sha256": "2b0de6ecf32860d8d8a49a47dadad6c862a0c72f62092fbe0e0a13e037fe0c62"
+      },
+      {
+        "page": 8,
+        "file": "evidence/113/113-3-p8.png",
+        "sha256": "d67eb938faad31b7ba31902fc21dfc81c30436dac0980649c482d135226f2a54"
+      },
+      {
+        "page": 16,
+        "file": "evidence/113/113-4-p16.png",
+        "sha256": "f0f7b7ca105a8bdfb6c2a0620d63cbdec00db68af2323830e8b6f0d24c9d451f"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/113.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/9dfcc83c01e94d02c751c47517855c9f-Abstract-Conference.html",
+    "authors": [
+      "Janjua, Muhammad Kamran",
+      "Wahab, Abdul",
+      "Rashidi, Bahador"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 14271640,
+    "headline": [
+      "准确率没有随难度逐级下降",
+      "Accuracy does not fall at every difficulty step"
+    ]
+  },
+  {
+    "n": 114,
+    "uid": "HE98710DA8461E5",
+    "title": "RelayFormer: A Unified Local-Global Attention Framework for Scalable Image and Video Manipulation Localization",
+    "tier": 2,
+    "hash": "532c7e4407d4925564bcc8fee88acebb723f04f1d251615bef09e34de08cc476",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/908f03779b5b063413fbf0247a46a403-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:45Z",
+    "file": "papers/114.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10008355",
+    "pages": 23,
+    "pg": 15,
+    "report": "reports/114.html",
+    "clips": [
+      {
+        "page": 4,
+        "file": "evidence/114/114-1-p4.png",
+        "sha256": "649d0be3f128d6a10fda3d29e51e66c2610986f9a00056695ab9f36742a40fac"
+      },
+      {
+        "page": 15,
+        "file": "evidence/114/114-2-p15.png",
+        "sha256": "3a552e37199c27db5a6bd056be81db2df02c74280202db2474adefba1f93754a"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/114.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/908f03779b5b063413fbf0247a46a403-Abstract-Conference.html",
+    "authors": [
+      "Huang, Wen",
+      "Yang, Jiarui",
+      "Dai, Tao",
+      "Li, Jiawei",
+      "Zhan, Shaoxiong",
+      "Wang, Bin",
+      "Xia, Shu-Tao"
+    ],
+    "additional_sources": [
+      [
+        "RelayFormer.py · 217–235",
+        "https://github.com/WenOOI/RelayFormer/blob/23c973fc956195537d85148d124d6a146243f6c9/models/RelayFormer.py#L217-L235"
+      ],
+      [
+        "RelayFormer.py · 650–671",
+        "https://github.com/WenOOI/RelayFormer/blob/23c973fc956195537d85148d124d6a146243f6c9/models/RelayFormer.py#L650-L671"
+      ],
+      [
+        "hybrid_dataset.py · 618–629",
+        "https://github.com/WenOOI/RelayFormer/blob/23c973fc956195537d85148d124d6a146243f6c9/datasets/hybrid_dataset.py#L618-L629"
+      ]
+    ],
+    "checks": [
+      "numbers",
+      "relay"
+    ],
+    "bytes": 4972340,
+    "headline": [
+      "首帧复制与逐帧切块产生不同输入",
+      "First-frame repetition changes the video input"
+    ]
+  },
+  {
+    "n": 116,
+    "uid": "H79CCA8E1C223AB",
+    "title": "GranViT: A Fine-Grained Vision Model For Autoregressive Multimodal Large Language Models",
+    "tier": 2,
+    "hash": "18a716248fce2d332a44d783c96cc0b8b0a4634e8f143ce4f60601ea639d8e87",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/38ebeb3362055f8ba98b35c395e04e70-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:46Z",
+    "file": "papers/116.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10008413",
+    "pages": 30,
+    "pg": 8,
+    "report": "reports/116.html",
+    "clips": [
+      {
+        "page": 8,
+        "file": "evidence/116/116-1-p8.png",
+        "sha256": "4c6dd530d96a0dbbef4400784d65f05c90b54ad6490e23834ab29dd478829b02"
+      },
+      {
+        "page": 23,
+        "file": "evidence/116/116-2-p23.png",
+        "sha256": "470e1729b4d79579d4a5c970c62cf9a00ba40952e7f6c8a9056b8cad479c7246"
+      }
+    ],
+    "sheets": [
+      "evidence/116/fine.csv",
+      "evidence/116/transfer.csv"
+    ],
+    "markdown": "reports/116.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/38ebeb3362055f8ba98b35c395e04e70-Abstract-Conference.html",
+    "authors": [
+      "Zheng, Guanghao",
+      "Shi, Bowen",
+      "Xu, Mingxing",
+      "Sun, Ruoyu",
+      "Zhao, Peisen",
+      "Zhang, Zhibo",
+      "Dai, Wenrui",
+      "Zou, Junni",
+      "Xiong, Hongkai",
+      "ZHANG, XIAOPENG",
+      "Tian, Qi"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "supplements"
+    ],
+    "bytes": 16872393,
+    "headline": [
+      "细粒度任务均分与分项冲突",
+      "Fine-grained task averages conflict with components"
+    ]
+  },
+  {
+    "n": 117,
+    "uid": "HF6D81D644E8661",
+    "title": "Evolving Graph Structured Programs for Circuit Generation with Large Language Models",
+    "tier": 2,
+    "hash": "91066eb352eedf0981366a927948cf94389b3b660ad40e34c0286a110f9c7bb8",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/3b6d138cdbc217ba3c05bd71ee9a33fd-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:48Z",
+    "file": "papers/117.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10010776",
+    "pages": 24,
+    "pg": 8,
+    "report": "reports/117.html",
+    "clips": [
+      {
+        "page": 8,
+        "file": "evidence/117/117-1-p8.png",
+        "sha256": "55ac109c6417b10062729d2ea39447ef232c8857e1cba4f5329acf09a17557d2"
+      },
+      {
+        "page": 22,
+        "file": "evidence/117/117-2-p22.png",
+        "sha256": "b3d3bb36a6e000fe95764bf9704e011b700fa98f1836171971f8ecb422111c06"
+      }
+    ],
+    "sheets": [
+      "evidence/117/time-cost.csv"
+    ],
+    "markdown": "reports/117.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/3b6d138cdbc217ba3c05bd71ee9a33fd-Abstract-Conference.html",
+    "authors": [
+      "Bai, Yinqi",
+      "Wang, Jie",
+      "Chen, Lei",
+      "Wang, Zhihai",
+      "Li, Yumeng",
+      "Yuan, Mingxuan",
+      "Hao, Jianye",
+      "Lian, Defu",
+      "Chen, Enhong"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "supplements"
+    ],
+    "bytes": 1011373,
+    "headline": [
+      "两种电路搜索方法的平均耗时倒置",
+      "Mean search times reverse two methods"
+    ]
+  },
+  {
+    "n": 119,
+    "uid": "H963986335A3179",
+    "title": "FlexiVoice: Enabling Flexible Style Control in Zero-Shot TTS with Natural Language Instructions",
+    "tier": 2,
+    "hash": "13c6875a2050f30aa015d8fe8f53ca548988cfb4787702b3039621af4082b9d4",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ce5f18eba5e5e9c7c166062300c677c3-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:46Z",
+    "file": "papers/119.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10010627",
+    "pages": 21,
+    "pg": 9,
+    "report": "reports/119.html",
+    "clips": [
+      {
+        "page": 9,
+        "file": "evidence/119/119-1-p9.png",
+        "sha256": "0544e33b70d49ecc15ed23691b5744256bb9d208532934d8e1f843811a4373c0"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/119.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ce5f18eba5e5e9c7c166062300c677c3-Abstract-Conference.html",
+    "authors": [
+      "CHEN, DEKUN",
+      "Zhang, Xueyao",
+      "Wang, Yuancheng",
+      "Dai, Kenan",
+      "Ma, Li",
+      "Wu, Zhizheng"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "weights"
+    ],
+    "bytes": 2349803,
+    "headline": [
+      "两行分差超过每一项的差距",
+      "The mean gap exceeds every component gap"
+    ]
+  },
+  {
+    "n": 122,
+    "uid": "H7FDF7A6B241A97",
+    "title": "Equilibrium Language Models",
+    "tier": 2,
+    "hash": "2a3b4e32047874d4af9b21467fc68282297a877928d22ef23447272f5cf6a37d",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6041ba59d44d7d1c150334b8bb02497c-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:49Z",
+    "file": "papers/122.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10007641",
+    "pages": 24,
+    "pg": 7,
+    "report": "reports/122.html",
+    "clips": [
+      {
+        "page": 7,
+        "file": "evidence/122/122-1-p7.png",
+        "sha256": "0f2887dcd5ec95cb42b8bb95cb072115c6ee77bbe4c272b5411ac8fee498d110"
+      },
+      {
+        "page": 7,
+        "file": "evidence/122/122-2-p7.png",
+        "sha256": "c601eb9de7aca8cb92f475a7b8f19572e507cdf0dc8e7e0d44145e3e5089e4cf"
+      }
+    ],
+    "sheets": [
+      "evidence/122/retention.csv"
+    ],
+    "markdown": "reports/122.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6041ba59d44d7d1c150334b8bb02497c-Abstract-Conference.html",
+    "authors": [
+      "Jiang, Yikun",
+      "Wang, Huanyu",
+      "Ding, Tianhong",
+      "Zhang, Wenhu",
+      "Wu, Yiming",
+      "Zhao, Hanbin",
+      "Lui, John C.S."
+    ],
+    "additional_sources": [],
+    "checks": [
+      "supplements"
+    ],
+    "bytes": 1263262,
+    "headline": [
+      "保留率增益归给了另一种方法",
+      "The retention gain names the wrong comparison"
+    ]
+  },
+  {
+    "n": 126,
+    "uid": "HF5C7BF5DCC242A",
+    "title": "ViMo: A Generative Visual GUI World Model for App Agents",
+    "tier": 2,
+    "hash": "f532fcb88554e07622c805cecc3e20da43c5519fe73d92e3e7143211bf78568d",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/beb0f70e479c495f1903ffdea40adef6-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:52Z",
+    "file": "papers/126.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10007565",
+    "pages": 27,
+    "pg": 6,
+    "report": "reports/126.html",
+    "clips": [
+      {
+        "page": 6,
+        "file": "evidence/126/126-1-p6.png",
+        "sha256": "05fd7e2d972bab878c1f50c2a3912a59b9eb96171e0450420310f25fe7701a47"
+      }
+    ],
+    "sheets": [
+      "evidence/126/harmonic.csv",
+      "evidence/126/std.csv"
+    ],
+    "markdown": "reports/126.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/beb0f70e479c495f1903ffdea40adef6-Abstract-Conference.html",
+    "authors": [
+      "Luo, Dezhao",
+      "Tang, Bohan",
+      "Li, Kang",
+      "Papoudakis, Georgios",
+      "Song, Jifei",
+      "Gong, Shaogang",
+      "Hao, Jianye",
+      "Wang, Jun",
+      "Shao, Kun"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "supplements"
+    ],
+    "bytes": 4775524,
+    "headline": [
+      "两行人评分数超过调和平均上界",
+      "Two human evaluation scores exceed a harmonic-mean bound"
+    ]
+  },
+  {
+    "n": 128,
+    "uid": "H1B05DD7DC4583B",
+    "title": "Boosting Multi-Domain Reasoning of LLMs via Curvature-Guided Policy Optimization",
+    "tier": 2,
+    "hash": "854d61551af4f32a0cdaf0c4ef773b8f2e78012f8d35472be56c4e24ef8cef7c",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/f0bb0cc7cd2a027cff5f237f28def7eb-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:51Z",
+    "file": "papers/128.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10009536",
+    "pages": 33,
+    "pg": 21,
+    "report": "reports/128.html",
+    "clips": [
+      {
+        "page": 21,
+        "file": "evidence/128/128-1-p21.png",
+        "sha256": "019eaba3cb12dc5bb33a543c0c83219487672ad47154780f9d25438d64628e2b"
+      }
+    ],
+    "sheets": [
+      "evidence/128/counts.csv"
+    ],
+    "markdown": "reports/128.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/f0bb0cc7cd2a027cff5f237f28def7eb-Abstract-Conference.html",
+    "authors": [
+      "Liang, Xize",
+      "Yang, Lin",
+      "Wang, Jie",
+      "Liu, Rui",
+      "Lu, Yang",
+      "Zeng, Jinliang",
+      "Chen, Hanzhu",
+      "Li, Dong",
+      "Hao, Jianye"
+    ],
+    "additional_sources": [
+      [
+        "基准原文第10页 / Benchmark p. 10",
+        "https://arxiv.org/pdf/2502.14739#page=10"
+      ],
+      [
+        "数据发布页 / Dataset",
+        "https://huggingface.co/datasets/m-a-p/SuperGPQA"
+      ],
+      [
+        "评测入口 / Evaluation script",
+        "https://github.com/MIRALab-USTC/CGPO/blob/49967f7df4426e8afa2eea23ff8c29acab7c731a/evaluation/eval_supergpqa.py#L70-L111"
+      ],
+      [
+        "仓库说明 / README",
+        "https://github.com/MIRALab-USTC/CGPO/blob/49967f7df4426e8afa2eea23ff8c29acab7c731a/README.md"
+      ]
+    ],
+    "checks": [
+      "supplements"
+    ],
+    "bytes": 978990,
+    "headline": [
+      "把 285 个子领域写成了题数",
+      "The count of 285 subfields is presented as a question count"
+    ]
+  },
+  {
+    "n": 133,
+    "uid": "HD771CE9C69537F",
+    "title": "TrimR: Verifier-based Training-Free Thinking Trimming for Efficient Test-Time Scaling",
+    "tier": 2,
+    "hash": "a34f017aff95bde6a5f7caa6bf0cad1d3669234432252c8910fbd2541197f739",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/1eeacdf8770e6dd5164cdeec8bcfa8cc-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:53Z",
+    "file": "papers/133.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10007390",
+    "pages": 24,
+    "pg": 19,
+    "report": "reports/133.html",
+    "clips": [
+      {
+        "page": 18,
+        "file": "evidence/133/133-1-p18.png",
+        "sha256": "4adfe1271dabdbdd276fdc9732321d35e5671ff2f7180af87bb73457f8635a37"
+      },
+      {
+        "page": 19,
+        "file": "evidence/133/133-2-p19.png",
+        "sha256": "a167d11e8cebd2b8e44751dbd1207f2eebac4953a2ea1def49e7654833c38cca"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/133.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/1eeacdf8770e6dd5164cdeec8bcfa8cc-Abstract-Conference.html",
+    "authors": [
+      "Lin, Weizhe",
+      "Li, Xing",
+      "Yang, Zhiyuan",
+      "Fu, Xiaojin",
+      "Zhen, Huiling",
+      "Wang, Yaoyuan",
+      "Yu, Xianzhi",
+      "Liu, Wulong",
+      "Li, Xiaosong",
+      "Yuan, Mingxuan"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "numbers"
+    ],
+    "bytes": 943156,
+    "headline": [
+      "请求时长下降 33.38%，文中写成 50.10%",
+      "Request time fell by 33.38%, reported as 50.10%"
+    ]
+  },
+  {
+    "n": 145,
+    "uid": "H9B6546CEED5686",
+    "title": "Dynamic-dLLM: Dynamic Cache-Budget and Adaptive Parallel Decoding for Training-Free Acceleration of Diffusion LLM",
+    "tier": 2,
+    "hash": "0fdfc8ef443e29238adb3f86761f940f03e1cb42f7bd7b299c34daa7199d2745",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6cdd4ce9330025967dd1ed0bed3010f5-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:55Z",
+    "file": "papers/145.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10009392",
+    "pages": 19,
+    "pg": 8,
+    "report": "reports/145.html",
+    "clips": [
+      {
+        "page": 8,
+        "file": "evidence/145/145-1-p8.png",
+        "sha256": "e51e45025085613982ad104a37fc510c4b34145ec909e48f5c3091a4884b1b9d"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/145.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6cdd4ce9330025967dd1ed0bed3010f5-Abstract-Conference.html",
+    "authors": [
+      "Wu, Tianyi",
+      "Sun, Xiaoxi",
+      "Jiao, Yanhua",
+      "Li, Yulin",
+      "Chen, Yixin",
+      "Cao, Yun-Hao",
+      "Hu, Yi-Qi",
+      "Tian, Zhuotao"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 7158449,
+    "headline": [
+      "吞吐量之比为 1.42，表列 1.47",
+      "Throughput implies 1.42×, printed as 1.47×"
+    ]
+  },
+  {
+    "n": 146,
+    "uid": "HA02DBE273DA79F",
+    "title": "Metis: Training LLMs with FP4 Quantization",
+    "tier": 2,
+    "hash": "2546b34e105de146480d05bc199a2636f474205b5ec10346499aeaf1adfe5e34",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/7740c0dc79dc282a29384ceb9d3b2408-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:55Z",
+    "file": "papers/146.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10010347",
+    "pages": 23,
+    "pg": 8,
+    "report": "reports/146.html",
+    "clips": [
+      {
+        "page": 8,
+        "file": "evidence/146/146-1-p8.png",
+        "sha256": "1fd8f4b3359eb8e7bb8aae19d6b8491cb043d5833d1338e10f235e06021aced3"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/146.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/7740c0dc79dc282a29384ceb9d3b2408-Abstract-Conference.html",
+    "authors": [
+      "Cao, Hengjie",
+      "Chen, Mengyi",
+      "Yang, Yifeng",
+      "Dong, Fang",
+      "Huang, Ruijun",
+      "Zhou, Jixian",
+      "Chen, Anrui",
+      "Dong, Mingzhi",
+      "Wang, Yujiang",
+      "Hou, Jinlong",
+      "Cheng, Yuan",
+      "WU, FAN",
+      "Yang, Fan",
+      "Lu, Tun",
+      "Gu, Ning",
+      "Shang, Li"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 6063369,
+    "headline": [
+      "移除激活与权重分解的影响次序相反",
+      "The ranking of two ablation losses is reversed"
+    ]
+  },
+  {
+    "n": 148,
+    "uid": "H627C6586AF6756",
+    "title": "BideDPO: Conditional Image Generation with Simultaneous Text and Condition Alignment",
+    "tier": 2,
+    "hash": "9b7545b5466aec769e37d978bb78e6d167e719119507f90eecb7f0c888a1e4f0",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/58cb483be90d31f9afea3a9e992a2abe-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:56Z",
+    "file": "papers/148.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10010785",
+    "pages": 14,
+    "pg": 8,
+    "report": "reports/148.html",
+    "clips": [
+      {
+        "page": 8,
+        "file": "evidence/148/148-1-p8.png",
+        "sha256": "4c090c053b6c659fc1ca5f7293e44e8ef62be982c9470e82ca02cc1d766e8bc5"
+      },
+      {
+        "page": 9,
+        "file": "evidence/148/148-2-p9.png",
+        "sha256": "fe83e47de3b426ee79d6e39508f837e527bc4f014f789f389531a0af1de6dc8b"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/148.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/58cb483be90d31f9afea3a9e992a2abe-Abstract-Conference.html",
+    "authors": [
+      "Zhou, Dewei",
+      "Li, Mingwei",
+      "Yang, Zongxin",
+      "Lu, Yu",
+      "Xu, Yunqiu",
+      "Wang, Zhizhong",
+      "Huang, Zeyi",
+      "Yang, Yi"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 10178506,
+    "headline": [
+      "成功率和深度误差的改进幅度有误",
+      "Success and depth-error changes are misstated"
+    ]
+  },
+  {
+    "n": 155,
+    "uid": "H53865A56A57DA4",
+    "title": "Mathesis: Towards Formal Theorem Proving from Natural Languages",
+    "tier": 2,
+    "hash": "950914717d8235523e69fae503ba1a02bafff82d312b7b2160e5bec7df6da082",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/93d5797656d3e70dca7535160a1458f3-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:59Z",
+    "file": "papers/155.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10010870",
+    "pages": 25,
+    "pg": 9,
+    "report": "reports/155.html",
+    "clips": [
+      {
+        "page": 8,
+        "file": "evidence/155/155-1-p8.png",
+        "sha256": "4dc3155218b1f6c05be34862119c21f6a50262c9d920f28a9a418614a8089c08"
+      },
+      {
+        "page": 9,
+        "file": "evidence/155/155-2-p9.png",
+        "sha256": "9fba42fded5b02b470a319dcec45fd2913fe09e04ce0a5c82d36ae67f13080fb"
+      }
+    ],
+    "sheets": [
+      "evidence/155/table-3.csv"
+    ],
+    "markdown": "reports/155.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/93d5797656d3e70dca7535160a1458f3-Abstract-Conference.html",
+    "authors": [
+      "Yu, Xuejun",
+      "Zhong, Jianyuan",
+      "Feng, Zijin",
+      "Zhai, Pengyi",
+      "Mohit, Roozbeh",
+      "Ng, Wei",
+      "Liu, Haoxiong",
+      "Shou, Ziyi",
+      "Xiong, Jing",
+      "Zhou, Yudong",
+      "Ong, Claudia",
+      "Sugiarto, Austen",
+      "Zhang, Yaoxi",
+      "Tai, Wai Ming",
+      "Cao, Huan",
+      "Lu, Dongcai",
+      "Sun, Jiacheng",
+      "Xu, Qiang",
+      "Xin, Shen",
+      "Li, Zhenguo"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "supplements"
+    ],
+    "bytes": 2437049,
+    "headline": [
+      "主表有不及基线的配置",
+      "A baseline wins in a reported configuration"
+    ]
+  },
+  {
+    "n": 169,
+    "uid": "HF4EF09AF327AF0",
+    "title": "Adaptive Rollout Allocation for Online Reinforcement Learning with Verifiable Rewards",
+    "tier": 2,
+    "hash": "1ecbc6743acc86a5ef4280c66fa8021cd3a59f49d747981621fad1eb417665db",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/dc62cd4ec77f3bbec8e6245d0bd91d08-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:25:58Z",
+    "file": "papers/169.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10008842",
+    "pages": 33,
+    "pg": 24,
+    "report": "reports/169.html",
+    "clips": [
+      {
+        "page": 24,
+        "file": "evidence/169/169-1-p24.png",
+        "sha256": "263e1111f940156bc6287a868252811ea4f8fdbdcf37b6ea2248d450bbbf5098"
+      },
+      {
+        "page": 24,
+        "file": "evidence/169/169-2-p24.png",
+        "sha256": "f82be9f6c2175d743699b10e8ec9bbc26c170fc5d69e9ed5808bf76051079675"
+      }
+    ],
+    "sheets": [
+      "evidence/169/table-1.csv"
+    ],
+    "markdown": "reports/169.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/dc62cd4ec77f3bbec8e6245d0bd91d08-Abstract-Conference.html",
+    "authors": [
+      "Nguyen, Trung Hieu",
+      "Nguyen, Bao",
+      "Ma, Wenao",
+      "Zhao, Yuzhi",
+      "She, Ruifeng",
+      "Nguyen, Viet Anh"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "supplements"
+    ],
+    "bytes": 692908,
+    "headline": [
+      "同一项检验用了两个显著性阈值",
+      "One test is interpreted at two significance levels"
+    ]
+  },
+  {
+    "n": 180,
+    "uid": "HA920135C334086",
+    "title": "PerFit: Exploring Personalization Shifts in Representation Space of LLMs",
+    "tier": 2,
+    "hash": "2486ab241ed0856d94e172bda8f210c59369706fb8c5487ede0894ad0678098a",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/7a1ac10ea9d98178a389c7fbb3575567-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:01Z",
+    "file": "papers/180.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10009991",
+    "pages": 36,
+    "pg": 7,
+    "report": "reports/180.html",
+    "clips": [
+      {
+        "page": 7,
+        "file": "evidence/180/180-1-p7.png",
+        "sha256": "fac61326da12fc9f91bfc2cf3203cb92d455e5ec4c2624604803f68ce441809c"
+      },
+      {
+        "page": 7,
+        "file": "evidence/180/180-2-p7.png",
+        "sha256": "6fe8878ffdf27b6ccac97172c8cfa327928b5be4bd525bf1c587bb79b070ed64"
+      },
+      {
+        "page": 25,
+        "file": "evidence/180/180-3-p25.png",
+        "sha256": "8d09e1cd61d111050395bee9e5f5dbbe40a31ed43f2a1ee21dbf1aff90f903cc"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/180.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/7a1ac10ea9d98178a389c7fbb3575567-Abstract-Conference.html",
+    "authors": [
+      "Liu, Jiahong",
+      "Yu, Wenhao",
+      "Dai, Quanyu",
+      "Li, Zhongyang",
+      "Zhu, Jieming",
+      "Yang, Menglin",
+      "Chua, Tat-Seng",
+      "King, Irwin"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 22458495,
+    "headline": [
+      "分类 F1 存在反例，附录命题也不成立",
+      "A classification counterexample and a false appendix proposition"
+    ]
+  },
+  {
+    "n": 230,
+    "uid": "HC9AAC4216BC680",
+    "title": "Following the Navigation: Enhancing Small Language Models Contextual Reasoning with LLM Guidance",
+    "tier": 2,
+    "hash": "faa10647c845c8ec769741a6bd05975c9e812f23fb07a2e8087ed40d9bcd01a5",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ea8c9cd935dc62e0288bbf33a15e65e9-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:02Z",
+    "file": "papers/230.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10009528",
+    "pages": 24,
+    "pg": 10,
+    "report": "reports/230.html",
+    "clips": [
+      {
+        "page": 9,
+        "file": "evidence/230/230-1-p9.png",
+        "sha256": "f42efd87f7b8cd68fbb0e6087d707c23c588d638bcd9af4b82996f77778d0d24"
+      },
+      {
+        "page": 10,
+        "file": "evidence/230/230-2-p10.png",
+        "sha256": "cd3bb6e364a8fe8ca63a1c6cb92d00bf84f067ab120303920daa48f55ce53df8"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/230.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ea8c9cd935dc62e0288bbf33a15e65e9-Abstract-Conference.html",
+    "authors": [
+      "Ni, Xiaoqi",
+      "Wang, Jie",
+      "Yang, Lin",
+      "Lu, Yiyang",
+      "Chen, Hanzhu",
+      "Liu, Rui",
+      "Hao, Jianye"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 787579,
+    "headline": [
+      "去除更新后的最大降幅只有 33.74%",
+      "Removing updates costs at most 33.74% in the table"
+    ]
+  },
+  {
+    "n": 231,
+    "uid": "HD1063098A31F3D",
+    "title": "Battery Fault: A Comprehensive Dataset and Benchmark for Battery Fault Diagnosis",
+    "tier": 2,
+    "hash": "7c4b889d7b9def88746b94943f55671f1cb7b99f1dbbed9b5fb1d476e688b601",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/0d781fa5f639bf2caf728a68e9678362-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:04Z",
+    "file": "papers/231.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10007877",
+    "pages": 16,
+    "pg": 4,
+    "report": "reports/231.html",
+    "clips": [
+      {
+        "page": 4,
+        "file": "evidence/231/231-1-p4.png",
+        "sha256": "5af5f84767aa75dc33939a50c76d4e612c4113095d80d76934ea29aab821b5da"
+      },
+      {
+        "page": 12,
+        "file": "evidence/231/231-2-p12.png",
+        "sha256": "2d0ef757de22d1b95d3b157c1b0cb3512de51a8537f1c6886273eb5b1e027e1a"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/231.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/0d781fa5f639bf2caf728a68e9678362-Abstract-Conference.html",
+    "authors": [
+      "Liu, Qingdi",
+      "Fu, Yan",
+      "LIU, Lishuo",
+      "LIN, Yanke",
+      "Xin, Jin",
+      "Zhang, Jianfeng",
+      "Liu, Cheng",
+      "Pan, Lujia",
+      "Guo, Dongxu",
+      "Zheng, Yuejiu",
+      "Li, Qiang"
+    ],
+    "additional_sources": [
+      [
+        "Shen & Kwok, ICML 2023",
+        "https://proceedings.mlr.press/v202/shen23d/shen23d.pdf"
+      ],
+      [
+        "Liu et al.",
+        "https://doi.org/10.1109/ACCESS.2021.3049301"
+      ],
+      [
+        "Ren et al.",
+        "https://doi.org/10.1109/TII.2020.3008223"
+      ],
+      [
+        "Li et al.",
+        "https://doi.org/10.1109/TPEL.2020.3008194"
+      ]
+    ],
+    "checks": [],
+    "bytes": 1345879,
+    "headline": [
+      "每车片段数推不出数据卡总量",
+      "Per-vehicle segments do not yield the data-card total"
+    ]
+  },
+  {
+    "n": 237,
+    "uid": "H241B91B41BA09D",
+    "title": "VisuRiddles: Fine-grained Perception is a Primary Bottleneck for Multimodal Large Language Models in Abstract Visual Reasoning",
+    "tier": 2,
+    "hash": "adafd9a2c8c65541afca89c32d070287dff535af9be59dfa7d4bb9d6ce09a4f4",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/dc970c91c0a82c6e4cb3c4af7bff5388-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:07Z",
+    "file": "papers/237.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10008251",
+    "pages": 22,
+    "pg": 4,
+    "report": "reports/237.html",
+    "clips": [
+      {
+        "page": 4,
+        "file": "evidence/237/237-1-p4.png",
+        "sha256": "cf8c461456e45e0a3ae697208bf308049fee90ffe01afbec9d4d3e2c5fa1cf16"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/237.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/dc970c91c0a82c6e4cb3c4af7bff5388-Abstract-Conference.html",
+    "authors": [
+      "Yan, Hao",
+      "Liu, Xingchen",
+      "Wang, Hao",
+      "Cao, Zhenbiao",
+      "Zheng, Handong",
+      "Yin, Liang",
+      "Su, Xinxing",
+      "Chen, Zihao",
+      "Wu, Jihao",
+      "Liao, Minghui",
+      "WENG, CHAO",
+      "Chen, Wei",
+      "Liu, Yuliang",
+      "Bai, Xiang"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 2532944,
+    "headline": [
+      "按题数加权得不到所列总平均长度",
+      "Question counts do not reproduce the overall mean length"
+    ]
+  },
+  {
+    "n": 240,
+    "uid": "H7F61EDC1F9B690",
+    "title": "Latent-Guided Reasoning: Empowering Small LLMs with Large-Model Thinking",
+    "tier": 2,
+    "hash": "2af8a9322a1f654c30d34c14a238143f9f01ed1b3834356efc89761cd647fc9d",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6958e9d0f5a76d54ff97da8c45f4d52e-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:08Z",
+    "file": "papers/240.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10007852",
+    "pages": 29,
+    "pg": 7,
+    "report": "reports/240.html",
+    "clips": [
+      {
+        "page": 6,
+        "file": "evidence/240/240-1-p6.png",
+        "sha256": "37df83b144ce51db22d11e44105adec02f7ada0864b207b8c9f44967b8634864"
+      },
+      {
+        "page": 7,
+        "file": "evidence/240/240-2-p7.png",
+        "sha256": "7bbca9551865bbb9d9596f2439dbb877496af8d6f41a0ec881ce27ec0ba7c990"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/240.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6958e9d0f5a76d54ff97da8c45f4d52e-Abstract-Conference.html",
+    "authors": [
+      "Chen, Hanzhu",
+      "Yang, Lin",
+      "Wang, Jie",
+      "Yan, Junhao",
+      "Wang, Zhe",
+      "Liang, Xize",
+      "Hao, Jianye"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 1893030,
+    "headline": [
+      "对 KD 的增益用了 SFT 作基线",
+      "A gain over KD was computed against SFT"
+    ]
+  },
+  {
+    "n": 243,
+    "uid": "H72D9A2CD7CCC64",
+    "title": "A Benchmark for Deep Information Synthesis",
+    "tier": 2,
+    "hash": "7938fc1dc39e2956665a89c296a475621f6ea68b7796e560b8f58a8c77bd2819",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6b8c452854757ef263007bdac4096733-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:08Z",
+    "file": "papers/243.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10011957",
+    "pages": 22,
+    "pg": 6,
+    "report": "reports/243.html",
+    "clips": [
+      {
+        "page": 6,
+        "file": "evidence/243/243-1-p6.png",
+        "sha256": "c49de25012aba721d1afec71c33ce082426180707092cf6d7e18500d3ae30dba"
+      },
+      {
+        "page": 10,
+        "file": "evidence/243/243-2-p10.png",
+        "sha256": "d7540c9855d563d1c66fc9dff5d8238054f758b2a13d2464843950429adc953a"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/243.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6b8c452854757ef263007bdac4096733-Abstract-Conference.html",
+    "authors": [
+      "Paul, Debjit",
+      "Murphy, Daniel",
+      "Gritta, Milan",
+      "Cardenas Acosta, Ronald",
+      "Prokhorov, Victor",
+      "Bolliger, Lena Sophia",
+      "Toker, Aysim",
+      "Miles, Roy",
+      "Oncescu, Andreea-Maria",
+      "Sivakumar, Jasivan",
+      "Borchert, Philipp",
+      "Elezi, Ismail",
+      "Zhang, Meiru",
+      "Lee, Ka",
+      "Zhang, Guchun",
+      "Wang, Jun",
+      "Lampouras, Gerasimos"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 2411452,
+    "headline": [
+      "纯语言模型的榜首写错",
+      "The top standalone language model is misidentified"
+    ]
+  },
+  {
+    "n": 248,
+    "uid": "H3D1F7429B8D7F7",
+    "title": "Pushing Test-Time Scaling Limits of Deep Search with Asymmetric Verification",
+    "tier": 2,
+    "hash": "c1c8563786a41edfa331947f337661b2c744f973ebe23095c582ccbbf6a577b8",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/bc26087d3f82e62044fc77752e86737e-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:14Z",
+    "file": "papers/248.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10008007",
+    "pages": 21,
+    "pg": 8,
+    "report": "reports/248.html",
+    "clips": [
+      {
+        "page": 1,
+        "file": "evidence/248/248-1-p1.png",
+        "sha256": "835ba37e4448a6e7bc9b714683e17eccf072f47d0be98f7121b2b576291c4394"
+      },
+      {
+        "page": 8,
+        "file": "evidence/248/248-2-p8.png",
+        "sha256": "257331ce7fdafe2e804904d318eda9b3e2b1aeff9d538b6e8d88a42fa22da3ae"
+      },
+      {
+        "page": 17,
+        "file": "evidence/248/248-3-p17.png",
+        "sha256": "4b34a1ad29e733e0d2e78c2b075858734ce3ea76561a9c98405b5b117c22c01d"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/248.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/bc26087d3f82e62044fc77752e86737e-Abstract-Conference.html",
+    "authors": [
+      "Zeng, Weihao",
+      "He, Keqing",
+      "Kuang, Chuqiao",
+      "Li, Xiaoguang",
+      "He, Junxian"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 892639,
+    "headline": [
+      "摘要低报最大增益，采样数也不一致",
+      "The maximum gain is understated and sample counts conflict"
+    ]
+  },
+  {
+    "n": 249,
+    "uid": "H46A46BA5F3BE4E",
+    "title": "DreamOn: Diffusion Language Models For Code Infilling Beyond Fixed-size Canvas",
+    "tier": 2,
+    "hash": "9440ad63fce8dda12a88937a3c338f001310550b792f36bd123cc8c574e9d529",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/7c020dd308d7413b5078686723b2f857-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:11Z",
+    "file": "papers/249.pdf",
+    "poster": "https://dblp.org/rec/conf/iclr/WuZXYGGFLBZK26",
+    "pages": 18,
+    "pg": 9,
+    "report": "reports/249.html",
+    "clips": [
+      {
+        "page": 8,
+        "file": "evidence/249/249-1-p8.png",
+        "sha256": "71449defa7afdfb4ecf05b25fa099267b30aa9ab4fbfe72b032fe613512e145a"
+      },
+      {
+        "page": 9,
+        "file": "evidence/249/249-2-p9.png",
+        "sha256": "ada1df6bb249c0322a679552fa200f60b0fb6682b7e4e5ea074049fbe6b5159f"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/249.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/7c020dd308d7413b5078686723b2f857-Abstract-Conference.html",
+    "authors": [
+      "Wu, Zirui",
+      "Zheng, Lin",
+      "Xie, Zhihui",
+      "Ye, Jiacheng",
+      "Gao, Jiahui",
+      "Gong, Shansan",
+      "Feng, Yansong",
+      "Li, Zhenguo",
+      "BI, Wei",
+      "Zhou, Guorui",
+      "Kong, Lingpeng"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 459431,
+    "headline": [
+      "去掉原位删除后均值是 84.6%",
+      "Removing in-place deletion gives 84.6%"
+    ]
+  },
+  {
+    "n": 250,
+    "uid": "H2834791A58504C",
+    "title": "Contextual and Seasonal LSTMs for Time Series Anomaly Detection",
+    "tier": 2,
+    "hash": "310176e2fcff2e759b26587d9b6994f4e56fb583f532df0a23a9bd10e25ceaab",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/761c3284ee4859bff3c7e5d9299a45ee-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:14Z",
+    "file": "papers/250.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10011735",
+    "pages": 21,
+    "pg": 7,
+    "report": "reports/250.html",
+    "clips": [
+      {
+        "page": 21,
+        "file": "evidence/250/250-1-p21.png",
+        "sha256": "368171571c5184be40b419dff8195a6175a9b02c93d27da6fcd0f9f2f8bae4cd"
+      },
+      {
+        "page": 7,
+        "file": "evidence/250/250-2-p7.png",
+        "sha256": "73e62c8f65df8e74ba51014633e8d1c5e46527d984df7d07f5cca960dc3d5766"
+      }
+    ],
+    "sheets": [
+      "evidence/250/f1.csv"
+    ],
+    "markdown": "reports/250.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/761c3284ee4859bff3c7e5d9299a45ee-Abstract-Conference.html",
+    "authors": [
+      "Zhang, Lingpei",
+      "Li, Qingming",
+      "Yang, Yong",
+      "Chen, Jiahao",
+      "Zeng, Rui",
+      "Lyu, Chenyang",
+      "Ji, Shouling"
+    ],
+    "additional_sources": [
+      [
+        "get_f1_score.py",
+        "https://github.com/NESA-Lab/Contextual-and-Seasonal-LSTMs-for-TSAD/blob/e874e30f1c74350e283c7c80e46b3fe6b9ccda6e/CS-LSTMs/get_f1_score.py#L58-L76"
+      ],
+      [
+        "model.py",
+        "https://github.com/NESA-Lab/Contextual-and-Seasonal-LSTMs-for-TSAD/blob/e874e30f1c74350e283c7c80e46b3fe6b9ccda6e/CS-LSTMs/model.py#L136-L156"
+      ],
+      [
+        "run_all.sh",
+        "https://github.com/NESA-Lab/Contextual-and-Seasonal-LSTMs-for-TSAD/blob/e874e30f1c74350e283c7c80e46b3fe6b9ccda6e/CS-LSTMs/run_all.sh#L1-L4"
+      ]
+    ],
+    "checks": [
+      "supplements"
+    ],
+    "bytes": 727084,
+    "headline": [
+      "六组 F1 超过同口径的上界",
+      "Six F1 values exceed a matched-metric bound"
+    ]
+  },
+  {
+    "n": 251,
+    "uid": "H81CFE24D195AE9",
+    "title": "Discern Truth from Falsehood: Reducing Over-Refusal via Contrastive Refinement",
+    "tier": 2,
+    "hash": "9c2335544b424f8e03064dae280432906dbe05cb7cc9ba6a36cdb2ed56e9ca0c",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/45a30141c6719e9cfedfb51f1c665a37-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:14Z",
+    "file": "papers/251.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10010479",
+    "pages": 20,
+    "pg": 19,
+    "report": "reports/251.html",
+    "clips": [
+      {
+        "page": 18,
+        "file": "evidence/251/251-1-p18.png",
+        "sha256": "a21df05517346dd386641a95b24e00a38adc454b076ca1bf61c63215acd9d7b5"
+      },
+      {
+        "page": 19,
+        "file": "evidence/251/251-2-p19.png",
+        "sha256": "44c1e24d9f2ecce9ea915131bd246f9d4093dc83998ff24ee23f13962161ec6c"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/251.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/45a30141c6719e9cfedfb51f1c665a37-Abstract-Conference.html",
+    "authors": [
+      "Lu, Yuxiao",
+      "Xu, Lin",
+      "sun, yang",
+      "Li, Wenjun",
+      "Shi, Jie"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 615896,
+    "headline": [
+      "五项中仅一项在第三轮达到最高值",
+      "Only one of five metrics peaks after three rounds"
+    ]
+  },
+  {
+    "n": 252,
+    "uid": "H992E74D50BEA50",
+    "title": "Pixel to Gaussian: Ultra-Fast Continuous Super-Resolution with 2D Gaussian Modeling",
+    "tier": 2,
+    "hash": "9b8fe9b73187928d7f88d0ceb5d5071ee06163a851e8c867f3922784d05828d3",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/94ccfdb2ca14f33a86a0b9b7d0c1bfb1-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:18Z",
+    "file": "papers/252.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10009399",
+    "pages": 28,
+    "pg": 8,
+    "report": "reports/252.html",
+    "clips": [
+      {
+        "page": 8,
+        "file": "evidence/252/252-1-p8.png",
+        "sha256": "201f8357ae9750a5308f5845fea2c9c086d9f0970a644ed64b970c14295b66d4"
+      },
+      {
+        "page": 9,
+        "file": "evidence/252/252-2-p9.png",
+        "sha256": "60f517fabe6205eaff5ff618125d33d25eafc8c7ebd2e6011c8d1dc3559f5224"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/252.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/94ccfdb2ca14f33a86a0b9b7d0c1bfb1-Abstract-Conference.html",
+    "authors": [
+      "Peng, Long",
+      "Wu, Anran",
+      "Li, Wenbo",
+      "",
+      "Zhang, Xinjie",
+      "Dai, Xueyuan",
+      "Di, Xin",
+      "Sun, Haoze",
+      "Pei, Renjing",
+      "Wang, Yang",
+      "Cao, Yang",
+      "Zha, Zheng-Jun"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 17071787,
+    "headline": [
+      "Urban100 有三格落后于对照",
+      "Three Urban100 entries trail competitors"
+    ]
+  },
+  {
+    "n": 253,
+    "uid": "H505DA531500AE3",
+    "title": "SemHiTok: A Unified Image Tokenizer via Semantic-Guided Hierarchical Codebook for Multimodal Understanding and Generation",
+    "tier": 2,
+    "hash": "b2e3adb69ae15c9dc168987017486b2a32602228542371c619c34ade29408e1f",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/49ffa271264808cf500ea528ed8ec9b3-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:18Z",
+    "file": "papers/253.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10010046",
+    "pages": 24,
+    "pg": 23,
+    "report": "reports/253.html",
+    "clips": [
+      {
+        "page": 23,
+        "file": "evidence/253/253-1-p23.png",
+        "sha256": "6aae92eedcf6c99ba91b5ab52c738ede058c460f0535fe0df77526557d430555"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/253.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/49ffa271264808cf500ea528ed8ec9b3-Abstract-Conference.html",
+    "authors": [
+      "Chen, Zisheng",
+      "Wang, Chunwei",
+      "Huang, Runhui",
+      "Xu, Hongbin",
+      "Chen, Xiuwei",
+      "Zhou, Jun",
+      "Han, Jianhua",
+      "Xu, Hang",
+      "Liang, Xiaodan"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 8663258,
+    "headline": [
+      "表中乘积多算一倍",
+      "A product in the table is doubled"
+    ]
+  },
+  {
+    "n": 254,
+    "uid": "H367E93937D075C",
+    "title": "From Verifiable Dot to Reward Chain: Harnessing Verifiable Reference-based Rewards for Reinforcement Learning of Open-ended Generation",
+    "tier": 2,
+    "hash": "c996ce860fa95a7e2250573178aa001462337080815e525e0ce4f5b0e3fbcf76",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/1be5bc25d50895ee656b8c2d9eb89d6a-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:17Z",
+    "file": "papers/254.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10008766",
+    "pages": 19,
+    "pg": 17,
+    "report": "reports/254.html",
+    "clips": [
+      {
+        "page": 17,
+        "file": "evidence/254/254-1-p17.png",
+        "sha256": "373fb046ef6e8eb7877a045cc3af014e4ede03c2049c81d05ea552d6a967764e"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/254.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/1be5bc25d50895ee656b8c2d9eb89d6a-Abstract-Conference.html",
+    "authors": [
+      "Jiang, Yuxin",
+      "Wang, Yufei",
+      "Zhang, Qiyuan",
+      "Zeng, Xingshan",
+      "Li, Liangyou",
+      "Chen, Jierun",
+      "Tao, Chaofan",
+      "Bai, Haoli",
+      "Shang, Lifeng"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 897630,
+    "headline": [
+      "相对最强对照只高 1.56 分",
+      "The lead over the strongest comparator is 1.56 points"
+    ]
+  },
+  {
+    "n": 255,
+    "uid": "HF64AE4C7A7750C",
+    "title": "QuRL: Rubrics As Judge For Open-Ended Question Answering",
+    "tier": 2,
+    "hash": "2196766fa7a61a006cb1cb1da23725cb3faef5b0fbe4c4aea07cf8d77eb62063",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/aef34c770664d06eabdfebc5d3d58a9c-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:20Z",
+    "file": "papers/255.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10010742",
+    "pages": 23,
+    "pg": 7,
+    "report": "reports/255.html",
+    "clips": [
+      {
+        "page": 8,
+        "file": "evidence/255/255-1-p8.png",
+        "sha256": "e3910622097198e65b13b68df03102865d9cf8fc122e86244604cc258fc3335c"
+      },
+      {
+        "page": 23,
+        "file": "evidence/255/255-2-p23.png",
+        "sha256": "29f04c8075c2fa6bcc25804604ba10757a2ea1f09b68aeb94a0eda4865be4998"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/255.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/aef34c770664d06eabdfebc5d3d58a9c-Abstract-Conference.html",
+    "authors": [
+      "Wei, Xiyu",
+      "Zong, Qingwei",
+      "Li, Xiaoguang",
+      "Yu, Eugene",
+      "Li, Sujian"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 719275,
+    "headline": [
+      "五维评审说明与六维提示冲突",
+      "Five scoring dimensions in the text, six in the prompt"
+    ]
+  },
+  {
+    "n": 257,
+    "uid": "H7482FB8C4D8C94",
+    "title": "DualMap: Enabling Both Cache Affinity and Load Balancing for Distributed LLM Serving",
+    "tier": 2,
+    "hash": "6952c0afe9bf6af1f7d0e2f1998b73d9342d12041613efe21bf1cc3c4aba831f",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/475f7a3a807cee549684e367d1fa13a0-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:21Z",
+    "file": "papers/257.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10006475",
+    "pages": 23,
+    "pg": 14,
+    "report": "reports/257.html",
+    "clips": [
+      {
+        "page": 14,
+        "file": "evidence/257/257-1-p14.png",
+        "sha256": "d022e83bd39e6e85a6305a3ff880b626a5299b3ba87daad390a28d735d7d16c2"
+      },
+      {
+        "page": 14,
+        "file": "evidence/257/257-2-p14.png",
+        "sha256": "a0f788dacb0d71cec73d3bc6a7b4ab0ca0fec28fa7374ce306bd51c531811288"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/257.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/475f7a3a807cee549684e367d1fa13a0-Abstract-Conference.html",
+    "authors": [
+      "Yuan, Ying",
+      "Zuo, Pengfei",
+      "Wang, Bo",
+      "Chen, Zhangyu",
+      "Tan, Zhipeng",
+      "Yu, Zhou"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 1048430,
+    "headline": [
+      "两块前缀的占比超过 99%",
+      "Two-block prefixes account for over 99%"
+    ]
+  },
+  {
+    "n": 261,
+    "uid": "H56C01CBD76C68C",
+    "title": "PPE: Positional Preservation Embedding for Token Compression in Multimodal Large Language Models",
+    "tier": 2,
+    "hash": "a6c781ae438a911984d15cf4d07498795be8135e00ca3aeb92b94e35b1f7a932",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6e73c39cc428c7d264d9820319f31e79-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:22Z",
+    "file": "papers/261.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10009775",
+    "pages": 21,
+    "pg": 15,
+    "report": "reports/261.html",
+    "clips": [
+      {
+        "page": 15,
+        "file": "evidence/261/261-1-p15.png",
+        "sha256": "35ab9ad9676b62035d0ed4a8d638f77e633c02868901363eda8f76a96b3948ee"
+      },
+      {
+        "page": 16,
+        "file": "evidence/261/261-2-p16.png",
+        "sha256": "2a129810ca4fb12242cd9dec2ad091ea5498e36a133ffcdc15019e99b53ad731"
+      }
+    ],
+    "sheets": [
+      "evidence/261/table10.csv"
+    ],
+    "markdown": "reports/261.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6e73c39cc428c7d264d9820319f31e79-Abstract-Conference.html",
+    "authors": [
+      "Huang, Mouxiao",
+      "Jiang, Borui",
+      "Zheng, Dehua",
+      "Hu, Hailin",
+      "Han, Kai",
+      "Chen, Xinghao"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "numbers"
+    ],
+    "bytes": 7958598,
+    "headline": [
+      "1.70 个百分点写成 7.70",
+      "A 1.70-point gain is printed as 7.70"
+    ]
+  },
+  {
+    "n": 268,
+    "uid": "HB8A0E2AAE2A443",
+    "title": "LouisKV: Efficient KV Cache Retrieval for Long Input-Output Sequences",
+    "tier": 2,
+    "hash": "47562d41c9471fb063f6d0a367f7ad8707622cb5fe4f8c0203d557dc79f0a404",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6b241c515433caae3051266668d808b7-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:24Z",
+    "file": "papers/268.pdf",
+    "poster": "https://dblp.org/rec/conf/iclr/WuSPWZ26",
+    "pages": 21,
+    "pg": 7,
+    "report": "reports/268.html",
+    "clips": [
+      {
+        "page": 7,
+        "file": "evidence/268/268-1-p7.png",
+        "sha256": "4db2424ae998a2b0aedd13ca991f92f33a8494d6fdcce1e50176e9b46590adb9"
+      },
+      {
+        "page": 16,
+        "file": "evidence/268/268-2-p16.png",
+        "sha256": "8528b57175693f33a66e81aa0033055130c35a6647c3bc4bd909532ee93ed0e4"
+      }
+    ],
+    "sheets": [
+      "evidence/268/fig5.csv"
+    ],
+    "markdown": "reports/268.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6b241c515433caae3051266668d808b7-Abstract-Conference.html",
+    "authors": [
+      "WU, WENBO",
+      "Si, Qingyi",
+      "Pan, Xiurui",
+      "Wang, Ye",
+      "Zhang, Jie"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "supplements"
+    ],
+    "bytes": 982832,
+    "headline": [
+      "图中两根柱的次序与表中相反",
+      "Plot and table reverse the same pair"
+    ]
+  },
+  {
+    "n": 271,
+    "uid": "H710999B7172613",
+    "title": "Scaling Knowledge Editing in LLMs to 100,000 Facts with Neural KV Database",
+    "tier": 2,
+    "hash": "7f98b70e79918b179b50b186fb59b705554c7e10dbfce62768e728ccf8e78f3b",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/73cadd87a4070ad4d836e9cacac22670-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:25Z",
+    "file": "papers/271.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10008847",
+    "pages": 27,
+    "pg": 19,
+    "report": "reports/271.html",
+    "clips": [
+      {
+        "page": 19,
+        "file": "evidence/271/271-1-p19.png",
+        "sha256": "fb216b8e7cdf4d8e2189eb8171212cda99a6e81c63dfd8083820086f7a364a27"
+      },
+      {
+        "page": 6,
+        "file": "evidence/271/271-2-p6.png",
+        "sha256": "89da8b58697d75345a247841bea2b317b72d78b3ebf44f1790b0fb7b534d8738"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/271.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/73cadd87a4070ad4d836e9cacac22670-Abstract-Conference.html",
+    "authors": [
+      "Fei, Weizhi",
+      "Shi, Hao",
+      "Xu, Jing",
+      "Peng, Jingchen",
+      "Li, Jiazheng",
+      "Zhang, Jingzhao",
+      "Bai, Bo",
+      "Han, Wei",
+      "chen, zy",
+      "Niu, Xueyan"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 1163504,
+    "headline": [
+      "百万条事实的存储比例少算两个数量级",
+      "Storage at one million facts is off by two orders of magnitude"
+    ]
+  },
+  {
+    "n": 273,
+    "uid": "HC6DC35A94A84F6",
+    "title": "Towards a Foundation Model for Crowdsourced Label Aggregation",
+    "tier": 2,
+    "hash": "f250ee799e09dfeaa46cd94c6b0a852f7d394d52cafeb0ed793686c1dc940b93",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e9e1a0abc1a5b19a4aeb80dab19c82ae-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:28Z",
+    "file": "papers/273.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10010618",
+    "pages": 29,
+    "pg": 6,
+    "report": "reports/273.html",
+    "clips": [
+      {
+        "page": 6,
+        "file": "evidence/273/273-1-p6.png",
+        "sha256": "84d6a9b29169bd165e0b814d3b8684b3af694d9ba2fd96470e294f3e2958f471"
+      },
+      {
+        "page": 7,
+        "file": "evidence/273/273-2-p7.png",
+        "sha256": "b3ee59342f3c29ed2098074fc3da9cc0a487fc15a69aa8805541ba92d4dfadee"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/273.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/e9e1a0abc1a5b19a4aeb80dab19c82ae-Abstract-Conference.html",
+    "authors": [
+      "Liu, Hao",
+      "Liu, Jiacheng",
+      "Tang, Feilong",
+      "Chen, Long",
+      "Yu, Jiadi",
+      "Zhu, Yanmin",
+      "Dong, Qiwen",
+      "Yu, Yichuan",
+      "Hou, Xiaofeng"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 8948993,
+    "headline": [
+      "明细支持 95.43 秒，正文为 91.46 秒",
+      "The breakdown supports 95.43 seconds versus 91.46 in the text"
+    ]
+  },
+  {
+    "n": 279,
+    "uid": "HF8270ADF8AEAD6",
+    "title": "Evoking User Memory: Personalizing LLM via Recollection-Familiarity Adaptive Retrieval",
+    "tier": 2,
+    "hash": "0f4bc389ea14054e846b123236000143098aaae206a8f559ce307b04990b0467",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/58f2612e86e2671432499017d049fcb0-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:28Z",
+    "file": "papers/279.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10008269",
+    "pages": 36,
+    "pg": 34,
+    "report": "reports/279.html",
+    "clips": [
+      {
+        "page": 34,
+        "file": "evidence/279/279-1-p34.png",
+        "sha256": "c97c13674941de1751ce1e50a1758ef41edf63dbdcde2cafe809dd3614c64ea9"
+      },
+      {
+        "page": 35,
+        "file": "evidence/279/279-2-p35.png",
+        "sha256": "458c489b012e3a9f29a29e2c75b176601112821464f1e325dc09da00b26e142d"
+      }
+    ],
+    "sheets": [
+      "evidence/279/counts.csv",
+      "evidence/279/gate.csv"
+    ],
+    "markdown": "reports/279.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/58f2612e86e2671432499017d049fcb0-Abstract-Conference.html",
+    "authors": [
+      "Zhang, Yingyi",
+      "Li, Junyi",
+      "Zhang, Wenlin",
+      "Jia, Pengyue",
+      "Li, Xianneng",
+      "Wang, Yichao",
+      "Xu, Derong",
+      "Wen, Yi",
+      "Guo, Huifeng",
+      "Liu, Yong",
+      "Zhao, Xiangyu"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "supplements"
+    ],
+    "bytes": 1785326,
+    "headline": [
+      "一个熵阈值不能保证逐点最优",
+      "One entropy cutoff does not ensure pointwise optimality"
+    ]
+  },
+  {
+    "n": 281,
+    "uid": "HF983AC51835ABD",
+    "title": "ChinaTravel: An Open-Ended Travel Planning Benchmark with Compositional Constraint Validation for Language Agents",
+    "tier": 2,
+    "hash": "b14ff1d0e4eaf2597650ede413c273d29b133d93af4a2689e9937cb075929975",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/9b01c4a7d3fc49875dad3c13848bcd9e-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:32Z",
+    "file": "papers/281.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10011926",
+    "pages": 53,
+    "pg": 18,
+    "report": "reports/281.html",
+    "clips": [
+      {
+        "page": 3,
+        "file": "evidence/281/281-1-p3.png",
+        "sha256": "b5992869fc4915df3e647342a17f4c7c93cda53363e1ac417b738edeacb67e16"
+      },
+      {
+        "page": 18,
+        "file": "evidence/281/281-2-p18.png",
+        "sha256": "302479a21a24f6e54bb0660cb96f799cc651b811eea17fc0265bbc7e7eab6d04"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/281.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/9b01c4a7d3fc49875dad3c13848bcd9e-Abstract-Conference.html",
+    "authors": [
+      "Shao, Jie-Jing",
+      "Zhang, Bo-Wen",
+      "Yang, Xiao-Wen",
+      "Chen, Baizhi",
+      "Han, Siyu",
+      "Pang, Jinghao",
+      "Wei, Wen-Da",
+      "Cai, Guohao",
+      "Dong, Zhenhua",
+      "Guo, Lan-Zhe",
+      "Li, Yu-Feng"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 14223689,
+    "headline": [
+      "逐城合计比正文少 268 家酒店",
+      "City totals fall 268 hotels short of the text"
+    ]
+  },
+  {
+    "n": 291,
+    "uid": "H3B7856E515A558",
+    "title": "Dynamic Early Exit in Reasoning Models",
+    "tier": 2,
+    "hash": "89b4c084e1f1d317d648aa2aad317197dee12035786e48cfdda6849a271f39b2",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/8df90a1440ce782d1f5607b7a38f2531-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:32Z",
+    "file": "papers/291.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10009830",
+    "pages": 41,
+    "pg": 21,
+    "report": "reports/291.html",
+    "clips": [
+      {
+        "page": 21,
+        "file": "evidence/291/291-1-p21.png",
+        "sha256": "118949258ceea4e74d4e267876086f8ad27ef864f80d00ced4f3935a50a641f7"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/291.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/8df90a1440ce782d1f5607b7a38f2531-Abstract-Conference.html",
+    "authors": [
+      "Yang, Chenxu",
+      "Si, Qingyi",
+      "Duan, Yongjie",
+      "Zhu, Zheliang",
+      "Zhu, Chenyu",
+      "Li, Qiaowei",
+      "Chen, Minghui",
+      "Lin, Zheng",
+      "Wang, Weipinng"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 3909293,
+    "headline": [
+      "平均绝对偏差漏掉零值项",
+      "The mean absolute deviation omits zero entries"
+    ]
+  },
+  {
+    "n": 294,
+    "uid": "H16479D503BAD2D",
+    "title": "Efficient Reasoning with Balanced Thinking",
+    "tier": 2,
+    "hash": "5f8a204140ae24c64cafa6a25eb6c912edb15812abd13235ee0e5dc5d80344ac",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/21c426323068204f4199c490d730e88e-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:33Z",
+    "file": "papers/294.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10008522",
+    "pages": 50,
+    "pg": 7,
+    "report": "reports/294.html",
+    "clips": [
+      {
+        "page": 8,
+        "file": "evidence/294/294-1-p8.png",
+        "sha256": "1c7cb71a538c550d09ef272577c33baad71be94970aae5c1c10149a13244d75a"
+      },
+      {
+        "page": 7,
+        "file": "evidence/294/294-2-p7.png",
+        "sha256": "cd8e57a63f4eb123fde93593ec630a1f3834cf0331a206fc59a74c5459cb5431"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/294.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/21c426323068204f4199c490d730e88e-Abstract-Conference.html",
+    "authors": [
+      "Li, Yulin",
+      "Tu, Tengyao",
+      "Ding, Li",
+      "Wang, Junjie",
+      "Zhen, Huiling",
+      "Chen, Yixin",
+      "Li, Yong",
+      "Tian, Zhuotao"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 26124408,
+    "headline": [
+      "主表四项增益超过正文的 7 分上限",
+      "Four gains exceed the stated seven-point maximum"
+    ]
+  },
+  {
+    "n": 299,
+    "uid": "HAF25AF9BCC0779",
+    "title": "Optimizing Data Augmentation through Bayesian Model Selection",
+    "tier": 2,
+    "hash": "88a83563a6987e8a14fe98ade4f42886d4d8dfc85c1c5912fa62874db2d2fc5d",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a9168f1c54e5147027f1e8cf83e1a775-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:35Z",
+    "file": "papers/299.pdf",
+    "poster": "https://doi.org/10.25781/kaust-7ad79",
+    "pages": 28,
+    "pg": 27,
+    "report": "reports/299.html",
+    "clips": [
+      {
+        "page": 27,
+        "file": "evidence/299/299-1-p27.png",
+        "sha256": "3636696cf0ff5d24fe4b1a227b45d6092bb89be93688a5847b46b14b9e6dc164"
+      },
+      {
+        "page": 28,
+        "file": "evidence/299/299-2-p28.png",
+        "sha256": "ac9d24f374b81366f65d5259646017cb06a9eff01b2b7695e72ffa770b419fde"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/299.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/a9168f1c54e5147027f1e8cf83e1a775-Abstract-Conference.html",
+    "authors": [
+      "Matymov, Madi",
+      "Tran, Ba-Hien",
+      "Kampffmeyer, Michael",
+      "Heinonen, Markus",
+      "Filippone, Maurizio"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 471449,
+    "headline": [
+      "腐蚀误差实际升高，文字却称降低",
+      "Corruption error increases where the text reports a decrease"
+    ]
+  },
+  {
+    "n": 303,
+    "uid": "HDFA696C6DF712F",
+    "title": "FreeKV: Boosting KV Cache Retrieval for Efficient LLM Inference",
+    "tier": 2,
+    "hash": "820ae64bce227c8da69ba013129f4d2107882dcecabb7d68fa2893689bd7d248",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/5137e40ee586c4f1fc3615cf8cee4f87-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:36Z",
+    "file": "papers/303.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10006722",
+    "pages": 24,
+    "pg": 8,
+    "report": "reports/303.html",
+    "clips": [
+      {
+        "page": 8,
+        "file": "evidence/303/303-1-p8.png",
+        "sha256": "278ea38059ed7dc022581945b163be56c24730d5dc84561dcc92f7d97fa4ee75"
+      },
+      {
+        "page": 8,
+        "file": "evidence/303/303-2-p8.png",
+        "sha256": "48052443e1b12d750c6f1780ee95806330db97c835aa53f4bdd47885f232c464"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/303.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/5137e40ee586c4f1fc3615cf8cee4f87-Abstract-Conference.html",
+    "authors": [
+      "Liu, Guangda",
+      "Li, Chengwei",
+      "Ning, Zhenyu",
+      "Lin, Jing",
+      "Yao, Yiwu",
+      "Ke, Danning",
+      "Guo, Minyi",
+      "Zhao, Jieru"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 1890363,
+    "headline": [
+      "绝对偏差 0.79 超过所列上限 0.6",
+      "An absolute difference of 0.79 exceeds the stated 0.6 bound"
+    ]
+  },
+  {
+    "n": 305,
+    "uid": "HECF071EBFB731D",
+    "title": "Toward Enhancing Representation Learning in Federated Multi-Task Settings",
+    "tier": 2,
+    "hash": "e0cb6ea6b111e33b50f859a4dfd981a9538efdbfd89b6fd15b9202edf26d4b04",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/0d7cb1dec1258b187bf27d7d02073aeb-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:38Z",
+    "file": "papers/305.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10007485",
+    "pages": 30,
+    "pg": 8,
+    "report": "reports/305.html",
+    "clips": [
+      {
+        "page": 7,
+        "file": "evidence/305/305-1-p7.png",
+        "sha256": "4f538d1d970322a54f8201e41ff622b53256273aa45d4381a1f134a5db088580"
+      },
+      {
+        "page": 8,
+        "file": "evidence/305/305-2-p8.png",
+        "sha256": "d5dd488d5a8297c8da375db1017a542e1ba133694f62ea02e3f469367156fd88"
+      }
+    ],
+    "sheets": [
+      "evidence/305/users.csv"
+    ],
+    "markdown": "reports/305.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/0d7cb1dec1258b187bf27d7d02073aeb-Abstract-Conference.html",
+    "authors": [
+      "Setayesh, Mehdi",
+      "Beitollahi, Mahdi",
+      "Khalil, Yasser",
+      "Li, Hongliang"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "supplements"
+    ],
+    "bytes": 3098977,
+    "headline": [
+      "逐人计算的平均增益为 15.93%",
+      "Per-user mean improvement is 15.93%"
+    ]
+  },
+  {
+    "n": 315,
+    "uid": "HD1C1E1228CA302",
+    "title": "UniRestorer: Universal Image Restoration via Adaptively Estimating Image Degradation at Proper Granularity",
+    "tier": 2,
+    "hash": "0f29f908a20c1284ca9d5c983dce77818f4328d680ad493ef333536f3d722848",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/04fb0ea2010694af12735724a601a3b4-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:41Z",
+    "file": "papers/315.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10007496",
+    "pages": 41,
+    "pg": 23,
+    "report": "reports/315.html",
+    "clips": [
+      {
+        "page": 10,
+        "file": "evidence/315/315-1-p10.png",
+        "sha256": "e697e15aed6bcd6fb98b2b5047c24047f9cd8d2be7ed9bc4d64edee7715dd541"
+      },
+      {
+        "page": 23,
+        "file": "evidence/315/315-2-p23.png",
+        "sha256": "0a295180a6a02daad064ec06d3622b1f965dc015f34aea6541e34a0793f7bc7e"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/315.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/04fb0ea2010694af12735724a601a3b4-Abstract-Conference.html",
+    "authors": [
+      "Lin, Jingbo",
+      "Zhang, Zhilu",
+      "Li, Wenbo",
+      "Pei, Renjing",
+      "Xu, Hang",
+      "Zhang, Hongzhi",
+      "Zuo, Wangmeng"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 25511488,
+    "headline": [
+      "分布外增益应为 0.69 dB",
+      "The out-of-distribution gain is 0.69 dB"
+    ]
+  },
+  {
+    "n": 316,
+    "uid": "HD354AA87A09776",
+    "title": "MMSearch-Plus: Benchmarking Provenance-Aware Search for Multimodal Browsing Agents",
+    "tier": 2,
+    "hash": "36471f3b0eb58532a1fe5b814568a2a50881818eef89ac2fd86b4273b7438fb3",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/7291251c42879a93141d1340a96c6a22-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:43Z",
+    "file": "papers/316.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10009159",
+    "pages": 38,
+    "pg": 19,
+    "report": "reports/316.html",
+    "clips": [
+      {
+        "page": 7,
+        "file": "evidence/316/316-1-p7.png",
+        "sha256": "45fc218653f43b6562f409b183df6e4a2c04881f11435af621f0e0fe8372b1d5"
+      },
+      {
+        "page": 19,
+        "file": "evidence/316/316-2-p19.png",
+        "sha256": "d4c3133f68162021335ec312ca75fc0845cf51ab2cd78100d0c5957a6d7952c9"
+      }
+    ],
+    "sheets": [
+      "evidence/316/weights.csv"
+    ],
+    "markdown": "reports/316.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/7291251c42879a93141d1340a96c6a22-Abstract-Conference.html",
+    "authors": [
+      "Tao, Xijia",
+      "Yihua, Teng",
+      "Su, Xinxing",
+      "Fu, Xinyu",
+      "Wu, Jihao",
+      "Tao, Chaofan",
+      "Liu, Ziru",
+      "Bai, Haoli",
+      "Liu, Rui",
+      "Kong, Lingpeng"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "supplements"
+    ],
+    "bytes": 28327567,
+    "headline": [
+      "两项体育题增益少算约 10 个百分点",
+      "Two sports gains are understated by about ten points"
+    ]
+  },
+  {
+    "n": 318,
+    "uid": "HD226240E8BC429",
+    "title": "Nüwa: Mending the Spatial Integrity Torn by VLM Token Pruning",
+    "tier": 2,
+    "hash": "a95e1cd076fb411cf67dcc60b97951b9dcb025dca6fb04ba8ab9a319e92ac13b",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a46156bd3579c3b268108ea6aca71d13-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:44Z",
+    "file": "papers/318.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10010883",
+    "pages": 32,
+    "pg": 9,
+    "report": "reports/318.html",
+    "clips": [
+      {
+        "page": 9,
+        "file": "evidence/318/318-1-p9.png",
+        "sha256": "992c4e0fd4d130ed70192e2bbf7d42ae368703adb41a684ad719fc45cfabf66c"
+      }
+    ],
+    "sheets": [
+      "evidence/318/certificate.csv",
+      "evidence/318/ratios.csv"
+    ],
+    "markdown": "reports/318.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/a46156bd3579c3b268108ea6aca71d13-Abstract-Conference.html",
+    "authors": [
+      "Huang, Yihong",
+      "Ma, Fei",
+      "Shao, Yihua",
+      "Guo, Jingcai",
+      "YU, Zitong",
+      "Cui, Laizhong",
+      "Tian, Qi"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "supplements"
+    ],
+    "bytes": 19405874,
+    "headline": [
+      "64 个词元时相对保留率均分不符",
+      "Relative retention differs at 64 tokens"
+    ]
+  },
+  {
+    "n": 321,
+    "uid": "HEE639AF834E495",
+    "title": "Highly Efficient and Effective LLMs with Multi-Boolean Architectures",
+    "tier": 2,
+    "hash": "ae5383a3fdbe3afea0c82d453ee3be24b5d2996ce941d72f2f376c6bf8588b4c",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/07d6332ae36730707fddddba736d7b6c-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:45Z",
+    "file": "papers/321.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10007189",
+    "pages": 42,
+    "pg": 36,
+    "report": "reports/321.html",
+    "clips": [
+      {
+        "page": 36,
+        "file": "evidence/321/321-1-p36.png",
+        "sha256": "19ac4456e699c87fb1b56bc54f0673c40d4165a19b5a16570a5beb3516149680"
+      },
+      {
+        "page": 8,
+        "file": "evidence/321/321-2-p8.png",
+        "sha256": "136ad78afc23a13dad533459e45601a9ef7f634b501c1729fb13e0325fedb0b8"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/321.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/07d6332ae36730707fddddba736d7b6c-Abstract-Conference.html",
+    "authors": [
+      "Tran, Ba-Hien",
+      "Nguyen, Van Minh"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 1322113,
+    "headline": [
+      "四个零样本均分与分项不符",
+      "Four zero-shot means disagree with their components"
+    ]
+  },
+  {
+    "n": 325,
+    "uid": "H921E25E9871586",
+    "title": "Principled Fast and Meta Knowledge Learners for Continual Reinforcement Learning",
+    "tier": 2,
+    "hash": "26b98078858eda94dd33ab93c4efafee6aa350308aa95d5a3afdfd7b309342be",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/2230ffcd5da10015ce0c6ce588fc2936-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:44Z",
+    "file": "papers/325.pdf",
+    "poster": "https://dblp.org/rec/conf/iclr/SunZJGCLK26",
+    "pages": 36,
+    "pg": 36,
+    "report": "reports/325.html",
+    "clips": [
+      {
+        "page": 36,
+        "file": "evidence/325/325-1-p36.png",
+        "sha256": "b978713082f3c277bb02e12fddcdbd838842c8c4eb7ee906d954f1833227d4f2"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/325.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/2230ffcd5da10015ce0c6ce588fc2936-Abstract-Conference.html",
+    "authors": [
+      "Sun, Ke",
+      "Zhang, Hongming",
+      "Jin, Jun",
+      "Gao, Chao",
+      "Chen, Xi",
+      "Liu, Wulong",
+      "Kong, Linglong"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 5351081,
+    "headline": [
+      "三种基线的随机种子数写成两个版本",
+      "Three baselines have conflicting seed counts"
+    ]
+  },
+  {
+    "n": 327,
+    "uid": "HCEE599BCC850F9",
+    "title": "From Single to Multi-Granularity: Toward Long-Term Memory Association and Selection of Conversational Agents",
+    "tier": 2,
+    "hash": "c70460568ca463f1a983401a5c92e4050296e9032af4f4e5558aeb68d1baba98",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/93e444b4a1a64815631c3c74977ee200-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:47Z",
+    "file": "papers/327.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10008001",
+    "pages": 37,
+    "pg": 23,
+    "report": "reports/327.html",
+    "clips": [
+      {
+        "page": 23,
+        "file": "evidence/327/327-1-p23.png",
+        "sha256": "2d29b9035fc6e4ced15e7bd58e18b788c663fea60664d6ce3b93ef233441ca4e"
+      },
+      {
+        "page": 22,
+        "file": "evidence/327/327-2-p22.png",
+        "sha256": "b3f4b5fe573e0d5e2ea1dcc687fe2e02010e10149aa8d7e53932b093ac18fb7a"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/327.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/93e444b4a1a64815631c3c74977ee200-Abstract-Conference.html",
+    "authors": [
+      "Xu, Derong",
+      "Wen, Yi",
+      "Jia, Pengyue",
+      "Zhang, Yingyi",
+      "Zhang, Wenlin",
+      "Wang, Yichao",
+      "Guo, Huifeng",
+      "Tang, Ruiming",
+      "Zhao, Xiangyu",
+      "Chen, Enhong",
+      "Xu, Tong"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 1981514,
+    "headline": [
+      "一千零九十万输出被写成超过一亿",
+      "10.9 million outputs are described as over 100 million"
+    ]
+  },
+  {
+    "n": 329,
+    "uid": "HB11110BB152215",
+    "title": "Variational Autoencoding Discrete Diffusion with Enhanced Dimensional Correlations Modeling",
+    "tier": 2,
+    "hash": "51b915ce9ed2d1134f23f32ae6158c9fea9db8f0543bac3e16607dac3906f269",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/41c700448b16c2de14dab63c817f90ef-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:48Z",
+    "file": "papers/329.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10006537",
+    "pages": 24,
+    "pg": 9,
+    "report": "reports/329.html",
+    "clips": [
+      {
+        "page": 9,
+        "file": "evidence/329/329-1-p9.png",
+        "sha256": "f19862987952549cc724733b849453acbb9ac71bd2f489e83e4aa8c51c0ee30d"
+      },
+      {
+        "page": 16,
+        "file": "evidence/329/329-2-p16.png",
+        "sha256": "3e9132e990f94be35987c1ccb68796269538855e91417ed080635a02d9ac03c7"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/329.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/41c700448b16c2de14dab63c817f90ef-Abstract-Conference.html",
+    "authors": [
+      "Xie, Tianyu",
+      "Xue, Shuchen",
+      "Feng, Zijin",
+      "Hu, Tianyang",
+      "Sun, Jiacheng",
+      "Li, Zhenguo",
+      "Zhang, Cheng"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 7766442,
+    "headline": [
+      "学习率、退火步数和模型维数有两套写法",
+      "Two learning rates, annealing lengths and embedding sizes"
+    ]
+  },
+  {
+    "n": 331,
+    "uid": "H3DD7AC356B7AE6",
+    "title": "ProofFlow: A Dependency Graph Approach to Faithful Proof Autoformalization",
+    "tier": 2,
+    "hash": "8a297996a461819e0049a7c23e2620e6a4a82e232d3275b5a05c9c89e0fc0e6e",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/5fce5198dbf92d5ff45f74504431e2ff-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:48Z",
+    "file": "papers/331.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10007085",
+    "pages": 25,
+    "pg": 25,
+    "report": "reports/331.html",
+    "clips": [
+      {
+        "page": 24,
+        "file": "evidence/331/331-1-p24.png",
+        "sha256": "a5e346135e0d341fc8e9b2d50a2192960689eed08f221882b49d87b74bcaa3d2"
+      },
+      {
+        "page": 25,
+        "file": "evidence/331/331-2-p25.png",
+        "sha256": "89014d07545680c0788f3a85fbd77cd0d173267cf47b2fc17cf285416459c6db"
+      },
+      {
+        "page": 9,
+        "file": "evidence/331/331-3-p9.png",
+        "sha256": "e6675d8107463fd8c39ce03eb87e0393529b39db938b8f0398cc7c19d182e0c0"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/331.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/5fce5198dbf92d5ff45f74504431e2ff-Abstract-Conference.html",
+    "authors": [
+      "Cabral, Rafael",
+      "Manh, Tuan",
+      "Yu, Xuejun",
+      "Tai, Wai Ming",
+      "Feng, Zijin",
+      "Xin, Shen"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 1197307,
+    "headline": [
+      "跨基准的全项上升和排序不变均有反例",
+      "Across-benchmark gains and invariant ordering have exceptions"
+    ]
+  },
+  {
+    "n": 362,
+    "uid": "HA4638B89E6BF2E",
+    "title": "Prompt and Parameter Co-Optimization for Large Language Models",
+    "tier": 2,
+    "hash": "1bb5449e87e71d2f4730d6e9283a94251ececdd1e1a87d4c8d7adbf74f336b4a",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/bd92debabb5e6eb881ef81d88e0f22ae-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:55Z",
+    "file": "papers/362.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10009054",
+    "pages": 27,
+    "pg": 16,
+    "report": "reports/362.html",
+    "clips": [
+      {
+        "page": 16,
+        "file": "evidence/362/362-1-p16.png",
+        "sha256": "92510798544c7f790f06e80f9ea12882111036b1543ca35284f29e51fbdd4a82"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/362.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/bd92debabb5e6eb881ef81d88e0f22ae-Abstract-Conference.html",
+    "authors": [
+      "Bo, Xiaohe",
+      "Li, Rui",
+      "Sun, Zexu",
+      "Dai, Quanyu",
+      "Zhang, Zeyu",
+      "Tian, Zihang",
+      "Chen, Xu",
+      "Dong, Zhenhua"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 5225869,
+    "headline": [
+      "加粗数值落后对照 16 个百分点",
+      "The bold value trails a comparator by 16 points"
+    ]
+  },
+  {
+    "n": 365,
+    "uid": "H9A7E90F0132DE7",
+    "title": "Task-Adaptive Parameter-Efficient Fine-Tuning for Weather Foundation Models",
+    "tier": 2,
+    "hash": "2bfbf652a71e933c84509789c7b464bd130d8db58474385d9cce52979233ddb5",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/4e6219cc3913fd508dbd7f3f6d90cd4e-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:59Z",
+    "file": "papers/365.pdf",
+    "poster": "https://dblp.org/rec/conf/iclr/CaoLCLLWZLJQCF26",
+    "pages": 39,
+    "pg": 8,
+    "report": "reports/365.html",
+    "clips": [
+      {
+        "page": 8,
+        "file": "evidence/365/365-1-p8.png",
+        "sha256": "eb0216af49af1cd279123537b4cdcdc3893eb40632606e2932df4341b70d85c2"
+      },
+      {
+        "page": 21,
+        "file": "evidence/365/365-2-p21.png",
+        "sha256": "1641b0e5bac0ccb4726650be4a172512caa86b9c0a67047c8d73d3b972b503bc"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/365.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4e6219cc3913fd508dbd7f3f6d90cd4e-Abstract-Conference.html",
+    "authors": [
+      "Cao, Shilei",
+      "Lin, Hehai",
+      "Cheng, Jiashun",
+      "Liu, Yang",
+      "Li, Guowen",
+      "Wang, Xuehe",
+      "Zheng, Juepeng",
+      "Liang, Haoyuan",
+      "Jin, Meng",
+      "Qin, Chengwei",
+      "Cheng, Hong",
+      "Fu, Haohuan"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 13989428,
+    "headline": [
+      "二十个评分相同，可训练参数量却不同",
+      "Twenty identical scores with different parameter counts"
+    ]
+  },
+  {
+    "n": 367,
+    "uid": "H27DF5B5612CFE9",
+    "title": "TD-MoE: Tensor Decomposition for MoE Models",
+    "tier": 2,
+    "hash": "a86733667d1f366798c5b72d974ecee815c0e75efeba43d257317f95f1af3e6f",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/fc8ee7c7ab5b5f6b1615045dfb617ed6-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:58Z",
+    "file": "papers/367.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10010804",
+    "pages": 16,
+    "pg": 8,
+    "report": "reports/367.html",
+    "clips": [
+      {
+        "page": 7,
+        "file": "evidence/367/367-1-p7.png",
+        "sha256": "df263ed58cd0f5e090862a7e01aaf55ce91df6d6aec529d562abf2377989fbef"
+      },
+      {
+        "page": 8,
+        "file": "evidence/367/367-2-p8.png",
+        "sha256": "27d1ef7f3f158446620a4da75dffd1cdb0127991f970074f9109e4f2e14486ee"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/367.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc8ee7c7ab5b5f6b1615045dfb617ed6-Abstract-Conference.html",
+    "authors": [
+      "XU, Yuebin",
+      "WANG, YANHONG",
+      "Peng, Xuemei",
+      "Zang, Hui",
+      "Chen, Minghao",
+      "Xia, Pengfei",
+      "Wen, Zeyi"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 580760,
+    "headline": [
+      "白化分析中的严格上界被超过",
+      "A reported strict bound is exceeded"
+    ]
+  },
+  {
+    "n": 373,
+    "uid": "HCA805DBF3EAE4B",
+    "title": "Quant-dLLM: Post-Training Extreme Low-Bit Quantization for Diffusion Large Language Models",
+    "tier": 2,
+    "hash": "55430f7baa13d72959c15bf8e68bd392f9d4f002e7ea43b0e0c493f4d9241ad2",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/805da7ef883245cb35e012cc179a5f6f-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:27:00Z",
+    "file": "papers/373.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10010415",
+    "pages": 12,
+    "pg": 8,
+    "report": "reports/373.html",
+    "clips": [
+      {
+        "page": 7,
+        "file": "evidence/373/373-1-p7.png",
+        "sha256": "2048359c86a2fda79a6ddf850fc95b1394707d66b3f139329e66dd9e2df5d209"
+      },
+      {
+        "page": 8,
+        "file": "evidence/373/373-2-p8.png",
+        "sha256": "42c531f6a90373b0011d99621a69c7a4d2dae9303284398fe8244156500c16c8"
+      }
+    ],
+    "sheets": [
+      "evidence/373/models.csv"
+    ],
+    "markdown": "reports/373.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/805da7ef883245cb35e012cc179a5f6f-Abstract-Conference.html",
+    "authors": [
+      "Zhang, Tianao",
+      "Li, Zhiteng",
+      "Yan, Xianglong",
+      "Qin, Haotong",
+      "Guo, Yong",
+      "Zhang, Yulun"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "weights"
+    ],
+    "bytes": 627273,
+    "headline": [
+      "三种对照方法的跨模型平均值有误",
+      "Three cross-model baseline means disagree"
+    ]
+  },
+  {
+    "n": 376,
+    "uid": "H5227F783986CCC",
+    "title": "OmniEVA: Embodied Versatile Planner via Task-Adaptive 3D-Grounded and Embodiment-aware Reasoning",
+    "tier": 2,
+    "hash": "7b00b54b0288bd1d48481472bb7be9b0ef3df91a36fd243b4e25e058564cb527",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/7b122d0a0dcb1a86ffa25ccba154652b-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:27:02Z",
+    "file": "papers/376.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10006954",
+    "pages": 52,
+    "pg": 9,
+    "report": "reports/376.html",
+    "clips": [
+      {
+        "page": 9,
+        "file": "evidence/376/376-1-p9.png",
+        "sha256": "fdbfe557aaf947443b3e3262a7506fe1044562ddb831121b47b5b5dc2675799e"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/376.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/7b122d0a0dcb1a86ffa25ccba154652b-Abstract-Conference.html",
+    "authors": [
+      "Liu, Yuecheng",
+      "Chi, DaFeng",
+      "Wu, Shiguang",
+      "Zhang, Zhanguang",
+      "Zhuang, Yuzheng",
+      "Yang, Bowen",
+      "Zhu, He",
+      "Zhang, Lingfeng",
+      "Xie, Pengwei",
+      "Arcos Bravo, David Gamaliel",
+      "Zhang, Yingxue",
+      "Hao, Jianye",
+      "Quan, Xingyue"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 21208920,
+    "headline": [
+      "两个空间任务的增益写反",
+      "The gains for two spatial tasks are reversed"
+    ]
+  },
+  {
+    "n": 381,
+    "uid": "H20CF8E566C1D2D",
+    "title": "InSight-o3: Empowering Multimodal Foundation Models with Generalized Visual Search",
+    "tier": 2,
+    "hash": "f441fd0bb43510eb6ecaa4360c888ff864d894b59b2ae8461cff89847207b6a1",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/d194e6b365e2cca61170445f25412122-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:27:05Z",
+    "file": "papers/381.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10006786",
+    "pages": 53,
+    "pg": 23,
+    "report": "reports/381.html",
+    "clips": [
+      {
+        "page": 20,
+        "file": "evidence/381/381-1-p20.png",
+        "sha256": "131c0e6ada3a5888e4bf1a2fa7b613859f1d0eb32a4efab04f16a8e943fe431e"
+      },
+      {
+        "page": 23,
+        "file": "evidence/381/381-2-p23.png",
+        "sha256": "04564fc6eaf41993a2986ab6df82a33ac1abfe01194f6dec3a22fca40eb26d33"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/381.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/d194e6b365e2cca61170445f25412122-Abstract-Conference.html",
+    "authors": [
+      "Li, Kaican",
+      "Yao, Lewei",
+      "Wu, Jiannan",
+      "YU, Tiezheng",
+      "Chen, Jierun",
+      "Bai, Haoli",
+      "HOU, LU",
+      "HONG, Lanqing",
+      "Zhang, Wei",
+      "Zhang, Nevin "
+    ],
+    "additional_sources": [
+      [
+        "O3-Bench · test/metadata.jsonl",
+        "https://huggingface.co/datasets/m-Just/O3-Bench/blob/478bd2150344654eaddb49a9473206a9698dec8f/test/metadata.jsonl"
+      ],
+      [
+        "InSight-o3",
+        "https://github.com/m-Just/InSight-o3"
+      ]
+    ],
+    "checks": [],
+    "bytes": 47246903,
+    "headline": [
+      "答案为 F 不一定表示以上皆非",
+      "Answer F need not mean none of the above"
+    ]
+  },
+  {
+    "n": 396,
+    "uid": "H6173C1AEF69795",
+    "title": "SpatialViz-Bench: A Cognitively-Grounded Benchmark for Diagnosing Spatial Visualization in MLLMs",
+    "tier": 2,
+    "hash": "0872a20f72dca8ae655b7df726764c98ef89f3616b99643f567e68225a5f1b67",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/4e889e581d4a6f2be932c6f65e7792a8-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:27:12Z",
+    "file": "papers/396.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10009748",
+    "pages": 70,
+    "pg": 32,
+    "report": "reports/396.html",
+    "clips": [
+      {
+        "page": 22,
+        "file": "evidence/396/396-1-p22.png",
+        "sha256": "130e14249d33d6db2912a689fbe924c81cef38026a585606018c11feae03acab"
+      },
+      {
+        "page": 32,
+        "file": "evidence/396/396-2-p32.png",
+        "sha256": "0537acd130322d043bc215ce6f05607688fbb09293d1fb8211601d15094d65ec"
+      },
+      {
+        "page": 42,
+        "file": "evidence/396/396-3-p42.png",
+        "sha256": "65f6f9e066739b4e02473bd148b2ac40d4ac9cebb563d833756b50b8518ae370"
+      }
+    ],
+    "sheets": [
+      "evidence/396/cubes.csv"
+    ],
+    "markdown": "reports/396.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4e889e581d4a6f2be932c6f65e7792a8-Abstract-Conference.html",
+    "authors": [
+      "Wang, Siting",
+      "Pei, Minnan",
+      "Sun, Luoyang",
+      "Deng, Cheng",
+      "Li, Yuchen",
+      "Shao, Kun",
+      "Tian, Zheng",
+      "Zhang, Haifeng",
+      "Wang, Jun"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "cubes"
+    ],
+    "bytes": 5697851,
+    "headline": [
+      "算法给出 8 块，三视图至少需要 9 块",
+      "The routine returns eight cubes where the views require nine"
+    ]
+  },
+  {
+    "n": 412,
+    "uid": "H5A3E2986FE466D",
+    "title": "HierLoc: Hyperbolic Entity Embeddings for Hierarchical Visual Geolocation",
+    "tier": 2,
+    "hash": "5f80bdf3ad89e92c94bcffe48154d5748d9ae67dac241ee8df620c19760e31e4",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/d61819e9b4a607b8448de762235148c4-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:27:30Z",
+    "file": "papers/412.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10008439",
+    "pages": 22,
+    "pg": 7,
+    "report": "reports/412.html",
+    "clips": [
+      {
+        "page": 2,
+        "file": "evidence/412/412-1-p2.png",
+        "sha256": "9b589600cfc380137b509f25c5e8e970477afb9c740667b1cec599c26523f632"
+      },
+      {
+        "page": 7,
+        "file": "evidence/412/412-2-p7.png",
+        "sha256": "f6cababf060161608f06e1a3ca2a16471247781a248ef60ef4e4b42e7685f460"
+      },
+      {
+        "page": 16,
+        "file": "evidence/412/412-3-p16.png",
+        "sha256": "987a25f8ecde48589bb483d05481c8e4581d5f63817a30ca19d73c944472cf19"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/412.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/d61819e9b4a607b8448de762235148c4-Abstract-Conference.html",
+    "authors": [
+      "Gadi, Hari Krishna",
+      "Matos, Daniel",
+      "Luo, Hongyi",
+      "Liu, Lu",
+      "Wang, Yongliang",
+      "Zhang, Yanfeng",
+      "Meng, Liqiu"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 6872609,
+    "headline": [
+      "两项相对增益未按最强基线计算",
+      "Two relative gains use weaker comparators"
+    ]
+  },
+  {
+    "n": 416,
+    "uid": "HFA1F0EC2EC06D9",
+    "title": "Video-LevelGauge: Investigating Contextual Positional Bias in Video Language Models.",
+    "tier": 2,
+    "hash": "1967fc6f6c57d02aa943f9c676e241c7cc0cd13d1f9bfc0c396fdee4887f1957",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/4c2a220d89b4f88222222b46d9de1495-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:27:30Z",
+    "file": "papers/416.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10011934",
+    "pages": 29,
+    "pg": 7,
+    "report": "reports/416.html",
+    "clips": [
+      {
+        "page": 7,
+        "file": "evidence/416/416-1-p7.png",
+        "sha256": "9bc5bd450cc6cc2053823fb4e4c8d95ff76ba6ca7b5d92756159f784a4ccb816"
+      },
+      {
+        "page": 8,
+        "file": "evidence/416/416-2-p8.png",
+        "sha256": "a3dba883b79470cebd28d246f75996635b6680ce72eb3b5953cb504f299734d5"
+      },
+      {
+        "page": 4,
+        "file": "evidence/416/416-3-p4.png",
+        "sha256": "fb682bdea2ca2282c216507fd6fdfddf8d9a45c3b8d62d9e797c27ca9778283a"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/416.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4c2a220d89b4f88222222b46d9de1495-Abstract-Conference.html",
+    "authors": [
+      "Xia, Hou",
+      "Fu, Zheren",
+      "Ling, Fangcan",
+      "Li, Jiajun",
+      "Tu, Yi",
+      "Mao, Zhendong",
+      "Zhang, Yongdong"
+    ],
+    "additional_sources": [
+      [
+        "GLM-4.5V · parameters",
+        "https://huggingface.co/api/models/zai-org/GLM-4.5V/revision/ed47433b37111465ec527affaaddceff371bca04"
+      ],
+      [
+        "Video-LevelGauge · JSON",
+        "https://huggingface.co/datasets/Cola-any/Video-LevelGauge/tree/f56be19d9afce9b5a97bd2b17a8c40257c5403a1/LevelGauge/json"
+      ],
+      [
+        "Video-LevelGauge · MP4",
+        "https://huggingface.co/datasets/Cola-any/Video-LevelGauge/tree/f56be19d9afce9b5a97bd2b17a8c40257c5403a1/LevelGauge/videos"
+      ]
+    ],
+    "checks": [],
+    "bytes": 3606409,
+    "headline": [
+      "同一模型的参数量相差十倍",
+      "The same model differs tenfold in parameter count"
+    ]
+  },
+  {
+    "n": 449,
+    "uid": "H165C4EF649FDC0",
+    "title": "AtlasKV: Augmenting LLMs with Billion-Scale Knowledge Graphs in 20GB VRAM",
+    "tier": 2,
+    "hash": "6d261a7f0c36f3e075ccf5a25cd0993174671bf19cc38a8310a5d2947f0478a8",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ca92ff06d973ece92cecc561757d500e-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:27:49Z",
+    "file": "papers/449.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10011357",
+    "pages": 26,
+    "pg": 9,
+    "report": "reports/449.html",
+    "clips": [
+      {
+        "page": 9,
+        "file": "evidence/449/449-1-p9.png",
+        "sha256": "04a1966924f12dac44f17234346275003f74f97f880bc0d42389c205842594ca"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/449.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ca92ff06d973ece92cecc561757d500e-Abstract-Conference.html",
+    "authors": [
+      "Huang, Haoyu",
+      "Tsang, Hong Ting",
+      "Bai, Jiaxin",
+      "Peng, Xi",
+      "Zhang, Gong",
+      "Song, Yangqiu"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 2294318,
+    "headline": [
+      "两处零增益都应为 40 个百分点",
+      "Two zero gains should be 40 percentage points"
+    ]
+  },
+  {
+    "n": 450,
+    "uid": "HBDB8C42BB19707",
+    "title": "Balancing the Experts: Unlocking LoRA-MoE for GRPO via Mechanism-Aware Rewards",
+    "tier": 2,
+    "hash": "59176e7ee05f01a41cd0ff5fd3cdcbee976152a8ea520f4d062c06401af9c2d6",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/7f403d7240d8a5b5335e60635ea2e975-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:27:51Z",
+    "file": "papers/450.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10007126",
+    "pages": 27,
+    "pg": 5,
+    "report": "reports/450.html",
+    "clips": [
+      {
+        "page": 5,
+        "file": "evidence/450/450-1-p5.png",
+        "sha256": "22ed3c64141439d0402dd3cd08127c42cb75a4f062adad803b21421373648c2c"
+      },
+      {
+        "page": 8,
+        "file": "evidence/450/450-2-p8.png",
+        "sha256": "61eebe13923a3bb60453bc89e1201618f2f0a96360d836c14122680393a8888e"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/450.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/7f403d7240d8a5b5335e60635ea2e975-Abstract-Conference.html",
+    "authors": [
+      "Ma, Changlian",
+      "Huang, Zizheng",
+      "Zeng, Xiangyu",
+      "Wang, Yi",
+      "Liang, Cheng",
+      "Tian, Kun",
+      "Zhao, Xinhai",
+      "Wang, Limin"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 975844,
+    "headline": [
+      "匹配专家数后，MATH 存在下降",
+      "MATH can decline at matched expert counts"
+    ]
+  },
+  {
+    "n": 451,
+    "uid": "HC692D2594B6D7D",
+    "title": "Expert Merging: Model Merging with Unsupervised Expert Alignment and Importance-Guided Layer Chunking",
+    "tier": 2,
+    "hash": "3d8a1c33d3ae1d0f2b4fe187ccbedb78aa28401c474d88435bd23510a4475122",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/24dbe8babeca9f372712bbf19dd3584e-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:27:51Z",
+    "file": "papers/451.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10010994",
+    "pages": 24,
+    "pg": 9,
+    "report": "reports/451.html",
+    "clips": [
+      {
+        "page": 9,
+        "file": "evidence/451/451-1-p9.png",
+        "sha256": "dfd26e18f0c5020bd92b2411a4b8e09fbcd07694421f88bf0359c51e5a53542d"
+      },
+      {
+        "page": 23,
+        "file": "evidence/451/451-2-p23.png",
+        "sha256": "cca07a7419b52324153a527decd19b84110566e581992c1926102263c6d934d6"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/451.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/24dbe8babeca9f372712bbf19dd3584e-Abstract-Conference.html",
+    "authors": [
+      "Zhang, Dengming",
+      "Ma, Xiaowen",
+      "Ni, Zhenliang",
+      "Wu, Zhenkai",
+      "Shu, Han",
+      "Jiang, Xin",
+      "Chen, Xinghao"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 742685,
+    "headline": [
+      "重算后最强外部基线换位",
+      "Recalculation changes the strongest external baseline"
+    ]
+  },
+  {
+    "n": 452,
+    "uid": "HDE2BE84E08AF51",
+    "title": "OptMerge: Unifying Multimodal LLM Capabilities and Modalities via Model Merging",
+    "tier": 2,
+    "hash": "4b20f805b917ad2df8e6b20094fac0edf8b061835047fddb7c51ba475cab0c98",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/64741c1e80cc3bbed205b1c2b040dfa8-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:27:52Z",
+    "file": "papers/452.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10009934",
+    "pages": 25,
+    "pg": 20,
+    "report": "reports/452.html",
+    "clips": [
+      {
+        "page": 18,
+        "file": "evidence/452/452-1-p18.png",
+        "sha256": "146c4f5a66ebd37b2b8507f670f82e291122ed263dec9faca84828d36bb03a5d"
+      },
+      {
+        "page": 19,
+        "file": "evidence/452/452-2-p19.png",
+        "sha256": "7f28c5e82a1c318575f8ac9827702809dae509e9c7915646de8e2a8af2e541d0"
+      },
+      {
+        "page": 20,
+        "file": "evidence/452/452-3-p20.png",
+        "sha256": "13c772b079507083e5c3f53473fa4b84aad24d552756d356ea4c77c31f4da5f1"
+      },
+      {
+        "page": 20,
+        "file": "evidence/452/452-4-p20.png",
+        "sha256": "a84ecc61c8942ea6a4aed01e71848ebd5b2b0b34ddb561f3d33b3c7646cb48df"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/452.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/64741c1e80cc3bbed205b1c2b040dfa8-Abstract-Conference.html",
+    "authors": [
+      "Wei, Yongxian",
+      "Cheng, Runxi",
+      "Jin, Weike",
+      "Yang, Enneng",
+      "Shen, Li",
+      "HOU, LU",
+      "Du, SiNan",
+      "Yuan, Chun",
+      "Cao, Xiaochun",
+      "Tao, Dacheng"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "optmerge"
+    ],
+    "bytes": 820385,
+    "headline": [
+      "两个引理都有一维反例",
+      "One-dimensional counterexamples to two lemmas"
+    ]
+  },
+  {
+    "n": 485,
+    "uid": "HE8B5DEB57FD0CE",
+    "title": "PASER: Post-Training Data Selection for Efficient Pruned Large Language Model Recovery",
+    "tier": 2,
+    "hash": "66c90be3680f9d3cafdd4b7ece56935b433f7b084dd9c5a0ac4ffa1d53725380",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/180d2acb13633fe78688d0d2347c731f-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:27:58Z",
+    "file": "papers/485.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10007567",
+    "pages": 45,
+    "pg": 31,
+    "report": "reports/485.html",
+    "clips": [
+      {
+        "page": 31,
+        "file": "evidence/485/485-1-p31.png",
+        "sha256": "be5e84b47e97b3467e7c12aa3d4f49d3dd3b6195eb3abcc18b7a686f478ea76c"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/485.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/180d2acb13633fe78688d0d2347c731f-Abstract-Conference.html",
+    "authors": [
+      "He, Bowei",
+      "Yin, Lihao",
+      "Zhen, Huiling",
+      "Zhang, Xiaokun",
+      "Yuan, Mingxuan",
+      "Ma, Chen"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "numbers"
+    ],
+    "bytes": 4447587,
+    "headline": [
+      "准确率均值印为 458.48",
+      "A mean accuracy of 458.48 exceeds the scale"
+    ]
+  },
+  {
+    "n": 486,
+    "uid": "HF6477A5216EC22",
+    "title": "DRIFT: Decompose, Retrieve, Illustrate, then Formalize Theorems",
+    "tier": 2,
+    "hash": "3bc7239a3eb156be9dcc1a5d8b9b6cb53c21e4a20cf1acfcfbfd26188a3cc25b",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/0bbd925eb7aa0c260236f5e47de0fe15-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:27:59Z",
+    "file": "papers/486.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10010321",
+    "pages": 30,
+    "pg": 9,
+    "report": "reports/486.html",
+    "clips": [
+      {
+        "page": 8,
+        "file": "evidence/486/486-1-p8.png",
+        "sha256": "ce5c12055d151e224a110187c0e5dcef250e7eb784a3782f73e4a74845fc0a42"
+      },
+      {
+        "page": 9,
+        "file": "evidence/486/486-2-p9.png",
+        "sha256": "8d632ecc7e05b3b4814591a73e751d45e1789313a901a9b6f4992e83f843d15c"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/486.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/0bbd925eb7aa0c260236f5e47de0fe15-Abstract-Conference.html",
+    "authors": [
+      "Zhang, Meiru",
+      "Borchert, Philipp",
+      "Gritta, Milan",
+      "Lampouras, Gerasimos"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "numbers"
+    ],
+    "bytes": 625162,
+    "headline": [
+      "增幅与相对零样本的差值有误",
+      "The gain and two differences from zero-shot conflict"
+    ]
+  },
+  {
+    "n": 544,
+    "uid": "HA25A4300A039D8",
+    "title": "$\\textbf{Re}^{2}$: Unlocking LLM Reasoning via Reinforcement Learning with Re-solving",
+    "tier": 2,
+    "hash": "13b66cd19fed7e366be05afe4d5ce6a0a62e5fb3e8d74eff51c3d229ad60d50d",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/63b6f5737c100ee1d8c902fb00cd5c29-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:27:58Z",
+    "file": "papers/544.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10010421",
+    "pages": 26,
+    "pg": 17,
+    "report": "reports/544.html",
+    "clips": [
+      {
+        "page": 17,
+        "file": "evidence/544/544-1-p17.png",
+        "sha256": "d33ae20f4c1578dd52d883f11ca3dae1fe8452d7afa1893fb4c2abafec993f8e"
+      },
+      {
+        "page": 8,
+        "file": "evidence/544/544-2-p8.png",
+        "sha256": "b6c859ae4a6a186791db81fc1db0c3a8a74f39ce2b2b1830322c21eff4fe8448"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/544.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/63b6f5737c100ee1d8c902fb00cd5c29-Abstract-Conference.html",
+    "authors": [
+      "Wang, Pinzheng",
+      "Xu, Shuli",
+      "Li, Juntao",
+      "Luo, Yu",
+      "Li, Dong",
+      "Hao, Jianye",
+      "Zhang, Min"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 1457278,
+    "headline": [
+      "两个前缀时，两项误差反而更高",
+      "Both errors rise in the two-prefix setting"
+    ]
+  },
+  {
+    "n": 1061,
+    "uid": "HEEF2C3EDE46544",
+    "title": "Spectral Attention Steering for Prompt Highlighting",
+    "tier": 2,
+    "hash": "67ec8750b5d8e2775502e54901de62be39234433eedc1335cd5bd7916c57d7c8",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/32ddf8ee55540539eb46083cd72361e8-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:28:01Z",
+    "file": "papers/1061.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10008951",
+    "pages": 27,
+    "pg": 4,
+    "report": "reports/1061.html",
+    "clips": [
+      {
+        "page": 4,
+        "file": "evidence/1061/1061-1-p4.png",
+        "sha256": "4a25d7538f0fdf46e86952aa99530b3e138d08af3bcd9825fd68e1cc09580f43"
+      },
+      {
+        "page": 19,
+        "file": "evidence/1061/1061-2-p19.png",
+        "sha256": "2cfce770e5b889f6700f4ea441cea1a6b392402a1932268860f1544559cebb70"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/1061.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/32ddf8ee55540539eb46083cd72361e8-Abstract-Conference.html",
+    "authors": [
+      "Li, Waylon",
+      "Niu, Yuchen",
+      "Yang, Yongxin",
+      "Li, Keshuang",
+      "Ma, Tiejun",
+      "Cohen, Shay B"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 1688238,
+    "headline": [
+      "累计阈值取前缀，投影取尾部",
+      "A prefix threshold is applied to a tail projection"
+    ]
+  },
+  {
+    "n": 1529,
+    "uid": "HE3BB4D3B37D3F7",
+    "title": "Beyond Masks: Efficient, Flexible Diffusion Language Models via Deletion-Insertion Processes",
+    "tier": 2,
+    "hash": "2747300a7887bf9df2cc3ebaaf52307038cf6dd6f5d9ff3d4ec81961d5619a15",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a886eb099223bcbdbd65bc52c852fd61-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:28:04Z",
+    "file": "papers/1529.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10009122",
+    "pages": 57,
+    "pg": 6,
+    "report": "reports/1529.html",
+    "clips": [
+      {
+        "page": 5,
+        "file": "evidence/1529/1529-1-p5.png",
+        "sha256": "3c25b797cd857cd18adfe8660eb22321cede2c7a8605e28044c52271671965b1"
+      },
+      {
+        "page": 6,
+        "file": "evidence/1529/1529-2-p6.png",
+        "sha256": "ab4093e6e6bce8e111519601344d9062518ae20bccd0e831341e788557705555"
+      },
+      {
+        "page": 34,
+        "file": "evidence/1529/1529-3-p34.png",
+        "sha256": "e399a85b69c6e6b8d493beeb26509aa39354466a999ac429f29dc19c0f8464ac"
+      }
+    ],
+    "sheets": [
+      "evidence/1529/insertion.csv"
+    ],
+    "markdown": "reports/1529.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/a886eb099223bcbdbd65bc52c852fd61-Abstract-Conference.html",
+    "authors": [
+      "Ding, Fangyu",
+      "Ding, Ding",
+      "Chen, Sijin",
+      "Wang, Kaibo",
+      "Xu, Peng",
+      "Feng, Zijin",
+      "Bai, Haoli",
+      "Han, Kai",
+      "Yan, Youliang",
+      "Yuan, Binhang",
+      "Sun, Jiacheng"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "insertions"
+    ],
+    "bytes": 689542,
+    "headline": [
+      "公式的插入位置差一个符号",
+      "An off-by-one error in insertion counts"
+    ]
+  },
+  {
+    "n": 339,
+    "uid": "H0333BAF1370343",
+    "title": "Not All Models Suit Expert Offloading: On Local Routing Consistency of Mixture-of-Expert Models",
+    "tier": 3,
+    "hash": "13815fc86481c6be9297c01f1086663d48bf3b41a1130568c1065568095b03ee",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/6a7a2238da2b755e6dc1dbe278c60c2a-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:51Z",
+    "file": "papers/339.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10011732",
+    "pages": 29,
+    "pg": 22,
+    "report": "reports/339.html",
+    "clips": [
+      {
+        "page": 2,
+        "file": "evidence/339/339-1-p2.png",
+        "sha256": "23deea8eb7996d9b1c0ee5cb79a7ecc35c61c65e1e6513180972bb063df2bb79"
+      },
+      {
+        "page": 22,
+        "file": "evidence/339/339-2-p22.png",
+        "sha256": "083bac7451f6ebf7acaef125d604a190b4336b0209cc0b45b6970ae43ff91391"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/339.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6a7a2238da2b755e6dc1dbe278c60c2a-Abstract-Conference.html",
+    "authors": [
+      "Liang, Jingcong",
+      "Wang, Siyuan",
+      "Tian, Miren",
+      "Li, Yitong",
+      "Tang, Duyu",
+      "wei, zhongyu"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 5995768,
+    "headline": [
+      "引言的模型规模上限少列约 30 亿",
+      "The upper model-size bound is about three billion too low"
+    ]
+  },
+  {
+    "n": 342,
+    "uid": "H1354178B76AE78",
+    "title": "HardcoreLogic: Challenging Large Reasoning Models with Long-tail Logic Puzzle Games",
+    "tier": 3,
+    "hash": "5d9a8aea61bf96d47683f91304360d85b3446a1a751396caa80c77d84f604297",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/817c0ed5303e396e803d6a972f83c475-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:51Z",
+    "file": "papers/342.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10011195",
+    "pages": 40,
+    "pg": 8,
+    "report": "reports/342.html",
+    "clips": [
+      {
+        "page": 6,
+        "file": "evidence/342/342-1-p6.png",
+        "sha256": "f4265b6a8933038610e3a2ff7588c4608755302a14f511c998618347a9e7a7f3"
+      },
+      {
+        "page": 8,
+        "file": "evidence/342/342-2-p8.png",
+        "sha256": "5b07c7be9430a071cb8737800e3d6e01478fd277b8cbbf4bb9768ad829da297f"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/342.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/817c0ed5303e396e803d6a972f83c475-Abstract-Conference.html",
+    "authors": [
+      "Liang, Jingcong",
+      "Wan, Shijun",
+      "Wu, Xuehai",
+      "Li, Yitong",
+      "Chen, Qianglong",
+      "Tang, Duyu",
+      "Wang, Siyuan",
+      "wei, zhongyu"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 1074217,
+    "headline": [
+      "同一模型在两页分属开源组和闭源组",
+      "One model appears in two incompatible groups"
+    ]
+  },
+  {
+    "n": 360,
+    "uid": "H4DDA91C31D2F49",
+    "title": "ComGS: Efficient 3D Object-Scene Composition via Surface Octahedral Probes",
+    "tier": 3,
+    "hash": "d9161e5287b1381fd9fb611e4c497f15df921c037b69105956c8f19a78ca365f",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/236264ac647eef86b41991d53452fd0b-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:26:55Z",
+    "file": "papers/360.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10006547",
+    "pages": 25,
+    "pg": 25,
+    "report": "reports/360.html",
+    "clips": [
+      {
+        "page": 25,
+        "file": "evidence/360/360-1-p25.png",
+        "sha256": "a55bc9d9c813e151f5882f6ea530545eab5caf0ed79851dbb1dfdebc49bada2c"
+      },
+      {
+        "page": 25,
+        "file": "evidence/360/360-2-p25.png",
+        "sha256": "56589b684f08f46f4a852271f0d446286eb476ce3321c32bda6cc6a8efa94812"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/360.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/236264ac647eef86b41991d53452fd0b-Abstract-Conference.html",
+    "authors": [
+      "Gao, Jian",
+      "Yuan, Mengqi",
+      "Zeng, Yifei",
+      "Zeng, Chang",
+      "Li, Zhihao",
+      "Chen, Dave",
+      "Qiu, Weichao",
+      "Long, Xiao-Xiao",
+      "Zhu, Hao",
+      "Cao, Xun",
+      "Yao, Yao"
+    ],
+    "additional_sources": [],
+    "checks": [
+      "numbers"
+    ],
+    "bytes": 13975697,
+    "headline": [
+      "法线图消融应指向表 6",
+      "The normal-map ablation points to the wrong table"
+    ]
+  },
+  {
+    "n": 440,
+    "uid": "H73959B0F10E1CA",
+    "title": "MMPD: Diverse Time Series Forecasting via Multi-Mode Patch Diffusion Loss",
+    "tier": 3,
+    "hash": "6a2dccf390f0ba6eea848cbcfff911fc20a784b1a8086e7b7ffdb7f67d8f9535",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/be7b70477c8fca697f14b1dbb1c086d1-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:27:43Z",
+    "file": "papers/440.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10009877",
+    "pages": 29,
+    "pg": 26,
+    "report": "reports/440.html",
+    "clips": [
+      {
+        "page": 26,
+        "file": "evidence/440/440-1-p26.png",
+        "sha256": "d42ef3bc7567890899465c49c1c1fd3ce59e7c494c55c9906424a6bda0702d83"
+      },
+      {
+        "page": 11,
+        "file": "evidence/440/440-2-p11.png",
+        "sha256": "e9b052c49f672c7c041ce4394626e94dee0ecf5f2b67a3e3637bf3928bc09e93"
+      },
+      {
+        "page": 12,
+        "file": "evidence/440/440-3-p12.png",
+        "sha256": "b95b8b0c969c7813e5cb1ecdaa2693aaf411aef123d2244796a456d34948ae8b"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/440.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/be7b70477c8fca697f14b1dbb1c086d1-Abstract-Conference.html",
+    "authors": [
+      "Zhang, Yunhao",
+      "Hu, Wenyao",
+      "Zheng, Jiale",
+      "Pan, Lujia",
+      "Yan, Junchi"
+    ],
+    "additional_sources": [
+      [
+        "iTransformer · ICLR 2024",
+        "https://proceedings.iclr.cc/paper_files/paper/2024/hash/2ea18fdc667e0ef2ad82b2b4d65147ad-Abstract-Conference.html"
+      ]
+    ],
+    "checks": [],
+    "bytes": 1577589,
+    "headline": [
+      "iTransformer 的引文和年份有误",
+      "Incorrect iTransformer reference and year"
+    ]
+  },
+  {
+    "n": 1474,
+    "uid": "HEF7A68AF4D9DE5",
+    "title": "ATGen: Adversarial Reinforcement Learning for Test Case Generation",
+    "tier": 3,
+    "hash": "ab2d98252f2ca2e2c23a5c92e71416cd2012879477d508d4a1ac45bfa18f9526",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/eed25c037bc08afcbefab6f7a6b700e0-Paper-Conference.pdf",
+    "retrieved_utc": "2026-12-28T02:28:01Z",
+    "file": "papers/1474.pdf",
+    "poster": "https://iclr.cc/virtual/2026/poster/10009371",
+    "pages": 19,
+    "pg": 7,
+    "report": "reports/1474.html",
+    "clips": [
+      {
+        "page": 7,
+        "file": "evidence/1474/1474-1-p7.png",
+        "sha256": "795792e2df35193e3c0dc434af3ccc749d41abf5fe6b6d35aaa70ed66809c06d"
+      }
+    ],
+    "sheets": [],
+    "markdown": "reports/1474.md",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/eed25c037bc08afcbefab6f7a6b700e0-Abstract-Conference.html",
+    "authors": [
+      "Li, Qingyao",
+      "Dai, Xinyi",
+      "Liu, Weiwen",
+      "Li, Xiangyang",
+      "Wang, Yasheng",
+      "Tang, Ruiming",
+      "Yu, Yong ",
+      "Zhang, Weinan"
+    ],
+    "additional_sources": [],
+    "checks": [],
+    "bytes": 449235,
+    "headline": [
+      "同一列两个不同值同时标为最佳",
+      "Two distinct scores are marked best in one column"
+    ]
+  }
+]

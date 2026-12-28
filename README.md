@@ -1,0 +1,45 @@
+# 华为署名论文复核 / Review of Huawei-affiliated papers
+
+**ICLR 2026**　[中文逐篇索引](ICLR-2026/README.md)　·　[English index](ICLR-2026/index.en.md)　·　[双语摘要 / Summary](ICLR-2026/summary.pdf)
+
+[中文报告合订本](ICLR-2026/reports-zh.pdf)　·　[English volume](ICLR-2026/reports-en.pdf)　·　[90 份原论文 / Full papers](ICLR-2026/papers)　·　[复算代码 / Verification](ICLR-2026/VERIFY.md)
+
+## 收录范围
+
+本批收录 ICLR 2026 主会的 **90 篇论文**。132 份既有报告中，28 篇会议定稿没有华为署名，另有 14 篇证据不足，均未收录。其余每篇都能在定稿中定位至少一处已核实的问题。每篇只按影响最大的一项统计。
+
+| 影响范围 / Scope | 篇数 / Papers |
+|---|---:|
+| I　主要结论须改写或限定条件 / A main claim needs revision or qualification | 4 |
+| II　局部实质问题 / Local substantive issue | 81 |
+| III　标注、引文或排印错误 / Label, citation or typographical error | 5 |
+
+**一级的 4 篇中，3 篇可在原主张下直接检验，1 篇涉及比较条件。** 核查针对具体陈述，不对作者动机或学术不端作认定。原样本已经过筛选，不能据此推算华为署名论文的总体问题率。
+
+## Coverage
+
+This collection covers **90 ICLR 2026 main-track papers**. Of 132 earlier reports, 28 corresponded to papers without a Huawei affiliation in the proceedings. The evidence was insufficient for another 14. Each included paper has a documented issue and counts once at the highest supported tier.
+
+Three Tier I findings apply directly to the stated claim. One limits a comparison to the conditions supported by the paper. These findings concern specific statements and do not establish intent or misconduct. This selected sample cannot be used to estimate an overall issue rate.
+
+## 涉及主要结论的四篇 / Four papers with affected main claims
+
+| 报告 / Review | 核对结果 / Finding | 原件 / Paper |
+|---|---|---|
+| [118 · MOSS](ICLR-2026/reports/118.md) | 定理 2 的更新上界存在反例，自动缩放的范围保证因此不成立。<br>A counterexample to Theorem 2 breaks the claimed range guarantee for automatic scaling. | [PDF](ICLR-2026/papers/118.pdf) |
+| [272 · HIS](ICLR-2026/reports/272.md) | 6.95% 的规模降幅混入了一项深度降幅。<br>The reported 6.95% size reduction includes a depth reduction. | [PDF](ICLR-2026/papers/272.pdf) |
+| [484 · TAPPA](ICLR-2026/reports/484.md) | 16 项等权复算后，Qwen2.5-7B 在 512 和 2,048 两档的领先者均改为 SnapKV。<br>Equal means over 16 scores put SnapKV first at budgets of 512 and 2,048 for Qwen2.5-7B. | [PDF](ICLR-2026/papers/484.pdf) |
+| [358 · Reasoning Scaffolding](ICLR-2026/reports/358.md) | 结论有条件。按另列的预测信号成绩对照同规模最强基线，15 胜变成 12 胜、1 平、2 负。无法据此确定主表实际用了何种输入。<br>With the published predicted signals, 15 wins become 12 wins, one tie and two losses against the strongest size-matched baselines. This does not identify the actual inputs to the main table. | [PDF](ICLR-2026/papers/358.pdf) |
+
+## 查阅与核验 / Reading and verification
+
+- [90 篇双语清单 / Bilingual review data](ICLR-2026/confirmed.csv) · [作者、论文集链接与文件哈希 / Authors, sources and hashes](ICLR-2026/sources.csv)
+- [核验办法 / Instructions](ICLR-2026/VERIFY.md) · [复算脚本 / Code](ICLR-2026/verify.py) · [运行记录 / Run log](ICLR-2026/verification.txt) · [引用的上游代码 / Upstream code](ICLR-2026/upstream/README.md)
+- [文件清单 / Manifest](ICLR-2026/manifest.json) · [SHA-256](ICLR-2026/SHA256SUMS.txt)
+
+在线阅读请打开逐篇索引。下载仓库后可直接打开 `ICLR-2026/index.html`，按题名、编号、关键词和层级检索，并切换中英文。完整原文保留会议发布时的语言和版式。作者及版本以每篇的 ICLR 题录和原文为准。
+
+Use the Markdown indexes on GitHub. For offline search, open `ICLR-2026/index.html` after downloading the repository. Search by title, review ID, keyword or tier and switch between Chinese and English. The archived papers retain their published language and layout. Each report links to its source and proceedings record.
+
+本库未对原论文、原文截图或第三方源码统一授权。使用这些材料时请查阅对应来源和许可。  
+No repository-wide license is granted for third-party papers, excerpts or source files. Consult the linked sources and applicable licenses.
