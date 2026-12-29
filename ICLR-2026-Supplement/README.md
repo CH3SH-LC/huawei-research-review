@@ -4,14 +4,14 @@
 
 本目录列出原先 132 份报告之外的新增核查。原批次保留的 90 篇见[原索引](../ICLR-2026/README.md)，两批无重合。
 
-此批共收录 **12 篇**。每篇须在论文作者单位中明确列出华为，且能从所附证据核实至少一处具体问题。每篇按影响最大的已核实问题计一次。
+此批共收录 **14 篇**。每篇须在论文作者单位中明确列出华为，且能从所附证据核实至少一处具体问题。每篇按影响最大的已核实问题计一次。
 
 核查只涉及文中具体陈述，不能据此认定动机或学术不端。筛查仍在进行，不能用收录篇数估算整个会议或机构的问题率。
 
 | 层级 | 篇数 |
 |---|---:|
 | I · 主要结论须修正或补充条件 | 1 |
-| II · 局部实质问题 | 8 |
+| II · 局部实质问题 | 10 |
 | III · 标注、引文或排印问题 | 3 |
 
 ## I · 主要结论须修正或补充条件
@@ -32,6 +32,8 @@
 | I112 | [K2-Agent: Co-Evolving Know-What and Know-How for Hierarchical Mobile Device Control](reports/I112.md) | 表 8 两个基线的成功率与 116 行逐项结果不符 | [PDF](papers/I112.pdf) · [核验](checks/I112.py) |
 | I133 | [Interference-Isolated Elastic Weight Consolidation and Knowledge Calibration for Incremental Object Detection](reports/I133.md) | 表 6 的四组分数合成 41.45，表中总分为 44.4 | [PDF](papers/I133.pdf) · [核验](checks/I133.py) |
 | I137 | [Expertise Can Be Helpful for Reinforcement Learning-based Macro Placement](reports/I137.md) | 表 3 的平均名次与六个设计的完整排名不符 | [PDF](papers/I137.pdf) · [核验](checks/I137.py) |
+| IX8C88392F8 | [LearNAT: Learning NL2SQL with AST-guided Task Decomposition  for Large Language Models](reports/IX8C88392F8.md) | 示例问的是 15 至 17 岁，答案却使用 5 至 17 岁的入学人数 | [PDF](papers/IX8C88392F8.pdf) · [核验](checks/IX8C88392F8.py) |
+| IXF930C6E12 | [FlashDLM: Accelerating Diffusion Language Model Inference via Efficient KV Caching and Guided Diffusion](reports/IXF930C6E12.md) | 正文把 PiQA 的 34.1 倍加速写到了数学题上 | [PDF](papers/IXF930C6E12.pdf) · [核验](checks/IXF930C6E12.py) |
 
 ## III · 标注、引文或排印问题
 

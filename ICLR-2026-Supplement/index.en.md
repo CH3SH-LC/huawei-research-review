@@ -4,14 +4,14 @@
 
 These reviews cover papers outside the original set of 132 reports. See the [original index](../ICLR-2026/index.en.md) for the 90 retained there. The sets do not overlap.
 
-This release contains **12 papers**. Each lists a Huawei affiliation in the byline and has at least one issue verifiable from the supplied evidence. Each paper counts once at its highest supported tier.
+This release contains **14 papers**. Each lists a Huawei affiliation in the byline and has at least one issue verifiable from the supplied evidence. Each paper counts once at its highest supported tier.
 
 The findings concern specific published statements. They do not establish intent or misconduct. Screening continues. The included count cannot estimate a venue-wide or institution-wide issue rate.
 
 | Tier | Papers |
 |---|---:|
 | I · A main claim needs revision or qualification | 1 |
-| II · Local substantive issue | 8 |
+| II · Local substantive issue | 10 |
 | III · Label, citation or typographical issue | 3 |
 
 ## I · A main claim needs revision or qualification
@@ -32,6 +32,8 @@ The findings concern specific published statements. They do not establish intent
 | I112 | [K2-Agent: Co-Evolving Know-What and Know-How for Hierarchical Mobile Device Control](reports/I112.md) | Two baseline success rates in Table 8 disagree with the 116 task rows | [PDF](papers/I112.pdf) · [Code](checks/I112.py) |
 | I133 | [Interference-Isolated Elastic Weight Consolidation and Knowledge Calibration for Incremental Object Detection](reports/I133.md) | The four groups in Table 6 give 41.45 against a reported total of 44.4 | [PDF](papers/I133.pdf) · [Code](checks/I133.py) |
 | I137 | [Expertise Can Be Helpful for Reinforcement Learning-based Macro Placement](reports/I137.md) | Table 3 gives mean ranks inconsistent with all six designs taken together | [PDF](papers/I137.pdf) · [Code](checks/I137.py) |
+| IX8C88392F8 | [LearNAT: Learning NL2SQL with AST-guided Task Decomposition  for Large Language Models](reports/IX8C88392F8.md) | The example asks about ages 15–17 but the answer uses enrollment for ages 5–17 | [PDF](papers/IX8C88392F8.pdf) · [Code](checks/IX8C88392F8.py) |
+| IXF930C6E12 | [FlashDLM: Accelerating Diffusion Language Model Inference via Efficient KV Caching and Guided Diffusion](reports/IXF930C6E12.md) | The text assigns PiQA’s 34.1× speedup to math problems | [PDF](papers/IXF930C6E12.pdf) · [Code](checks/IXF930C6E12.py) |
 
 ## III · Label, citation or typographical issue
 

@@ -1300,6 +1300,429 @@
   }
  },
  {
+  "id": "IX8C88392F8",
+  "uid": "HX44EA83B9D2A53170",
+  "venue": "ICLR",
+  "title": "LearNAT: Learning NL2SQL with AST-guided Task Decomposition  for Large Language Models",
+  "authors": "Weibin Liao; Xin Gao; Tianyu Jia; Rihong Qiu; Yifan Zhu; Yang Lin; Xinyu Ma; Junfeng Zhao; Yasha Wang",
+  "doi": "",
+  "record": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/8c88392f8094ab4d2d72c6c2e152ef49-Abstract-Conference.html",
+  "publisher_pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/8c88392f8094ab4d2d72c6c2e152ef49-Paper-Conference.pdf",
+  "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/8c88392f8094ab4d2d72c6c2e152ef49-Paper-Conference.pdf",
+  "obtained": "2026-12-29T10:31:37Z",
+  "sha256": "1f48e694afd725de41990da2fde22c6db3015ecf957b5ed40fe418e91055a841",
+  "pages": 33,
+  "size": 3439509,
+  "tier": 2,
+  "review": "reports/IX8C88392F8.md",
+  "paper": "papers/IX8C88392F8.pdf",
+  "check": "checks/IX8C88392F8.py",
+  "clips": [
+   {
+    "file": "evidence/IX8C88392F8/01-p28.png",
+    "page": 28,
+    "box": [
+     96.0,
+     567.0,
+     516.0,
+     743.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/IX8C88392F8/02-p29.png",
+    "page": 29,
+    "box": [
+     96.0,
+     76.0,
+     516.0,
+     270.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/IX8C88392F8/03-p1.png",
+    "page": 1,
+    "box": [
+     96.0,
+     74.0,
+     516.0,
+     269.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/IX8C88392F8/04-p10.png",
+    "page": 10,
+    "box": [
+     96.0,
+     316.0,
+     516.0,
+     402.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/IX8C88392F8/05-p12.png",
+    "page": 12,
+    "box": [
+     96.0,
+     76.0,
+     516.0,
+     107.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/IX8C88392F8/06-p14.png",
+    "page": 14,
+    "box": [
+     96.0,
+     169.0,
+     516.0,
+     231.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/IX8C88392F8/07-p6.png",
+    "page": 6,
+    "box": [
+     96.0,
+     183.0,
+     516.0,
+     276.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/IX8C88392F8/08-p31.png",
+    "page": 31,
+    "box": [
+     96.0,
+     76.0,
+     516.0,
+     377.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "院校原始题录及摘要 / College catalog and abstract",
+    "https://norma.ncirl.ie/2639/"
+   ],
+   [
+    "本科项目报告第 1、5 页 / Undergraduate project PDF pp. 1, 5",
+    "https://norma.ncirl.ie/2639/1/adambutterly.pdf"
+   ],
+   [
+    "CHASE-SQL 原文第 7 页 / CHASE-SQL v1 p. 7",
+    "https://arxiv.org/pdf/2410.01943v1#page=7"
+   ],
+   [
+    "对照稿全文 / CHASE-SQL v1, archived PDF p. 7",
+    "../related/CHASE-SQL-2410.01943v1.pdf#page=7"
+   ]
+  ],
+  "zh": {
+   "heading": "示例问的是 15 至 17 岁，答案却使用 5 至 17 岁的入学人数",
+   "aff": "第 1 页 Yang Lin 的上标 7 对应 Huawei Technologies Co., Ltd。",
+   "where": "第 28 至 29 页附录 F.9 的问题、参考 SQL 和作者标为正确的回答 1。",
+   "finding": "问题要求比较 K–12 入学人数与 15 至 17 岁入学人数之差。参考 SQL 的学校差值和均值子查询，以及回答 1 的求均值语句，全部读取 5 至 17 岁字段。回答 1 的自然语言子任务仍写 15 至 17 岁。",
+   "method": "用两所虚构的本地资助学校检验这两个条件能否互换。两校 K–12 人数都为 100，15 至 17 岁人数分别为 15、30，5 至 17 岁人数分别为 95、90。按题意，两校差值为 85、70，只有第一所高于均值 77.5。按印出的 SQL，差值为 5、10，只有第二所高于均值 7.5。脚本仅计算这两组数字。",
+   "effect": "两种年龄口径可以使入选学校完全不同。这个例子不能同时按所写题意和所列字段称为正确。该例用来说明两种错误回答的差异，资助条件的差异仍然存在。",
+   "limits": "这是对论文中例子的核对。没有认定冲突最初由谁引入，未使用真实学校数据，也没有据此推断模型训练或基准分数受损。 另查表 2、11 的模型比较。7B 版的 BIRD 分数低于 CodeS-15B（58.1 对 58.5），合并分数却更高（69.5 对 69.1）。第 9 页的概括可能指合并表现，故未把它另列为错误。"
+  },
+  "en": {
+   "heading": "The example asks about ages 15–17 but the answer uses enrollment for ages 5–17",
+   "aff": "On page 1, Yang Lin has superscript 7 for Huawei Technologies Co., Ltd.",
+   "where": "Appendix F.9 on pages 28–29, including the question, reference SQL and Response 1, which the text identifies as correct.",
+   "finding": "The question compares K–12 enrollment with enrollment at ages 15–17. The reference SQL uses the ages 5–17 field both for each school and for the mean. Response 1 again says 15–17 in words but uses 5–17 in its average.",
+   "method": "Consider two hypothetical locally funded schools. Both have 100 K–12 students. Their ages 15–17 counts are 15 and 30, and their ages 5–17 counts are 95 and 90. The question gives differences of 85 and 70, so only the first exceeds the mean of 77.5. The printed fields give differences of 5 and 10, so only the second exceeds 7.5. The script uses just these numbers.",
+   "effect": "The choice of age range can reverse which school qualifies. The wording and field cannot both describe the same correct solution in general. The distinction between funding filters in the two rejected responses remains.",
+   "limits": "This checks the printed example. It neither establishes who introduced the discrepancy nor uses actual school data. It does not demonstrate an effect on training or benchmark scores. A separate comparison in Tables 2 and 11 shows the 7B variant below CodeS-15B on BIRD (58.1 vs 58.5) but ahead overall (69.5 vs 69.1). The broad statement on page 9 may refer to overall performance, so it is not counted as another error."
+  },
+  "additional": [
+   {
+    "tier": 3,
+    "zh": {
+     "heading": "为 Gemini 模型引用的文献是一份同名游戏本科项目报告",
+     "where": "第 10 页第 5 节及第 12、14 页参考文献。对照 CHASE-SQL 第 7 页和爱尔兰国家学院原始馆藏。",
+     "finding": "介绍 CHASE-SQL 使用的 Gemini 时，论文指向 Butterly 2017。文末将其列为博士论文。院校把该作品列为本科项目，内容是一款同名射击游戏。",
+     "method": "沿第 14 页标出的编号 2410.01943 打开 CHASE-SQL，查第 4.2 节，实际是 Gemini 1.5 Pro。再按作者、标题和年份查学院馆藏 2639。报告 PDF 第 1 页写明计算机学士项目，第 5 页介绍游戏。两处均可从下方来源进入。",
+     "effect": "需更换模型引文，并纠正文献类型。这个引文不能用来说明该模型的性能。",
+     "limits": "仅核对两个同名对象和学位层次，不据此推断选错引文的原因。"
+    },
+    "en": {
+     "heading": "The Gemini citation points to an undergraduate game project",
+     "where": "Section 5 on page 10 and references on pages 12 and 14. Compare page 7 of CHASE-SQL with National College of Ireland record 2639.",
+     "finding": "The text cites Butterly (2017) for the Gemini model used by CHASE-SQL. The bibliography lists a doctoral thesis. The college catalogs this work as an undergraduate project about a shooter game of the same name.",
+     "method": "Follow the identifier 2410.01943 on page 14 to CHASE-SQL. Section 4.2 identifies Gemini 1.5 Pro. Match the author, title and year in the college repository. The project PDF identifies a BSc program on page 1 and describes the game on page 5. Both sources are linked below.",
+     "effect": "The model reference and degree designation need correction. The cited game report provides no evidence on the model’s performance.",
+     "limits": "The evidence establishes a mismatch in subject and degree level. It gives no basis for attributing a cause."
+    }
+   },
+   {
+    "tier": 3,
+    "zh": {
+     "heading": "图 9 比正文列出的 α 取值多了 1.0",
+     "where": "第 6 页式 (5) 及第 31 页 F.12 节、图 9。",
+     "finding": "正文列出 0、0.25、0.5、0.75 四个值。两条曲线都还在 1.0 处画了第五个点。",
+     "method": "按式 (5)，α 等于 1 才只保留节点相似度，恰好对应正文讨论的端点。核对图例、横轴和实际点位。",
+     "effect": "文字列举遗漏了表示纯节点相似度的设置。图中最优点仍为 0.75。",
+     "limits": "限于设置清单，不能由此判断是否漏做了实验。"
+    },
+    "en": {
+     "heading": "The list of α settings omits the point at 1.0 in Figure 9",
+     "where": "Equation (5) on page 6 and Section F.12 with Figure 9 on page 31.",
+     "finding": "The text lists 0, 0.25, 0.5 and 0.75. Each curve includes a fifth point at 1.0.",
+     "method": "In Equation (5), only α = 1 removes the structural term. This is the node-only endpoint discussed in the text. Inspect the legend, ticks and plotted markers.",
+     "effect": "The list omits the node-only setting. Both curves still peak at 0.75.",
+     "limits": "This concerns the list of settings. It does not show that an experiment was omitted."
+    }
+   }
+  ],
+  "related": [
+   {
+    "file": "related/CHASE-SQL-2410.01943v1.pdf",
+    "source": "https://arxiv.org/pdf/2410.01943v1",
+    "pages": 30,
+    "sha256": "61d1e379e733c38ed68a5a59cf3c96ac13941757957420ebc646883a03357fea"
+   }
+  ]
+ },
+ {
+  "id": "IXF930C6E12",
+  "uid": "HX4264B978999862BE",
+  "venue": "ICLR",
+  "title": "FlashDLM: Accelerating Diffusion Language Model Inference via Efficient KV Caching and Guided Diffusion",
+  "authors": "Zhanqiu Hu; Jian Meng; Yash Akhauri; Mohamed S. Abdelfattah; Jae-sun Seo; Zhiru Zhang; Udit Gupta",
+  "doi": "",
+  "record": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/f930c6e1292a1160189a0734f22b465b-Abstract-Conference.html",
+  "publisher_pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/f930c6e1292a1160189a0734f22b465b-Paper-Conference.pdf",
+  "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/f930c6e1292a1160189a0734f22b465b-Paper-Conference.pdf",
+  "obtained": "2026-12-29T10:31:37Z",
+  "sha256": "605f14253d76fecd4dd869517f60c0a1b36812a4480cab709a43b445cbc2cd95",
+  "pages": 16,
+  "size": 3148859,
+  "tier": 2,
+  "review": "reports/IXF930C6E12.md",
+  "paper": "papers/IXF930C6E12.pdf",
+  "check": "checks/IXF930C6E12.py",
+  "clips": [
+   {
+    "file": "evidence/IXF930C6E12/01-p8.png",
+    "page": 8,
+    "box": [
+     96.0,
+     288.0,
+     516.0,
+     555.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/IXF930C6E12/02-p9.png",
+    "page": 9,
+    "box": [
+     96.0,
+     78.0,
+     516.0,
+     247.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/IXF930C6E12/03-p15.png",
+    "page": 15,
+    "box": [
+     96.0,
+     209.0,
+     516.0,
+     284.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/IXF930C6E12/04-p2.png",
+    "page": 2,
+    "box": [
+     96.0,
+     333.0,
+     516.0,
+     407.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/IXF930C6E12/05-p1.png",
+    "page": 1,
+    "box": [
+     96.0,
+     76.0,
+     516.0,
+     206.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/IXF930C6E12/06-p6.png",
+    "page": 6,
+    "box": [
+     96.0,
+     76.0,
+     516.0,
+     194.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/IXF930C6E12/07-p14.png",
+    "page": 14,
+    "box": [
+     96.0,
+     75.0,
+     516.0,
+     243.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/IXF930C6E12/08-p14.png",
+    "page": 14,
+    "box": [
+     96.0,
+     599.0,
+     516.0,
+     684.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/IXF930C6E12/09-p8.png",
+    "page": 8,
+    "box": [
+     96.0,
+     76.0,
+     516.0,
+     280.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [],
+  "zh": {
+   "heading": "正文把 PiQA 的 34.1 倍加速写到了数学题上",
+   "aff": "第 1 页 Jian Meng 标有 1、2，机构 2 为 Huawei。",
+   "where": "第 8 页表 3、第 9 页第 4.1 节第一段、第 15 页第 C.5 节。另核第 2 页列出的 Dream 平均加速比。",
+   "finding": "第 4.1 节以八样本 GSM8K 为例，称所有数学题的平均加速达 34.1 倍，并指向表 3。表中 GSM8K 的两个引导版本分别为 17.80 和 17.53 倍。34.1 倍位于 PiQA 的 1.5B 引导列。论文自己把 PiQA 归为常识问答。",
+   "method": "同一列里，GSM8K 的时延从 48.05 秒降至 2.70 秒，二者相除为 17.796。PiQA 从 14.62 秒降至 0.43 秒，按显示值算为 34.00。给两项时延各留 0.005 秒舍入余量后，PiQA 与 34.1 倍相容，GSM8K 的比值上界却只有 17.832。再对 1.5B 引导列的六个已列倍数求平均，72.83 ÷ 6 ≈ 12.14。",
+   "effect": "指定到数学任务的加速幅度需要修正。摘要和结论的 12.14 倍可以按该列等权复算，论文在这组六项上报告加速的方向未变。",
+   "limits": "只核对本版表格与文字。平均各题的时延比可能不同于平均时延之比，但表 3 并未把 34.1 倍列在数学任务下。没有运行模型。"
+  },
+  "en": {
+   "heading": "The text assigns PiQA’s 34.1× speedup to math problems",
+   "aff": "Jian Meng lists affiliations 1 and 2 on page 1. Affiliation 2 is Huawei.",
+   "where": "Table 3 on page 8, the first paragraph of Section 4.1 on page 9, and Section C.5 on page 15. The Dream average on page 2 was checked separately.",
+   "finding": "Section 4.1 cites 8-shot GSM8K and attributes a 34.1× average speedup on math problems to Table 3. The two guided configurations for GSM8K are 17.80× and 17.53×. The 34.1× entry is in the 1.5B-guided PiQA row. The paper describes PiQA as common sense question answering.",
+   "method": "In the same column, the GSM8K latencies give 48.05/2.70 = 17.796 to three decimals. PiQA gives 14.62/0.43 = 34.00. Allowing 0.005 seconds of rounding on each input makes 34.1× feasible for PiQA but gives an upper bound below 17.832× for GSM8K. The six reported speedups in the 1.5B-guided column sum to 72.83 and average 12.14× to two decimals.",
+   "effect": "The task-specific math claim needs correction. The headline average of 12.14× can be recovered from that column and the direction of the speedup on these six tasks is unchanged.",
+   "limits": "Mean per-question ratios can differ from a ratio of mean latencies. Table 3 nonetheless assigns 34.1× to PiQA. This check concerns the text and table in the published version and does not run a model."
+  },
+  "additional": [
+   {
+    "tier": 2,
+    "zh": {
+     "heading": "同表时延相除无法得到三处加速倍数",
+     "where": "第 6 页表 2 与第 14 页表 7 的 LLaDA 区块长度 64 行，第 8 页表 3 的 GPQA 行。",
+     "finding": "表 7 明确以对应的基线时延作参照。LLaDA 的 56.89 秒除以 9.02 秒约为 6.307 倍，表 2、7 均写 6.32 倍。GPQA 的 21.50 秒分别除以 9.91 和 12.02 秒，约为 2.170 和 1.789 倍，表中为 2.12 和 1.78 倍。",
+     "method": "令分子和分母在显示值的上下 0.005 秒内变化。前一项的最大比值小于 6.312，另两项的最小比值分别大于 2.167、1.787。即使给所报倍数也留 0.005 的舍入余量，三个区间仍分别错开。",
+     "effect": "这三个倍数无法由对应的汇总时延按通常的比值和四舍五入得到。表 2、7 中相同的数字仅计一次。",
+     "limits": "这不确定原始速度。若作者采用逐例比值平均或其他运行记录，应标明算法和对应数据。"
+    },
+    "en": {
+     "heading": "Three speedups cannot be reconstructed by dividing the displayed latencies",
+     "where": "The block-length-64 LLaDA comparison in Tables 2 and 7 on pages 6 and 14, and the GPQA row of Table 3 on page 8.",
+     "finding": "Table 7 specifies the corresponding baseline latency as the reference. For LLaDA, 56.89/9.02 is about 6.307, while both tables give 6.32×. For GPQA, 21.50/9.91 and 21.50/12.02 give about 2.170 and 1.789, compared with 2.12× and 1.78×.",
+     "method": "Vary each latency by 0.005 seconds in both directions. The first ratio cannot reach 6.312. The two GPQA ratios stay above 2.167 and 1.787 respectively. None intersects the interval formed by allowing the reported speedup a further 0.005 of rounding.",
+     "effect": "The three values do not follow from the displayed aggregate latencies by division and rounding to nearest. The repeated result in Tables 2 and 7 is counted once.",
+     "limits": "This does not recover actual runtimes. An average of example-level ratios or a distinct set of runs would need its own aggregation rule and data."
+    }
+   },
+   {
+    "tier": 3,
+    "zh": {
+     "heading": "附录引用了本版没有编号的算法 2",
+     "where": "第 14 页 C.4 节及第 8 页算法 1。",
+     "finding": "C.4 节并列引用算法 1 和算法 2，16 页会议 PDF 仅列出一个带编号的算法。",
+     "method": "核对所有算法标题和正文引文。算法 1 在第 8 页，算法 2 只出现于该处引用。",
+     "effect": "读者无法按编号找到第二个算法。",
+     "limits": "限于本版 PDF 的内部引用。"
+    },
+    "en": {
+     "heading": "The reference to Algorithm 2 has no matching numbered algorithm",
+     "where": "Section C.4 on page 14 and Algorithm 1 on page 8.",
+     "finding": "Section C.4 refers to both Algorithms 1 and 2. The 16-page proceedings PDF labels only one algorithm.",
+     "method": "Check algorithm headings and references. Algorithm 1 is on page 8 and Algorithm 2 occurs only in the reference.",
+     "effect": "The second algorithm cannot be located by its number.",
+     "limits": "This is an internal cross-reference check of the proceedings PDF."
+    }
+   }
+  ]
+ },
+ {
   "id": "I096",
   "uid": "HC7F3E5FE426B5B",
   "venue": "ICLR",
