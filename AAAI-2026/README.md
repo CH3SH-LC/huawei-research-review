@@ -2,15 +2,15 @@
 
 [English index](index.en.md)　·　[仓库首页](../README.md)　·　[核验说明](VERIFY.md)　·　[双语数据](confirmed.csv)　·　[来源和哈希](sources.csv)
 
-此批共收录 **41 篇**。每篇须在论文作者单位中明确列出华为，且能从所附证据核实至少一处具体问题。每篇按影响最大的已核实问题计一次。
+此批共收录 **53 篇**。每篇须在论文作者单位中明确列出华为，且能从所附证据核实至少一处具体问题。每篇按影响最大的已核实问题计一次。
 
 核查只涉及文中具体陈述，不能据此认定动机或学术不端。筛查仍在进行，不能用收录篇数估算整个会议或机构的问题率。
 
 | 层级 | 篇数 |
 |---|---:|
 | I · 主要结论须修正或补充条件 | 1 |
-| II · 局部实质问题 | 32 |
-| III · 标注、引文或排印问题 | 8 |
+| II · 局部实质问题 | 43 |
+| III · 标注、引文或排印问题 | 9 |
 
 ## I · 主要结论须修正或补充条件
 
@@ -54,6 +54,17 @@
 | A052 | [Deploying Atmospheric and Oceanic AI Models on Chinese Hardware and Framework: Migration Strategies, Performance Optimization and Analysis](reports/A052.md) | Ascend 910b 的 FP16 算力和内存在正文与配置表中不同 | [PDF](papers/A052.pdf) · [核验](checks/A052.py) |
 | A053 | [MemGuide: Intent-Driven Memory Selection for Goal-Oriented Multi-Session LLM Agents](reports/A053.md) | GPT-4o-mini 的两个人工评价均值和图 4 的消融差值均与分项不符 | [PDF](papers/A053.pdf) · [核验](checks/A053.py) |
 | A061 | [Explore How to Inject Beneficial Noise in MLLMs](reports/A061.md) | 表 6 与表 2 对调了两组方法的参数占比和平均分 | [PDF](papers/A061.pdf) · [核验](checks/A061.py) |
+| A065 | [Augmentation-invariant Learning Strategy via Data Augmentation for Improving Model Generalization](reports/A065.md) | 按表 1 九个数据集等权复算，AILS 比 ADA 和 DDPM 的均值高 8.42 个百分点 | [PDF](papers/A065.pdf) · [核验](checks/A065.py) |
+| A066 | [SFedHIFI: Fire Rate-Based Heterogeneous Information Fusion for Spiking Federated Learning](reports/A066.md) | 表 1 有 7 个分组未胜过全部基线，FedProx 的一项均值也算错 | [PDF](papers/A066.pdf) · [核验](checks/A066.py) |
+| A067 | [Personalize Before Retrieve: LLM-based Personalized Query Expansion for User-Centric Retrieval](reports/A067.md) | 表 1 的 CoT 汇总 N@5 高于三个检索器中最高的一项 | [PDF](papers/A067.pdf) · [核验](checks/A067.py) |
+| A069 | [ViCToR: Improving Visual Comprehension via Token Reconstruction for Pretraining LMMs](reports/A069.md) | 贡献段把相对 LLaVA-NeXT-8B 的最大提升写成 5.8%，表 1 的 MMStar 提升为 10.4 个百分点 | [PDF](papers/A069.pdf) · [核验](checks/A069.py) |
+| A070 | [Efficiently Seeking Flat Minima for Better Generalization in Fine-Tuning Large Language Models and Beyond](reports/A070.md) | EFMLoRA 的平均分领先，但未在表 2 每个数据集上取得最高分 | [PDF](papers/A070.pdf) · [核验](checks/A070.py) |
+| A074 | [EssayBench: Evaluating Large Language Models in Multi-Genre Chinese Essay Writing](reports/A074.md) | DeepSeek-V3 的议论文评分加权后两项相关系数均下降，另有 p 值印为 1.43 | [PDF](papers/A074.pdf) · [核验](checks/A074.py) |
+| A075 | [Visual Bridge: Universal Visual Perception Representations Generating](reports/A075.md) | KITTI 上相对 DICEPTION 的 δ₁ 增幅约为 3.81%，正文写成 4.8% | [PDF](papers/A075.pdf) · [核验](checks/A075.py) |
+| A076 | [LookFlow: Training-Free and Efficient High-Resolution Image Synthesis via Dynamic Lookahead Guidance Flow](reports/A076.md) | LookFlow 在 18 个画质比较中有 7 项未居首 | [PDF](papers/A076.pdf) · [核验](checks/A076.py) |
+| AX38631 | [REACTION: Parameter-Efficient Learning for Recommendation](reports/AX38631.md) | 表 5、6 列 Criteo 和 UGC，正文却写成 Avazu 和 Criteo | [PDF](papers/AX38631.pdf) · [核验](checks/AX38631.py) |
+| AX40393 | [A Principle-Driven Adaptive Policy for Group Cognitive Stimulation Dialogue for Elderly with Cognitive Impairment](reports/AX40393.md) | 表 1 真实训练集的助手词元数、计数与平均长度不相容 | [PDF](papers/AX40393.pdf) · [核验](checks/AX40393.py) |
+| AX40732 | [RICo: Refined In-Context Contribution for Automatic Instruction-Tuning Data Selection](reports/AX40732.md) | LLaMA2-7B 的 0.65 分增益在 1% 数据行，正文写为 5% | [PDF](papers/AX40732.pdf) · [核验](checks/AX40732.py) |
 
 ## III · 标注、引文或排印问题
 
@@ -67,3 +78,4 @@
 | A050 | [PFAvatar: Pose-Fusion 3D Personalized Avatar Reconstruction from Real-World Outfit-of-the-Day Photos](reports/A050.md) | 基线段将 AvatarBooth 引向 Break-A-Scene | [PDF](papers/A050.pdf) · [核验](checks/A050.py) |
 | A055 | [Mixture of Ranks with Degradation-Aware Routing for One-Step Real-World Image Super-Resolution](reports/A055.md) | 同一页的 MANIQA 指标两次写成 MANIOA | [PDF](papers/A055.pdf) · [核验](checks/A055.py) |
 | A057 | [Multi-Metric Preference Alignment for Generative Speech Restoration](reports/A057.md) | 表 1 的五处相似度粗体标在对齐前，图例却写成对齐后改善 | [PDF](papers/A057.pdf) · [核验](checks/A057.py) |
+| AX40204 | [Adaptive Theory of Mind for LLM-based Multi-Agent Coordination](reports/AX40204.md) | 算法 2 观察 t−1 时刻的动作，却在比较时用 t | [PDF](papers/AX40204.pdf) · [核验](checks/AX40204.py) |

@@ -3581,6 +3581,1273 @@
   }
  },
  {
+  "id": "A065",
+  "uid": "HDB8CD5AFB0BC08",
+  "venue": "AAAI",
+  "title": "Augmentation-invariant Learning Strategy via Data Augmentation for Improving Model Generalization",
+  "authors": "Yu Miao; Juanjuan Zhao; Sijie Song; Ran Gong; Yuanqian Zhu; Lusha Qi; Yan Qiang",
+  "doi": "10.1609/aaai.v40i10.37752",
+  "record": "https://doi.org/10.1609/aaai.v40i10.37752",
+  "publisher_pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/37752/41714",
+  "source": "https://ojs.aaai.org/index.php/AAAI/article/download/37752/41714",
+  "obtained": "2026-12-26T16:41:54+00:00",
+  "sha256": "4e0b3a724904466aa5b01ffe3cf22232a0af2db8d83d98b6846761060987d7f2",
+  "pages": 10,
+  "size": 2095451,
+  "tier": 2,
+  "review": "reports/A065.md",
+  "paper": "papers/A065.pdf",
+  "check": "checks/A065.py",
+  "clips": [
+   {
+    "file": "evidence/A065/01-p1.png",
+    "page": 1,
+    "box": [
+     43.0,
+     87.0,
+     569.0,
+     211.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A065/02-p5.png",
+    "page": 5,
+    "box": [
+     45.0,
+     47.0,
+     567.0,
+     196.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A065/03-p6.png",
+    "page": 6,
+    "box": [
+     45.0,
+     152.0,
+     301.0,
+     331.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A065/04-p6.png",
+    "page": 6,
+    "box": [
+     44.0,
+     589.0,
+     302.0,
+     710.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "AAAI-26 DOI",
+    "https://doi.org/10.1609/aaai.v40i10.37752"
+   ],
+   [
+    "出版方原件地址 / Publisher PDF address",
+    "https://ojs.aaai.org/index.php/AAAI/article/download/37752/41714"
+   ]
+  ],
+  "zh": {
+   "heading": "按表 1 九个数据集等权复算，AILS 比 ADA 和 DDPM 的均值高 8.42 个百分点",
+   "aff": "第 1 页署名中，Ran Gong 的上标 3 对应 Huawei Technologies Co., Ltd, Nanjing, China。",
+   "where": "第 5 页表 1 和第 6 页表 3、左栏下方的分类准确率分析。",
+   "finding": "正文先给出 AILS 的平均准确率 85.74%，再把相对 ADA、DDPM 的平均增幅写成 7.39%。按能复现前一均值的九列等权口径，7.39 既不是与两者平均值的点差，也不是相对增幅。",
+   "method": "九列准确率的均值为 AILS 85.733%、ADA 76.911%、DDPM 77.711%。与后两者分别相差 8.822、8.022 个百分点，取两基线均值为 77.311%，相差 8.422 个百分点，相对增幅约 10.89%。即使只用较高的 DDPM 并允许每格 ±0.05，点差仍至少 7.92。",
+   "effect": "按正文点名的两项对照无法复现这项增幅。另称表 1 覆盖 CT，但表 3 给出的九个子集没有标作 CT 的一项，Retinal OCT 是另一种模态。",
+   "limits": "85.74% 本身可由舍入解释。若按表 3 测试集大小加权，AILS 为 83.79%，也不符合正文的平均值。这里不推断测量过程，表中 AILS 仍逐列领先。"
+  },
+  "en": {
+   "heading": "Equal weighting in Table 1 puts AILS 8.42 points above the mean of ADA and DDPM",
+   "aff": "Page 1 lists Ran Gong under affiliation 3, Huawei Technologies Co., Ltd, Nanjing, China.",
+   "where": "Table 1 on page 5, Table 3 and accuracy discussion at lower left on page 6.",
+   "finding": "The text gives mean AILS accuracy of 85.74% and a 7.39% improvement over ADA and DDPM. Weighting the nine columns equally reproduces the former within rounding. The latter matches neither the point difference nor the relative change against the two-method mean.",
+   "method": "Mean accuracies are 85.733% for AILS, 76.911% for ADA and 77.711% for DDPM. The differences are 8.822 and 8.022 points. Against their mean of 77.311%, the gap is 8.422 points or about 10.89% relative. Even using just the higher DDPM baseline with ±0.05 per cell leaves at least 7.92 points.",
+   "effect": "The stated gain cannot be reproduced from the named comparisons on this basis. The text also includes CT in Table 1’s coverage. None of the nine subsets in Table 3 is labelled CT. Retinal OCT is a different modality.",
+   "limits": "Rounding can explain 85.74%. Weighting by test sizes from Table 3 gives 83.79% for AILS, inconsistent with that reported mean. The measurement process is unknown. AILS still leads in each column."
+  }
+ },
+ {
+  "id": "A066",
+  "uid": "HE0E8F71D111D49",
+  "venue": "AAAI",
+  "title": "SFedHIFI: Fire Rate-Based Heterogeneous Information Fusion for Spiking Federated Learning",
+  "authors": "Ran Tao; Qiugang Zhan; Shantian Yang; Xiurui Xie; Qi Tian; Guisong Liu",
+  "doi": "10.1609/aaai.v40i31.39787",
+  "record": "https://doi.org/10.1609/aaai.v40i31.39787",
+  "publisher_pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/39787/43748",
+  "source": "https://ojs.aaai.org/index.php/AAAI/article/download/39787/43748",
+  "obtained": "2026-12-26T16:41:25+00:00",
+  "sha256": "f9b523e542350cd32416ca0d803a3cc68065ef6b645eba4a5523b07a7fd41478",
+  "pages": 9,
+  "size": 944620,
+  "tier": 2,
+  "review": "reports/A066.md",
+  "paper": "papers/A066.pdf",
+  "check": "checks/A066.py",
+  "clips": [
+   {
+    "file": "evidence/A066/01-p1.png",
+    "page": 1,
+    "box": [
+     43.0,
+     87.0,
+     569.0,
+     238.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A066/02-p1.png",
+    "page": 1,
+    "box": [
+     53.0,
+     410.0,
+     295.0,
+     505.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A066/03-p2.png",
+    "page": 2,
+    "box": [
+     311.0,
+     648.0,
+     568.0,
+     711.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A066/04-p5.png",
+    "page": 5,
+    "box": [
+     43.0,
+     43.0,
+     569.0,
+     277.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A066/05-p5.png",
+    "page": 5,
+    "box": [
+     312.0,
+     514.0,
+     566.0,
+     620.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A066/06-p6.png",
+    "page": 6,
+    "box": [
+     44.0,
+     45.0,
+     569.0,
+     183.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A066/07-p6.png",
+    "page": 6,
+    "box": [
+     311.0,
+     217.0,
+     567.0,
+     354.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "AAAI-26 DOI",
+    "https://doi.org/10.1609/aaai.v40i31.39787"
+   ],
+   [
+    "出版方原件地址 / Publisher PDF address",
+    "https://ojs.aaai.org/index.php/AAAI/article/download/39787/43748"
+   ]
+  ],
+  "zh": {
+   "heading": "表 1 有 7 个分组未胜过全部基线，FedProx 的一项均值也算错",
+   "aff": "第 1 页署名中，Qi Tian 的上标 5 对应 Huawei Inc., China。",
+   "where": "第 1 页摘要、第 2 页贡献段、第 5 页表 1 和右栏讨论，第 6 页表 2 及其讨论。",
+   "finding": "正文称 SFedHIFI 在所有尺度、数据集和分布上都胜过全部基线。逐格比较 36 种组合，有 7 种低于至少一个基线。例如 CIFAR-10 的 IID、0.75× 下为 91.14，FedAVG 为 91.28。",
+   "method": "按三种数据集、三种分布和四个尺度，逐格取三基线最大值。时装数据集 IID 的 FedProx 四格均值为 (89.10 + 89.56 + 89.68 + 90.53)/4 = 89.7175，表中为 89.97。该组 0.75× 的 92.03 与 73.70 相差 18.33 个百分点，也超出正文的 2.5%。",
+   "effect": "表 2 另称 HIFIrand 在所有情形最差。但 Dir(0.5) 的 0.75× 和 1.0× 下，该方法的 86.61 和 85.98 分别高于不使用该模块时的 85.55 和 85.42。摘要与表 1 列三个数据集，第 2 页却称四个。",
+   "limits": "按尺度取平均后，SFedHIFI 在九组中仍均为最高。错误在于把平均优势推广到每个尺度。这里只比较显示分数，不作显著性判断。"
+  },
+  "en": {
+   "heading": "Seven Table 1 settings fail to beat every baseline and one FedProx mean is incorrect",
+   "aff": "Page 1 lists Qi Tian under affiliation 5, Huawei Inc., China.",
+   "where": "Abstract on page 1, contributions on page 2, Table 1 and discussion on page 5, Table 2 and discussion on page 6.",
+   "finding": "The text claims an advantage over all baselines across every scale, dataset and distribution. Seven of 36 combinations trail at least one baseline. On CIFAR-10 IID at 0.75×, for example, SFedHIFI scores 91.14 against FedAVG at 91.28.",
+   "method": "Compare each cell with the best of three baselines across three datasets, three distributions and four scales. Fashion-MNIST IID FedProx averages (89.10 + 89.56 + 89.68 + 90.53)/4 = 89.7175 against 89.97 printed. At 0.75× the 92.03 versus 73.70 gap is 18.33 points, exceeding the stated 2.5%.",
+   "effect": "HIFIrand is also described as worst in every setting. In Table 2 at Dir(0.5), 0.75× and 1.0×, its 86.61 and 85.98 exceed the no-module scores of 85.55 and 85.42. The abstract and Table 1 count three benchmarks while page 2 says four.",
+   "limits": "After averaging across scales, SFedHIFI still leads in all nine groups. The discrepancy concerns generalizing that advantage to every scale. The check compares displayed scores without testing significance."
+  }
+ },
+ {
+  "id": "A067",
+  "uid": "HE2CF4898E862EC",
+  "venue": "AAAI",
+  "title": "Personalize Before Retrieve: LLM-based Personalized Query Expansion for User-Centric Retrieval",
+  "authors": "Yingyi Zhang; Pengyue Jia; Derong Xu; Yi Wen; Xianneng Li; Yichao Wang; Wenlin Zhang; Xiaopeng Li; Weinan Gan; Huifeng Guo; Yong Liu; Xiangyu Zhao",
+  "doi": "10.1609/aaai.v40i19.38679",
+  "record": "https://doi.org/10.1609/aaai.v40i19.38679",
+  "publisher_pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/38679/42641",
+  "source": "https://ojs.aaai.org/index.php/AAAI/article/download/38679/42641",
+  "obtained": "2026-12-26T16:39:49+00:00",
+  "sha256": "eb220e75d41c3a428c9bea87da9a89261b77e17b88a68e4c2b8be26756322bab",
+  "pages": 9,
+  "size": 938753,
+  "tier": 2,
+  "review": "reports/A067.md",
+  "paper": "papers/A067.pdf",
+  "check": "checks/A067.py",
+  "clips": [
+   {
+    "file": "evidence/A067/01-p1.png",
+    "page": 1,
+    "box": [
+     43.0,
+     87.0,
+     569.0,
+     231.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A067/02-p4.png",
+    "page": 4,
+    "box": [
+     44.0,
+     43.0,
+     569.0,
+     313.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A067/03-p5.png",
+    "page": 5,
+    "box": [
+     45.0,
+     45.0,
+     568.0,
+     88.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A067/04-p5.png",
+    "page": 5,
+    "box": [
+     45.0,
+     303.0,
+     567.0,
+     351.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "AAAI-26 DOI",
+    "https://doi.org/10.1609/aaai.v40i19.38679"
+   ],
+   [
+    "出版方原件地址 / Publisher PDF address",
+    "https://ojs.aaai.org/index.php/AAAI/article/download/38679/42641"
+   ]
+  ],
+  "zh": {
+   "heading": "表 1 的 CoT 汇总 N@5 高于三个检索器中最高的一项",
+   "aff": "第 1 页署名中，Yichao Wang, Weinan Gan, Huifeng Guo, Yong Liu 的上标 4 对应 Huawei Technologies Ltd。",
+   "where": "第 4 页表 1 的三行 Overall 和一行 Overall Average，第 5 页表 2。",
+   "finding": "CoT 的 N@5 汇总为 0.3121，三个检索器分别只有 0.3000、0.3098 和 0.2642。任何非负加权平均都不能超过其中的最大值。R@5 也不符合其余方法采用的简单平均。",
+   "method": "逐列平均三行 Overall。CoT 的 N@5 为 0.2913，R@5 为 (0.3627 + 0.3721 + 0.3199)/3 ≈ 0.3516，表中 R@5 为 0.3295。其余六种方法的十二格均在四位小数的舍入范围内。",
+   "effect": "汇总行高估 CoT 的 N@5，按同一等权口径则低估 R@5。表 2 两处表头另把 LongMemEval 写成 LongMenEval。",
+   "limits": "N@5 的上界不依赖等权假设。R@5 的比较按同表其他列的计算方式，不据此改变 PBR 领先的结论。"
+  },
+  "en": {
+   "heading": "The CoT summary N@5 in Table 1 exceeds the highest of the three retriever scores",
+   "aff": "Page 1 lists Yichao Wang, Weinan Gan, Huifeng Guo, Yong Liu under affiliation 4, Huawei Technologies Ltd.",
+   "where": "Three Overall rows and Overall Average in Table 1 on page 4, Table 2 on page 5.",
+   "finding": "The reported CoT N@5 average is 0.3121. The component scores are 0.3000, 0.3098 and 0.2642. No nonnegative weighted mean can exceed their maximum. R@5 also departs from the simple average followed by the other methods.",
+   "method": "Average the three Overall rows by column. CoT gives 0.2913 for N@5 and (0.3627 + 0.3721 + 0.3199)/3 ≈ 0.3516 for R@5 against 0.3295 printed. All twelve entries for the other six methods agree within four-decimal rounding.",
+   "effect": "The summary overstates CoT N@5 and understates R@5 under equal weighting. The two Table 2 headers also spell LongMemEval as LongMenEval.",
+   "limits": "The N@5 bound does not depend on equal weighting. The R@5 comparison follows the other columns. PBR still leads."
+  }
+ },
+ {
+  "id": "A069",
+  "uid": "HE58AB3072F2A05",
+  "venue": "AAAI",
+  "title": "ViCToR: Improving Visual Comprehension via Token Reconstruction for Pretraining LMMs",
+  "authors": "Yin Xie; Kaicheng Yang; Peirou Liang; Xiang An; Yongle Zhao; Yumeng Wang; Ziyong Feng; Roy Miles; Ismail Elezi; Jiankang Deng",
+  "doi": "10.1609/aaai.v40i32.39924",
+  "record": "https://doi.org/10.1609/aaai.v40i32.39924",
+  "publisher_pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/39924/43885",
+  "source": "https://ojs.aaai.org/index.php/AAAI/article/download/39924/43885",
+  "obtained": "2026-12-26T16:41:09+00:00",
+  "sha256": "66bbc8ebe9ffa9a7d69706f46927d41cdf7c303b83b638fb64e7cf9ff65c5366",
+  "pages": 9,
+  "size": 1827810,
+  "tier": 2,
+  "review": "reports/A069.md",
+  "paper": "papers/A069.pdf",
+  "check": "checks/A069.py",
+  "clips": [
+   {
+    "file": "evidence/A069/01-p1.png",
+    "page": 1,
+    "box": [
+     43.0,
+     87.0,
+     569.0,
+     228.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A069/02-p1.png",
+    "page": 1,
+    "box": [
+     55.0,
+     364.0,
+     295.0,
+     466.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A069/03-p2.png",
+    "page": 2,
+    "box": [
+     46.0,
+     279.0,
+     303.0,
+     364.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A069/04-p4.png",
+    "page": 4,
+    "box": [
+     45.0,
+     46.0,
+     567.0,
+     224.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "AAAI-26 DOI",
+    "https://doi.org/10.1609/aaai.v40i32.39924"
+   ],
+   [
+    "出版方原件地址 / Publisher PDF address",
+    "https://ojs.aaai.org/index.php/AAAI/article/download/39924/43885"
+   ]
+  ],
+  "zh": {
+   "heading": "贡献段把相对 LLaVA-NeXT-8B 的最大提升写成 5.8%，表 1 的 MMStar 提升为 10.4 个百分点",
+   "aff": "第 1 页署名中，Roy Miles, Ismail Elezi 的上标 3 对应 Huawei London Research Center。",
+   "where": "第 1 页摘要、第 2 页贡献段和第 4 页表 1。",
+   "finding": "贡献段称提升最多为 5.8%。摘要点名的 MMStar 和 RealWorldQA 均超过这一数值。",
+   "method": "以同表 LLaVA-NeXT-8B 为对照，MMStar 为 54.3 − 43.9 = 10.4，SEEDI 为 75.7 − 72.5 = 3.2，RealWorldQA 为 65.6 − 58.4 = 7.2，单位均为百分点。若按相对增幅，MMStar 也有约 23.69%。",
+   "effect": "5.8 恰为 MMMU 的点差 48.9 − 43.1，不能作为跨基准的提升上限。",
+   "limits": "摘要与三项表值相符。这里不把不同量纲的基准相加，也不推断 5.8 的实际来源。"
+  },
+  "en": {
+   "heading": "The contributions cap gains at 5.8% while MMStar rises by 10.4 points over LLaVA-NeXT-8B",
+   "aff": "Page 1 lists Roy Miles, Ismail Elezi under affiliation 3, Huawei London Research Center.",
+   "where": "Abstract on page 1, contributions on page 2 and Table 1 on page 4.",
+   "finding": "The contributions claim an improvement of up to 5.8%. Both MMStar and RealWorldQA named in the abstract exceed this figure.",
+   "method": "Subtract LLaVA-NeXT-8B in the same table. MMStar gives 54.3 − 43.9 = 10.4, SEEDI gives 75.7 − 72.5 = 3.2 and RealWorldQA gives 65.6 − 58.4 = 7.2 percentage points. A relative calculation gives about 23.69% on MMStar.",
+   "effect": "The 5.8-point gap on MMMU, 48.9 − 43.1, cannot serve as an upper bound across benchmarks.",
+   "limits": "The abstract agrees with the three table differences. The calculation does not combine differently scaled benchmarks or infer where 5.8 came from."
+  }
+ },
+ {
+  "id": "A070",
+  "uid": "HE9AF7221A4B49F",
+  "venue": "AAAI",
+  "title": "Efficiently Seeking Flat Minima for Better Generalization in Fine-Tuning Large Language Models and Beyond",
+  "authors": "Jiaxin Deng; Qingcheng Zhu; Junbiao Pang; Linlin Yang; Zhongqian Fu; Baochang Zhang",
+  "doi": "10.1609/aaai.v40i25.39211",
+  "record": "https://doi.org/10.1609/aaai.v40i25.39211",
+  "publisher_pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/39211/43172",
+  "source": "https://ojs.aaai.org/index.php/AAAI/article/download/39211/43172",
+  "obtained": "2026-12-26T16:41:27+00:00",
+  "sha256": "b983629c131bc2b5d67761a61073a5bf8043854693e2a38d6381bf4677ce7511",
+  "pages": 9,
+  "size": 420641,
+  "tier": 2,
+  "review": "reports/A070.md",
+  "paper": "papers/A070.pdf",
+  "check": "checks/A070.py",
+  "clips": [
+   {
+    "file": "evidence/A070/01-p1.png",
+    "page": 1,
+    "box": [
+     43.0,
+     87.0,
+     569.0,
+     249.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A070/02-p6.png",
+    "page": 6,
+    "box": [
+     45.0,
+     47.0,
+     565.0,
+     310.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A070/03-p6.png",
+    "page": 6,
+    "box": [
+     48.0,
+     320.0,
+     301.0,
+     437.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A070/04-p6.png",
+    "page": 6,
+    "box": [
+     45.0,
+     546.0,
+     302.0,
+     649.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A070/05-p7.png",
+    "page": 7,
+    "box": [
+     44.0,
+     42.0,
+     567.0,
+     239.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "AAAI-26 DOI",
+    "https://doi.org/10.1609/aaai.v40i25.39211"
+   ],
+   [
+    "出版方原件地址 / Publisher PDF address",
+    "https://ojs.aaai.org/index.php/AAAI/article/download/39211/43172"
+   ]
+  ],
+  "zh": {
+   "heading": "EFMLoRA 的平均分领先，但未在表 2 每个数据集上取得最高分",
+   "aff": "第 1 页署名中，Zhongqian Fu 的上标 4 对应 Huawei Noah’s Ark Lab, China。",
+   "where": "第 6 页表 1、2 与两段微调结果，第 7 页表 3。",
+   "finding": "正文称表 2 的八个任务均获最高分。SST-2 上 EFMLoRA 为 96.3，Adapter 为 96.6。QQP 上 91.6 低于 FT 的 92.2。MNLI 上 90.7 低于 LoRA-nBAR 的 90.8。",
+   "method": "按表 2 八列依次取最高值，EFMLoRA 三项单独第一、两项并列第一、三项落后。表 3 中 GPT-2 Large 的 CIDEr 为 2.52，低于 LoRA 的 2.53，也不支持优于 LoRA 全部指标的说法。另将表 1 FMLoRA 六项相加得 498.0，简单均值是 83.0，列为 83.1。",
+   "effect": "表 2 的 89.4 是领先的平均值，不能替代逐列结论。表 1 的简单均值差 0.1。",
+   "limits": "以上按表中显示值核对。均值算术以六任务等权为前提，未判断差异是否有统计显著性。"
+  },
+  "en": {
+   "heading": "EFMLoRA leads on average but does not lead every dataset in Table 2",
+   "aff": "Page 1 lists Zhongqian Fu under affiliation 4, Huawei Noah’s Ark Lab, China.",
+   "where": "Tables 1 and 2 and fine-tuning discussion on page 6, Table 3 on page 7.",
+   "finding": "The prose claims the highest scores on all eight datasets in Table 2. EFMLoRA scores 96.3 on SST-2 against 96.6 for Adapter, 91.6 on QQP against 92.2 for FT and 90.7 on MNLI against 90.8 for LoRA-nBAR.",
+   "method": "Taking the highest score in each column gives three outright wins, two shared leads and three losses. GPT-2 Large CIDEr in Table 3 is 2.52 against LoRA’s 2.53, also contradicting superiority across all metrics. The six FMLoRA entries in Table 1 sum to 498.0 for a simple mean of 83.0 against 83.1 reported.",
+   "effect": "Table 2’s leading average of 89.4 does not extend to each column. The Table 1 simple mean differs by 0.1.",
+   "limits": "These comparisons use displayed values. The mean check assumes equal task weights. No statistical significance is inferred."
+  }
+ },
+ {
+  "id": "A074",
+  "uid": "HF0A24B055DC9E5",
+  "venue": "AAAI",
+  "title": "EssayBench: Evaluating Large Language Models in Multi-Genre Chinese Essay Writing",
+  "authors": "Fan Gao; Dongyuan Li; Ding Xia; Fei Mi; Yasheng Wang; Lifeng Shang; Baojun Wang",
+  "doi": "10.1609/aaai.v40i44.41072",
+  "record": "https://doi.org/10.1609/aaai.v40i44.41072",
+  "publisher_pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/41072/45033",
+  "source": "https://ojs.aaai.org/index.php/AAAI/article/download/41072/45033",
+  "obtained": "2026-12-26T16:41:44+00:00",
+  "sha256": "f7ff7332e3fcd1651ed46b2eefdfc8c4070394703bab6f18b2031d4ca468b788",
+  "pages": 11,
+  "size": 1948863,
+  "tier": 2,
+  "review": "reports/A074.md",
+  "paper": "papers/A074.pdf",
+  "check": "checks/A074.py",
+  "clips": [
+   {
+    "file": "evidence/A074/01-p1.png",
+    "page": 1,
+    "box": [
+     43.0,
+     87.0,
+     569.0,
+     200.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A074/02-p5.png",
+    "page": 5,
+    "box": [
+     44.0,
+     46.0,
+     567.0,
+     267.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A074/03-p6.png",
+    "page": 6,
+    "box": [
+     46.0,
+     48.0,
+     566.0,
+     230.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A074/04-p6.png",
+    "page": 6,
+    "box": [
+     45.0,
+     228.0,
+     302.0,
+     318.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "AAAI-26 DOI",
+    "https://doi.org/10.1609/aaai.v40i44.41072"
+   ],
+   [
+    "出版方原件地址 / Publisher PDF address",
+    "https://ojs.aaai.org/index.php/AAAI/article/download/41072/45033"
+   ]
+  ],
+  "zh": {
+   "heading": "DeepSeek-V3 的议论文评分加权后两项相关系数均下降，另有 p 值印为 1.43",
+   "aff": "第 1 页署名中，Fan Gao, Fei Mi, Yasheng Wang, Lifeng Shang, Baojun Wang 的上标 1 对应 Huawei Technologies Ltd。",
+   "where": "第 5 页表 2 的 DeepSeek-V3 / Argumentative，第 6 页表 3 和左栏权重分析。",
+   "finding": "正文称加入维度权重会在不同评委和文体中持续改善一致性。议论文这一组里，DeepSeek-V3 的 Spearman ρ 从 0.701 降到 0.670，Kendall τ 从 0.576 降到 0.546。",
+   "method": "在同一评委下用 Ours 减 Ours w/o WT.，两项分别为 −0.031 和 −0.030。另查表 3 的 high&medium 分组，DeepSeek-R1 的 Align-Score 在 U = 0.64 旁把 p 印成 1.43，超出概率上限 1。",
+   "effect": "加权的总体收益不能推广到这一评委与文体组合。表 3 的这项显著性标注也不能按所列数值使用。",
+   "limits": "DeepSeek-V3 的 Overall 两项从 0.646、0.529 升至 0.667、0.549。没有逐篇原始评分，不能反推出正确的 p 值。"
+  },
+  "en": {
+   "heading": "Both weighted correlations fall for DeepSeek-V3 on argumentative essays, and one p-value is printed as 1.43",
+   "aff": "Page 1 lists Fan Gao, Fei Mi, Yasheng Wang, Lifeng Shang, Baojun Wang under affiliation 1, Huawei Technologies Ltd.",
+   "where": "Table 2 on page 5, DeepSeek-V3 / Argumentative, and Table 3 and the weighting discussion on page 6.",
+   "finding": "The prose describes consistent alignment gains across judges and genres. For DeepSeek-V3 on argumentative essays, Spearman ρ falls from 0.701 to 0.670 and Kendall τ falls from 0.576 to 0.546.",
+   "method": "Subtract Ours w/o WT. from Ours for the same judge. The differences are −0.031 and −0.030. Separately, in Table 3 under high&medium, the DeepSeek-R1 Align-Score entry gives p = 1.43 next to U = 0.64, exceeding the probability bound of 1.",
+   "effect": "The aggregate weighting gain does not extend to this judge and genre combination. The significance annotation cannot be used as printed.",
+   "limits": "DeepSeek-V3 overall scores rise from 0.646 and 0.529 to 0.667 and 0.549. The correct p-value cannot be reconstructed without the original ratings."
+  }
+ },
+ {
+  "id": "A075",
+  "uid": "HF490E5CAA6326C",
+  "venue": "AAAI",
+  "title": "Visual Bridge: Universal Visual Perception Representations Generating",
+  "authors": "Yilin Gao; Shuguang Dou; Junzhou Li; Zhiheng Yu; Yin Li; Dongsheng Jiang; Shugong Xu",
+  "doi": "10.1609/aaai.v40i25.39268",
+  "record": "https://doi.org/10.1609/aaai.v40i25.39268",
+  "publisher_pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/39268/43229",
+  "source": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-aaai/resolve/5a489ff0c750b068ba87095af112ebc978d74a80/pdfs/aaai/2026/61/61bc0c5e4c274242.pdf",
+  "obtained": "2026-12-26T21:43:29+00:00",
+  "sha256": "0785b1d16cf42c1cd0401583e42c0f40c709bb154ac96e640381b13e545194cc",
+  "pages": 9,
+  "size": 9618128,
+  "tier": 2,
+  "review": "reports/A075.md",
+  "paper": "papers/A075.pdf",
+  "check": "checks/A075.py",
+  "clips": [
+   {
+    "file": "evidence/A075/01-p1.png",
+    "page": 1,
+    "box": [
+     43.0,
+     87.0,
+     569.0,
+     197.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A075/02-p6.png",
+    "page": 6,
+    "box": [
+     310.0,
+     46.0,
+     567.0,
+     342.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A075/03-p6.png",
+    "page": 6,
+    "box": [
+     45.0,
+     421.0,
+     302.0,
+     533.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A075/04-p2.png",
+    "page": 2,
+    "box": [
+     46.0,
+     244.0,
+     568.0,
+     325.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A075/05-p3.png",
+    "page": 3,
+    "box": [
+     47.0,
+     259.0,
+     567.0,
+     325.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "AAAI-26 DOI",
+    "https://doi.org/10.1609/aaai.v40i25.39268"
+   ],
+   [
+    "Archived PDF · GenAI4ELab",
+    "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-aaai/resolve/5a489ff0c750b068ba87095af112ebc978d74a80/pdfs/aaai/2026/61/61bc0c5e4c274242.pdf"
+   ]
+  ],
+  "zh": {
+   "heading": "KITTI 上相对 DICEPTION 的 δ₁ 增幅约为 3.81%，正文写成 4.8%",
+   "aff": "第 1 页署名中，Shuguang Dou, Zhiheng Yu, Yin Li, Dongsheng Jiang 的上标 2 对应 Huawei Technologies Co., Ltd。",
+   "where": "第 6 页表 5 和左栏深度估计结果，第 2–3 页图 1、2 的图注。",
+   "finding": "表 5 在 KITTI 上给出本文 0.981、DICEPTION 0.945、OneDiffusion 0.908。正文称相对后两者分别提升 4.8% 和 8.0%。",
+   "method": "前者为 (0.981 − 0.945)/0.945 ≈ 3.81%，或 3.6 个百分点。各输入允许 ±0.0005 时，相对增幅最高约 3.92%。后者为 (0.981 − 0.908)/0.908 ≈ 8.04%，与正文一致。",
+   "effect": "相对 DICEPTION 的优势被多报约 0.99 个百分点。表 5 中 GeoWizard 和 DepthFM 还各有两行同名但数值不同的记录，缺少区分标签。图 1 的 Vision Bridge 与题名和图 2 的 Visual Bridge 也不一致。",
+   "limits": "算术更正不改变该两项对比的方向。重复行可能对应不同配置，未据此选定某行或认定结果错误。"
+  },
+  "en": {
+   "heading": "The KITTI δ₁ gain over DICEPTION is about 3.81% against 4.8% reported",
+   "aff": "Page 1 lists Shuguang Dou, Zhiheng Yu, Yin Li, Dongsheng Jiang under affiliation 2, Huawei Technologies Co., Ltd.",
+   "where": "Table 5 and the depth estimation paragraph on page 6 and Figures 1 and 2 on pages 2–3.",
+   "finding": "Table 5 gives 0.981 for the proposed method, 0.945 for DICEPTION and 0.908 for OneDiffusion on KITTI. The prose reports respective gains of 4.8% and 8.0%.",
+   "method": "The first gain is (0.981 − 0.945)/0.945 ≈ 3.81%, or 3.6 percentage points. Allowing ±0.0005 per input gives an upper relative gain near 3.92%. The second comparison gives (0.981 − 0.908)/0.908 ≈ 8.04%, consistent with the prose.",
+   "effect": "The relative gain over DICEPTION is overstated by about 0.99 percentage points. Table 5 also lists GeoWizard and DepthFM twice each with different values and no distinguishing labels. Figure 1 says Vision Bridge while the title and Figure 2 say Visual Bridge.",
+   "limits": "The arithmetic leaves the direction of both gains unchanged. The duplicate labels could refer to distinct configurations. No row is assumed to be the correct one."
+  }
+ },
+ {
+  "id": "A076",
+  "uid": "HFE601E005E4E5F",
+  "venue": "AAAI",
+  "title": "LookFlow: Training-Free and Efficient High-Resolution Image Synthesis via Dynamic Lookahead Guidance Flow",
+  "authors": "Yuan Zhou; Yan Zhang; Jianlong Chang; Xin Gu; Ying Wang; Kun Ding; Guangwen Yang; Shiming Xiang",
+  "doi": "10.1609/aaai.v40i16.38388",
+  "record": "https://doi.org/10.1609/aaai.v40i16.38388",
+  "publisher_pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/38388/42350",
+  "source": "https://ojs.aaai.org/index.php/AAAI/article/download/38388/42350",
+  "obtained": "2026-12-26T18:15:47+00:00",
+  "sha256": "2dc553b224f9b48d92e26ac2253834be055415b64dfe6f2fc9f18727522a42d2",
+  "pages": 9,
+  "size": 10643059,
+  "tier": 2,
+  "review": "reports/A076.md",
+  "paper": "papers/A076.pdf",
+  "check": "checks/A076.py",
+  "clips": [
+   {
+    "file": "evidence/A076/01-p1.png",
+    "page": 1,
+    "box": [
+     43.0,
+     87.0,
+     569.0,
+     225.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A076/02-p6.png",
+    "page": 6,
+    "box": [
+     43.0,
+     47.0,
+     568.0,
+     206.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A076/03-p6.png",
+    "page": 6,
+    "box": [
+     46.0,
+     653.0,
+     567.0,
+     721.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A076/04-p7.png",
+    "page": 7,
+    "box": [
+     44.0,
+     188.0,
+     302.0,
+     285.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "AAAI-26 DOI",
+    "https://doi.org/10.1609/aaai.v40i16.38388"
+   ],
+   [
+    "出版方原件地址 / Publisher PDF address",
+    "https://ojs.aaai.org/index.php/AAAI/article/download/38388/42350"
+   ]
+  ],
+  "zh": {
+   "heading": "LookFlow 在 18 个画质比较中有 7 项未居首",
+   "aff": "第 1 页署名中，Jianlong Chang 的上标 4 对应 Huawei。",
+   "where": "第 6 页表 1 和下方 Quantitative Comparison，续见第 7 页。",
+   "finding": "正文称 LookFlow 在表 1 所有指标上均超过其他方法，紧接着承认 2048 分辨率下 Flux DI 的 FID 更好。排除这项后仍有六处画质反例。",
+   "method": "每种分辨率分别比较 FID、IS、KID、FIDc、ISc、CLIP，按表头方向统计，不计运行时间。LookFlow 在 2048、3072、4096 分辨率依次有 2、5、4 项第一。例如 2048 的 FIDc 为 49.209，高于 DemoFusion 的 37.624，4096 的 FIDc 为 66.818，高于 I-Max 的 64.589，均为越低越好。",
+   "effect": "领先项合计 11/18。逐指标最优的范围明显小于正文概括。",
+   "limits": "4096 的 FID、IS、KID 和 CLIP 仍领先。未用缺少某个倍率的结果反推方法无法处理该倍率，也未评估图像主观质量。"
+  },
+  "en": {
+   "heading": "LookFlow falls short of first place on seven of 18 image quality comparisons",
+   "aff": "Page 1 lists Jianlong Chang under affiliation 4, Huawei.",
+   "where": "Table 1 and Quantitative Comparison on page 6, continued on page 7.",
+   "finding": "The prose claims superiority on all metrics and immediately acknowledges that Flux DI has better FID at 2048. Six other image quality comparisons also fall short.",
+   "method": "For each resolution compare FID, IS, KID, FIDc, ISc and CLIP in the indicated directions, excluding runtime. LookFlow leads on two, five and four metrics at 2048, 3072 and 4096 respectively. Its lower-is-better FIDc is 49.209 against DemoFusion’s 37.624 at 2048 and 66.818 against I-Max’s 64.589 at 4096.",
+   "effect": "The method leads on 11 of 18 comparisons. The evidence supports a narrower set of wins than stated.",
+   "limits": "At 4096 it still leads on FID, IS, KID and CLIP. Missing results at a particular scale do not establish inability to process that scale. Subjective image quality was not evaluated."
+  }
+ },
+ {
+  "id": "AX38631",
+  "uid": "HX6C1169808D3DB5DE",
+  "venue": "AAAI",
+  "title": "REACTION: Parameter-Efficient Learning for Recommendation",
+  "authors": "Song-Li Wu; Zhaocheng Du; Qinglin Jia; Zhenhua Dong",
+  "doi": "",
+  "record": "https://ojs.aaai.org/index.php/AAAI/article/view/38631",
+  "publisher_pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/38631/42593",
+  "source": "https://ojs.aaai.org/index.php/AAAI/article/download/38631/42593",
+  "obtained": "2026-12-29T08:56:01Z",
+  "sha256": "a9b40bf7d012b6949f037a8a8efc68f185e6e38f357ba808f68f123022ae353f",
+  "pages": 9,
+  "size": 1471813,
+  "tier": 2,
+  "review": "reports/AX38631.md",
+  "paper": "papers/AX38631.pdf",
+  "check": "checks/AX38631.py",
+  "clips": [
+   {
+    "file": "evidence/AX38631/01-p1.png",
+    "page": 1,
+    "box": [
+     43.0,
+     87.0,
+     569.0,
+     186.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/AX38631/02-p7.png",
+    "page": 7,
+    "box": [
+     45.0,
+     47.0,
+     301.0,
+     188.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/AX38631/03-p7.png",
+    "page": 7,
+    "box": [
+     44.0,
+     287.0,
+     303.0,
+     391.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/AX38631/04-p7.png",
+    "page": 7,
+    "box": [
+     45.0,
+     390.0,
+     302.0,
+     713.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "出版方原件地址 / Publisher PDF address",
+    "https://ojs.aaai.org/index.php/AAAI/article/view/38631"
+   ],
+   [
+    "出版方原件地址 / Publisher PDF address",
+    "https://ojs.aaai.org/index.php/AAAI/article/download/38631/42593"
+   ]
+  ],
+  "zh": {
+   "heading": "表 5、6 列 Criteo 和 UGC，正文却写成 Avazu 和 Criteo",
+   "aff": "第 1 页署名中，Zhaocheng Du, Qinglin Jia, Zhenhua Dong 的上标 2 对应 Huawei Noah’s Ark Lab。",
+   "where": "第 7 页表 4–6 和左栏两段消融及扩展实验说明。",
+   "finding": "扩展段直接指向表 5、6，称这两表报告 Avazu 和 Criteo。两表题名却是 Criteo 和 UGC。另在表 4 讨论中，正文把 AFE 的 AUC 和 Logloss 优势扩展到四个数据集，此表只列 UGC。",
+   "method": "按表题核对数据集，再逐行从 Baseline+DTF 的 AUC 减去最高对照值。表 5 的八行中有七行以及表 6 的八行都与 Rel. Imp 一致。表 5 的 T/S = 6 行按此口径为 0.8205 − 0.8165 = 0.0040，所列 0.0042 等于改减较低的 0.8163。",
+   "effect": "读者无法从所引表格确认 Avazu 的扩展结果。若和同表其余各行采用同一基线，T/S = 6 的优势少 0.0002。",
+   "limits": "正文未明确给出 Rel. Imp 公式，差值核对以其余十五行一致的最强基线口径为条件。无法由表格推断是否另做了未列出的实验。"
+  },
+  "en": {
+   "heading": "Tables 5 and 6 name Criteo and UGC while the text names Avazu and Criteo",
+   "aff": "Page 1 lists Zhaocheng Du, Qinglin Jia, Zhenhua Dong under affiliation 2, Huawei Noah’s Ark Lab.",
+   "where": "Tables 4–6 and the ablation and scaling paragraphs on page 7.",
+   "finding": "The scaling paragraph explicitly points to Tables 5 and 6 for Avazu and Criteo. Their captions specify Criteo and UGC. The AFE discussion also extends AUC and Logloss advantages to four datasets while Table 4 reports UGC only.",
+   "method": "Match dataset captions, then subtract the highest comparison AUC from Baseline+DTF in each row. This matches Rel. Imp in seven of eight rows of Table 5 and all eight of Table 6. At T/S = 6 in Table 5 it gives 0.8205 − 0.8165 = 0.0040. The reported 0.0042 matches subtraction of the lower 0.8163.",
+   "effect": "The cited tables do not identify Avazu scaling results. Using the same baseline as the other rows reduces the T/S = 6 margin by 0.0002.",
+   "limits": "No explicit Rel. Imp formula is given. The difference check follows the strongest-baseline rule observed in the other fifteen rows. The tables cannot establish whether additional experiments were performed."
+  }
+ },
+ {
+  "id": "AX40393",
+  "uid": "HXBA772CE32589D801",
+  "venue": "AAAI",
+  "title": "A Principle-Driven Adaptive Policy for Group Cognitive Stimulation Dialogue for Elderly with Cognitive Impairment",
+  "authors": "Jiyue Jiang; Yanyu Chen; Pengan Chen; Kai Liu; Jingqi Zhou; Zheyong Zhu; He Hu; Fei Ma; Qi Tian; Chuan Wu",
+  "doi": "",
+  "record": "https://ojs.aaai.org/index.php/AAAI/article/view/40393",
+  "publisher_pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/40393/44354",
+  "source": "https://ojs.aaai.org/index.php/AAAI/article/download/40393/44354",
+  "obtained": "2026-12-29T08:56:03Z",
+  "sha256": "f70cca5f74750efd57999adf098a53b152643f097cd1f1a10e52e639121355e3",
+  "pages": 9,
+  "size": 456257,
+  "tier": 2,
+  "review": "reports/AX40393.md",
+  "paper": "papers/AX40393.pdf",
+  "check": "checks/AX40393.py",
+  "clips": [
+   {
+    "file": "evidence/AX40393/01-p1.png",
+    "page": 1,
+    "box": [
+     43.0,
+     87.0,
+     569.0,
+     228.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/AX40393/02-p2.png",
+    "page": 2,
+    "box": [
+     311.0,
+     45.0,
+     568.0,
+     319.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/AX40393/03-p6.png",
+    "page": 6,
+    "box": [
+     45.0,
+     45.0,
+     568.0,
+     429.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/AX40393/04-p6.png",
+    "page": 6,
+    "box": [
+     311.0,
+     609.0,
+     568.0,
+     711.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "出版方原件地址 / Publisher PDF address",
+    "https://ojs.aaai.org/index.php/AAAI/article/view/40393"
+   ],
+   [
+    "出版方原件地址 / Publisher PDF address",
+    "https://ojs.aaai.org/index.php/AAAI/article/download/40393/44354"
+   ]
+  ],
+  "zh": {
+   "heading": "表 1 真实训练集的助手词元数、计数与平均长度不相容",
+   "aff": "第 1 页署名中，Qi Tian 的上标 4 对应 Huawei。",
+   "where": "第 2 页表 1 的 Num. (Real) 训练列，第 6 页表 2 和 Baselines。",
+   "finding": "真实训练集给出 Assistant Count 160,619、Assistant Tokens 1,644、Assistant Avg Length 1.024。按同表其他三列的计数关系，前两项无法得到这一平均值。",
+   "method": "1,644 / 160,619 ≈ 0.01024。反向计算，160,619 × 1.024 ≈ 164,474。即使平均长度允许 ±0.0005，词元数也应在约 164,394 至 164,554 之间。其他三列的 119,511 / 119,370、18,515 / 18,083 和 13,262 / 13,238 分别舍入为 1.001、1.024 和 1.002。",
+   "effect": "表中数字无法同时描述该列的助手数据量。另在第 6 页，Baselines 点名 Qwen-2.5-3b，表 2 的两组结果都未列出这个基座的独立一行。",
+   "limits": "164,474 是按给定计数与均值反推的近似数，不能当作原始词元数。表格未列出某基线也不能证明作者未做该项比较。"
+  },
+  "en": {
+   "heading": "Assistant token total, count and mean length are incompatible in the real training column",
+   "aff": "Page 1 lists Qi Tian under affiliation 4, Huawei.",
+   "where": "Table 1, real training column on page 2, Table 2 and Baselines on page 6.",
+   "finding": "The real training split gives Assistant Count 160,619, Assistant Tokens 1,644 and Assistant Avg Length 1.024. The first two cannot yield this mean under the relation used in the other three columns.",
+   "method": "Dividing 1,644 by 160,619 gives about 0.01024. Conversely, 160,619 × 1.024 ≈ 164,474. Allowing ±0.0005 in the mean still implies about 164,394 to 164,554 tokens. The other ratios 119,511 / 119,370, 18,515 / 18,083 and 13,262 / 13,238 round to 1.001, 1.024 and 1.002.",
+   "effect": "The reported values cannot jointly describe the assistant data volume. Page 6 also names Qwen-2.5-3b as a baseline, but neither block of Table 2 shows a separate row for that base model.",
+   "limits": "The inferred 164,474 is an approximation from the count and mean. The original token total is unknown. Absence of a baseline row does not establish that the comparison was omitted."
+  }
+ },
+ {
+  "id": "AX40732",
+  "uid": "HX6111788FEF512B9A",
+  "venue": "AAAI",
+  "title": "RICo: Refined In-Context Contribution for Automatic Instruction-Tuning Data Selection",
+  "authors": "Yixin Yang; Qingxiu Dong; Linli Yao; Fangwei Zhu; Weilin Luo; Bin Wang; Zhifang Sui",
+  "doi": "",
+  "record": "https://ojs.aaai.org/index.php/AAAI/article/view/40732",
+  "publisher_pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/40732/44693",
+  "source": "https://ojs.aaai.org/index.php/AAAI/article/download/40732/44693",
+  "obtained": "2026-12-29T08:56:05Z",
+  "sha256": "1dc5349124abbc983b6a8cb8b0ff22e6d8688868513ca333cc747f1a45984247",
+  "pages": 9,
+  "size": 3174953,
+  "tier": 2,
+  "review": "reports/AX40732.md",
+  "paper": "papers/AX40732.pdf",
+  "check": "checks/AX40732.py",
+  "clips": [
+   {
+    "file": "evidence/AX40732/01-p1.png",
+    "page": 1,
+    "box": [
+     43.0,
+     87.0,
+     569.0,
+     191.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/AX40732/02-p2.png",
+    "page": 2,
+    "box": [
+     44.0,
+     340.0,
+     302.0,
+     445.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/AX40732/03-p5.png",
+    "page": 5,
+    "box": [
+     44.0,
+     45.0,
+     568.0,
+     346.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/AX40732/04-p5.png",
+    "page": 5,
+    "box": [
+     312.0,
+     350.0,
+     568.0,
+     561.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/AX40732/05-p6.png",
+    "page": 6,
+    "box": [
+     44.0,
+     381.0,
+     302.0,
+     467.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/AX40732/06-p4.png",
+    "page": 4,
+    "box": [
+     310.0,
+     409.0,
+     568.0,
+     535.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/AX40732/07-p1.png",
+    "page": 1,
+    "box": [
+     54.0,
+     314.0,
+     299.0,
+     382.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "出版方原件地址 / Publisher PDF address",
+    "https://ojs.aaai.org/index.php/AAAI/article/view/40732"
+   ],
+   [
+    "出版方原件地址 / Publisher PDF address",
+    "https://ojs.aaai.org/index.php/AAAI/article/download/40732/44693"
+   ]
+  ],
+  "zh": {
+   "heading": "LLaMA2-7B 的 0.65 分增益在 1% 数据行，正文写为 5%",
+   "aff": "第 1 页署名中，Weilin Luo, Bin Wang 的上标 2 对应 Huawei Noah’s Ark Lab, China。",
+   "where": "第 2 页引言和第 5 页表 1，另见第 1 页摘要、第 4 页 Pairwise Comparison、第 5 页表 2 与第 6 页分析。",
+   "finding": "引言把 0.65 分提升归给使用 5% 数据的 LLaMA2-7B。表 1 给出的 FULL、RICO 1%、RICO 5% 均分分别为 38.54、39.19、38.55。",
+   "method": "按表头两项指令遵循、四项知识和六项推理分数等权平均。三行分别为 462.49/12、470.32/12、462.60/12。按显示均分相减，1% 对应 +0.65，5% 对应 +0.01。",
+   "effect": "把两个数据比例混用会夸大 5% 行的收益。第 6 页另称有 13 个评测基准，摘要和表 1 对应 12 个。第 4 页列出五个成对评测集，却只给出 218、252、80、300 四个样本数。",
+   "limits": "这里只核对数据比例、数量和汇总值。未假定每个评测集的有效样本量，也不反推未列出的分母。"
+  },
+  "en": {
+   "heading": "The LLaMA2-7B gain of 0.65 points is reported at 1% in the table and 5% in the text",
+   "aff": "Page 1 lists Weilin Luo, Bin Wang under affiliation 2, Huawei Noah’s Ark Lab, China.",
+   "where": "Introduction on page 2 and Table 1 on page 5, abstract on page 1, Pairwise Comparison on page 4, Table 2 on page 5 and discussion on page 6.",
+   "finding": "The introduction assigns a 0.65-point gain to LLaMA2-7B using 5% of the data. Table 1 gives 38.54 for FULL, 39.19 for RICO at 1% and 38.55 at 5%.",
+   "method": "Average two instruction-following, four knowledge and six reasoning scores with equal weights. The three means are 462.49/12, 470.32/12 and 462.60/12. Subtracting the displayed means gives +0.65 at 1% and +0.01 at 5%.",
+   "effect": "The mismatch overstates the gain at 5%. Page 6 also refers to 13 benchmarks while the abstract and Table 1 identify 12. Page 4 lists five pairwise test sets with only four sample counts, 218, 252, 80 and 300.",
+   "limits": "This checks data fractions, counts and summaries only. No effective sample count is assumed or missing denominator reconstructed."
+  }
+ },
+ {
   "id": "A014",
   "uid": "H0CA7FADE73815B",
   "venue": "AAAI",
@@ -4470,6 +5737,83 @@
    "method": "Follow the DPO-aligned column from cross to check mark. The LibriVox pairs fall from 0.955 to 0.954 and 0.931 to 0.930. The CCMusic pairs fall from 0.915 to 0.909, 0.854 to 0.853 and 0.883 to 0.881.",
    "effect": "Bold marks the higher of the two scores in these pairs. It cannot be read as an improvement after alignment.",
    "limits": "This concerns the legend and formatting only. It does not assess significance or other metrics."
+  }
+ },
+ {
+  "id": "AX40204",
+  "uid": "HX7B819C199915587F",
+  "venue": "AAAI",
+  "title": "Adaptive Theory of Mind for LLM-based Multi-Agent Coordination",
+  "authors": "Chunjiang Mu; Ya Zeng; Qiaosheng Zhang; Kun Shao; Chen Chu; Hao Guo; Danyang Jia; Zhen Wang; Shuyue Hu",
+  "doi": "",
+  "record": "https://ojs.aaai.org/index.php/AAAI/article/view/40204",
+  "publisher_pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/40204/44165",
+  "source": "https://ojs.aaai.org/index.php/AAAI/article/download/40204/44165",
+  "obtained": "2026-12-29T09:23:20Z",
+  "sha256": "e6bf4fd4bd45d77ea53ad58f15d7081b60820ab3073e970c35b9effbdb024992",
+  "pages": 9,
+  "size": 278007,
+  "tier": 3,
+  "review": "reports/AX40204.md",
+  "paper": "papers/AX40204.pdf",
+  "check": "checks/AX40204.py",
+  "clips": [
+   {
+    "file": "evidence/AX40204/01-p1.png",
+    "page": 1,
+    "box": [
+     43.0,
+     87.0,
+     569.0,
+     227.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/AX40204/02-p4.png",
+    "page": 4,
+    "box": [
+     45.0,
+     44.0,
+     568.0,
+     377.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "出版方原件地址 / Publisher PDF address",
+    "https://ojs.aaai.org/index.php/AAAI/article/view/40204"
+   ],
+   [
+    "出版方原件地址 / Publisher PDF address",
+    "https://ojs.aaai.org/index.php/AAAI/article/download/40204/44165"
+   ]
+  ],
+  "zh": {
+   "heading": "算法 2 观察 t−1 时刻的动作，却在比较时用 t",
+   "aff": "第 1 页署名中，Kun Shao 的上标 3 对应 Huawei Noah’s Ark Lab。",
+   "where": "第 4 页算法 2 第 11–15 行，对照算法 1 第 10–14 行。",
+   "finding": "算法 2 在第 12 行先将 t 加一，第 13 行观察对方在 t−1 时的动作，第 15 行比较预测值时却写成 t 时的动作。",
+   "method": "设本轮从 t = 1 开始，时钟更新后 t = 2。刚观察到的是第 1 步的动作，比较式需要第 2 步的动作。左栏算法 1 在观察和比较中均使用 t−1。",
+   "effect": "按右栏的印刷下标，损失更新会引用本轮尚未观察的动作。",
+   "limits": "这里只对照伪代码的先后次序，不推断实现使用了未来信息，也不评价实验结果。"
+  },
+  "en": {
+   "heading": "Algorithm 2 observes the partner action at t−1 but compares against t",
+   "aff": "Page 1 lists Kun Shao under affiliation 3, Huawei Noah’s Ark Lab.",
+   "where": "Algorithm 2 lines 11–15 on page 4, alongside Algorithm 1 lines 10–14.",
+   "finding": "Algorithm 2 increments t on line 12, observes the partner’s action at t−1 on line 13 and compares predictions against the action at t on line 15.",
+   "method": "Start the iteration at t = 1. After the increment t = 2. The observation refers to step 1 while the comparison requires step 2. Algorithm 1 uses t−1 for both operations.",
+   "effect": "The printed loss update refers to an action that has yet to be observed in the iteration.",
+   "limits": "This checks pseudocode order only. It does not imply use of future information in the implementation or assess the experiments."
   }
  }
 ]

@@ -2,15 +2,15 @@
 
 [中文索引](README.md)　·　[Repository](../README.md)　·　[Verification](VERIFY.md)　·　[Bilingual data](confirmed.csv)　·　[Sources and hashes](sources.csv)
 
-This release contains **41 papers**. Each lists a Huawei affiliation in the byline and has at least one issue verifiable from the supplied evidence. Each paper counts once at its highest supported tier.
+This release contains **53 papers**. Each lists a Huawei affiliation in the byline and has at least one issue verifiable from the supplied evidence. Each paper counts once at its highest supported tier.
 
 The findings concern specific published statements. They do not establish intent or misconduct. Screening continues. The included count cannot estimate a venue-wide or institution-wide issue rate.
 
 | Tier | Papers |
 |---|---:|
 | I · A main claim needs revision or qualification | 1 |
-| II · Local substantive issue | 32 |
-| III · Label, citation or typographical issue | 8 |
+| II · Local substantive issue | 43 |
+| III · Label, citation or typographical issue | 9 |
 
 ## I · A main claim needs revision or qualification
 
@@ -54,6 +54,17 @@ The findings concern specific published statements. They do not establish intent
 | A052 | [Deploying Atmospheric and Oceanic AI Models on Chinese Hardware and Framework: Migration Strategies, Performance Optimization and Analysis](reports/A052.md) | Ascend 910b FP16 throughput and memory differ between prose and configuration table | [PDF](papers/A052.pdf) · [Code](checks/A052.py) |
 | A053 | [MemGuide: Intent-Driven Memory Selection for Goal-Oriented Multi-Session LLM Agents](reports/A053.md) | Two GPT-4o-mini human evaluation means and the ablation changes in Figure 4 disagree with their components | [PDF](papers/A053.pdf) · [Code](checks/A053.py) |
 | A061 | [Explore How to Inject Beneficial Noise in MLLMs](reports/A061.md) | Parameter shares and mean scores switch between pairs of methods in Tables 2 and 6 | [PDF](papers/A061.pdf) · [Code](checks/A061.py) |
+| A065 | [Augmentation-invariant Learning Strategy via Data Augmentation for Improving Model Generalization](reports/A065.md) | Equal weighting in Table 1 puts AILS 8.42 points above the mean of ADA and DDPM | [PDF](papers/A065.pdf) · [Code](checks/A065.py) |
+| A066 | [SFedHIFI: Fire Rate-Based Heterogeneous Information Fusion for Spiking Federated Learning](reports/A066.md) | Seven Table 1 settings fail to beat every baseline and one FedProx mean is incorrect | [PDF](papers/A066.pdf) · [Code](checks/A066.py) |
+| A067 | [Personalize Before Retrieve: LLM-based Personalized Query Expansion for User-Centric Retrieval](reports/A067.md) | The CoT summary N@5 in Table 1 exceeds the highest of the three retriever scores | [PDF](papers/A067.pdf) · [Code](checks/A067.py) |
+| A069 | [ViCToR: Improving Visual Comprehension via Token Reconstruction for Pretraining LMMs](reports/A069.md) | The contributions cap gains at 5.8% while MMStar rises by 10.4 points over LLaVA-NeXT-8B | [PDF](papers/A069.pdf) · [Code](checks/A069.py) |
+| A070 | [Efficiently Seeking Flat Minima for Better Generalization in Fine-Tuning Large Language Models and Beyond](reports/A070.md) | EFMLoRA leads on average but does not lead every dataset in Table 2 | [PDF](papers/A070.pdf) · [Code](checks/A070.py) |
+| A074 | [EssayBench: Evaluating Large Language Models in Multi-Genre Chinese Essay Writing](reports/A074.md) | Both weighted correlations fall for DeepSeek-V3 on argumentative essays, and one p-value is printed as 1.43 | [PDF](papers/A074.pdf) · [Code](checks/A074.py) |
+| A075 | [Visual Bridge: Universal Visual Perception Representations Generating](reports/A075.md) | The KITTI δ₁ gain over DICEPTION is about 3.81% against 4.8% reported | [PDF](papers/A075.pdf) · [Code](checks/A075.py) |
+| A076 | [LookFlow: Training-Free and Efficient High-Resolution Image Synthesis via Dynamic Lookahead Guidance Flow](reports/A076.md) | LookFlow falls short of first place on seven of 18 image quality comparisons | [PDF](papers/A076.pdf) · [Code](checks/A076.py) |
+| AX38631 | [REACTION: Parameter-Efficient Learning for Recommendation](reports/AX38631.md) | Tables 5 and 6 name Criteo and UGC while the text names Avazu and Criteo | [PDF](papers/AX38631.pdf) · [Code](checks/AX38631.py) |
+| AX40393 | [A Principle-Driven Adaptive Policy for Group Cognitive Stimulation Dialogue for Elderly with Cognitive Impairment](reports/AX40393.md) | Assistant token total, count and mean length are incompatible in the real training column | [PDF](papers/AX40393.pdf) · [Code](checks/AX40393.py) |
+| AX40732 | [RICo: Refined In-Context Contribution for Automatic Instruction-Tuning Data Selection](reports/AX40732.md) | The LLaMA2-7B gain of 0.65 points is reported at 1% in the table and 5% in the text | [PDF](papers/AX40732.pdf) · [Code](checks/AX40732.py) |
 
 ## III · Label, citation or typographical issue
 
@@ -67,3 +78,4 @@ The findings concern specific published statements. They do not establish intent
 | A050 | [PFAvatar: Pose-Fusion 3D Personalized Avatar Reconstruction from Real-World Outfit-of-the-Day Photos](reports/A050.md) | The baseline paragraph cites Break-A-Scene for AvatarBooth | [PDF](papers/A050.pdf) · [Code](checks/A050.py) |
 | A055 | [Mixture of Ranks with Degradation-Aware Routing for One-Step Real-World Image Super-Resolution](reports/A055.md) | MANIQA appears twice as MANIOA on the same page | [PDF](papers/A055.pdf) · [Code](checks/A055.py) |
 | A057 | [Multi-Metric Preference Alignment for Generative Speech Restoration](reports/A057.md) | Five bold similarity scores precede alignment despite the Table 1 legend describing improvements after alignment | [PDF](papers/A057.pdf) · [Code](checks/A057.py) |
+| AX40204 | [Adaptive Theory of Mind for LLM-based Multi-Agent Coordination](reports/AX40204.md) | Algorithm 2 observes the partner action at t−1 but compares against t | [PDF](papers/AX40204.pdf) · [Code](checks/AX40204.py) |
