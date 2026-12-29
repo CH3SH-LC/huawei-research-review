@@ -1,0 +1,109 @@
+[
+ {
+  "id": "EffiReasonTrans",
+  "tier": 2,
+  "title": "EffiReasonTrans: RL-Optimized Reasoning for Code Translation",
+  "authors": "Yanlin Wang, Rongyi Ou, Yanli Wang, Mingwei Liu, Jiachi Chen, Ensheng Shi, Xilin Liu, Yuchi Ma, Zibin Zheng",
+  "issue": "IEEE TSE 52(8), 2026 · author manuscript",
+  "url": "https://doi.org/10.1109/tse.2026.3693795",
+  "source": "https://mingwei-liu.github.io/assets/pdf/TSE2026CodeTrans.pdf",
+  "sha256": "e2c0644944b1e5e54ce1ffd165694eb9ad8a2e2e7980251fcb7c08ac89970dc2",
+  "pages": 12,
+  "clips": [
+   [
+    1,
+    43,
+    655,
+    304,
+    753
+   ],
+   [
+    5,
+    43,
+    280,
+    305,
+    497
+   ],
+   [
+    5,
+    309,
+    126,
+    568,
+    345
+   ],
+   [
+    8,
+    308,
+    621,
+    570,
+    743
+   ],
+   [
+    9,
+    39,
+    481,
+    574,
+    607
+   ]
+  ],
+  "zh": "稍短的输出在算法 2 中能获得奖励，在公开函数中却一律为零",
+  "en": "A slightly shorter output earns credit in Algorithm 2 but always receives zero in the released function"
+ },
+ {
+  "id": "CAGE-HSD",
+  "tier": 2,
+  "title": "From Contrastive to Generative Alignment: Large-Scale Hierarchical Multimodal Pretraining for Hotspot Detection",
+  "authors": "Xinyun Zhang, Yuyang Chen, Yiwen Wu, Su Zheng, Ran Chen, Min Li, Hao Geng, Binwu Zhu, Mingxuan Yuan, Bei Yu",
+  "issue": "IEEE TCAD 45(10), October 2026",
+  "url": "https://doi.org/10.1109/tcad.2026.3660602",
+  "source": "https://www.cse.cuhk.edu.hk/~byu/papers/J192-TCAD2026-CAGE-HSD.pdf",
+  "sha256": "27c5eab18fbc99c31baebd7104abfb95ebf847188002c864bf3ca5c1e24d81b8",
+  "pages": 14,
+  "clips": [
+   [
+    1,
+    44,
+    629,
+    303,
+    731
+   ],
+   [
+    2,
+    307,
+    604,
+    567,
+    686
+   ],
+   [
+    3,
+    45,
+    296,
+    303,
+    405
+   ],
+   [
+    8,
+    303,
+    48,
+    572,
+    179
+   ],
+   [
+    9,
+    45,
+    596,
+    304,
+    657
+   ],
+   [
+    9,
+    309,
+    312,
+    566,
+    442
+   ]
+  ],
+  "zh": "按公开说明合并目标设计样本，表 IV 的 3534 次误报对应 4.66%",
+  "en": "With the documented merged target sets, 3534 false alarms in Table IV give 4.66%"
+ }
+]

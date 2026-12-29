@@ -2,9 +2,9 @@
 
 [首页 / Home](README.md)　·　[CSV](2026-versions.csv)
 
-另有 40 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。
+另有 41 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。
 
-The 40 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately.
+The 41 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately.
 
 出版记录用于对照题名与出版信息。报告只涉及所附文件，未确认作者稿与出版稿逐字相同。 / Publication records identify the corresponding works. Each finding applies only to the attached file. Author manuscripts have not been established as identical to the published versions.
 
@@ -105,3 +105,11 @@ The 40 reviews below apply to the versions supplied. They are excluded from the 
 | II | [Tensor Decompositions for Signal Processing: Theory, Advances, and Applications](Journal-Copies-2026/reports/Tensor.zh.md)<br>[中文](Journal-Copies-2026/reports/Tensor.zh.md) · [English](Journal-Copies-2026/reports/Tensor.en.md) | 式（13）的三个独立求和只能生成秩至多为一的张量<br>Three independent sums in Equation (13) produce at most a rank-one tensor | 期刊关联作者稿 / Journal-linked manuscript | [PDF](Journal-Copies-2026/papers/Tensor.pdf) · [核验 / Code](Journal-Copies-2026/checks/Tensor.py) · [题录 / Record](https://doi.org/10.1016/j.sigpro.2025.110191) |
 | II | [3D Wi-Fi Signal Measurement in Realistic Digital Twin Testbed Environments Using Ray Tracing](Journal-Copies-2026/reports/WiFi.zh.md)<br>[中文](Journal-Copies-2026/reports/WiFi.zh.md) · [English](Journal-Copies-2026/reports/WiFi.en.md) | 两条中心视距链路的信干噪比一升一降<br>The two central line-of-sight links move in opposite directions on SINR | 期刊关联作者稿 / Journal-linked manuscript | [PDF](Journal-Copies-2026/papers/WiFi.pdf) · [核验 / Code](Journal-Copies-2026/checks/WiFi.py) · [题录 / Record](https://doi.org/10.1109/tim.2026.3660422) |
 | III | [A Real-Time Energy-Efficient Monitoring and Management Framework for Sustainability of F5G-Advanced Networks](Journal-Copies-2026/reports/F5G.zh.md)<br>[中文](Journal-Copies-2026/reports/F5G.zh.md) · [English](Journal-Copies-2026/reports/F5G.en.md) | 图 6 的纵轴写每秒包数，图注写每分钟包数<br>Figure 6 labels packets per second on its axis and packets per minute in its caption | 期刊关联作者稿 / Journal-linked manuscript | [PDF](Journal-Copies-2026/papers/F5G.pdf) · [核验 / Code](Journal-Copies-2026/checks/F5G.py) · [题录 / Record](https://doi.org/10.1109/mcom.001.2500288) |
+
+## 机器学习与代码 / Machine learning and code
+
+[中文](ML-Code-2026/README.md) · [English](ML-Code-2026/index.en.md)
+
+| 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
+|---|---|---|---|---|
+| II | [EffiReasonTrans: RL-Optimized Reasoning for Code Translation](ML-Code-2026/reports/EffiReasonTrans.zh.md)<br>[中文](ML-Code-2026/reports/EffiReasonTrans.zh.md) · [English](ML-Code-2026/reports/EffiReasonTrans.en.md) | 稍短的输出在算法 2 中能获得奖励，在公开函数中却一律为零<br>A slightly shorter output earns credit in Algorithm 2 but always receives zero in the released function | 期刊关联作者稿 / Journal-linked manuscript | [PDF](ML-Code-2026/papers/EffiReasonTrans.pdf) · [核验 / Code](ML-Code-2026/checks/EffiReasonTrans.py) · [题录 / Record](https://doi.org/10.1109/tse.2026.3693795) |

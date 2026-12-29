@@ -1,0 +1,29 @@
+[
+ {
+  "url": "https://github.com/yxgnahz/OpenHSDBench/blob/2886354292c85fb87d8d3f76e5d3276f531c7db1/README.md#L28-L35",
+  "sha": "eef96cb7ef8b32cdc2f58fd8b73cd86ac3fd43cd",
+  "lines": {
+   "28": "| Benchmarks   | Training Set HS# | Training Set NHS# | Testing Set HS# | Testing Set NHS# |",
+   "29": "| :----------- | :--------------: | :---------------: | :-------------: | :--------------: |",
+   "30": "| `ICCAD2012`  |       712        |      16,151       |      2,524      |      13,179      |",
+   "31": "| `Via-1`      |      3,429       |      10,279       |      2,267      |      6,877       |",
+   "32": "| `Via-2`      |      1,023       |      11,231       |       723       |      7,465       |",
+   "33": "| `Via-3`      |       586        |      18,418       |       422       |      12,483      |",
+   "34": "| `Via-4`      |        33        |      13,797       |       25        |      12,445      |",
+   "35": "| `Via-Merge`  |      5,071       |      53,725       |      3,437      |      39,270      |"
+  }
+ },
+ {
+  "url": "https://github.com/yxgnahz/OpenHSDBench/blob/2886354292c85fb87d8d3f76e5d3276f531c7db1/README.md#L103-L109",
+  "sha": "eef96cb7ef8b32cdc2f58fd8b73cd86ac3fd43cd",
+  "lines": {
+   "103": "### 3. Cross-Design Generalization",
+   "104": "This setting tests the model's ability to generalize to unseen designs. The model is trained on one design (Source) and evaluated on a completely different design (Target).",
+   "105": "",
+   "106": "*   **Training Data**: Use the `train.json` and `test.json` of the **Source Design** as the training set.",
+   "107": "    *   *Example*: If training on Via-1, combine `via-1/train.json` and `via-1/test.json` (or just use the standard train split depending on your specific protocol, though typically the source domain is fully utilized).",
+   "108": "*   **Testing Data**: Use the combined `train.json` and `test.json` of the **Target Design** as the testing set.",
+   "109": "    *   *Example*: To test on Via-2, merge `via-2/train.json` and `via-2/test.json` to form the complete evaluation set."
+  }
+ }
+]

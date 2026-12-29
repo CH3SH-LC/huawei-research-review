@@ -1,0 +1,74 @@
+[
+ {
+  "url": "https://github.com/DeepSoftwareAnalytics/EffiReasonTrans/blob/b9fedd344aacbb6e39a5229076a04e5581f939eb/training_scripts/rl_grpo.py#L180-L202",
+  "sha": "fddf0bb00faa66b2aec2109c7d5f263b8da0c695",
+  "lines": {
+   "180": "    REWARD_FUNCS_REGISTRY = {",
+   "181": "        \"length\": len_reward,",
+   "182": "        \"code\": code_reward,",
+   "183": "    }",
+   "184": "    reward_funcs = [REWARD_FUNCS_REGISTRY[func] for func in script_args.reward_funcs]",
+   "185": "",
+   "186": "    ",
+   "187": "    # Format into conversation",
+   "188": "    def make_conversation(example):",
+   "189": "        prompt = []",
+   "190": "        if training_args.system_prompt is not None:",
+   "191": "            prompt.append({\"role\": \"system\", \"content\": training_args.system_prompt})",
+   "192": "",
+   "193": "        a_prompt = example['prompt']",
+   "194": "        a_cot= example['chain_of_thought']",
+   "195": "        construct_prompt = build_instruction_prompt(a_prompt, a_cot)",
+   "196": "        a_answer = example['answer']",
+   "197": "        ",
+   "198": "        prompt.append({\"role\": \"user\", \"content\": construct_prompt})",
+   "199": "        ",
+   "200": "        return {\"prompt\": prompt, \"solution\": a_answer}",
+   "201": "",
+   "202": "    dataset = processed_train_datasets.map(make_conversation)"
+  }
+ },
+ {
+  "url": "https://github.com/DeepSoftwareAnalytics/EffiReasonTrans/blob/b9fedd344aacbb6e39a5229076a04e5581f939eb/training_scripts/rewards.py#L29-L53",
+  "sha": "defdcdc653e71cfacb04767fc6bed73fe159a9c1",
+  "lines": {
+   "29": "def len_reward(completions: list[Dict[str, str]], solution: list[str], max_allowed_len: int = 1024, tolerance: float = 0.1, **kwargs) -> list[float]:",
+   "30": "    contents = [completion[0][\"content\"] for completion in completions]",
+   "31": "    rewards = []",
+   "32": "",
+   "33": "    for content, sol in zip(contents, solution):",
+   "34": "        res_len = len(content)",
+   "35": "        gold_len = len(sol)",
+   "36": "",
+   "37": "        if res_len < gold_len:",
+   "38": "            rewards.append(0.0)",
+   "39": "            continue",
+   "40": "        if res_len > max_allowed_len:",
+   "41": "            rewards.append(0.0)",
+   "42": "            continue",
+   "43": "",
+   "44": "        rel_diff = (res_len - gold_len) / gold_len",
+   "45": "",
+   "46": "        if rel_diff <= tolerance:",
+   "47": "            reward = 1.0 - (rel_diff / tolerance)",
+   "48": "        else:",
+   "49": "            reward = 0.1  ",
+   "50": "",
+   "51": "        rewards.append(float(reward))",
+   "52": "",
+   "53": "    return rewards"
+  }
+ },
+ {
+  "url": "https://github.com/DeepSoftwareAnalytics/EffiReasonTrans/blob/b9fedd344aacbb6e39a5229076a04e5581f939eb/training_scripts/grpo_config_files/config_template.yaml#L39-L44",
+  "sha": "f98119888300cf6fd48c88d88341f3e5a4fb4a8f",
+  "lines": {
+   "39": "reward_funcs:",
+   "40": "- code",
+   "41": "- length",
+   "42": "reward_weights:",
+   "43": "- <code_weight>",
+   "44": "- <length_weight>"
+  }
+ }
+]
