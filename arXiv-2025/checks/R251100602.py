@@ -46,5 +46,25 @@ def check(pdf):
     assert constant==80 and constant<geometric<earlier
     print('New hires over eight quarters:',constant,float(geometric),float(earlier))
 
+    require(17,'29.57, 29.72, and 29.38')
+    tab=page(19).split('Table 6:')[0]
+    matches=re.findall(r'OpenSIR(MATH|AIME)?\s+((?:\d+\.\d\d\s+){7})(\d+\.\d\d)',tab)
+    assert len(matches)==3
+    for tag,cols,stated in matches:
+        mean=sum(map(F,cols.split()))/7
+        delta=abs(mean-F(stated))
+        print('Table 6',tag or 'Original',float(mean),stated,'intervals overlap:', delta<=F(1,100))
+        assert (delta>F(1,100))==(tag=='MATH')
+        if tag=='MATH':assert sum(map(F,cols.split()))==F('207.80')
+    require(4,'<question>','<concepts>')
+    prompt=page(24).replace('- ','').split('Figure 21:')[0]
+    assert all(t in prompt for t in ['<problem>','</problem>','<concepts>','</concepts>'])
+    # Demonstrate only the tag match in the linked parser, without importing external code.
+    for tag in ('problem','question'):
+        x=f'<{tag}>Find the sum of 1 and 2.</{tag}><concepts>addition</concepts>'
+        parsed=bool(re.search(r'<problem>\s*(.*?)\s*</problem>',x,re.I|re.S))
+        assert parsed == (tag=='problem')
+        print(tag, 'matches required problem field:',parsed)
+
 if __name__=='__main__':
     check(Path(__file__).resolve().parents[1]/'papers'/'R251100602.pdf')

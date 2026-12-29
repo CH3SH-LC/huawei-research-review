@@ -433,6 +433,76 @@
      2.2,
      2.2
     ]
+   },
+   {
+    "file": "evidence/R251100602/08-p19.png",
+    "page": 19,
+    "box": [
+     96.0,
+     58.0,
+     516.0,
+     154.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R251100602/09-p17.png",
+    "page": 17,
+    "box": [
+     96.0,
+     367.0,
+     516.0,
+     439.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R251100602/10-p5.png",
+    "page": 5,
+    "box": [
+     96.0,
+     630.0,
+     516.0,
+     718.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R251100602/11-p4.png",
+    "page": 4,
+    "box": [
+     96.0,
+     597.0,
+     516.0,
+     671.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R251100602/12-p24.png",
+    "page": 24,
+    "box": [
+     96.0,
+     98.0,
+     516.0,
+     269.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
    }
   ],
   "references": [
@@ -447,6 +517,14 @@
    [
     "作者代码仓库，固定版本 / Author repository at a pinned revision",
     "https://github.com/EdinburghNLP/OpenSIR/tree/103f94dbf27056425c71ee7ac011011ca6fc4428"
+   ],
+   [
+    "生成题目解析函数 / Parser for generated problems",
+    "https://github.com/EdinburghNLP/OpenSIR/blob/103f94dbf27056425c71ee7ac011011ca6fc4428/src/opensir/train.py#L110-L131"
+   ],
+   [
+    "解析器调用处 / Call site",
+    "https://github.com/EdinburghNLP/OpenSIR/blob/103f94dbf27056425c71ee7ac011011ca6fc4428/src/opensir/train.py#L1056"
    ]
   ],
   "zh": {
@@ -485,6 +563,44 @@
      "method": "Eight quarters at ten hires each give 80. Treating ten as the first quarter’s hires and then growing by 10% per quarter gives a geometric sum of about 114.36. Applying the first increase in the first quarter gives about 125.79. Even the two growth conventions produce different totals.",
      "effect": "The example needs an initial hiring figure and the first quarter of growth before it can serve as a problem with a determinate answer.",
      "limits": "The paper already labels the model solution incorrect. This check concerns only the question and caption. It does not count the model’s arithmetic mistakes as errors in the paper or extrapolate from one example to the overall validity rate."
+    }
+   },
+   {
+    "tier": 2,
+    "zh": {
+     "heading": "表 6 中 OpenSIR 的 MATH 种子变体均值无法从七项成绩等权复算",
+     "where": "第 19 页表 6，第 17 页附录 A.5 的比较。对照第 5 页第 3.1 节列出的七个数学基准。",
+     "finding": "这一行列出的分数是 77.96、46.48、18.72、35.68、16.92、7.82、4.22。表中 Math Avg 和附录正文都写 29.72。七项合计 207.80，除以 7 得 29.6857，按表中精度约为 29.69。",
+     "method": "七项各允许 0.005 的舍入偏差，等权平均值最高约为 29.6907。要显示为 29.72，实际均值至少为 29.715。两个区间相隔约 0.0243 个百分点。用相同公式验算另两行，分别得到 29.57 和 29.38，与表中相符。",
+     "effect": "这影响变体间差距的确切数值。用显示的分量复算，三行排序及最大差距小于 0.4 个百分点的描述均不改变。",
+     "limits": "只说明这一行在等权汇总下不相容。若使用其他权重，需说明计算办法。现有数据不足以判定哪个分数或均值需要改动。"
+    },
+    "en": {
+     "heading": "The MATH-seeded variant in Table 6 does not reproduce the seven-score arithmetic mean",
+     "where": "Table 6 on page 19 and the comparison in Appendix A.5 on page 17. Section 3.1 on page 5 lists the seven math benchmarks.",
+     "finding": "The row contains 77.96, 46.48, 18.72, 35.68, 16.92, 7.82 and 4.22. Both Math Avg and the discussion give 29.72. The seven scores sum to 207.80. Dividing by seven gives 29.6857, or approximately 29.69 at the displayed precision.",
+     "method": "Allowing a rounding error of 0.005 in each component puts the arithmetic mean at most at about 29.6907. A mean displayed as 29.72 must be at least 29.715. The intervals are separated by about 0.0243 percentage points. The same calculation reproduces the other two rows, 29.57 and 29.38.",
+     "effect": "The exact gap between variants changes. The order of the rows and the observation that their range is below 0.4 percentage points both survive the calculation.",
+     "limits": "The discrepancy concerns equal weighting. A different weighting scheme would need to be specified. The published values do not determine which component or mean needs correction."
+    }
+   },
+   {
+    "tier": 3,
+    "zh": {
+     "heading": "题目标签在打分说明和生成提示词中写法不同",
+     "where": "第 4 页第 2.3.1 节 Format 段，第 24 页图 21。另核对作者仓库 train.py 中的 parse_xml 及其调用处。",
+     "finding": "正文要求把题目放入 `<question>`。图 21 提示词要求 `<problem>`。两处的概念标签均为 `<concepts>`。",
+     "method": "合并图 21 中跨行断开的标签。所核代码读取 problem 和 concepts 两项，找不到 problem 时将解析结果记为空。对同一道示例题只替换外层标签，用相同的匹配规则即可验证两种写法的区别。",
+     "effect": "照正文构造的字符串可能无法通过公开脚本的解析。附录提示词与该脚本一致。",
+     "limits": "这里只核对所引版本的正文、提示和解析规则。未运行训练代码，不能据此判断原实验有多少样例被接收或过滤。"
+    },
+    "en": {
+     "heading": "The format rule and the generation prompt use different problem tags",
+     "where": "The Format paragraph in Section 2.3.1 on page 4 and Figure 21 on page 24. Compare parse_xml and its call in the authors’ train.py.",
+     "finding": "The scoring description calls for `<question>`, while the prompt in Figure 21 asks for `<problem>`. Both specify `<concepts>` for concepts.",
+     "method": "Join the tag split across lines in Figure 21. The inspected parser looks for problem and concepts and appends an empty result if problem is absent. Changing only the outer tag on a sample question illustrates the distinction under the same matching rule.",
+     "effect": "A string constructed from the prose alone may fail the released parser. The appendix prompt agrees with that parser.",
+     "limits": "The check covers the cited prose, prompt and parser revision only. No training code was run. The number of examples accepted or filtered in the reported experiments is unknown."
     }
    }
   ],
