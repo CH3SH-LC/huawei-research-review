@@ -1,3 +1,31 @@
+# https://arxiv.org/pdf/2612.35007v1
+from pathlib import Path
+from fractions import Fraction as F
+import sys,hashlib,math,fitz
+if not __debug__:raise SystemExit('Run with assertions enabled')
+pdf=Path(sys.argv[1]) if len(sys.argv)>1 else Path(__file__).resolve().parents[1]/'papers'/'R261235007.pdf'
+assert hashlib.sha256(pdf.read_bytes()).hexdigest()=='acc49575efb5225720944ba5fc2ab405ab2795f173fbbdc062a414fcf6d42d9d'
+with fitz.open(pdf) as doc:
+    assert len(doc)==24
+    text={n:' '.join(doc[n-1].get_text().split()) for n in [1, 3, 4, 6, 13, 14, 15]}
+def p(n):return text[n]
+assert 'Huawei' in p(1)
+print('R261235007 PDF verified')
+assert '(3)' in p(3) and 'Proposition 1' in p(4) and '(14)' in p(6)
+assert 'The first factor is exactly the Pearson' in p(13)
+assert 'the log-probability of an order is convex' in p(14) and '−log' in p(14)
+assert 'is the variance of the log-confidence' in p(15)
+a,b=F(3,4),F(1,4)
+def q(beta):return a**beta/(a**beta+b**beta)
+assert q(2)**2==F(81,100)>q(1)*q(3)==F(81,112)
+likelihood=[x*F(1,2) for x in (a,b)]
+posterior=[x/sum(likelihood)for x in likelihood]
+uniform=[F(1,2)]*2
+chi2=sum((x-y)**2/y for x,y in zip(posterior,uniform))
+assert chi2==F(1,4)==F(1,2)**2
+print('Midpoint products',q(2)**2,q(1)*q(3),'chi^2',chi2,'sqrt',F(1,2))
+
+# Prior findings in the same manuscript
 """Check the identified passages and recalculate selected values.
 核对所引原文并复算所列值。See the report for interpretation and limits.
 """
@@ -69,5 +97,5 @@ def check(pdf):
     assert wrong==[('MATH',1),('MATH',4),('Countdown',2)]
     print('反向差异 / opposite directions',wrong)
 
-if __name__=='__main__':
-    check(Path(__file__).resolve().parents[1]/'papers'/'R261235007.pdf')
+
+check(pdf)

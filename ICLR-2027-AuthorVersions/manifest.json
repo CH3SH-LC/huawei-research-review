@@ -248,9 +248,116 @@
      2.2,
      2.2
     ]
+   },
+   {
+    "file": "evidence/R261235007/06-p3.png",
+    "page": 3,
+    "box": [
+     97.0,
+     239.0,
+     515.0,
+     370.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261235007/07-p4.png",
+    "page": 4,
+    "box": [
+     98.0,
+     371.0,
+     515.0,
+     435.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261235007/08-p6.png",
+    "page": 6,
+    "box": [
+     96.0,
+     260.0,
+     516.0,
+     389.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261235007/09-p13.png",
+    "page": 13,
+    "box": [
+     97.0,
+     317.0,
+     514.0,
+     655.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261235007/10-p14.png",
+    "page": 14,
+    "box": [
+     98.0,
+     77.0,
+     514.0,
+     236.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261235007/11-p14.png",
+    "page": 14,
+    "box": [
+     97.0,
+     476.0,
+     514.0,
+     735.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261235007/12-p15.png",
+    "page": 15,
+    "box": [
+     98.0,
+     78.0,
+     514.0,
+     309.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
    }
   ],
-  "references": [],
+  "references": [
+   [
+    "arXiv PDF",
+    "https://arxiv.org/pdf/2612.35007v1"
+   ],
+   [
+    "arXiv · version record",
+    "https://arxiv.org/abs/2612.35007v1"
+   ]
+  ],
   "zh": {
    "heading": "图 3 有三个点低于基线，表 5 的对应增益却为正",
    "aff": "第 1 页 Fadhel Ayed 等六名作者共列 Paris Research Center, Huawei Technologies。",
@@ -269,11 +376,185 @@
    "effect": "For these settings the plot and table give opposite answers about whether the method beats d2-StepMerge. If the evaluations differ, the distinction needs to be stated. Both displays agree on which of the three temperatures performs best for each task.",
    "limits": "The plotted differences are estimates from vector coordinates in the PDF. The signs are visible without estimating the final decimal. These checks cannot identify which display should change or establish that the main training result is invalid. This review covers arXiv 2612.35007v1."
   },
+  "additional": [
+   {
+    "tier": 3,
+    "zh": {
+     "heading": "附录把负对数概率写成了对数概率，又把 χ² 的平方根称为 χ²",
+     "where": "第 3 页式 (3)、第 4 页命题 1 和第 6 页式 (14)。第 13 页 B.2 证明末及 B.3 记号说明，第 14–15 页定理 1 证明第一部分。",
+     "finding": "证明第一部分的小标题称某个揭示顺序的对数概率关于逆温度 β 是凸函数。紧接着定义的 ℓ 却是负对数概率。第 15 页将 ℓ 的二阶导数写成若干方差之和。另在第 13 页，柯西–施瓦茨不等式下方的文字称首个因子正是 Pearson χ² 散度，所列公式中的因子则是该散度的平方根。",
+     "method": "取两个待揭示位置，起初两个位置对应实际词元的概率分别为 3/4 和 1/4。任意一个位置揭示后，另一个位置对应词元的概率设为 1/2。按第 14 页乘积式，先揭示第一位置的顺序概率为 q(β)=3^β/(1+3^β)。于是 q(2)²=81/100，大于 q(1)q(3)=81/112，对数概率违反凸函数中点不等式。按式 (3) 和命题 1，两个顺序的似然为 3/8 和 1/8，后验为 (3/4,1/4)。取均匀参考分布，Pearson χ²=1/4，式 (14) 的首个因子为 1/2。",
+     "effect": "将小标题中的对象改为负对数概率，并在散度前补上平方根，即可使两处文字和各自公式一致。",
+     "limits": "这是两处文字与公式的差异。例子没有推翻命题 2 的不等式，也没有推翻定理 1 关于两种散度的凸性结论。"
+    },
+    "en": {
+     "heading": "The proof calls a negative log-probability a log-probability and labels √χ² as χ²",
+     "where": "Equation (3) on page 3, Proposition 1 on page 4 and (14) on page 6. See the end of B.2 and the notation in B.3 on page 13 and Part 1 of the proof of Theorem 1 on pages 14–15.",
+     "finding": "The heading of Part 1 says the log-probability of a reveal order is convex in inverse temperature β. The proof defines ℓ as the negative log-probability and expresses its second derivative as a sum of variances. Separately, the text below the Cauchy–Schwarz bound on page 13 calls the first factor the Pearson χ² divergence. The displayed factor is its square root.",
+     "method": "Use two masked positions with initial realized-token probabilities 3/4 and 1/4. After either position is revealed, set the remaining realized-token probability to 1/2. The product on page 14 gives q(β)=3^β/(1+3^β) for the order revealing the first position first. Then q(2)²=81/100 exceeds q(1)q(3)=81/112, violating midpoint convexity of the log-probability. Equation (3) and Proposition 1 give order likelihoods 3/8 and 1/8 and posterior (3/4,1/4). Against the uniform reference, Pearson χ² is 1/4 and the first factor in (14) is 1/2.",
+     "effect": "Specifying negative log-probability in the heading and the square root of the divergence in B.2 brings both descriptions into agreement with the formulas.",
+     "limits": "These are wording discrepancies. The example does not refute the bound in Proposition 2 or the convexity of the two divergences in Theorem 1."
+    }
+   }
+  ],
   "version": "2612.35007v1",
   "stage": "accepted",
   "attestation_zh": "稿件首页",
   "attestation_en": "first page",
   "retrieval_url": "https://export.arxiv.org/pdf/2612.35007"
+ },
+ {
+  "id": "R261240324",
+  "uid": "ARXIV2612.40324",
+  "venue": "arXiv",
+  "title": "SIEVE: Estimate-Aware Clustering in the Query-Induced Space for Sparse Attention",
+  "authors": "Bao Nguyen; Dimitris Tsaras; Hieu Trung Nguyen; Ruifeng She; Xiaojin Fu; Mingxuan Yuan",
+  "doi": "10.48550/arXiv.2612.40324",
+  "record": "https://arxiv.org/abs/2612.40324v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2612.40324v1",
+  "source": "https://arxiv.org/pdf/2612.40324v1",
+  "obtained": "2026-12-29T11:16:35Z",
+  "sha256": "b4740206771f7e5ba6717fd60578c623d24e69e5fe16022e7c2c9d63277ea2ee",
+  "pages": 40,
+  "size": 686596,
+  "tier": 2,
+  "review": "reports/R261240324.md",
+  "paper": "papers/R261240324.pdf",
+  "check": "checks/R261240324.py",
+  "clips": [
+   {
+    "file": "evidence/R261240324/01-p1.png",
+    "page": 1,
+    "box": [
+     97.0,
+     20.0,
+     516.0,
+     202.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261240324/02-p7.png",
+    "page": 7,
+    "box": [
+     98.0,
+     128.0,
+     515.0,
+     500.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261240324/03-p17.png",
+    "page": 17,
+    "box": [
+     98.0,
+     625.0,
+     515.0,
+     739.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261240324/04-p19.png",
+    "page": 19,
+    "box": [
+     98.0,
+     246.0,
+     515.0,
+     559.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261240324/05-p19.png",
+    "page": 19,
+    "box": [
+     98.0,
+     565.0,
+     515.0,
+     738.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261240324/06-p20.png",
+    "page": 20,
+    "box": [
+     98.0,
+     77.0,
+     515.0,
+     133.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261240324/07-p22.png",
+    "page": 22,
+    "box": [
+     98.0,
+     368.0,
+     515.0,
+     486.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv PDF",
+    "https://arxiv.org/pdf/2612.40324v1"
+   ],
+   [
+    "arXiv · version record",
+    "https://arxiv.org/abs/2612.40324v1"
+   ]
+  ],
+  "zh": {
+   "heading": "算法 1 在查询矩阵正定时仍可能把零向量除以零",
+   "aff": "第 1 页 Dimitris Tsaras、Xiaojin Fu 和 Mingxuan Yuan 标注单位 2，Huawei Leibniz Research Center。核对的是 arXiv 2612.40324v1。",
+   "where": "第 7 页第 4.3 节式 (7)–(8)，第 19 页算法 1 第 2–7 行和附录 C，第 20 页查询窗口设置，第 22 页参数说明。第 17 页推论 A.3 另有限定。",
+   "finding": "算法先对段内每个键计算方向向量，再除以它的二范数。第 5 行没有给出范数为零时的处理方法。第 7 行才计算重要度 sᵢ。矩阵正定能保证逆平方根存在，不能保证它作用于每个向量后的结果非零。",
+   "method": "取二维查询。按附录 C，去除旋转后的 100 个查询各有 25 个为 (1,0)、(−1,0)、(0,1)、(0,−1)。均值 μ=0，二阶矩 Σ=I/2。旋转到任意 128 个后续位置再取平均，两者都不变。取 ρ=10、γ=2，得到 Σρ=Σ₀,ρ=11I/2。取一次追加的 256 个键 k=(1,z)，其中 z 遍历 0、1、2、−3 和从 4 到 129 的每对正负整数。键各不相同且均非零，均值为 (1,0)，它也是第一个键。此时 m₁=μ+Σ₀,ρ(k₁−均值)=0，白化后仍为零，故第 5 行要算 (0,0)/0。第 4 行的 log ω₁=0，其余 255 项均为正，故第 7 行给出 s₁=0。",
+   "effect": "逐行执行公式时，这个键的单位方向没有定义。可先算重要度，遇到零权重就略去式 (7)–(8) 中该键的方向项，保留距离项。如此不必给零向量指定方向。",
+   "limits": "仅指出伪代码缺少一项边界约定。推论 A.3 限定 sᵢ>0，本例不反驳它。未运行实现，也没有证据表明实验出现过这一输入或分数受影响。"
+  },
+  "en": {
+   "heading": "Algorithm 1 can normalize a zero vector even with positive definite query matrices",
+   "aff": "Page 1 lists Dimitris Tsaras, Xiaojin Fu and Mingxuan Yuan under affiliation 2, Huawei Leibniz Research Center. This check covers arXiv 2612.40324v1.",
+   "where": "Section 4.3, equations (7)–(8) on page 7. Algorithm 1, lines 2–7, and Appendix C on page 19. Query windows on page 20 and parameters on page 22. Corollary A.3 on page 17 has an additional condition.",
+   "finding": "The algorithm computes a direction for each key in the segment and divides by its Euclidean norm. Line 5 gives no rule for a zero norm. Line 7 computes the importance sᵢ afterward. Positive definiteness guarantees an inverse square root exists, but its product with a vector can still be zero.",
+   "method": "Use 100 two-dimensional queries after undoing rotation as in Appendix C, with 25 copies each of (1,0), (−1,0), (0,1) and (0,−1). Their mean is μ=0 and their second moment is Σ=I/2. Rotating these moments to each of 128 future positions and averaging leaves both unchanged. With ρ=10 and γ=2, Σρ=Σ₀,ρ=11I/2. Take a flush of 256 keys k=(1,z), with z ranging over 0, 1, 2, −3 and both signs of every integer from 4 through 129. These distinct nonzero keys have mean (1,0), equal to the first key. Thus m₁=μ+Σ₀,ρ(k₁−mean)=0. Whitening leaves it zero, so line 5 requires (0,0)/0. In line 4 log ω₁=0 and the other 255 values are positive, giving s₁=0 on line 7.",
+   "effect": "The unit direction of this key is undefined in the printed sequence. Computing importance first would allow zero-weight keys to skip the directional terms in (7)–(8) while retaining the distance term.",
+   "limits": "This is a missing boundary convention in the pseudocode. Corollary A.3 assumes sᵢ>0 and is unaffected by the example. No implementation was run and no claim is made about occurrence in the experiments or the reported scores."
+  },
+  "version": "2612.40324v1",
+  "stage": "accepted",
+  "attestation_zh": "稿件首页",
+  "attestation_en": "first page",
+  "retrieval_url": "https://arxiv.org/pdf/2612.40324v1",
+  "arxiv_comment": "40 pages, ICLR 2027 accepted paper"
  },
  {
   "id": "R260619939",
@@ -775,11 +1056,11 @@
    ],
    [
     "AIM-ZO · official-by-seed.csv",
-    "https://github.com/EkkoXy/AIM-ZO/blob/9983bfefcea06892d46e7bf9a9520a95a3c577e1/results/main/qwen3-0.6b/official-by-seed.csv#L7-L11"
+    "https://github.com/EkkoXy/AIM-ZO/blob/9983bfefcea06892d46e7bf9a9520a95a3c577e1/results/main/qwen3-0.6b/official-by-seed.csv"
    ],
    [
     "AIM-ZO · paper-main.csv",
-    "https://github.com/EkkoXy/AIM-ZO/blob/9983bfefcea06892d46e7bf9a9520a95a3c577e1/results/main/qwen3-0.6b/paper-main.csv#L3"
+    "https://github.com/EkkoXy/AIM-ZO/blob/9983bfefcea06892d46e7bf9a9520a95a3c577e1/results/main/qwen3-0.6b/paper-main.csv"
    ],
    [
     "AIM-ZO · primary protocol",
@@ -791,22 +1072,22 @@
    ]
   ],
   "zh": {
-   "heading": "表 29 的 RTE 结果可由五个种子复算，正文却写三个",
-   "aff": "第 1 页，Xialiang Tong 和 Tao Zhong 的上标 3 对应 Huawei Technologies Ltd.。",
-   "where": "第 32 页 H.2 与第 33 页表 29 的 Qwen3-0.6B-Base、AIM-ZO、RTE 一格。对照第 27 页 E.3、表 17 和公开逐种子记录第 7–11 行。另见第 8 页 Implementation details 与第 9 页表 2。",
-   "finding": "H.2 称训练方法使用三个种子。表 29 报告准确率 77.62%，样本标准差 0.92 个百分点。表 17 对同一主结果注明五个种子，每次 277 题。作者链接仓库的 paper-main.csv 第 3 行也列出五个种子。另有一处复现设置差异。第 8 页称所有微调方法都采用 BF16，公开主实验配置中 OPT-30B 的 MeZO 项第 712 行却写 float16。",
-   "method": "官方验证集逐种子表中，种子 42、142、242、342、442 的正确数依次为 215、211、218、215、216。五次均值为 77.6173%，样本标准差为 0.9204 个百分点。若只有三次且每次 277 题，均值舍入为 77.62% 唯一可能的正确总数是 645。三次相对 215 的整数偏差之和为零，平方和必为偶数，因此正确数的样本方差是整数。要让百分数标准差舍入为 0.92，正确数方差须落在 6.42 与 6.57 之间，里面没有整数。",
-   "effect": "按 H.2 复算无法同时得到该格的均值和样本标准差。应在表 29 逐项写明种子数，并说明精度例外。公开的五次记录支持该格数值。",
-   "limits": "第 8 页限定多数结果使用三个种子，本身容许例外。这里核对的是 H.2 的具体陈述。配置差异仅针对所链接的固定提交，无法据此判定原实验实际运行精度。未重跑训练，也不由此推断方法排名有误。"
+   "heading": "表 29 的 12 项结果中，8 项对应五个随机种子，附录 H.2 写的是三个",
+   "aff": "第 1 页 Xialiang Tong 和 Tao Zhong 的上标 3 对应 Huawei Technologies Ltd。版本为 arXiv 2609.35257v1。",
+   "where": "第 32 页 H.2 和第 33 页表 29 的 MeZO、AIM-ZO 两行。对照第 27 页表 17、官方逐种子记录和汇总表。另见第 8 页 Implementation details 与第 9 页表 2。",
+   "finding": "H.2 说明训练方法使用三个种子。作者公开的这两种方法在 RTE、SST-2、WiC 和 MultiRC 上各有五个种子，在 BoolQ 和 SQuAD 上各有三个。两行共 12 个任务结果均能用相应种子复算。另有一处设置差异，第 8 页称所有微调方法使用 BF16，主实验配置中 OPT-30B 的 MeZO 项第 712 行却写 float16。",
+   "method": "按方法、任务、指标匹配固定提交中的逐种子记录。MultiRC 取答案准确率，SQuAD 取 F1，其余取准确率。每格用原精度计算均值和样本标准差，再显示到小数点后两位。八个五种子结果中，每格都有十种三次子集，没有一种能同时复现该格所列的两个数。\n\n以 AIM-ZO 的 RTE 为例，种子 42、142、242、342、442 的正确数为 215、211、218、215、216，每次 277 题。均值为 77.6173%，样本标准差为 0.9204 个百分点。若只取三次，要显示 77.62%，正确总数只能是 645。相对 215 的三个整数偏差之和为零，平方和为偶数，故正确数的样本方差是整数。标准差显示为 0.92 个百分点却要求该方差落在 6.42 与 6.57 之间，没有可行的整数。",
+   "effect": "读者按 H.2 统一取三次时无法从公开记录还原这八格。按任务标明种子数和训练精度例外即可说明差别。表列数值本身得到相应逐次结果的支持。",
+   "limits": "第 8 页所写多数结果用三个种子容许例外。本项针对 H.2 的具体说法，限表 29 中这两种方法。配置只说明对应提交如何设置，无法确定实际运行精度。未重新训练，也不推断方法排名有误。"
   },
   "en": {
-   "heading": "Five seeds reproduce Table 29’s RTE result, while the text specifies three",
-   "aff": "On p. 1, affiliation 3 for Xialiang Tong and Tao Zhong is Huawei Technologies Ltd.",
-   "where": "Section H.2 on p. 32 and the AIM-ZO RTE cell for Qwen3-0.6B-Base in Table 29 on p. 33. Compare E.3 and Table 17 on p. 27 with lines 7–11 of the public seed records. Also see Implementation details on p. 8 and Table 2 on p. 9.",
-   "finding": "H.2 specifies three seeds for trained methods. Table 29 reports 77.62% accuracy and a sample standard deviation of 0.92 percentage points. Table 17 identifies the same main result as using five seeds on 277 examples each. Line 3 of the linked repository’s paper-main.csv also lists five seeds. Separately, p. 8 specifies BF16 for all fine-tuning methods, while the primary OPT-30B MeZO configuration specifies float16 on line 712.",
-   "method": "Seeds 42, 142, 242, 342 and 442 have 215, 211, 218, 215 and 216 correct answers respectively. Their mean is 77.6173% and their sample standard deviation is 0.9204 points. For three runs of 277 examples, only 645 total correct answers yield a rounded mean of 77.62%. Integer deviations from 215 sum to zero, so their squared sum is even. The sample variance in counts must therefore be an integer. Rounding the percentage standard deviation to 0.92 requires a count variance between 6.42 and 6.57, which contains no integer.",
-   "effect": "Following H.2 cannot reproduce both numbers in this cell. Reporting the seed count per entry and the precision exception would clarify the protocol. The five published runs support the displayed values.",
-   "limits": "Page 8 allows exceptions by saying most results use three seeds. The discrepancy concerns the specific statement in H.2. The configuration comparison is limited to the linked revision and cannot establish what precision was actually used. No training was repeated and no change in method ranking is inferred."
+   "heading": "Eight of twelve entries in two rows of Table 29 match five seeds, whereas H.2 specifies three",
+   "aff": "Page 1 assigns Xialiang Tong and Tao Zhong to affiliation 3, Huawei Technologies Ltd. This check covers arXiv 2609.35257v1.",
+   "where": "H.2 on page 32 and the MeZO and AIM-ZO rows of Table 29 on page 33. Compare Table 17 on page 27 and the published per-seed and summary records. See also Implementation details on page 8 and Table 2 on page 9.",
+   "finding": "H.2 states that trained methods use three seeds. For each of the two methods, the authors’ records contain five seeds for RTE, SST-2, WiC and MultiRC and three for BoolQ and SQuAD. These counts reproduce all twelve task results. Separately, page 8 specifies BF16 for all fine-tuning methods, while line 712 of the main configuration specifies float16 for MeZO on OPT-30B.",
+   "method": "Match the per-seed records by method, task and metric in the pinned revision. Use answer accuracy for MultiRC, F1 for SQuAD and accuracy for the remaining tasks. Compute means and sample standard deviations before rounding to two decimal places. Each five-seed cell has ten three-seed subsets. None reproduces both displayed statistics in its cell.\n\nFor AIM-ZO on RTE, seeds 42, 142, 242, 342 and 442 give 215, 211, 218, 215 and 216 correct answers out of 277 each. The mean is 77.6173% and the sample standard deviation is 0.9204 percentage points. Three runs would require exactly 645 correct answers to display 77.62%. The three integer deviations from 215 sum to zero, so their squares sum to an even number and the sample variance in counts is an integer. A displayed standard deviation of 0.92 points would require a count variance between 6.42 and 6.57, which contains no integer.",
+   "effect": "Using three runs throughout H.2 cannot reproduce eight cells from the release. Listing the counts per task and the precision exception would clarify the protocol. The released scores support the displayed figures.",
+   "limits": "Page 8 allows exceptions by saying most results use three seeds. The finding concerns H.2 and the two named rows in Table 29. A configuration shows the setting at that revision and does not establish actual execution precision. No training was repeated and no change in method ranking is inferred."
   },
   "version": "2609.35257v1",
   "stage": "submitted",
@@ -1235,11 +1516,71 @@
      2.2,
      2.2
     ]
+   },
+   {
+    "file": "evidence/R261011833/09-p3.png",
+    "page": 3,
+    "box": [
+     61.0,
+     644.0,
+     552.0,
+     736.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261011833/10-p4.png",
+    "page": 4,
+    "box": [
+     61.0,
+     67.0,
+     552.0,
+     107.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261011833/11-p29.png",
+    "page": 29,
+    "box": [
+     60.0,
+     398.0,
+     552.0,
+     532.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261011833/12-p30.png",
+    "page": 30,
+    "box": [
+     60.0,
+     419.0,
+     552.0,
+     526.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
    }
   ],
   "references": [
    [
-    "arXiv 2610.11833v1",
+    "arXiv PDF",
+    "https://arxiv.org/pdf/2610.11833v1"
+   ],
+   [
+    "arXiv · version record",
     "https://arxiv.org/abs/2610.11833v1"
    ]
   ],
@@ -1261,6 +1602,27 @@
    "effect": "The stated assumptions do not imply concentration in one frequency. The argument needs a specified unit of comparison, such as a conjugate pair, and a condition excluding ties between those units. Self terms also need separate treatment in the per-example count.",
    "limits": "Jointly first is still first. This example satisfies phase alignment and leaves the strict time comparison intact. Ties between distinct pairs may have probability zero under continuous random initialization. A conjugated basis can reverse signs. These checks of the printed formulas and reduced equations do not refute frequency decoupling, noise experiments or observed training behavior."
   },
+  "additional": [
+   {
+    "tier": 2,
+    "zh": {
+     "heading": "固定噪声题数时，已知本题干净会改变邻题被替换的概率",
+     "where": "第 3–4 页第 3.1 节定义样本划分和 Nnoise=αNtrain。第 10 页定理 3 后的混合情形改为讨论完整题表。第 29–30 页附录 E.3 说明了随机选择子集和均匀替换。",
+     "finding": "第 10 页将完整 P² 道题分为干净题和随机替换题。Δᵢ 统计与本题共享一个坐标、标签又相同的其他题。按第 4 页的固定题数关系，若从整表均匀选 m=αP² 道题替换，已知本题干净时，任一其他位置被选中的概率是 m/(P²−1)。文中的 2α(1−1/P) 使用了未作条件修正的比例 α。",
+     "method": "本题有 2(P−1) 个邻题。原标签互异于本题标签，每个被选中替换的邻题以 1/P 的概率与本题同标签。因此干净题的期望为 2(P−1)m/[P(P²−1)]。取 P=5、m=5，得到 1/3，原式为 8/25。再取 m=24，唯一干净题的八个邻题全被替换，所以期望为 8/5。被替换题自身的标签若独立均匀给出，匹配每个邻题的概率也是 1/5，期望同为 8/5。文中此时给出的差为 8/125，严格为正。",
+     "effect": "固定题数下，干净题的期望需乘 P²/(P²−1)。两组碰撞数在通常噪声比例下仍有同向差异，但只剩一道干净题时严格差异消失。",
+     "limits": "只核第 10 页完整表上的碰撞计数。若每题以概率 α 独立决定是否替换，噪声总数随机，文中期望式成立。此处不把整表算例当作八二划分的训练实验，也不据此判定实际损失曲线。"
+    },
+    "en": {
+     "heading": "A fixed noise count changes the probability that a neighbor is replaced given a clean example",
+     "where": "Section 3.1 on pages 3–4 defines the split and Nnoise=αNtrain. The mixture discussion after Theorem 3 on page 10 considers the full table. Appendix E.3 on pages 29–30 discusses random subsets and uniform replacement.",
+     "finding": "Page 10 divides all P² examples into clean and replacement groups. Δᵢ counts other examples sharing one coordinate and the same label. Under the fixed count on page 4, choose m=αP² replacement locations uniformly. Conditional on one clean example, any other location has replacement probability m/(P²−1). The printed 2α(1−1/P) uses the unconditional fraction α.",
+     "method": "Each example has 2(P−1) neighbors. Each initially has a label different from the focal label and matches it with probability 1/P after uniform replacement. Thus the clean expectation is 2(P−1)m/[P(P²−1)]. For P=5 and m=5 this is 1/3, versus the printed 8/25. For m=24 all eight neighbors of the sole clean example have replacement labels, giving 8/5. An independently and uniformly relabeled example also matches each of its neighbors with probability 1/5, giving 8/5 as well. The printed gap is strictly positive at 8/125.",
+     "effect": "With a fixed count the clean expectation needs a factor of P²/(P²−1). The difference generally retains its sign, but the strict gap disappears with just one clean example.",
+     "limits": "This checks collision counts for the full table on page 10. With independent Bernoulli replacement decisions and hence a random total, the printed expectation holds. The full-table example does not represent the 80/20 training experiment or determine its measured loss curves."
+    }
+   }
+  ],
   "version": "2610.11833v1",
   "stage": "submitted",
   "attestation_zh": "该版 arXiv 备注",

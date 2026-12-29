@@ -8,15 +8,15 @@
 
 每篇按影响最大的确证问题计一次。核查未判断作者动机，也不能据此认定学术不端。
 
-本页共链接 26 份报告。10 份由稿件或题录标明会议，另有 16 份以作者公告为据。后一组与预印本目录共用报告。
+本页共链接 27 份报告。11 份由稿件或题录标明会议，另有 16 份以作者公告为据。后一组与预印本目录共用报告。
 
 下表已包含页面末尾由作者公告确认会议关联的稿件。
 
 | 版本说明 | I | II | III | 合计 |
 |---|---:|---:|---:|---:|
-| 作者标为录用或会议论文 | 0 | 14 | 7 | 21 |
+| 作者标为录用或会议论文 | 0 | 15 | 7 | 22 |
 | 作者仅标为投稿或在审 | 0 | 4 | 1 | 5 |
-| 全部 | 0 | 18 | 8 | 26 |
+| 全部 | 0 | 19 | 8 | 27 |
 
 I · 主要结论须修正或补充条件
 
@@ -30,6 +30,7 @@ III · 标注、引文或排印问题
 |---|---|---|---|
 | II | [The Non-Player Character Bank](reports/R261228679.md)<br>2612.28679v1 | 表 32 的状态跟随案例数比图 3 分项合计少 34 | [PDF](papers/R261228679.pdf) · [核验](checks/R261228679.py) |
 | II | [Flexible Reveal-Orders for Reinforcement Learning of Masked Diffusion Language Models](reports/R261235007.md)<br>2612.35007v1 | 图 3 有三个点低于基线，表 5 的对应增益却为正 | [PDF](papers/R261235007.pdf) · [核验](checks/R261235007.py) |
+| II | [SIEVE: Estimate-Aware Clustering in the Query-Induced Space for Sparse Attention](reports/R261240324.md)<br>2612.40324v1 | 算法 1 在查询矩阵正定时仍可能把零向量除以零 | [PDF](papers/R261240324.pdf) · [核验](checks/R261240324.py) |
 | III | [DiffMath: Symbol- and Graph-Aware Latent Diffusion Transformer for Handwritten Mathematical Expression Generation](reports/R260619939.md)<br>2606.19939v3 | 词元示例被写成表 3，实际位于图 3 | [PDF](papers/R260619939.pdf) · [核验](checks/R260619939.py) |
 | III | [AnyEnhance2: Controlling Generative Freedom for Faithful and Universal Audio Restoration](reports/R261237562.md)<br>2612.37562v1 | 表 17 的词错率说明指向了未列词错率的表 1 | [PDF](papers/R261237562.pdf) · [核验](checks/R261237562.py) |
 | III | [InkFlow: Beyond Style Transfer via Writing Flow Learning for Online Handwriting Generation](reports/R261239032.md)<br>2612.39032v1 | 图 5 的数据集缩写少了末尾的 B | [PDF](papers/R261239032.pdf) · [核验](checks/R261239032.py) |
@@ -39,7 +40,7 @@ III · 标注、引文或排印问题
 | 层级 | 署名稿与报告 | 可核实问题 | 材料 |
 |---|---|---|---|
 | II | [Redundant or Necessary? A Benchmark for Detecting Redundant Steps in Agent Trajectories](reports/R260529893.md)<br>2605.29893v2 | 第一阶段的平均冗余步数与最终样本数不一致 | [PDF](papers/R260529893.pdf) · [核验](checks/R260529893.py) |
-| II | [AIM-ZO: Activation-Informed Subspace Maintenance for Zeroth-Order LLM Fine-Tuning](reports/R260935257.md)<br>2609.35257v1 | 表 29 的 RTE 结果可由五个种子复算，正文却写三个 | [PDF](papers/R260935257.pdf) · [核验](checks/R260935257.py) |
+| II | [AIM-ZO: Activation-Informed Subspace Maintenance for Zeroth-Order LLM Fine-Tuning](reports/R260935257.md)<br>2609.35257v1 | 表 29 的 12 项结果中，8 项对应五个随机种子，附录 H.2 写的是三个 | [PDF](papers/R260935257.pdf) · [核验](checks/R260935257.py) |
 | II | [The Domain Is a Residue: Adapting Self-Supervised Features, Not Generators](reports/R260937330.md)<br>2609.37330v1 | 检测得分 0.153 不能说明仅保留了约六分之一的物体 | [PDF](papers/R260937330.pdf) · [核验](checks/R260937330.py) |
 | II | [Probability-Signature Dynamics: Unpacking Modular Addition Learning Within Two-Layer Networks](reports/R261011833.md)<br>2610.11833v1 | 命题 2 的条件允许多个频率同时发散，证明却断言一个频率占据全部能量 | [PDF](papers/R261011833.pdf) · [核验](checks/R261011833.py) |
 | III | [Salvation Lies Within: Eliciting Inherent Style Transfer in Step-Distilled Diffusion Models](reports/R261005066.md)<br>2610.05066v4 | 两处背景引文分别指向逆合成预测和语言模型解码论文 | [PDF](papers/R261005066.pdf) · [核验](checks/R261005066.py) |
