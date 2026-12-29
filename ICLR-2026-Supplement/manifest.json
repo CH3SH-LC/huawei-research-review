@@ -1,5 +1,166 @@
 [
  {
+  "id": "I023",
+  "uid": "H366B0F4680303B",
+  "venue": "ICLR",
+  "title": "ATTS: Asynchronous Test-Time Scaling via Conformal Prediction",
+  "authors": "Jing Xiong; Qiujiang Chen; Fanghua Ye; Zhongwei Wan; Chuanyang Zheng; Chenyang Zhao; Hui Shen; Alexander Hanbo Li; Chaofan Tao; Haochen Tan; Haoli Bai; Lifeng Shang; Lingpeng Kong; Ngai Wong",
+  "doi": "",
+  "record": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/48c292f57f37569241ea9191a507031d-Abstract-Conference.html",
+  "publisher_pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/48c292f57f37569241ea9191a507031d-Paper-Conference.pdf",
+  "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/48c292f57f37569241ea9191a507031d-Paper-Conference.pdf",
+  "obtained": "2026-12-26T16:18:54+00:00",
+  "sha256": "10a2a18eb2d7d43abccaa0a04c31198f97ec772aeca041bb0a6497785548ecf4",
+  "pages": 22,
+  "size": 868176,
+  "tier": 1,
+  "review": "reports/I023.md",
+  "paper": "papers/I023.pdf",
+  "check": "checks/I023.py",
+  "clips": [
+   {
+    "file": "evidence/I023/01-p1.png",
+    "page": 1,
+    "box": [
+     98.0,
+     21.0,
+     516.0,
+     450.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I023/02-p3.png",
+    "page": 3,
+    "box": [
+     98.0,
+     159.0,
+     515.0,
+     742.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I023/03-p4.png",
+    "page": 4,
+    "box": [
+     99.0,
+     74.0,
+     515.0,
+     303.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I023/04-p5.png",
+    "page": 5,
+    "box": [
+     99.0,
+     357.0,
+     516.0,
+     744.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I023/05-p6.png",
+    "page": 6,
+    "box": [
+     99.0,
+     277.0,
+     516.0,
+     740.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I023/06-p18.png",
+    "page": 18,
+    "box": [
+     97.0,
+     270.0,
+     516.0,
+     676.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I023/07-p20.png",
+    "page": 20,
+    "box": [
+     97.0,
+     301.0,
+     516.0,
+     746.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I023/08-p21.png",
+    "page": 21,
+    "box": [
+     98.0,
+     76.0,
+     516.0,
+     356.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ICLR 2026 PDF",
+    "https://proceedings.iclr.cc/paper_files/paper/2026/file/48c292f57f37569241ea9191a507031d-Paper-Conference.pdf"
+   ],
+   [
+    "ICLR 2026 · publication record",
+    "https://iclr.cc/virtual/2026/poster/10008898"
+   ]
+  ],
+  "zh": {
+   "heading": "按式 (13) 和 (15) 构造的候选集，真值覆盖率可以低于定理 1 的保证",
+   "aff": "第 1 页 Hanbo Li、Chaofan Tao、Haochen Tan、Haoli Bai、Lifeng Shang 标注单位 3，华为技术有限公司。核查的是 ICLR 2026 会议正式版。",
+   "where": "第 3 页式 (7) 讨论真值，第 4 页另谈候选位置。第 5 页式 (12)–(13) 给出打分和在线校准，第 6 页式 (15)–(16) 给出集合和采样。第 18 页式 (17) 复述 p 值。第 20 页命题 3 要求整批同时覆盖，第 21 页定理 1 式 (45) 要求随机一个输入的真值覆盖概率至少为 1−α。",
+   "finding": "按式 (13)、(17) 的下标，对测试集预采样的 n×m 个分数计数。若有 r 个分数不小于当前分数，含自身和同分项，则 p=(1+r)/(nm+1)。式 (15) 保留 p>α 的候选。定理 1 要求输入与真值对可交换，式 (45) 没有分数互异的条件。下例连所有候选分数也可交换，但真值对应的位置不等于随机候选位置。",
+   "method": "**独立抽样。** 令 n=2、m=3、α=1/3。将两个问题等概率换序，两者唯一正确答案均为 A。对每个问题，草稿分布均在三个单符号 A、B、C 上均匀，每行独立抽三次。第 3 页式 (3) 下方称 −ℓ 为负对数似然损失。照此字面取式 (12) 的分数为 −log q，目标分布取 (0.1,0.3,0.6)，A 分数最高。若 ℓ 本身为损失而分数是 log q，则改取 (0.6,0.3,0.1)，分数排序相同。六次独立同分布，符合式 (16)。随机行最初含 A 的概率为 1−(2/3)³=19/27。六次共出现一个 A 的概率为 6×(1/3)×(2/3)⁵=64/243，此时 A 的 p=2/7，被排除。若有至少两个 A，各自的 p≥3/7，都会保留。随机行以 1/2 的概率是唯一 A 所在行，故最终覆盖率为 19/27−32/243=139/243，低于 2/3。脚本枚举 729 种等可能抽样。\n\n**分数互异且每题恰有一个正确候选。** 单独检验命题 3，取 n=4、m=1，等概率排列四个问题，草稿对每题必定生成唯一真值。给这四个真值不同的目标概率，例如 0.2、0.4、0.6、0.8，剩余概率给另一个符号。各行分数可交换且互异。两种打分方向的四个 p 值都是 2/5、3/5、4/5、1，与式 (19) 的离散均匀分布不符。自身计数再加 1 使 p 至少为 2/(nm+1)，而式 (19) 却给 1/(nm+1) 正概率。证明再把已计入的分数追加一次，并按升序累计。以四个分数中最高者为例，追加后该值占最后两位，按式 (21) 累计至此为 5/5，而式 (17) 给出 2/5。α=9/20 时，随机一行覆盖率为 3/4，整批同时覆盖概率却为 0，小于式 (35) 的 11/20。式 (37) 将这两个事件的概率等同。另取 α=1/8，式 (36) 的下界为 1−1/8+1/4=9/8，超过 1。",
+   "effect": "定理 1 的真值覆盖保证和命题 3 的同时覆盖保证均不能从所列条件推出。第一例每题真值唯一，但抽样时它可能缺席或重复。第 20 页证明式 (37) 时另说 m 个假设恰有一个为真。若要求每行恰有一个正确候选，第一例不检验这种附加条件下的式 (45)。第二例满足该条件，专门检验整批断言，随机行在此例仍满足下界。",
+   "limits": "按第 5 页在线预采样和式 (13)、(15)、(17)、(45) 的集合定义核验。按式 (14) 对候选排序不改变集合。第 6 页 Verification 又把集合内称作拒绝项，本核验只讨论真值属于集合的事件。独立留出的校准分数、改变求和范围或专门约束真值排名会改变问题。未测试速度、实际准确率或推理系统。"
+  },
+  "en": {
+   "heading": "The set in (13) and (15) can cover the true answer less often than Theorem 1 guarantees",
+   "aff": "Page 1 marks Hanbo Li, Chaofan Tao, Haochen Tan, Haoli Bai and Lifeng Shang with affiliation 3, Huawei Technologies Co., Ltd. This is the ICLR 2026 proceedings version.",
+   "where": "Equation (7) on page 3 concerns the truth. Page 4 also discusses candidate positions. Equations (12)–(13) on page 5 define scoring and online calibration. Equations (15)–(16) on page 6 specify the set and sampling. Equation (17) on page 18 repeats the p-value. Proposition 3 on page 20 requires simultaneous coverage. Theorem 1, (45) on page 21, requires at least 1−α coverage of the truth for a random input.",
+   "finding": "Use the n×m presampled scores in the sums in (13) and (17). If r scores are at least as large as the current score, counting itself and ties, then p=(1+r)/(nm+1). Equation (15) includes candidates with p>α. Theorem 1 assumes exchangeable input–truth pairs. Equation (45) has no distinctness condition. Even all candidate scores are exchangeable in the first example. The position of the truth need not behave like a random candidate position.",
+   "method": "**Independent draws.** Take n=2, m=3 and α=1/3. Randomly order two questions with the same unique correct answer A. For either question draw three independent one-token candidates uniformly from A, B and C. Below (3) page 3 describes −ℓ as negative log-likelihood loss. Taking the score in (12) literally as −log q, set target probabilities to (0.1,0.3,0.6), giving A the highest score. If ℓ itself is the loss so the score is log q, use (0.6,0.3,0.1) for the same order. All six draws are independent and identically distributed, satisfying (16). A random row initially contains A with probability 1−(2/3)³=19/27. Exactly one A occurs across all six draws with probability 6×(1/3)×(2/3)⁵=64/243. That A has p=2/7 and is excluded. With at least two copies, each has p≥3/7 and stays. A random row contains the singleton with probability 1/2 conditional on that event. Coverage is therefore 19/27−32/243=139/243, below 2/3. The script enumerates all 729 equally likely samples.\n\n**Distinct scores and exactly one correct candidate per question.** To check Proposition 3 separately, use n=4 and m=1. Uniformly permute four questions. The draft always produces the sole true answer for each. Give the respective truths target probabilities 0.2, 0.4, 0.6 and 0.8, assigning the remaining probability to another token. Scores are distinct and exchangeable. Both scoring conventions give p-values 2/5, 3/5, 4/5 and 1, contradicting the discrete uniform law in (19). Counting the candidate itself and adding one gives p≥2/(nm+1), while (19) assigns positive mass to 1/(nm+1). The proof appends the same score again and accumulates counts in ascending order. For the highest of the four scores the two copies occupy the last two positions. The cumulative fraction in (21) is 5/5, while (17) gives 2/5. At α=9/20 random-row coverage is 3/4, but simultaneous coverage is zero, below the 11/20 bound in (35). Equation (37) identifies the probabilities of these two events. Separately, for α=1/8, the lower bound in (36) is 1−1/8+1/4=9/8, greater than one.",
+   "effect": "The truth-coverage claim of Theorem 1 and the simultaneous guarantee of Proposition 3 do not follow under the printed conditions. The first example allows the unique correct answer to be missed or repeated. The proof of (37) on page 20 says exactly one of m hypotheses is true. If one requires exactly one correct candidate in every row, the first example does not address (45) with that extra restriction. The second example meets that condition and tests simultaneous coverage. Its marginal coverage still meets the bound.",
+   "limits": "This check uses online presampling on page 5 and set membership as defined by (13), (15), (17) and (45). Sorting candidates as in (14) preserves membership. The Verification paragraph on page 6 also calls members rejected. Only membership is assessed. Held-out calibration, different summation ranges or extra assumptions on the rank of the truth would require separate analysis. No speed or model-performance claim was tested."
+  }
+ },
+ {
   "id": "I050",
   "uid": "H67DF7713E6C76A",
   "venue": "ICLR",
@@ -569,6 +730,125 @@
   }
  },
  {
+  "id": "I006",
+  "uid": "H125A38C84F4A36",
+  "venue": "ICLR",
+  "title": "CoRA: Boosting Time Series Foundation Models for Multivariate Forecasting through Correlation-aware Adapter",
+  "authors": "Hanyin Cheng; Xingjian Wu; Yang Shu; Zhongwen Rao; Lujia Pan; Bin Yang; Chenjuan Guo",
+  "doi": "",
+  "record": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ae3e173398d6e43fea63cbcc16fbaa98-Abstract-Conference.html",
+  "publisher_pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ae3e173398d6e43fea63cbcc16fbaa98-Paper-Conference.pdf",
+  "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ae3e173398d6e43fea63cbcc16fbaa98-Paper-Conference.pdf",
+  "obtained": "2026-12-26T16:23:14+00:00",
+  "sha256": "656e7d70985be059aa88e47cb84a67715b42feeef8dc302b81f5a33766b04d43",
+  "pages": 24,
+  "size": 2295086,
+  "tier": 2,
+  "review": "reports/I006.md",
+  "paper": "papers/I006.pdf",
+  "check": "checks/I006.py",
+  "clips": [
+   {
+    "file": "evidence/I006/01-p1.png",
+    "page": 1,
+    "box": [
+     97.0,
+     20.0,
+     520.0,
+     244.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I006/02-p5.png",
+    "page": 5,
+    "box": [
+     99.0,
+     365.0,
+     515.0,
+     653.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I006/03-p8.png",
+    "page": 8,
+    "box": [
+     99.0,
+     129.0,
+     514.0,
+     302.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I006/04-p18.png",
+    "page": 18,
+    "box": [
+     98.0,
+     393.0,
+     515.0,
+     738.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I006/05-p19.png",
+    "page": 19,
+    "box": [
+     98.0,
+     75.0,
+     514.0,
+     444.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ICLR 2026 PDF",
+    "https://proceedings.iclr.cc/paper_files/paper/2026/file/ae3e173398d6e43fea63cbcc16fbaa98-Paper-Conference.pdf"
+   ],
+   [
+    "ICLR 2026 · publication record",
+    "https://iclr.cc/virtual/2026/poster/10010200"
+   ]
+  ],
+  "zh": {
+   "heading": "定理 2 的绝对误差等式右端可能为负，证明中的截断误差也可随阶数增大",
+   "aff": "第 1 页 Zhongwen Rao 与 Lujia Pan 的单位 2 是 Huawei Noah’s Ark Lab。原件为 ICLR 2026 会议正式版。",
+   "where": "第 5 页式 (1)–(2) 定义多项式。第 8 页定理 2 式 (15) 将绝对误差等同于泰勒余项。第 18 页附录 C.2 还称拟合误差随最高次数增加而减小。第 19 页由式 (27) 过渡到 (28) 和 (29)，只在左端加入绝对值。",
+   "finding": "令一个标量分量的真实函数为 F(q)=1/2+q²/8−q³/4，取 q=1/2。它是光滑多项式，可在所有时刻保持相同，所需输入不依赖时间变化。例如在局部平稳条件下固定这一分量，或将它用作两变量平稳序列的相关系数。在 |q|≤1 上它落在 [1/8,7/8] 内。按证明取麦克劳林系数，F(1/2)=1/2，一阶截断值为 1/2，二阶为 17/32。绝对误差从 0 增到 1/32。",
+   "method": "取 K=2，任意余项点 ξ 都有 F‴(ξ)=−3/2。右端为 (−3/2)×(1/2)³/3!=−1/32。这个值等于式 (27) 的有符号差，却不可能等于式 (28) 和 (29) 左端的正数。给右端也加绝对值可修正符号，不能消除上面的逐阶反例。另见第 5 页，系数向量从 C₀ 到 C_K 共 K+1 列，文中将其拼成的矩阵写为 N×K，K=2 时即三列与两列之差。",
+   "effect": "定理所列等式和证明中的逐阶误差说法无法按原样成立。去掉符号问题后，仍须区分固定展开的截断误差与重新选取系数后的最优误差。",
+   "limits": "这里没有否定高阶多项式的逼近能力。若可在每个阶数重新求最优系数，扩大函数类可以保留此前解，最优误差可以不增。没有推断实验中实际拟合系数的误差。"
+  },
+  "en": {
+   "heading": "Theorem 2 equates absolute error with a possibly negative quantity, and truncation error can rise with degree",
+   "aff": "Page 1 assigns Zhongwen Rao and Lujia Pan to affiliation 2, Huawei Noah’s Ark Lab. The source is the ICLR 2026 proceedings paper.",
+   "where": "Equations (1)–(2) on page 5 define the polynomial. Equation (15) of Theorem 2 on page 8 identifies absolute error with a Taylor remainder. Appendix C.2 on page 18 says fitting error decreases with degree. Moving from (27) to (28) and (29) on page 19 adds absolute values only on the left.",
+   "finding": "Use the scalar component F(q)=1/2+q²/8−q³/4 at q=1/2. This smooth polynomial can stay fixed over time. It requires no temporal change. For instance, the component may be held constant under local stationarity or used as the correlation of a stationary pair. For |q|≤1 its values stay within [1/8,7/8]. Using the Maclaurin coefficients in the proof gives F(1/2)=1/2, a first-degree truncation of 1/2 and a second-degree truncation of 17/32. Absolute error rises from zero to 1/32.",
+   "method": "For K=2, F‴(ξ)=−3/2 at every possible remainder point. The right side is (−3/2)×(1/2)³/3!=−1/32. This is the signed difference in (27), but cannot equal the positive left side in (28) or (29). Taking the absolute value on both sides repairs the sign while leaving the degree example intact. Separately, page 5 collects coefficient vectors C₀ through C_K into a matrix labeled N×K. They give K+1 columns, three versus two at K=2.",
+   "effect": "The printed identity and the decreasing-error claim for the expansion do not hold in this generality. Even with the sign corrected, a fixed Taylor truncation and a best fit with reoptimized coefficients have different error behavior.",
+   "limits": "The example does not dispute polynomial approximation. Reoptimizing at each degree over nested classes allows the previous solution to be retained, so optimal error need not increase. No claim is made about the error of the fitted experimental coefficients."
+  }
+ },
+ {
   "id": "I019",
   "uid": "H25295097A7223A",
   "venue": "ICLR",
@@ -917,6 +1197,125 @@
    "method": "Consider one layer, two heads, two positions and one key component. Give the heads position values (1, 3) and (5, 7). Averaging all four entries gives 4. Keeping the heads separate and summing positions gives (4, 12), which even has a different dimension.",
    "effect": "The two descriptions yield inputs of different shapes and magnitudes for the difficulty predictor. Reproducing the stated setup calls for the convention in §6.2 and Table 6.",
    "limits": "The methodology may be a summary, but it does not identify a change in pooling. This check does not establish which rule produced the reported scores."
+  }
+ },
+ {
+  "id": "I057",
+  "uid": "H76FA2E7B489AC7",
+  "venue": "ICLR",
+  "title": "OCR-Reasoning Benchmark: Unveiling the True Capabilities of MLLMs in Complex Text-Rich Image Reasoning",
+  "authors": "Mingxin Huang; Yongxin Shi; Dezhi Peng; Songxuan Lai; Zecheng Xie; Lianwen Jin",
+  "doi": "",
+  "record": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/f97eefb5e158cc6f64c7883cf4afc6d3-Abstract-Conference.html",
+  "publisher_pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/f97eefb5e158cc6f64c7883cf4afc6d3-Paper-Conference.pdf",
+  "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/f97eefb5e158cc6f64c7883cf4afc6d3-Paper-Conference.pdf",
+  "obtained": "2026-12-26T16:15:29+00:00",
+  "sha256": "7d24b97b5a6c083dc94bb1790a19ef937160f6af36d18a63554a7428fce201f9",
+  "pages": 20,
+  "size": 4490980,
+  "tier": 2,
+  "review": "reports/I057.md",
+  "paper": "papers/I057.pdf",
+  "check": "checks/I057.py",
+  "clips": [
+   {
+    "file": "evidence/I057/01-p1.png",
+    "page": 1,
+    "box": [
+     98.0,
+     18.0,
+     514.0,
+     196.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I057/02-p5.png",
+    "page": 5,
+    "box": [
+     97.0,
+     280.0,
+     512.0,
+     513.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I057/03-p5.png",
+    "page": 5,
+    "box": [
+     99.0,
+     646.0,
+     516.0,
+     740.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I057/04-p6.png",
+    "page": 6,
+    "box": [
+     97.0,
+     233.0,
+     514.0,
+     478.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I057/05-p7.png",
+    "page": 7,
+    "box": [
+     95.0,
+     75.0,
+     519.0,
+     359.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ICLR 2026 PDF",
+    "https://proceedings.iclr.cc/paper_files/paper/2026/file/f97eefb5e158cc6f64c7883cf4afc6d3-Paper-Conference.pdf"
+   ],
+   [
+    "ICLR 2026 · publication record",
+    "https://iclr.cc/virtual/2026/poster/10008722"
+   ]
+  ],
+  "zh": {
+   "heading": "六类占比逐项取整后至少需要 1,070 道题，超过公布的 1,069 题",
+   "aff": "第 1 页 Dezhi Peng、Songxuan Lai、Zecheng Xie 标注单位 2，Huawei Technologies Co., Ltd。",
+   "where": "第 5 页表 1、图 4 和 Data Taxonomy，第 6 页第 3.2 节，第 7 页表 2。",
+   "finding": "表 1 列出 1,069 道题。按分类说明，三名标注者各自为每道题选一类，再投票确定最终类别。按第 6 页顺序，空间、数值、逻辑、数学、多学科知识、枚举六类占比分别为 10.0%、37.0%、12.8%、10.2%、13.5%、16.7%。各项独立四舍五入后合计 100.2% 本可由舍入造成，但这里还必须对应整数题数。",
+   "method": "对每个占比 r，枚举满足 |100k/1069−r|≤0.05 的整数 k，连两端都允许。六类允许的题数依次为 107、395 或 396、137、109、144、178 或 179。取各项最小值相加已得 1,070。",
+   "effect": "该分布不能按给定总量和单标签规则还原。若表 2 总准确率也按同一题集逐题等权汇总，Keye-VL-8B 行还可交叉检验。按表头重排类别，即便每个占比和每项分类准确率都下调 0.05 个百分点，乘积求和仍给出总准确率下界 22.73165%，超过所列 22.6% 的舍入上限 22.65%。",
+   "limits": "确定的问题是公布的类别占比与总题数按通常取整方式不相容。表 2 检验以逐题等权为前提。不同版本、另有权重或特殊取整方法均需单独说明。不能据此指定哪一类应改或推断模型排名有误。"
+  },
+  "en": {
+   "heading": "The six category shares require at least 1,070 questions out of a reported 1,069",
+   "aff": "Page 1 lists Dezhi Peng, Songxuan Lai and Zecheng Xie under affiliation 2, Huawei Technologies Co., Ltd.",
+   "where": "Page 5, Table 1, Figure 4 and Data Taxonomy. Page 6, Section 3.2. Page 7, Table 2.",
+   "finding": "Table 1 gives 1,069 questions. Each of three annotators picks one category per example and a vote determines the final label. Page 6 reports 10.0%, 37.0%, 12.8%, 10.2%, 13.5% and 16.7% for spatial, numerical, logical, mathematical, multidisciplinary and enumerative reasoning. Independent rounding can produce a sum of 100.2%. The integer counts impose a stronger constraint.",
+   "method": "For each percentage r, enumerate integer counts k satisfying |100k/1069−r|≤0.05, allowing both endpoints. The possibilities in order are 107, 395 or 396, 137, 109, 144, and 178 or 179. The minimum counts already sum to 1,070.",
+   "effect": "The stated single-label distribution cannot be reconstructed. If Table 2 pools the same questions with equal weight, the Keye-VL-8B row provides a further check. Match the categories to the table order and reduce every share and every category accuracy by 0.05 percentage points. Even this lower bound gives 22.73165% overall, above the 22.65% rounding ceiling for the reported 22.6%.",
+   "limits": "The count discrepancy assumes ordinary rounding to the nearest tenth. The Table 2 check additionally assumes equal question weights. A different release, weighting or rounding rule would need clarification. These checks cannot identify which entry to change or establish a ranking error."
   }
  },
  {
@@ -1919,6 +2318,188 @@
   ]
  },
  {
+  "id": "I003",
+  "uid": "H106DCE8760E3E6",
+  "venue": "ICLR",
+  "title": "Multimodal LLM-assisted Evolutionary Search for Programmatic Control Policies",
+  "authors": "Qinglong Hu; Tong Xialiang; Mingxuan Yuan; Fei Liu; Zhichao Lu; Qingfu Zhang",
+  "doi": "",
+  "record": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/debdbf60e8c45811886f7623b07e75df-Abstract-Conference.html",
+  "publisher_pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/debdbf60e8c45811886f7623b07e75df-Paper-Conference.pdf",
+  "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/debdbf60e8c45811886f7623b07e75df-Paper-Conference.pdf",
+  "obtained": "2026-12-26T16:18:12+00:00",
+  "sha256": "0d357dc721a85c973349e548e4b41ecbbb204aa2f9324bd1f441f9d6301c1550",
+  "pages": 38,
+  "size": 8568767,
+  "tier": 3,
+  "review": "reports/I003.md",
+  "paper": "papers/I003.pdf",
+  "check": "checks/I003.py",
+  "clips": [
+   {
+    "file": "evidence/I003/01-p1.png",
+    "page": 1,
+    "box": [
+     100.0,
+     23.0,
+     512.0,
+     185.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I003/02-p7.png",
+    "page": 7,
+    "box": [
+     98.0,
+     77.0,
+     516.0,
+     373.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ICLR 2026 PDF",
+    "https://proceedings.iclr.cc/paper_files/paper/2026/file/debdbf60e8c45811886f7623b07e75df-Paper-Conference.pdf"
+   ],
+   [
+    "ICLR 2026 · publication record",
+    "https://iclr.cc/virtual/2026/poster/10009799"
+   ]
+  ],
+  "zh": {
+   "heading": "表 1 的说明称报告测试最佳成绩和标准误，两项测试却都只列均值",
+   "aff": "第 1 页 Xialiang Tong 和 Mingxuan Yuan 的机构 2 是 Huawei Noah’s Ark Lab, China。",
+   "where": "第 7 页第 3.2 节表 1 的两层表头、MLES 行和表下首段。",
+   "finding": "正文称就训练和测试均报告五次独立运行的平均成绩与最佳成绩，并列出均值标准误。Lunar Lander 和 Car Racing 的 Testing 表头下都只有 Average 一列。Best run 和 SEM 只出现在 Training 下。",
+   "method": "顺着两层表头读 MLES 行。登月训练三项依次为 1.090、±0.005、1.098，测试只列 0.819。赛车训练三项依次为 98.070、±0.719、100.000，测试只列 96.358。",
+   "effect": "读者无法从表 1 取得文字所说的两项测试最佳成绩或测试均值的标准误。加粗和下划线表示方法间排名，无法补出单次运行的最佳值。",
+   "limits": "仅核对表 1 报告了什么。所列均值和实际运行次数不在这项判断之内。"
+  },
+  "en": {
+   "heading": "Table 1 gives only the mean for each test task despite describing best runs and standard errors",
+   "aff": "Page 1 assigns Xialiang Tong and Mingxuan Yuan to affiliation 2, Huawei Noah’s Ark Lab, China.",
+   "where": "Page 7, Section 3.2, Table 1. Compare the grouped headers and MLES row with the first paragraph below the table.",
+   "finding": "The paragraph says average and best performance over five independent runs are reported for both training and testing, along with the standard error of the mean. In Lunar Lander and Car Racing alike, Testing contains only Average. Best run and SEM appear under Training alone.",
+   "method": "Follow the grouped headers across the MLES row. Lunar Lander lists 1.090, ±0.005 and 1.098 for training, then 0.819 alone for testing. Car Racing lists 98.070, ±0.719 and 100.000 for training, then 96.358 alone for testing.",
+   "effect": "Table 1 cannot supply either test task’s best run or test standard error. Bold and underlined entries rank methods and do not recover the best individual run.",
+   "limits": "This finding concerns the description of Table 1. It makes no determination about the reported means or how many runs were performed."
+  }
+ },
+ {
+  "id": "I018",
+  "uid": "H246BA9F2F80639",
+  "venue": "ICLR",
+  "title": "CollectiveKV: Decoupling and Sharing Collaborative Information in Sequential Recommendation",
+  "authors": "Jingyu Li; Zhaocheng Du; Qianhui Zhu; kaiyuan Li; Zhicheng Zhang; Song-Li Wu; Chaolang Li; Pengwen Dai",
+  "doi": "",
+  "record": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4078c8b648dc107aedbdf561dd4edc2a-Abstract-Conference.html",
+  "publisher_pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/4078c8b648dc107aedbdf561dd4edc2a-Paper-Conference.pdf",
+  "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/4078c8b648dc107aedbdf561dd4edc2a-Paper-Conference.pdf",
+  "obtained": "2026-12-26T16:22:14+00:00",
+  "sha256": "906f2062fec4687d2ba6373db01ff86254e5e330c293f1a50a070e389a1eb09f",
+  "pages": 16,
+  "size": 972200,
+  "tier": 3,
+  "review": "reports/I018.md",
+  "paper": "papers/I018.pdf",
+  "check": "checks/I018.py",
+  "clips": [
+   {
+    "file": "evidence/I018/01-p1.png",
+    "page": 1,
+    "box": [
+     99.0,
+     20.0,
+     514.0,
+     247.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I018/02-p6.png",
+    "page": 6,
+    "box": [
+     97.0,
+     75.0,
+     513.0,
+     198.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I018/03-p6.png",
+    "page": 6,
+    "box": [
+     98.0,
+     582.0,
+     518.0,
+     727.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I018/04-p7.png",
+    "page": 7,
+    "box": [
+     98.0,
+     257.0,
+     515.0,
+     386.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ICLR 2026 PDF",
+    "https://proceedings.iclr.cc/paper_files/paper/2026/file/4078c8b648dc107aedbdf561dd4edc2a-Paper-Conference.pdf"
+   ],
+   [
+    "ICLR 2026 · publication record",
+    "https://iclr.cc/virtual/2026/poster/10009882"
+   ]
+  ],
+  "zh": {
+   "heading": "同一段延迟分析将索引操作的维度从 g 换成了 c",
+   "aff": "第 1 页 Zhaocheng Du 标注单位 2，即 Huawei Noah’s Ark Lab。原件为 ICLR 2026 会议正式版。",
+   "where": "第 6 页式 (6) 上方和式 (7) 前后，第 6 页末至第 7 页 §4.4。对照第 7 页延迟分析末两段的 T_index 参数。",
+   "finding": "第 6 页把共享部分的维度记作 d_g，并给出 d_a=d_u+d_g。第 7 页将从全局池索引的延迟记为 T_index(s d_g)，也将共享部分大小写成 s d_g。紧接着的汇总式把同一项写成 T_index(s d_c)。",
+   "method": "只比较索引项。定义和汇总式都描述把共享部分从全局池取出，期间没有定义 d_c 或说明尺寸变换。第 6 页 K_c、V_c 的下标 c 表示共享张量，这两个张量的末维写的是 d_g。脚本逐字定位第 7 页两处记号。",
+   "effect": "汇总式引入了未解释的维度符号。沿用本段定义即可读成 s d_g。",
+   "limits": "仅涉及符号衔接。未据此推断实现的索引大小有误或表 2 的实测延迟有误。"
+  },
+  "en": {
+   "heading": "The indexing dimension switches from g to c within the latency analysis",
+   "aff": "Page 1 marks Zhaocheng Du with affiliation 2, Huawei Noah’s Ark Lab. This is the ICLR 2026 proceedings version.",
+   "where": "See the definitions around (6) and (7) on page 6 and section 4.4 across pages 6–7. Compare the two arguments of T_index at the end of that section on page 7.",
+   "finding": "Page 6 denotes the shared dimension by d_g and gives d_a=d_u+d_g. Page 7 writes the pool lookup latency as T_index(s d_g) and the collective size as s d_g. The summary immediately below writes the same term as T_index(s d_c).",
+   "method": "Isolate the lookup term. Both passages refer to retrieving the collective part from the global pool. No intervening definition of d_c or change of size is given. The subscript c in K_c and V_c on page 6 labels the collective tensors, whose last dimension is written d_g. The script locates both expressions on page 7.",
+   "effect": "The summary introduces an unexplained dimension symbol. Carrying the definition through gives s d_g.",
+   "limits": "This is a notation issue only. It does not show a wrong lookup size in the implementation or an error in measured latencies in Table 2."
+  }
+ },
+ {
   "id": "I044",
   "uid": "H6154D571DAF3F3",
   "venue": "ICLR",
@@ -2021,6 +2602,293 @@
    "method": "Reading top to bottom, the four exceptions in Table 1 are 95.8/96.4, 86.9/88.4, 98.9/99.4 and 72.1/74.0. In Table 2 the other four rows place the larger number on top. Both full-model FOLIO 8B entries on page 17 give 81%.",
    "effect": "Interpreting upper and lower limits by their positions would reverse five pairs. Readers can recover the bounds by ordering the values. The method label also needs correction.",
    "limits": "The endpoints remain readable. This check does not assess interval estimation or the significance tests."
+  }
+ },
+ {
+  "id": "I046",
+  "uid": "H61EF03C4B7D257",
+  "venue": "ICLR",
+  "title": "ToolACE-MT: Non-Autoregressive Generation for Agentic Multi-Turn Interaction",
+  "authors": "Xingshan Zeng; Weiwen Liu; Lingzhi Wang; Liangyou Li; Fei Mi; Yasheng Wang; Lifeng Shang; Xin Jiang; Qun Liu",
+  "doi": "",
+  "record": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/065cb28127caf25d9f186f5460d7bb9c-Abstract-Conference.html",
+  "publisher_pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/065cb28127caf25d9f186f5460d7bb9c-Paper-Conference.pdf",
+  "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/065cb28127caf25d9f186f5460d7bb9c-Paper-Conference.pdf",
+  "obtained": "2026-12-26T16:18:24+00:00",
+  "sha256": "cd9879161998113971eb4724c5bc34ea8ecad6b4b1891da856d8fb8508929478",
+  "pages": 24,
+  "size": 602397,
+  "tier": 3,
+  "review": "reports/I046.md",
+  "paper": "papers/I046.pdf",
+  "check": "checks/I046.py",
+  "clips": [
+   {
+    "file": "evidence/I046/01-p1.png",
+    "page": 1,
+    "box": [
+     97.0,
+     23.0,
+     516.0,
+     198.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I046/02-p14.png",
+    "page": 14,
+    "box": [
+     99.0,
+     80.0,
+     514.0,
+     256.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ICLR 2026 PDF",
+    "https://proceedings.iclr.cc/paper_files/paper/2026/file/065cb28127caf25d9f186f5460d7bb9c-Paper-Conference.pdf"
+   ],
+   [
+    "ICLR 2026 · publication record",
+    "https://iclr.cc/virtual/2026/poster/10010073"
+   ]
+  ],
+  "zh": {
+   "heading": "表 6 的最终选择栏漏写字母，首页还有一位作者未标机构序号",
+   "aff": "第 1 页 Xingshan Zeng、Liangyou Li、Fei Mi、Lifeng Shang、Xin Jiang 和 Qun Liu 的机构 1 为 Huawei Technologies Co., Ltd。只按明确上标确认署名。",
+   "where": "第 1 页作者名单和三项单位，第 14 页附录 A 表 6。",
+   "finding": "表 6 将最终选择一栏写成 Final Selction。同一表头左侧是 Selection Ranges。首页九位作者中八位有机构序号，Yasheng Wang 一名后未见对应序号。",
+   "method": "在原版页面比对 Selection 与 Selction，后者在 l 后缺 e。再看首页从 Fei Mi 到 Lifeng Shang 的三个人名，前后两人均有上标 1，中间一人没有可见上标。",
+   "effect": "表头仍可读。读者可以按首页确认其他作者的署名，无法仅凭相邻两人的上标判断未编号作者的单位。",
+   "limits": "只记录可见排印情况。作者可能未列所属机构，不假定应填哪个编号，也不据此判断超参数或实验结果。"
+  },
+  "en": {
+   "heading": "Table 6 misspells Selection, and one name on page 1 has no affiliation number",
+   "aff": "Page 1 assigns Xingshan Zeng, Liangyou Li, Fei Mi, Lifeng Shang, Xin Jiang and Qun Liu to affiliation 1, Huawei Technologies Co., Ltd. This attribution relies only on explicit markers.",
+   "where": "The author line and three affiliations on page 1, and Appendix A, Table 6 on page 14.",
+   "finding": "The final column of Table 6 reads Final Selction. The preceding header reads Selection Ranges. Eight of the nine authors on page 1 have numbered affiliations. There is no visible number after Yasheng Wang.",
+   "method": "Compare Selection and Selction in the same header. The latter omits the e after l. On page 1, Fei Mi and Lifeng Shang both carry superscript 1. The intervening name has no visible marker.",
+   "effect": "The column remains readable. Readers can verify the marked affiliations but cannot infer the unmarked author’s affiliation from the adjacent names.",
+   "limits": "This is a typesetting observation. The author may have no listed affiliation. No number is inferred and no conclusion follows about hyperparameters or performance."
+  }
+ },
+ {
+  "id": "I048",
+  "uid": "H64663780472341",
+  "venue": "ICLR",
+  "title": "One Demo Is All It Takes: Planning Domain Derivation with LLMs from A Single Demonstration",
+  "authors": "Jinbang Huang; Yixin Xiao; Zhanguang Zhang; Mark Coates; Jianye HAO; Yingxue Zhang",
+  "doi": "",
+  "record": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/052483e6d5097f8d1892f04bfc90da41-Abstract-Conference.html",
+  "publisher_pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/052483e6d5097f8d1892f04bfc90da41-Paper-Conference.pdf",
+  "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/052483e6d5097f8d1892f04bfc90da41-Paper-Conference.pdf",
+  "obtained": "2026-12-26T16:16:57+00:00",
+  "sha256": "191db783e1ac7131bf606f95d7848c88d7a4fdf2d0cbf7940e2e3f00de903f4e",
+  "pages": 42,
+  "size": 2933667,
+  "tier": 3,
+  "review": "reports/I048.md",
+  "paper": "papers/I048.pdf",
+  "check": "checks/I048.py",
+  "clips": [
+   {
+    "file": "evidence/I048/01-p1.png",
+    "page": 1,
+    "box": [
+     98.0,
+     22.0,
+     515.0,
+     208.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I048/02-p30.png",
+    "page": 30,
+    "box": [
+     96.0,
+     74.0,
+     515.0,
+     381.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I048/03-p33.png",
+    "page": 33,
+    "box": [
+     100.0,
+     202.0,
+     515.0,
+     373.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I048/04-p42.png",
+    "page": 42,
+    "box": [
+     101.0,
+     76.0,
+     517.0,
+     270.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ICLR 2026 PDF",
+    "https://proceedings.iclr.cc/paper_files/paper/2026/file/052483e6d5097f8d1892f04bfc90da41-Paper-Conference.pdf"
+   ],
+   [
+    "ICLR 2026 · publication record",
+    "https://iclr.cc/virtual/2026/poster/10008922"
+   ]
+  ],
+  "zh": {
+   "heading": "表 6 两列都标为 o1-TAMP，附录 B.21 另将骨干模型对比指向表 8",
+   "aff": "第 1 页 Jinbang Huang、Yixin Xiao、Zhanguang Zhang、Jianye Hao 和 Yingxue Zhang 均标注单位 1，Huawei Noah’s Ark Lab。",
+   "where": "第 30 页 B.6 和表 6，第 33 页表 8，第 42 页 B.21 和表 19。",
+   "finding": "B.6 比较 o1-TAMP 和 R1-TAMP 的规划耗时。表 6 的最后两列都写作 o1-TAMP，却分别给出 Stack 用时 39.22 和 211.40 秒、Rearrangement 用时 92.83 和 337.10 秒。B.21 描述换用 Qwen3-4B、Qwen3-8B 与 GPT-4o 比较的结果，却指向表 8。",
+   "method": "核对表 6 四行的列名和数值。再比较两处表头，表 8 列的是 25 秒时限下不同规划方法的成功率，表 19 才按上述三种骨干模型列出结果。",
+   "effect": "仅凭表头不能将两列用时分别归给两种方法。核对骨干模型结果需转到表 19。",
+   "limits": "只判定列名重复和表号误引。不替作者决定哪一列应改名，也不据此否定耗时或成功率。"
+  },
+  "en": {
+   "heading": "Table 6 labels both timing columns o1-TAMP, and B.21 points to the wrong backbone comparison",
+   "aff": "Page 1 assigns Jinbang Huang, Yixin Xiao, Zhanguang Zhang, Jianye Hao and Yingxue Zhang to affiliation 1, Huawei Noah’s Ark Lab.",
+   "where": "Page 30, B.6 and Table 6. Page 33, Table 8. Page 42, B.21 and Table 19.",
+   "finding": "B.6 compares planning times for o1-TAMP and R1-TAMP. Both final columns of Table 6 read o1-TAMP. They give 39.22 and 211.40 seconds for Stack and 92.83 and 337.10 seconds for Rearrangement. B.21 cites Table 8 for a comparison of Qwen3-4B and Qwen3-8B against GPT-4o.",
+   "method": "Check all four rows under the repeated headers. Table 8 compares planning methods under a 25-second limit. Table 19 lists the three backbones described in B.21.",
+   "effect": "The headers alone cannot identify the two timing series. Readers checking the backbone comparison need Table 19.",
+   "limits": "The finding concerns the repeated label and the cross-reference. It leaves the column assignment open and makes no claim about the validity of the measurements."
+  }
+ },
+ {
+  "id": "I051",
+  "uid": "H6C10572F126852",
+  "venue": "ICLR",
+  "title": "BLADE: Block-Sparse Attention Meets Step Distillation for Efficient Video Generation",
+  "authors": "Youping Gu; XIAOLONG LI; Yuhao Hu; Chen Minqi; Bohan Zhuang",
+  "doi": "",
+  "record": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/5bcb807ae43ad0851a6ba6162a866404-Abstract-Conference.html",
+  "publisher_pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/5bcb807ae43ad0851a6ba6162a866404-Paper-Conference.pdf",
+  "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/5bcb807ae43ad0851a6ba6162a866404-Paper-Conference.pdf",
+  "obtained": "2026-12-26T16:18:18+00:00",
+  "sha256": "3c332c42e882417f4d5efb72e48803a772fe7ea9aa9137255d65bdd7b7983737",
+  "pages": 25,
+  "size": 22720784,
+  "tier": 3,
+  "review": "reports/I051.md",
+  "paper": "papers/I051.pdf",
+  "check": "checks/I051.py",
+  "clips": [
+   {
+    "file": "evidence/I051/01-p1.png",
+    "page": 1,
+    "box": [
+     98.0,
+     20.0,
+     516.0,
+     168.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I051/02-p7.png",
+    "page": 7,
+    "box": [
+     97.0,
+     75.0,
+     514.0,
+     224.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I051/03-p14.png",
+    "page": 14,
+    "box": [
+     97.0,
+     298.0,
+     515.0,
+     477.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I051/04-p20.png",
+    "page": 20,
+    "box": [
+     97.0,
+     242.0,
+     515.0,
+     382.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ICLR 2026 PDF",
+    "https://proceedings.iclr.cc/paper_files/paper/2026/file/5bcb807ae43ad0851a6ba6162a866404-Paper-Conference.pdf"
+   ],
+   [
+    "ICLR 2026 · publication record",
+    "https://iclr.cc/virtual/2026/poster/10009809"
+   ]
+  ],
+  "zh": {
+   "heading": "表 5 将小数表示的稀疏率标成百分数",
+   "aff": "第 1 页 Yuhao Hu、Minqi Chen 的单位 2 为 Central Media Technology Institute, Huawei Technologies。",
+   "where": "第 7 页表 1、第 14 页表 5、第 20 页有关稀疏率 τ 和理论耗时的推算。",
+   "finding": "表 5 的 Sparsity (%) 列依次填入 0.8、0.82、0.82。表 1 对同一 CogVideoX-5B 的 ASA G 结果使用无百分号的 Sparsity 列，稀疏率为 0.82，总分也为 0.569。",
+   "method": "按第 20 页的理论模型，耗时与 1−τ 成正比。文中以 τ=0.8 和约 440 毫秒为例，得到 88 毫秒。这对应 80% 稀疏率。按表头将 0.8 读成 0.8%，同一算式给出 436.48 毫秒。",
+   "effect": "读表时应将这些小数当作比例。若保留百分号，对应数值应为 80、82、82。",
+   "limits": "这里只核对单位。耗时算例说明全文的记数约定，不是对表 5 各配置的实测或预测。"
+  },
+  "en": {
+   "heading": "Table 5 puts fractional sparsity values under a percent heading",
+   "aff": "Page 1 lists Yuhao Hu and Minqi Chen under affiliation 2, Central Media Technology Institute, Huawei Technologies.",
+   "where": "Table 1 on page 7, Table 5 on page 14 and the theoretical timing example for sparsity τ on page 20.",
+   "finding": "Table 5 lists 0.8, 0.82 and 0.82 under Sparsity (%). Table 1 lists the same CogVideoX-5B ASA G result under Sparsity without the percent sign, again with 0.82 and a total score of 0.569.",
+   "method": "The theoretical cost on page 20 scales with 1−τ. The paper uses τ=0.8 to obtain 88 ms from about 440 ms. That calculation requires 80% sparsity. Reading 0.8 as 0.8% gives 436.48 ms in the same formula.",
+   "effect": "Read the entries as fractions. Under a percent heading the corresponding entries would be 80, 82 and 82.",
+   "limits": "This is a unit issue. The example establishes the convention used in the paper and does not measure or predict runtimes for the Table 5 configurations."
   }
  },
  {
@@ -2208,6 +3076,258 @@
    "method": "Under Definition 1 the intervention appears before the semicolon and its context follows. Page 17 lists X₁, X₂ and 27 Xᵗⱼ variables first, totaling 29. It then lists C₀ through C₆ and 50 Cᵗᵢ variables, totaling 57. Moving all 27 items exclusively to context gives 2 and 84, inconsistent with both the policy and the stated counts.",
    "effect": "Distinguish variables that can be omitted from this optimization from variables ineligible for intervention. The argument for a smaller search scope can still hold.",
    "limits": "This is a classification inconsistency. A nearby difference in a noise coefficient was also checked. Scaling the zero-mean term leaves the displayed expectation unchanged, so it is not counted as a numerical error."
+  }
+ },
+ {
+  "id": "I108",
+  "uid": "HE3189060E0C324",
+  "venue": "ICLR",
+  "title": "CHROMA: Consistent Harmonization of Multi-View Appearance via Bilateral Grid Prediction",
+  "authors": "Jisu Shin; Richard Shaw; Seunghyun Shin; Zhensong Zhang; Hae-Gon Jeon; Eduardo Pérez-Pellitero",
+  "doi": "",
+  "record": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/92f6e26483236ba4993c72c20712a37c-Abstract-Conference.html",
+  "publisher_pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/92f6e26483236ba4993c72c20712a37c-Paper-Conference.pdf",
+  "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/92f6e26483236ba4993c72c20712a37c-Paper-Conference.pdf",
+  "obtained": "2026-12-26T16:17:40+00:00",
+  "sha256": "cf0cf8631431273549393e726cd4917fbd2763e4a25e89efda0c5aa7c10f6beb",
+  "pages": 13,
+  "size": 1947327,
+  "tier": 3,
+  "review": "reports/I108.md",
+  "paper": "papers/I108.pdf",
+  "check": "checks/I108.py",
+  "clips": [
+   {
+    "file": "evidence/I108/01-p1.png",
+    "page": 1,
+    "box": [
+     97.0,
+     22.0,
+     515.0,
+     208.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I108/02-p4.png",
+    "page": 4,
+    "box": [
+     98.0,
+     78.0,
+     514.0,
+     316.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I108/03-p4.png",
+    "page": 4,
+    "box": [
+     98.0,
+     606.0,
+     514.0,
+     742.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I108/04-p5.png",
+    "page": 5,
+    "box": [
+     99.0,
+     79.0,
+     514.0,
+     171.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I108/05-p6.png",
+    "page": 6,
+    "box": [
+     98.0,
+     176.0,
+     514.0,
+     555.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ICLR 2026 PDF",
+    "https://proceedings.iclr.cc/paper_files/paper/2026/file/92f6e26483236ba4993c72c20712a37c-Paper-Conference.pdf"
+   ],
+   [
+    "ICLR 2026 · publication record",
+    "https://iclr.cc/virtual/2026/poster/10008032"
+   ]
+  ],
+  "zh": {
+   "heading": "图 2 与同页正文用 N 表示不同的帧数",
+   "aff": "第 1 页 Jisu Shin、Richard Shaw、Zhensong Zhang 和 Eduardo Pérez-Pellitero 标注机构 1，即 Huawei Noah’s Ark Lab。",
+   "where": "第 4 页图 2 及第 3.2 节 Model Processing and Outputs，第 5 页式 (2)，第 6 页式 (4)–(5) 与图 3 左侧。",
+   "finding": "图 2 图注把参考帧与 N 张源图分别列出，校正帧及置信图的下标均为 1 到 N。第 3.2 节却用同一组下标表示全部 N 帧，再从中选出一帧作为参考。式 (2) 的两组输出也都排除参考帧。",
+   "method": "以图 3 的一张参考帧和三张源图为例。按图 2 图注，N=3。按第 3.2 节的输入定义，N=4，排除参考帧后得到三张校正图。第 6 页自监督训练段又以 0 表示参考帧、1 到 N 表示其余各帧。",
+   "effect": "照搬同一个 N 会使校正帧数相差 1。核对式 (4)–(5) 对源帧的求和时，需要先分清总帧数和源帧数。",
+   "limits": "这是图注和正文的记号差异。另给源帧重新编号即可兼容两种计数，没有据此认定实现漏算或多算一帧。"
+  },
+  "en": {
+   "heading": "Figure 2 and Section 3.2 use N for different frame counts",
+   "aff": "Page 1 assigns Jisu Shin, Richard Shaw, Zhensong Zhang and Eduardo Pérez-Pellitero to affiliation 1, Huawei Noah’s Ark Lab.",
+   "where": "Page 4, Figure 2 and Section 3.2, Model Processing and Outputs. Page 5, equation (2). Page 6, equations (4)–(5) and the text beside Figure 3.",
+   "finding": "The Figure 2 caption lists a reference frame plus N source images. Both corrected frames and confidence maps run from 1 through N. Section 3.2 uses the same index range for all N frames and selects the reference from that set. Equation (2) excludes the reference from both output sets.",
+   "method": "Take the one reference and three source images drawn in Figure 3. The Figure 2 caption gives N=3. Section 3.2 gives N=4 before excluding the reference, leaving three corrected frames. The self-supervision discussion on page 6 again gives the reference index 0 and numbers the other frames from 1 to N.",
+   "effect": "Carrying one value of N between these passages changes the corrected frame count by one. Reading the sums over sources in equations (4)–(5) requires distinguishing the two counts.",
+   "limits": "This is a notation discrepancy. Reindexing the sources reconciles the counts. It does not establish that the implementation skipped or added a frame."
+  }
+ },
+ {
+  "id": "I110",
+  "uid": "HE6A308F213967E",
+  "venue": "ICLR",
+  "title": "Reasoning-Aligned Perception Decoupling for Scalable Multi-modal Reasoning",
+  "authors": "Yunhao Gou; Kai Chen; Zhili Liu; Lanqing HONG; Xin Jin; Zhenguo Li; James Kwok; Yu Zhang",
+  "doi": "",
+  "record": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/e36b276fdade9ed7f8e680cb2f1658ba-Abstract-Conference.html",
+  "publisher_pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e36b276fdade9ed7f8e680cb2f1658ba-Paper-Conference.pdf",
+  "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e36b276fdade9ed7f8e680cb2f1658ba-Paper-Conference.pdf",
+  "obtained": "2026-12-26T16:17:21+00:00",
+  "sha256": "b8aab4c902ee11c31874f300942d582635a566fd91f502947626325023aad767",
+  "pages": 57,
+  "size": 2085805,
+  "tier": 3,
+  "review": "reports/I110.md",
+  "paper": "papers/I110.pdf",
+  "check": "checks/I110.py",
+  "clips": [
+   {
+    "file": "evidence/I110/01-p1.png",
+    "page": 1,
+    "box": [
+     98.0,
+     22.0,
+     516.0,
+     203.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I110/02-p4.png",
+    "page": 4,
+    "box": [
+     99.0,
+     636.0,
+     514.0,
+     736.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I110/03-p7.png",
+    "page": 7,
+    "box": [
+     100.0,
+     350.0,
+     515.0,
+     441.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I110/04-p8.png",
+    "page": 8,
+    "box": [
+     99.0,
+     553.0,
+     514.0,
+     646.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I110/05-p24.png",
+    "page": 24,
+    "box": [
+     99.0,
+     75.0,
+     514.0,
+     354.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I110/06-p25.png",
+    "page": 25,
+    "box": [
+     98.0,
+     76.0,
+     514.0,
+     445.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ICLR 2026 PDF",
+    "https://proceedings.iclr.cc/paper_files/paper/2026/file/e36b276fdade9ed7f8e680cb2f1658ba-Paper-Conference.pdf"
+   ],
+   [
+    "ICLR 2026 · publication record",
+    "https://iclr.cc/virtual/2026/poster/10008024"
+   ]
+  ],
+  "zh": {
+   "heading": "表 10、11 和 13 把正文定义的 GRPO 写成 GPRO",
+   "aff": "第 1 页 Zhili Liu、Lanqing Hong、Zhenguo Li 标注机构 3 Huawei Noah’s Ark Lab，Xin Jin 标注机构 4 Huawei Cloud。",
+   "where": "第 4 页 Objective Design，第 7–8 页关于训练阶段的文字，第 24 页表 10、表 11 及附录 E.4，第 25 页表 13 及 E.6。",
+   "finding": "第 4 页将 Group Relative Policy Optimization 缩写为 GRPO。E.4 明说在 VPO 之后追加 100 步 GRPO，表 10 两行、表 11 一行却把该阶段标成 GRPO+VPO+GPRO。E.6 也称使用相同的 GRPO 目标，表 13 标题写的是 GPRO training。",
+   "method": "逐项对照追加阶段和表格行名，可见同一行中首次和末次缩写的 R、P 顺序不同。第 7 页 GRPO 实现说明和第 8 页指向 E.4 的段落也出现 GPRO。",
+   "effect": "复核训练顺序时应结合正文对目标的定义，避免把两种拼法理解成两种不同的算法。",
+   "limits": "仅判定缩写不一致。未据此断言实际训练使用了不同目标，也不据此更改任何成绩。"
+  },
+  "en": {
+   "heading": "Tables 10, 11 and 13 transpose the letters in GRPO",
+   "aff": "Page 1 assigns Zhili Liu, Lanqing Hong and Zhenguo Li to affiliation 3, Huawei Noah’s Ark Lab, and Xin Jin to affiliation 4, Huawei Cloud.",
+   "where": "Objective Design on page 4, training descriptions on pages 7–8, Tables 10–11 and E.4 on page 24, and Table 13 and E.6 on page 25.",
+   "finding": "Page 4 defines GRPO as Group Relative Policy Optimization. E.4 describes another 100 steps of GRPO after VPO. Two rows in Table 10 and one in Table 11 label the sequence GRPO+VPO+GPRO. E.6 also specifies the same GRPO objective, while Table 13 says GPRO training.",
+   "method": "Compare the first and last abbreviations within each row. The R and P switch places. GPRO also appears in the GRPO implementation details on page 7 and the reference to E.4 on page 8.",
+   "effect": "The definition and training descriptions let readers follow the sequence without interpreting the spelling change as a second algorithm.",
+   "limits": "This finding is limited to the inconsistent acronym. It does not establish any change in the objective used in practice or in reported scores."
   }
  },
  {
