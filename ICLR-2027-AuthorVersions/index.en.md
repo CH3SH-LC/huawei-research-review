@@ -15,6 +15,8 @@ The review covers 49 signed manuscripts totalling 1,343 pages. It covers the tex
 
 [43 groups across 29 reports, including 2 assumption-dependent checks](findings.en.md) · [CSV](findings.csv)
 
+[Check every report offline](verify_findings.py)　From the repository root, run `python ICLR-2027-AuthorVersions/verify_findings.py --images`. Omit `--images` to skip rendering. The script checks the indexes, files and calculations. Interpretations still require reading the cited pages.
+
 No model retraining or large-scale evaluations were run. When a number could not be reproduced, the report states the calculation rule and alternative explanations that could change the interpretation.
 
 [Source details](venue-evidence.csv)　·　[Direct records only](direct-sources.csv)　·　[Revision check](editions.csv)
