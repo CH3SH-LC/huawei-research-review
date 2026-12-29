@@ -945,6 +945,48 @@
      2.2,
      2.2
     ]
+   },
+   {
+    "file": "evidence/R260937330/08-p13.png",
+    "page": 13,
+    "box": [
+     96.0,
+     85.0,
+     516.0,
+     314.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260937330/09-p19.png",
+    "page": 19,
+    "box": [
+     96.0,
+     402.0,
+     516.0,
+     737.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260937330/10-p20.png",
+    "page": 20,
+    "box": [
+     96.0,
+     80.0,
+     516.0,
+     390.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
    }
   ],
   "references": [
@@ -1016,6 +1058,44 @@
      "method": "Exact equality of all compared pixel values makes every absolute difference zero, hence the mean must be zero. Even a correlation of one cannot establish equality.",
      "effect": "If close agreement was intended, state the comparison scale and measured error directly.",
      "limits": "This concerns literal equality only. The two images were unavailable for assessing visual differences or tracing the error."
+    }
+   },
+   {
+    "tier": 2,
+    "zh": {
+     "heading": "表 10 的对照还改变了判别器输入和损失项",
+     "where": "第 13 页表 4、表 5，第 19 页附录 D.4 的 Translation 段及第 20 页表 10。",
+     "finding": "表 10 的说明称各行沿用表 5 的方案，唯一变化是解码器。D.4 写明判别器接收的真实和模拟裁图会随解码器缩小至 512 像素或 256 像素，还增加了一项 RGB 恒等损失，以限制整体色调偏移。",
+     "method": "把 D.4 明列的固定项和变化项分开。作者称已有损失的权重、批量和步数保持不变，同时单列两处配套调整。后者包括训练目标的变化，不能由输出图像的分辨率差异一项概括。",
+     "effect": "表格可比较几套完整配置。要把分数差单独归因于解码器，需进一步控制判别器输入及附加损失，或在表注中明确这些差别。",
+     "limits": "这里只核对比较条件。现有结果仍能展示适配器可以搭配多种解码器。没有复跑训练，也没有估计配套调整各自带来的增益。"
+    },
+    "en": {
+     "heading": "Table 10 also varies the discriminator inputs and the loss",
+     "where": "Tables 4 and 5 on page 13, the Translation paragraph of Appendix D.4 on page 19 and Table 10 on page 20.",
+     "finding": "Table 10 says every row follows the Table 5 recipe with only the decoder changed. D.4 describes real and simulated crops downsampled for the discriminators to 512 pixels for RAE and 256 for RAEv2. It also describes adding an RGB identity term to limit global tone shifts.",
+     "method": "Separate the fixed quantities from the stated adjustments. D.4 holds existing loss weights, batch size and step count fixed and lists two changes. Adding a loss changes the objective even after allowing for the native image sizes.",
+     "effect": "The rows compare complete configurations. Isolating a decoder effect would require controlling the discriminator input and the additional loss. The caption should identify these differences.",
+     "limits": "This concerns the comparison conditions. The results can still demonstrate compatibility with several decoders. No training was repeated and no individual contribution was estimated."
+    }
+   },
+   {
+    "tier": 3,
+    "zh": {
+     "heading": "表 9 没有正文指向的 23 层解码器重建结果",
+     "where": "第 19 页附录 D.4 的 Reconstruction 和 Translation 两段，第 20 页表 9、表 10。",
+     "finding": "Translation 段将 23 层解码器的重建效果指向表 9。表内只有单次 RAE、两个 ControlNet 和 DC-AE 上限，没有 23 层 RAEv2 的结果。",
+     "method": "第 19 页上一段在 256 像素下给出 26.8 和 29.1 dB。表 9 按 512 像素列 PSNR 和 gradNCC。表 10 虽有 23 层一行，列的是 KID、FID 和结构距离。",
+     "effect": "读者应到第 19 页正文查找这两个重建数值。表 9 未提供这组对照。",
+     "limits": "这里只确认表号无法定位该项结果。没有验证两项 PSNR 数值，也没有跨分辨率比较它们。"
+    },
+    "en": {
+     "heading": "Table 9 lacks the cited reconstruction results for the 23-layer decoder",
+     "where": "Appendix D.4, Reconstruction and Translation on page 19, and Tables 9 and 10 on page 20.",
+     "finding": "Translation cites Table 9 for the reconstruction quality of the 23-layer decoder. Its four rows cover one-pass RAE, two ControlNets and the DC-AE ceiling. None is the 23-layer RAEv2 result.",
+     "method": "The preceding paragraph on page 19 gives 26.8 and 29.1 dB at 256 pixels. Table 9 lists PSNR and gradNCC at 512 pixels. Table 10 includes a 23-layer row but reports KID, FID and structure distance.",
+     "effect": "Readers can find the two reconstruction values in the prose on page 19. Table 9 does not supply that comparison.",
+     "limits": "This is a cross-reference issue only. The two PSNR values were not independently verified or compared across resolutions."
     }
    }
   ],

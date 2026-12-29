@@ -64,6 +64,13 @@ def check(pdf):
             bad.append((j,x-y,z,tolerance))
     assert bad==[(8,D('-.010'),D('-.008'),D('.0015'))]
     print('Table 13: index, subtraction, reported, max rounding residual',bad)
+    require(13,'Table 4: Loss weights','Table 5: Training configuration of every RFA')
+    require(19,'Two settings follow the decoder','an added RGB identity term','26.8 dB','29.1 dB','almost losslessly (Table 9)')
+    require(20,'only the decoder changes','0.0277 / 116.8 0.0201 / 108.9')
+    t9,t10=page(20).split('Table 10:',1)
+    assert 'PSNR' in t9 and 'RAEv2' not in t9 and '23-layer sum' in t10
+    assert '26.8' not in t9 and '29.1' not in t9
+    print('Table 9 has no RAEv2 reconstruction row. Table 10 reports distribution scores.')
     require(14,'pixel for pixel (MAE 0.018, correlation 1.000)')
     assert D('0.018')-D('0.0005')>0
 
