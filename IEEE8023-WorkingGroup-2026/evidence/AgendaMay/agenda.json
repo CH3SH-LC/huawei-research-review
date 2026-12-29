@@ -1,0 +1,76 @@
+{
+  "files": [
+    {
+      "index": "https://www.ieee802.org/3/dj/public/26_05/index.html",
+      "index_sha256": "f2c8983b1f030b6adceaaffb52034a6c7dcb4f2346da1ced299dd21537929508",
+      "text": "Update",
+      "href": "brown_3dj_02b_2605.pdf",
+      "time": "(Post 05 May Meeting)",
+      "row": "May 2026 Comment Resolution Agenda Update (05 May, during meeting) Update (Post 05 May Meeting) Update (11 May) Update (Post 12 May) Update (Start 14 May) brown_02 05-May-2026 Matt Brown Gary Nicholl Eugene Opsasnick Adee Ran Tom Issenhuth Qualcomm Cisco Broadcom Cisco Huawei",
+      "source": "https://www.ieee802.org/3/dj/public/26_05/brown_3dj_02b_2605.pdf",
+      "sha256": "afd752126fb6452a42831c998f51bb0c8c4549c81eeef192ad9b0e0e7b343bc4",
+      "pages": 16,
+      "local": "AgendaMay_02b.pdf",
+      "counts": [
+        4,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "index": "https://www.ieee802.org/3/dj/public/26_05/index.html",
+      "index_sha256": "f2c8983b1f030b6adceaaffb52034a6c7dcb4f2346da1ced299dd21537929508",
+      "text": "Update",
+      "href": "brown_3dj_02c_2605.pdf",
+      "time": "(11 May)",
+      "row": "May 2026 Comment Resolution Agenda Update (05 May, during meeting) Update (Post 05 May Meeting) Update (11 May) Update (Post 12 May) Update (Start 14 May) brown_02 05-May-2026 Matt Brown Gary Nicholl Eugene Opsasnick Adee Ran Tom Issenhuth Qualcomm Cisco Broadcom Cisco Huawei",
+      "source": "https://www.ieee802.org/3/dj/public/26_05/brown_3dj_02c_2605.pdf",
+      "sha256": "133eb8f6fa9a63df60fa26ba5bd1aa1a2e0e9ffa860cc1a6d3ada9746a73a845",
+      "pages": 17,
+      "local": "AgendaMay_02c.pdf",
+      "counts": [
+        4,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "index": "https://www.ieee802.org/3/dj/public/26_05/index.html",
+      "index_sha256": "f2c8983b1f030b6adceaaffb52034a6c7dcb4f2346da1ced299dd21537929508",
+      "text": "Update",
+      "href": "brown_3dj_02d_2605.pdf",
+      "time": "(Post 12 May)",
+      "row": "May 2026 Comment Resolution Agenda Update (05 May, during meeting) Update (Post 05 May Meeting) Update (11 May) Update (Post 12 May) Update (Start 14 May) brown_02 05-May-2026 Matt Brown Gary Nicholl Eugene Opsasnick Adee Ran Tom Issenhuth Qualcomm Cisco Broadcom Cisco Huawei",
+      "source": "https://www.ieee802.org/3/dj/public/26_05/brown_3dj_02d_2605.pdf",
+      "sha256": "a84858548b673036f70061511a358b7e1b5982ab00722deb0d62b4a55845cbba",
+      "pages": 17,
+      "local": "AgendaMay_02d.pdf",
+      "counts": [
+        4,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "index": "https://www.ieee802.org/3/dj/public/26_05/index.html",
+      "index_sha256": "f2c8983b1f030b6adceaaffb52034a6c7dcb4f2346da1ced299dd21537929508",
+      "text": "Update",
+      "href": "brown_3dj_02e_2605.pdf",
+      "time": "(Start 14 May)",
+      "row": "May 2026 Comment Resolution Agenda Update (05 May, during meeting) Update (Post 05 May Meeting) Update (11 May) Update (Post 12 May) Update (Start 14 May) brown_02 05-May-2026 Matt Brown Gary Nicholl Eugene Opsasnick Adee Ran Tom Issenhuth Qualcomm Cisco Broadcom Cisco Huawei",
+      "source": "https://www.ieee802.org/3/dj/public/26_05/brown_3dj_02e_2605.pdf",
+      "sha256": "e13ae6fdef7aaeb5215a356251e69b4c4f7647b4021114a9c9e416550c2992a7",
+      "pages": 17,
+      "local": "AgendaMay_02e.pdf",
+      "counts": [
+        4,
+        4,
+        4,
+        2
+      ]
+    }
+  ]
+}

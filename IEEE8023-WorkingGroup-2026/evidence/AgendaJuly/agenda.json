@@ -1,0 +1,40 @@
+{
+  "files": [
+    {
+      "index": "https://www.ieee802.org/3/dj/public/26_07/index.html",
+      "index_sha256": "dad5f986ab8b65fac7a586b0ef68e473c6e06c83d45877165841f493a57be3c2",
+      "text": "Update",
+      "href": "brown_3dj_02b_2607.pdf",
+      "time": "(as of 13 Jul 2026 1:00pm ET)",
+      "row": "July 2026 Comment Resolution Agenda Update (as of 13 Jul 2026 10:00am ET) Update (as of 13 Jul 2026 1:00pm ET) Update (as of 14 Jul 2026 8:00am ET) Update (as of 15 Jul 2026 8:00am ET) 10-Jul-2026 brown_02 Matt Brown Gary Nicholl Eugene Opsasnick Adee Ran Tom Issenhuth Qualcomm Cisco Broadcom Cisco Huawei",
+      "source": "https://www.ieee802.org/3/dj/public/26_07/brown_3dj_02b_2607.pdf",
+      "sha256": "1abaaa562da35ce7e3f0c3253f6cd4e3685d36165e3ba275854a66ffc2ed13be",
+      "pages": 14,
+      "local": "AgendaJuly_02b.pdf",
+      "counts": [
+        11,
+        11,
+        11,
+        10
+      ]
+    },
+    {
+      "index": "https://www.ieee802.org/3/dj/public/26_07/index.html",
+      "index_sha256": "dad5f986ab8b65fac7a586b0ef68e473c6e06c83d45877165841f493a57be3c2",
+      "text": "Update",
+      "href": "brown_3dj_02c_2607.pdf",
+      "time": "(as of 14 Jul 2026 8:00am ET)",
+      "row": "July 2026 Comment Resolution Agenda Update (as of 13 Jul 2026 10:00am ET) Update (as of 13 Jul 2026 1:00pm ET) Update (as of 14 Jul 2026 8:00am ET) Update (as of 15 Jul 2026 8:00am ET) 10-Jul-2026 brown_02 Matt Brown Gary Nicholl Eugene Opsasnick Adee Ran Tom Issenhuth Qualcomm Cisco Broadcom Cisco Huawei",
+      "source": "https://www.ieee802.org/3/dj/public/26_07/brown_3dj_02c_2607.pdf",
+      "sha256": "75b3fc0cb4848ec1f2e0ffdf868083ae20b5d524f0150094be1cbe36f9b75d6f",
+      "pages": 15,
+      "local": "AgendaJuly_02c.pdf",
+      "counts": [
+        13,
+        13,
+        11,
+        10
+      ]
+    }
+  ]
+}

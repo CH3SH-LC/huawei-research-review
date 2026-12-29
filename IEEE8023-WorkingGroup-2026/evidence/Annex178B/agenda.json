@@ -1,0 +1,16 @@
+{
+  "files": [
+    {
+      "index": "https://www.ieee802.org/3/dj/public/26_07/index.html",
+      "index_sha256": "dad5f986ab8b65fac7a586b0ef68e473c6e06c83d45877165841f493a57be3c2",
+      "text": "IEEE P802.3dj Annex 178B Ad hoc Report",
+      "href": "dambrosia_3dj_01_2607.pdf",
+      "time": "",
+      "row": "IEEE P802.3dj Annex 178B Ad hoc Report 08-Jul-2026 dambrosia_01 John D'Ambrosia Futurewei, US Subsidiary of Huawei",
+      "source": "https://www.ieee802.org/3/dj/public/26_07/dambrosia_3dj_01_2607.pdf",
+      "sha256": "406083580febe444b2ea9d70dc38e614e064ba41dce310980dccd80e408fc61d",
+      "pages": 2,
+      "local": "Annex178B.pdf"
+    }
+  ]
+}
