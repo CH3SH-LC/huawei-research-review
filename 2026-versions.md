@@ -2,9 +2,9 @@
 
 [首页 / Home](README.md)　·　[CSV](2026-versions.csv)
 
-另有 49 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。
+另有 50 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。
 
-The 49 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately.
+The 50 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately.
 
 出版记录用于对照题名与出版信息。报告只涉及所附文件，未确认作者稿与出版稿逐字相同。 / Publication records identify the corresponding works. Each finding applies only to the attached file. Author manuscripts have not been established as identical to the published versions.
 
@@ -135,3 +135,11 @@ The 49 reviews below apply to the versions supplied. They are excluded from the 
 | II | [CFMoE: Cache-Friendly Mixture of Experts Model Serving System on Edge Devices](Proceedings-Copies-2026/reports/CFMoE.zh.md)<br>[中文](Proceedings-Copies-2026/reports/CFMoE.zh.md) · [English](Proceedings-Copies-2026/reports/CFMoE.en.md) | 表 3 三项模型分数差和一项缓存指标差与同行数值不符<br>Three score differences and one cache metric difference in Table 3 disagree with their inputs | 机构或作者托管的出版排版件 / Typeset copy hosted by the author or institution | [PDF](Proceedings-Copies-2026/papers/CFMoE.pdf) · [核验 / Code](Proceedings-Copies-2026/checks/CFMoE.py) · [题录 / Record](https://doi.org/10.1145/3795866.3844455) |
 | III | [Learning Graphical Models Under Low-Rank Factor Analysis Structure](Proceedings-Copies-2026/reports/GFA.zh.md)<br>[中文](Proceedings-Copies-2026/reports/GFA.zh.md) · [English](Proceedings-Copies-2026/reports/GFA.en.md) | 式 (7) 下的转置位置使矩阵乘法无法进行<br>The transpose below Equation (7) makes the matrix product undefined | 机构或作者托管的出版排版件 / Typeset copy hosted by the author or institution | [PDF](Proceedings-Copies-2026/papers/GFA.pdf) · [核验 / Code](Proceedings-Copies-2026/checks/GFA.py) · [题录 / Record](https://doi.org/10.1109/icassp55912.2026.11463936) |
 | I | [Constraint-Aware Combinatorial Bandits: Theoretical Foundations and Network Applications](Proceedings-Copies-2026/reports/C2MAB-V.zh.md)<br>[中文](Proceedings-Copies-2026/reports/C2MAB-V.zh.md) · [English](Proceedings-Copies-2026/reports/C2MAB-V.en.md) | 算法允许缩小探索半径，此时定理 1 的有限轮遗憾上界有反例<br>Scaling the exploration radius as allowed by Algorithm 1 can violate the finite-horizon bound in Theorem 1 | 机构或作者托管的出版排版件 / Typeset copy hosted by the author or institution | [PDF](Proceedings-Copies-2026/papers/C2MAB-V.pdf) · [核验 / Code](Proceedings-Copies-2026/checks/C2MAB-V.py) · [题录 / Record](https://doi.org/10.1109/infocom59046.2026.11571205) |
+
+## 研讨会作者稿 / Workshop author manuscripts
+
+[中文](Proceedings-Manuscripts-2026/README.md) · [English](Proceedings-Manuscripts-2026/index.en.md)
+
+| 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
+|---|---|---|---|---|
+| II | [Communication-aware Robot Motion Planning via Online Estimation of Radio Maps](Proceedings-Manuscripts-2026/reports/RadioMaps.zh.md)<br>[中文](Proceedings-Manuscripts-2026/reports/RadioMaps.zh.md) · [English](Proceedings-Manuscripts-2026/reports/RadioMaps.en.md) | 图 4(a) 第一组服务质量满足率的比值约为 2.30，超出正文的 1.5–2 倍<br>The first QoS satisfaction ratio in Figure 4(a) is about 2.30 times baseline, outside the stated 1.5–2 range | 研讨会作者稿 / Workshop author manuscript | [PDF](Proceedings-Manuscripts-2026/papers/RadioMaps.pdf) · [核验 / Code](Proceedings-Manuscripts-2026/checks/RadioMaps.py) · [题录 / Record](https://doi.org/10.1109/infocom59046.2026.11571354) |

@@ -133,9 +133,9 @@ No repository-wide license is granted for third-party papers, excerpts or source
 
 ## 另存版本与在线优先 / Separate manuscripts and online-first papers
 
-另有 49 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。
+另有 50 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。
 
-The 49 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately.
+The 50 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately.
 
 [逐篇目录 / Individual reviews](2026-versions.md)　·　[CSV](2026-versions.csv)
 
@@ -160,3 +160,5 @@ KDD 2026 · 12　[中文](KDD-2026/README.md) · [English](KDD-2026/index.en.md)
 智能系统 / AI systems · 2　[中文](AI-Systems-2026/README.md) · [English](AI-Systems-2026/index.en.md)
 
 作者或机构托管的会议论文排版件 / Author- or institution-hosted typeset conference copies · 6　[中文](Proceedings-Copies-2026/README.md) · [English](Proceedings-Copies-2026/index.en.md)
+
+研讨会作者稿 / Workshop author manuscripts · 1　[中文](Proceedings-Manuscripts-2026/README.md) · [English](Proceedings-Manuscripts-2026/index.en.md)

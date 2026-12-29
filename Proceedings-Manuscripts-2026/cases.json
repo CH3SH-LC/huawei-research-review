@@ -1,0 +1,52 @@
+[
+ {
+  "id": "RadioMaps",
+  "tier": 2,
+  "title": "Communication-aware Robot Motion Planning via Online Estimation of Radio Maps",
+  "authors": "Daniel Gordon, Mohammad Bariq Khan, Tommaso Zugno, Wu Yiqun, Mate Boban, Xueli An, Falko Dressler",
+  "issue": "NetRobiCS 2026 · Author version",
+  "url": "https://doi.org/10.1109/infocom59046.2026.11571354",
+  "source": "https://www.tkn.tu-berlin.de/bib/gordon2026communication-aware/gordon2026communication-aware.pdf",
+  "sha256": "c829f8bfa930ff45a5b1d76cd84d14b1a4c74799ea5a78a247bc854ce5f63883",
+  "pages": 6,
+  "clips": [
+   [
+    1,
+    40,
+    63,
+    573,
+    205
+   ],
+   [
+    1,
+    40,
+    388,
+    307,
+    488
+   ],
+   [
+    5,
+    305,
+    61,
+    568,
+    321
+   ],
+   [
+    5,
+    43,
+    529,
+    305,
+    722
+   ],
+   [
+    5,
+    306,
+    527,
+    571,
+    617
+   ]
+  ],
+  "zh": "图 4(a) 第一组服务质量满足率的比值约为 2.30，超出正文的 1.5–2 倍",
+  "en": "The first QoS satisfaction ratio in Figure 4(a) is about 2.30 times baseline, outside the stated 1.5–2 range"
+ }
+]
