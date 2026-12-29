@@ -1,0 +1,43 @@
+{
+ "message": {
+  "DOI": "10.1109/18.720541",
+  "volume": "44",
+  "issue": "6",
+  "page": "2325-2383",
+  "issued": {
+   "date-parts": [
+    [
+     1998
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     1998
+    ]
+   ]
+  },
+  "created": {
+   "date-parts": [
+    [
+     2002,
+     8,
+     24
+    ]
+   ],
+   "date-time": "2002-08-24T16:54:49Z",
+   "timestamp": 1030208089000
+  },
+  "title": [
+   "Quantization"
+  ],
+  "container-title": [
+   "IEEE Transactions on Information Theory"
+  ],
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "URL": "https://doi.org/10.1109/18.720541"
+ },
+ "source": "https://api.crossref.org/works/10.1109/18.720541",
+ "source_file_sha256": "b4339f3f6a8f9a2d1feb9082f3fba47cef42430a9fe1667a5b99f5269c67de21"
+}

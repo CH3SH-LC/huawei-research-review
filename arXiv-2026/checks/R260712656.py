@@ -34,6 +34,29 @@ def check(pdf):
     assert '744.70' in main and '744.70' in pages[15]
     print(fast,avg, 'compression ratios',D('744.70')/D('7.03'),D('744.70')/D('7.23'))
 
+    # Manual readings were checked against the visible charts.
+    t=pages[5]
+    assert 'attribute of each Gaussian' in t and 'total number of groups' in t and '(23)' in t
+    assert 'jointly as a single token' in t and 'sequence into 𝐺groups, each containing 𝑊Gaussians' in t
+    assert '6.68 6.64 6.51' in pages[7] and 'no Position Embedding Linear-based Fourier-based' in pages[7]
+    assert '6.68 to 6.51 MB' in pages[7]
+    print('Linear and no-position reductions, MB:',D('6.64')-D('6.51'),D('6.68')-D('6.51'))
+    assert 'Global Density = 2e-6 Distribution of LiDAR Point Cloud' in pages[12]
+    assert 'Global Density = 1e-6 Distribution of Gaussian Point Cloud' in pages[12]
+    assert 'Gaussian point cloud is calculated to be 2e-6' in pages[12]
+    assert 'LiDAR point cloud’s density of 1e-6' in pages[12]
+    assert 'Gray and David L. Neuhoff. 2002. Quantization.' in pages[8]
+    assert '44, 6 (2002), 2325–2383' in pages[8]
+    print('Reference [15]: 2002. Check issued/published-print in the linked Crossref record for 10.1109/18.720541.')
+    if __debug__:
+        import json
+        link=Path(sys.argv[2]) if len(sys.argv)>2 else Path(__file__).resolve().parent/'N62'/'gray1998.json'
+        if len(sys.argv)<=2:assert hashlib.sha256(link.read_bytes()).hexdigest()=='99f70ec7a276902c6bc270b072562c64911ec0fc36601f8f317a42a316101bf6'
+        rec=json.loads(link.read_bytes())['message']
+        assert rec['DOI'].lower()=='10.1109/18.720541' and (rec['volume'],rec['issue'],rec['page'])==('44','6','2325-2383')
+        assert rec['published-print']['date-parts'][0][0]==rec['issued']['date-parts'][0][0]==1998
+        assert rec['created']['date-parts'][0][0]==2002
+
 if __name__ == "__main__":
     paper = Path(__file__).resolve().parents[1] / "papers" / "R260712656.pdf"
     check(Path(sys.argv[1]) if len(sys.argv) > 1 else paper)
