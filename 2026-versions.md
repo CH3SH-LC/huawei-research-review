@@ -2,9 +2,9 @@
 
 [首页 / Home](README.md)　·　[CSV](2026-versions.csv)
 
-另有 51 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。企业刊物不计入学术期刊。
+另有 53 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。企业刊物不计入学术期刊。
 
-The 51 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately. Corporate publications are outside the academic journal count.
+The 53 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately. Corporate publications are outside the academic journal count.
 
 出版记录用于对照题名与出版信息。报告只涉及所附文件，未确认作者稿与出版稿逐字相同。 / Publication records identify the corresponding works. Each finding applies only to the attached file. Author manuscripts have not been established as identical to the published versions.
 
@@ -151,3 +151,12 @@ The 51 reviews below apply to the versions supplied. They are excluded from the 
 | 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
 |---|---|---|---|---|
 | II | [Real-Time Rendering Methods With Adaptive Levels of Detail for Fast Rendering of Parametric Objects on Modern GPUs](Journal-Copies-Supplement-2026/reports/ALOD.zh.md)<br>[中文](Journal-Copies-Supplement-2026/reports/ALOD.zh.md) · [English](Journal-Copies-Supplement-2026/reports/ALOD.en.md) | 将每行的分组数当成了采样总数<br>The number of groups per row is described as the total sample count | 作者或机构托管的期刊版本 / Journal copy hosted by authors or institutions | [PDF](Journal-Copies-Supplement-2026/papers/ALOD.pdf) · [核验 / Code](Journal-Copies-Supplement-2026/checks/ALOD.py) · [题录 / Record](https://doi.org/10.1109/tvcg.2025.3638697) |
+
+## 期刊作者稿补查 / Further journal manuscripts
+
+[中文](Journal-Manuscripts-Supplement-2026/README.md) · [English](Journal-Manuscripts-Supplement-2026/index.en.md)
+
+| 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
+|---|---|---|---|---|
+| I | [Best of both worlds: contextual feature explanation](Journal-Manuscripts-Supplement-2026/reports/CCE.zh.md)<br>[中文](Journal-Manuscripts-Supplement-2026/reports/CCE.zh.md) · [English](Journal-Manuscripts-Supplement-2026/reports/CCE.en.md) | 静态解释的近似系数可以小于 1，在线算法的线性竞争比也无法按定理 4 排除<br>The static approximation factor can fall below one, and Theorem 4 cannot rule out a linear competitive ratio | 期刊关联作者稿 / Journal-linked manuscript | [PDF](Journal-Manuscripts-Supplement-2026/papers/CCE.pdf) · [核验 / Code](Journal-Manuscripts-Supplement-2026/checks/CCE.py) · [题录 / Record](https://doi.org/10.1007/s00778-026-00998-0) |
+| III | [Efficient On-Device Domain Learning for Keyword Spotting on Ultra-Low-Power Platforms](Journal-Manuscripts-Supplement-2026/reports/ODDA.zh.md)<br>[中文](Journal-Manuscripts-Supplement-2026/reports/ODDA.zh.md) · [English](Journal-Manuscripts-Supplement-2026/reports/ODDA.en.md) | 正文称为 N6 的对照平台在表 IX 写成 N7<br>The comparison platform called N6 in the text is labeled N7 in Table IX | 期刊关联作者稿 / Journal-linked manuscript | [PDF](Journal-Manuscripts-Supplement-2026/papers/ODDA.pdf) · [核验 / Code](Journal-Manuscripts-Supplement-2026/checks/ODDA.py) · [题录 / Record](https://doi.org/10.1109/jiot.2026.3654437) |

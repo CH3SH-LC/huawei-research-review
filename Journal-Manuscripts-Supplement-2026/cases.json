@@ -1,0 +1,130 @@
+[
+ {
+  "id": "CCE",
+  "tier": 1,
+  "title": "Best of both worlds: contextual feature explanation",
+  "authors": "Shuai An, Yang Cao, Jia Li, Yidong Li",
+  "issue": "The VLDB Journal 35, 48 (2026) · Peer reviewed version",
+  "url": "https://doi.org/10.1007/s00778-026-00998-0",
+  "source": "https://www.pure.ed.ac.uk/ws/files/693706711/AnEtalVLDBJournal2026BestofBothWorlds.pdf",
+  "sha256": "cc33b918b04c8f4cd35f551195605ed487366f72648711f3c035a5c44c8098b9",
+  "pages": 26,
+  "clips": [
+   [
+    2,
+    35,
+    662,
+    286,
+    739
+   ],
+   [
+    1,
+    46,
+    213,
+    558,
+    502
+   ],
+   [
+    2,
+    288,
+    301,
+    545,
+    591
+   ],
+   [
+    4,
+    36,
+    64,
+    289,
+    382
+   ],
+   [
+    7,
+    289,
+    175,
+    546,
+    353
+   ],
+   [
+    9,
+    288,
+    62,
+    551,
+    684
+   ],
+   [
+    10,
+    289,
+    133,
+    548,
+    531
+   ],
+   [
+    11,
+    29,
+    33,
+    555,
+    796
+   ],
+   [
+    12,
+    29,
+    34,
+    555,
+    796
+   ],
+   [
+    13,
+    33,
+    505,
+    290,
+    793
+   ]
+  ],
+  "zh": "静态解释的近似系数可以小于 1，在线算法的线性竞争比也无法按定理 4 排除",
+  "en": "The static approximation factor can fall below one, and Theorem 4 cannot rule out a linear competitive ratio"
+ },
+ {
+  "id": "ODDA",
+  "tier": 3,
+  "title": "Efficient On-Device Domain Learning for Keyword Spotting on Ultra-Low-Power Platforms",
+  "authors": "Cristian Cioflan, Lukas Cavigelli, Manuele Rusci, Miguel de Prado, Luca Benini",
+  "issue": "IEEE Internet of Things Journal 13(6), 10301–10316 (2026) · KU Leuven manuscript",
+  "url": "https://doi.org/10.1109/jiot.2026.3654437",
+  "source": "https://lirias.kuleuven.be/retrieve/e3e4e180-f79a-4f86-85c9-a1c0c71e7f1d",
+  "sha256": "2c896b8fa317d02fff81ceffefccad8176e8fde37b9ff284049ba9078ae8585c",
+  "pages": 16,
+  "clips": [
+   [
+    1,
+    39,
+    545,
+    306,
+    751
+   ],
+   [
+    1,
+    38,
+    21,
+    572,
+    157
+   ],
+   [
+    11,
+    305,
+    565,
+    574,
+    755
+   ],
+   [
+    12,
+    40,
+    301,
+    309,
+    428
+   ]
+  ],
+  "zh": "正文称为 N6 的对照平台在表 IX 写成 N7",
+  "en": "The comparison platform called N6 in the text is labeled N7 in Table IX"
+ }
+]

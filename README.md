@@ -148,9 +148,9 @@ No repository-wide license is granted for third-party papers, excerpts or source
 
 ## 另存版本、在线优先与企业刊物 / Manuscripts, online-first articles and corporate publications
 
-另有 51 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。企业刊物不计入学术期刊。
+另有 53 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。企业刊物不计入学术期刊。
 
-The 51 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately. Corporate publications are outside the academic journal count.
+The 53 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately. Corporate publications are outside the academic journal count.
 
 [逐篇目录 / Individual reviews](2026-versions.md)　·　[CSV](2026-versions.csv)
 
@@ -179,3 +179,5 @@ KDD 2026 · 12　[中文](KDD-2026/README.md) · [English](KDD-2026/index.en.md)
 研讨会作者稿 / Workshop author manuscripts · 1　[中文](Proceedings-Manuscripts-2026/README.md) · [English](Proceedings-Manuscripts-2026/index.en.md)
 
 期刊另存稿补查 / Further journal copies · 1　[中文](Journal-Copies-Supplement-2026/README.md) · [English](Journal-Copies-Supplement-2026/index.en.md)
+
+期刊作者稿补查 / Further journal manuscripts · 2　[中文](Journal-Manuscripts-Supplement-2026/README.md) · [English](Journal-Manuscripts-Supplement-2026/index.en.md)
