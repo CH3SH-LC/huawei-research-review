@@ -10,8 +10,8 @@ Each paper counts once at its highest verified tier. The findings establish neit
 
 | Author status | I | II | III | Total |
 |---|---:|---:|---:|---:|
-| Other signed preprints | 0 | 5 | 1 | 6 |
-| All | 0 | 5 | 1 | 6 |
+| Other signed preprints | 0 | 6 | 1 | 7 |
+| All | 0 | 6 | 1 | 7 |
 
 I · A main claim needs revision or qualification
 
@@ -23,6 +23,7 @@ III · Label, citation or typographical issue
 
 | Tier | Paper and review | Finding | Files |
 |---|---|---|---|
+| II | [VidCRAFT3: Camera, Object, and Lighting Control for Image-to-Video Generation](reports/R250207531.md)<br>2502.07531v5 | Two VLD lighting tables report different results without distinguishing the protocols | [PDF](papers/R250207531.pdf) · [Code](checks/R250207531.py) |
 | II | [KVCompose: Efficient Structured KV Cache Compression with Composite Tokens](reports/R250905165.md)<br>2509.05165v2 | The text gives a 15.5-point mean AUC lead over PyramidKV | [PDF](papers/R250905165.pdf) · [Code](checks/R250905165.py) |
 | II | [Think Socially via Cognitive Reasoning](reports/R250922546.md)<br>2509.22546v1 | Table 7’s first row cannot be recovered from the stated sample counts and majority rule | [PDF](papers/R250922546.pdf) · [Code](checks/R250922546.py) |
 | II | [AMS-QUANT: Adaptive Mantissa Sharing for Floating-point Quantization](reports/R251016045.md)<br>2510.16045v1 | Table 3 shows 3.30× while the results paragraph gives a maximum of 3.08× against the same baseline | [PDF](papers/R251016045.pdf) · [Code](checks/R251016045.py) |

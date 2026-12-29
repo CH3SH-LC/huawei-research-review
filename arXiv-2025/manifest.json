@@ -1,5 +1,161 @@
 [
  {
+  "id": "R250207531",
+  "uid": "ARXIV2502.07531",
+  "venue": "arXiv",
+  "title": "VidCRAFT3: Camera, Object, and Lighting Control for Image-to-Video Generation",
+  "authors": "Sixiao Zheng; Zimian Peng; Yanpeng Zhou; Yi Zhu; Hang Xu; Xiangru Huang; Yanwei Fu",
+  "doi": "10.48550/arXiv.2502.07531",
+  "record": "https://arxiv.org/abs/2502.07531v5",
+  "publisher_pdf": "https://arxiv.org/pdf/2502.07531v5",
+  "source": "https://arxiv.org/pdf/2502.07531v5",
+  "obtained": "2026-12-29T15:52:59Z",
+  "sha256": "250958f8dda6391263d5ac46aa3028589d5b975bc3384ac8a9fc40780598aeda",
+  "pages": 24,
+  "size": 65999503,
+  "tier": 2,
+  "review": "reports/R250207531.md",
+  "paper": "papers/R250207531.pdf",
+  "check": "checks/R250207531.py",
+  "clips": [
+   {
+    "file": "evidence/R250207531/01-p1.png",
+    "page": 1,
+    "box": [
+     44.0,
+     542.0,
+     305.0,
+     733.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R250207531/02-p8.png",
+    "page": 8,
+    "box": [
+     307.0,
+     254.0,
+     570.0,
+     364.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R250207531/03-p9.png",
+    "page": 9,
+    "box": [
+     304.0,
+     341.0,
+     572.0,
+     554.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R250207531/04-p10.png",
+    "page": 10,
+    "box": [
+     42.0,
+     664.0,
+     304.0,
+     751.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R250207531/05-p11.png",
+    "page": 11,
+    "box": [
+     43.0,
+     538.0,
+     305.0,
+     681.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R250207531/06-p12.png",
+    "page": 12,
+    "box": [
+     46.0,
+     248.0,
+     302.0,
+     407.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R250207531/07-p12.png",
+    "page": 12,
+    "box": [
+     305.0,
+     132.0,
+     567.0,
+     348.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv · 2502.07531v5",
+    "https://arxiv.org/abs/2502.07531v5"
+   ],
+   [
+    "IEEE TVCG · 出版题录 / Publication record",
+    "https://doi.org/10.1109/TVCG.2026.3688720"
+   ],
+   [
+    "PubMed · PMID 42060437",
+    "https://pubmed.ncbi.nlm.nih.gov/42060437/"
+   ]
+  ],
+  "zh": {
+   "heading": "VLD 光照评测的两张表给出不同结果，文中未说明口径差异",
+   "aff": "第 1 页的单位脚注将 Yanpeng Zhou、Yi Zhu 和 Hang Xu 列在华为诺亚方舟实验室（上海）。",
+   "where": "第 8 页 IV.A.2，第 9 页表 III、IV，第 10–11 页 IV.B.3–4，第 12 页表 VI、VIII、IX。",
+   "finding": "第 8 页只列出一套 VLD 光照评测样本，Haven 和 BOP 各 500 条。第 9 页表 III 将 VidCRAFT3 与 DiffusionRenderer 比较，表 IV 按场景报告 VidCRAFT3 的表现。两张表中共有的六个指标，没有一项的总体值相同。以 PSNR 为例，表 III 为 21.65，表 IV 为 19.49。SSIM 分别为 0.83 和 0.74。",
+   "method": "表 IV 两类场景的 PSNR 分别为 17.79、21.19，均值为 19.49。即便改变两类的非负权重，仍无法得到高于两组的 21.65。SSIM 同理，0.83 超过两组中的较高值 0.81。每个数字允许 0.005 的舍入误差后，两处差距仍在。表 VIII 和表 IX 的最终配置逐项重复表 IV 的总体值，表 VI 也重复了其中三项光照指标。核验不要求 FID 或 FVD 等于分组均值。",
+   "effect": "若采用表 IV 的总体行，与表 III 对照方法相比，PSNR 优势会从 4.06 缩至 1.90，SSIM 优势会从 0.18 缩至 0.09。六项比较的方向都不变。",
+   "limits": "表 IV 另列 CamMC，表 III 没有。相机条件、运行批次、样本或汇总方式不同都可能产生两组数值。第 10 页的固定相机说明指向图 10(c)，没有分别说明两表如何评测。这里确认的是报告缺少区分两套结果的条件，无法判断哪组应改。核查的是 2025 年首发、2026 年修订的 arXiv 第五版，未核对 IEEE TVCG 出版定稿。"
+  },
+  "en": {
+   "heading": "Two VLD lighting tables report different results without distinguishing the protocols",
+   "aff": "The affiliation note on p. 1 lists Yanpeng Zhou, Yi Zhu and Hang Xu at Huawei Noah’s Ark Lab in Shanghai.",
+   "where": "Section IV.A.2 on p. 8, Tables III and IV on p. 9, Sections IV.B.3–4 on pp. 10–11 and Tables VI, VIII and IX on p. 12.",
+   "finding": "The evaluation section specifies one VLD sample of 500 Haven and 500 BOP clips. Table III compares VidCRAFT3 with DiffusionRenderer. Table IV breaks down VidCRAFT3 performance by scene type. The two summaries differ on all six shared metrics. For example, Table III reports a PSNR of 21.65 and an SSIM of 0.83. Table IV reports 19.49 and 0.74.",
+   "method": "The scene PSNR scores in Table IV, 17.79 and 21.19, average to 19.49. No nonnegative weights summing to one can raise the average to 21.65. Likewise, the SSIM of 0.83 exceeds the higher scene score of 0.81. Both gaps survive rounding by 0.005 per value. The final settings in Tables VIII and IX repeat the entire overall row from Table IV. Table VI repeats the three relighting metrics. The calculation assumes no pooling identity for FID or FVD.",
+   "effect": "Using the Table IV row against the baseline in Table III would reduce the PSNR lead from 4.06 to 1.90 and the SSIM lead from 0.18 to 0.09. All six comparisons retain their direction.",
+   "limits": "Table IV adds a camera metric, CamMC. Camera settings, runs, samples or aggregation could differ. The fixed-motion description on p. 10 refers to Figure 10(c). The paper does not identify distinct protocols for the two tables, so the reported summaries cannot be reconciled and neither can be selected as correct. This check covers arXiv v5, posted in 2026 after a 2025 first release. It does not cover the IEEE TVCG version of record."
+  },
+  "version": "2502.07531v5",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://arxiv.org/pdf/2502.07531v5"
+ },
+ {
   "id": "R250905165",
   "uid": "HCD4158ABF9F488",
   "venue": "arXiv",
