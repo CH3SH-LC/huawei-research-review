@@ -1,0 +1,93 @@
+[
+  {
+    "id": "HT101-05",
+    "tier": 2,
+    "title": "AItoB：全面拥抱智能，驱动运营商B2B增长新引擎",
+    "title_en": "AItoB: Embracing Intelligence to Drive New B2B Growth for Carriers",
+    "authors": "文/华为运营商销售部总裁，杨扬",
+    "authors_en": "By Eric Yang, President of Carrier Business, Huawei",
+    "issue": "HuaweiTech 2026 No. 1 (101)",
+    "url": "https://www.huawei.com/cn/huaweitech/publication/202601/aitob-new-growth-for-carriers",
+    "url_en": "https://www.huawei.com/en/huaweitech/publication/202601/aitob-new-growth-for-carriers",
+    "source": "https://www-file.huawei.com/dam/asset/view/20260623155205482008104194351601.pdf",
+    "source_sha256": "2afef473c520d423e777b0850f7ec912f1e170099e745b5fcda41c109de6985d",
+    "source_pages": [
+      6,
+      7
+    ],
+    "sha256": "a7edbc4539210dedaa272798b6120503699251a5973873d24d5a10ee8c31a0e5",
+    "pages": 2,
+    "clips": [
+      [
+        6,
+        44,
+        63,
+        481,
+        234
+      ],
+      [
+        7,
+        242,
+        531,
+        464,
+        660
+      ]
+    ],
+    "claim": "R&D",
+    "reference": {
+      "url": "https://www-file.huawei.com/dam/asset/view/3022d6c92652427fa0d7f72dcc72daa2.pdf",
+      "source_sha256": "5c3c7024467acf95c219e0a909c991ff37ef37793c3eb66aceb1cbeab8faa81d",
+      "page": 64,
+      "sha256": "2e3e99278ab089dc5133ae7f727f56d687cbbe4001645bb91a942b5af161e3f6",
+      "news": [
+        "https://www.huawei.com/cn/news/2025/3/annual-report-2024",
+        "https://www.huawei.com/cn/news/2026/3/annual-report-2025",
+        "https://www.huawei.com/en/news/2026/3/annual-report-2025"
+      ]
+    }
+  },
+  {
+    "id": "HT101-39",
+    "tier": 2,
+    "title": "小生意大市场：南部非洲小店的数字化机遇",
+    "title_en": "Small Businesses, Big Markets: Digital Opportunities for MSMEs in Southern Africa",
+    "authors": "文/华为南部非洲运营商销售部，卢力勃",
+    "authors_en": "By Lu Libo, Southern Africa Carrier Sales, Huawei",
+    "issue": "HuaweiTech 2026 No. 1 (101)",
+    "url": "https://www.huawei.com/cn/huaweitech/publication/202601/digital-opportunities-for-msmes-in-southern-africa",
+    "url_en": "https://www.huawei.com/en/huaweitech/publication/202601/digital-opportunities-for-msmes-in-southern-africa",
+    "source": "https://www-file.huawei.com/dam/asset/view/20260623155205482008104194351601.pdf",
+    "source_sha256": "2afef473c520d423e777b0850f7ec912f1e170099e745b5fcda41c109de6985d",
+    "source_pages": [
+      23,
+      25
+    ],
+    "sha256": "9797fc49bad51de21277e0ad72adf6a57f5dcc8f958ae1cd66a4cf5cf1b391bf",
+    "pages": 3,
+    "clips": [
+      [
+        23,
+        40,
+        63,
+        478,
+        243
+      ],
+      [
+        24,
+        41,
+        490,
+        463,
+        665
+      ],
+      [
+        23,
+        569,
+        229,
+        992,
+        684
+      ]
+    ],
+    "claim": "Figure 5, Figure 2",
+    "reference": {}
+  }
+]

@@ -2,9 +2,9 @@
 
 [首页 / Home](README.md)　·　[CSV](2026-versions.csv)
 
-另有 53 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。企业刊物不计入学术期刊。
+另有 55 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。企业刊物不计入学术期刊。
 
-The 53 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately. Corporate publications are outside the academic journal count.
+The 55 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately. Corporate publications are outside the academic journal count.
 
 出版记录用于对照题名与出版信息。报告只涉及所附文件，未确认作者稿与出版稿逐字相同。 / Publication records identify the corresponding works. Each finding applies only to the attached file. Author manuscripts have not been established as identical to the published versions.
 
@@ -160,3 +160,12 @@ The 53 reviews below apply to the versions supplied. They are excluded from the 
 |---|---|---|---|---|
 | I | [Best of both worlds: contextual feature explanation](Journal-Manuscripts-Supplement-2026/reports/CCE.zh.md)<br>[中文](Journal-Manuscripts-Supplement-2026/reports/CCE.zh.md) · [English](Journal-Manuscripts-Supplement-2026/reports/CCE.en.md) | 静态解释的近似系数可以小于 1，在线算法的线性竞争比也无法按定理 4 排除<br>The static approximation factor can fall below one, and Theorem 4 cannot rule out a linear competitive ratio | 期刊关联作者稿 / Journal-linked manuscript | [PDF](Journal-Manuscripts-Supplement-2026/papers/CCE.pdf) · [核验 / Code](Journal-Manuscripts-Supplement-2026/checks/CCE.py) · [题录 / Record](https://doi.org/10.1007/s00778-026-00998-0) |
 | III | [Efficient On-Device Domain Learning for Keyword Spotting on Ultra-Low-Power Platforms](Journal-Manuscripts-Supplement-2026/reports/ODDA.zh.md)<br>[中文](Journal-Manuscripts-Supplement-2026/reports/ODDA.zh.md) · [English](Journal-Manuscripts-Supplement-2026/reports/ODDA.en.md) | 正文称为 N6 的对照平台在表 IX 写成 N7<br>The comparison platform called N6 in the text is labeled N7 in Table IX | 期刊关联作者稿 / Journal-linked manuscript | [PDF](Journal-Manuscripts-Supplement-2026/papers/ODDA.pdf) · [核验 / Code](Journal-Manuscripts-Supplement-2026/checks/ODDA.py) · [题录 / Record](https://doi.org/10.1109/jiot.2026.3654437) |
+
+## 《华为技术》 / HuaweiTech
+
+[中文](HuaweiTech-2026/README.md) · [English](HuaweiTech-2026/index.en.md)
+
+| 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
+|---|---|---|---|---|
+| II | [AItoB：全面拥抱智能，驱动运营商B2B增长新引擎 / AItoB: Embracing Intelligence to Drive New B2B Growth for Carriers](HuaweiTech-2026/reports/HT101-05.zh.md)<br>[中文](HuaweiTech-2026/reports/HT101-05.zh.md) · [English](HuaweiTech-2026/reports/HT101-05.en.md) | 2025 年研发投入同比增长约 7.0%，文中写成超过 10%<br>The article reports over 10% growth in R&amp;D investment, compared with 7.0% in the annual report | 企业刊物 / Corporate publication | [PDF](HuaweiTech-2026/papers/HT101-05.pdf) · [核验 / Code](HuaweiTech-2026/checks/HT101-05.py) · [题录 / Record](https://www.huawei.com/cn/huaweitech/publication/202601/aitob-new-growth-for-carriers) |
+| II | [小生意大市场：南部非洲小店的数字化机遇 / Small Businesses, Big Markets: Digital Opportunities for MSMEs in Southern Africa](HuaweiTech-2026/reports/HT101-39.zh.md)<br>[中文](HuaweiTech-2026/reports/HT101-39.zh.md) · [English](HuaweiTech-2026/reports/HT101-39.en.md) | 图 5 中服装店的需求占比更高，柱子却更矮<br>Figure 5 gives clothing stores a higher percentage but a shorter bar | 企业刊物 / Corporate publication | [PDF](HuaweiTech-2026/papers/HT101-39.pdf) · [核验 / Code](HuaweiTech-2026/checks/HT101-39.py) · [题录 / Record](https://www.huawei.com/cn/huaweitech/publication/202601/digital-opportunities-for-msmes-in-southern-africa) |
