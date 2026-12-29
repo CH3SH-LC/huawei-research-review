@@ -426,6 +426,48 @@
      2.2,
      2.2
     ]
+   },
+   {
+    "file": "evidence/I001/04-p17.png",
+    "page": 17,
+    "box": [
+     99.0,
+     677.0,
+     518.0,
+     739.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I001/05-p19.png",
+    "page": 19,
+    "box": [
+     99.0,
+     690.0,
+     518.0,
+     739.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I001/06-p20.png",
+    "page": 20,
+    "box": [
+     97.0,
+     72.0,
+     515.0,
+     489.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
    }
   ],
   "references": [
@@ -455,7 +497,28 @@
    "method": "Read the first bar marked Zero-shot in the third group, crawl, in each panel. For incorrect cases, adding 1.4 to the other three values, 1.9, 0.7 and 9.0, gives 13.0, within rounding of the plotted total of 12.9.",
    "effect": "A claim of no calls before training fits the correct cases alone. The two panels together rule out that claim across cases. Call counts do not establish successful use.",
    "limits": "For incorrect cases the later stages give 4.8 and 13.0, supporting an increase. This observation does not challenge UIS-QA accuracy."
-  }
+  },
+  "additional": [
+   {
+    "tier": 2,
+    "zh": {
+     "heading": "附录 E 将王者荣耀赛事问题与国家博物馆的参考答案页面配在同一案例中",
+     "where": "第 17 页附录 E 开头、第 19 页末“Failure to Interact with Webpage Elements”和第 20 页整张案例表。",
+     "finding": "题目要求找出 2025 年 KPL 春季赛中出场数、禁用率、场均击杀数最高的英雄及对应数据。表中的标准网站却是中国国家博物馆。三条搜索词都在查博物馆卫生间，标准目标页的说明也只涉及参观服务、展厅和公共设施地图。",
+     "method": "从第 19 页末的案例说明往后读。作者称代理找对了网站，却未到达显示展厅地图的页面。第 20 页只有一张案例表，其中只有一个 Question 字段，直到 Gold Specific Webpage Information 行结束才转入附录 F。即使代理搜错内容，也解释不了作者指定的标准网站和展厅地图为何与赛题无关。",
+     "effect": "读者无法用这张表验证作者对失败原因的归类。",
+     "limits": "可能只是排版时配错了问题。现有证据不足以判断实际评测输入、原始标注或汇总分数是否有误。"
+    },
+    "en": {
+     "heading": "Appendix E pairs an esports question with a National Museum of China reference page",
+     "where": "The opening of Appendix E on page 17, “Failure to Interact with Webpage Elements” at the end of page 19, and the case table on page 20.",
+     "finding": "The question asks which Honor of Kings heroes led in appearances, ban rate and average kills per game in the 2025 KPL Spring Season. The designated website is the National Museum of China. All three searches concern museum restrooms. The description of the gold page concerns visitor services and a map of exhibition halls and facilities.",
+     "method": "Page 19 says the agent reached the correct website but failed to find the hall map. The single table on page 20 has one Question field and ends with Gold Specific Webpage Information before Appendix F. A mistaken query by the agent could explain an irrelevant search result. It would not explain why the designated website and target map also concern a different task.",
+     "effect": "The printed example cannot substantiate the stated cause of failure for this question.",
+     "limits": "A question may have been pasted into the wrong table. The example does not establish an error in evaluation inputs, underlying annotations or aggregate scores."
+    }
+   }
+  ]
  },
  {
   "id": "I004",
@@ -817,6 +880,20 @@
      2.2,
      2.2
     ]
+   },
+   {
+    "file": "evidence/I006/06-p20.png",
+    "page": 20,
+    "box": [
+     94.0,
+     151.0,
+     523.0,
+     386.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
    }
   ],
   "references": [
@@ -827,6 +904,10 @@
    [
     "ICLR 2026 · publication record",
     "https://iclr.cc/virtual/2026/poster/10010200"
+   ],
+   [
+    "ICLR 2026",
+    "https://proceedings.iclr.cc/paper_files/paper/2026/file/ae3e173398d6e43fea63cbcc16fbaa98-Paper-Conference.pdf"
    ]
   ],
   "zh": {
@@ -846,7 +927,28 @@
    "method": "For K=2, F‴(ξ)=−3/2 at every possible remainder point. The right side is (−3/2)×(1/2)³/3!=−1/32. This is the signed difference in (27), but cannot equal the positive left side in (28) or (29). Taking the absolute value on both sides repairs the sign while leaving the degree example intact. Separately, page 5 collects coefficient vectors C₀ through C_K into a matrix labeled N×K. They give K+1 columns, three versus two at K=2.",
    "effect": "The printed identity and the decreasing-error claim for the expansion do not hold in this generality. Even with the sign corrected, a fixed Taylor truncation and a best fit with reoptimized coefficients have different error behavior.",
    "limits": "The example does not dispute polynomial approximation. Reoptimizing at each degree over nested classes allows the previous solution to be retained, so optimal error need not increase. No claim is made about the error of the fitted experimental coefficients."
-  }
+  },
+  "additional": [
+   {
+    "tier": 2,
+    "zh": {
+     "heading": "Electricity 的时间范围前后不符",
+     "where": "第 20 页附录 D.1 和表 4。",
+     "finding": "正文称 321 名用户的每小时用电数据从 2016 年 7 月到 2019 年 7 月。表 4 同一数据集的 321 个序列却标为 2012 年到 2014 年。",
+     "method": "按 Electricity、321 和 1 小时的采样间隔定位。两个年份区间没有交集。",
+     "effect": "据此无法确定应使用哪段时间的数据进行复核。",
+     "limits": "只确认本文的两处时间说明不一致，不判断实验实际使用哪一段数据。"
+    },
+    "en": {
+     "heading": "The Electricity date ranges do not overlap",
+     "where": "Appendix D.1 and Table 4 on page 20.",
+     "finding": "The text describes hourly consumption for 321 customers from July 2016 through July 2019. Table 4 lists 2012 through 2014 for the same 321 Electricity series.",
+     "method": "Match the dataset, 321 series and hourly frequency. The two periods are disjoint.",
+     "effect": "The descriptions do not identify a unique time span for replication.",
+     "limits": "This compares the two descriptions only. It cannot determine which period was actually used."
+    }
+   }
+  ]
  },
  {
   "id": "I019",
@@ -1168,6 +1270,104 @@
      2.2,
      2.2
     ]
+   },
+   {
+    "file": "evidence/I056/05-p5.png",
+    "page": 5,
+    "box": [
+     98.0,
+     579.0,
+     515.0,
+     738.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I056/06-p6.png",
+    "page": 6,
+    "box": [
+     98.0,
+     77.0,
+     515.0,
+     212.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I056/07-p6.png",
+    "page": 6,
+    "box": [
+     98.0,
+     325.0,
+     515.0,
+     411.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I056/08-p7.png",
+    "page": 7,
+    "box": [
+     98.0,
+     428.0,
+     515.0,
+     528.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I056/09-p9.png",
+    "page": 9,
+    "box": [
+     98.0,
+     193.0,
+     515.0,
+     324.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I056/10-p15.png",
+    "page": 15,
+    "box": [
+     98.0,
+     112.0,
+     515.0,
+     219.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I056/11-p16.png",
+    "page": 16,
+    "box": [
+     98.0,
+     140.0,
+     515.0,
+     328.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
    }
   ],
   "references": [
@@ -1197,7 +1397,28 @@
    "method": "Consider one layer, two heads, two positions and one key component. Give the heads position values (1, 3) and (5, 7). Averaging all four entries gives 4. Keeping the heads separate and summing positions gives (4, 12), which even has a different dimension.",
    "effect": "The two descriptions yield inputs of different shapes and magnitudes for the difficulty predictor. Reproducing the stated setup calls for the convention in §6.2 and Table 6.",
    "limits": "The methodology may be a summary, but it does not identify a change in pooling. This check does not establish which rule produced the reported scores."
-  }
+  },
+  "additional": [
+   {
+    "tier": 2,
+    "zh": {
+     "heading": "式（6）的向量维度、式（5）的平均值和难度标签定义存在出入",
+     "where": "第 5 页式（1）至（3）、第 6 页式（4）（5）、第 6 页式（6）、第 7 页实验说明、第 9 页难度分级与第 15、16 页表 6 和表 9。",
+     "finding": "式（6）将形状均为 H × d 的键 K 和值 V 一起展平，输出却只标了 H × d 个元素。实验说明和表 6 的 KV-CoE 行只取 V，恰好得到这个长度。另一个问题出在式（5）。作者说求复数平均值的模，但从 0 到 L−1 共 L 项，分母却是 L−1。",
+     "method": "展平只改变形状。若按式（6）同时保留 K、V，单层共 2Hd 个元素，跨层求平均仍是 2Hd。若只取 V，则应相应改写公式。再看式（5），式（2）的序列从 s₀ 到 s_L，共 L+1 项，相邻变化量有 L 个。例如 L=3，三个复数都为 1，按式（5）得到 1.5，均值的模为 1。式（4）也使用相同分母。",
+     "effect": "训练标签也有两种读法。正文以快速回答正确且长度小于或至少为 128 个词元，分别赋 0 或 25。表 9 对这两档都要求快速和慢速回答正确。若快速回答正确且只有 100 个词元，慢速回答错误，正文会赋 0，表 9 的四档却都不覆盖。",
+     "limits": "式（5）的比例因子固定时未必改变同层数样本的排序。标签例子只说明规则覆盖不同，原文未给出这种回答组合的实际数量。仅凭稿件不能判断代码采用哪种表示、哪些样本受影响或报告的分数有误。"
+    },
+    "en": {
+     "heading": "Equation (6) gives the wrong size for a joint flattening, equation (5) miscounts the terms, and the label definitions differ",
+     "where": "Equations (1)–(3) on page 5, (4)–(5) on page 6 and (6) on page 6. See also the experiment description on page 7, the label definitions on page 9, and Tables 6 and 9 on pages 15–16.",
+     "finding": "Equation (6) flattens keys K and values V, each of shape H × d, but gives the output only Hd elements. The experiment description and the KV-CoE row of Table 6 use values alone, consistent with Hd. Equation (5) describes the magnitude of a complex average but divides L terms indexed from 0 through L−1 by L−1.",
+     "method": "Flattening preserves the element count. Keeping both K and V gives 2Hd entries per layer and averaging across layers leaves 2Hd. Keeping only V would require changing the formula. In equation (2), the L+1 vectors from s₀ through s_L yield L adjacent changes. With L=3 and three terms equal to 1, equation (5) gives 1.5 and the magnitude of the mean is 1. Equation (4) uses the same divisor.",
+     "effect": "The training labels also differ. The text assigns 0 or 25 to a correct fast answer depending on whether it has fewer than 128 tokens or at least 128. Table 9 requires both answers to be correct in these categories. A correct 100-token fast answer paired with an incorrect slow answer gets 0 under the text and fits none of the four rows in Table 9.",
+     "limits": "For fixed depth, the scale factor in equation (5) need not affect rankings. The label example shows a difference in rule coverage. The number of such examples in the actual data is unknown. The manuscript alone cannot establish the implementation or any change to reported scores."
+    }
+   }
+  ]
  },
  {
   "id": "I057",
@@ -2937,6 +3158,34 @@
      2.2,
      2.2
     ]
+   },
+   {
+    "file": "evidence/I065/03-p3.png",
+    "page": 3,
+    "box": [
+     98.0,
+     77.0,
+     515.0,
+     245.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I065/04-p12.png",
+    "page": 12,
+    "box": [
+     98.0,
+     136.0,
+     515.0,
+     179.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
    }
   ],
   "references": [
@@ -2947,6 +3196,14 @@
    [
     "ICLR 2026 · publication record",
     "https://iclr.cc/virtual/2026/poster/10011585"
+   ],
+   [
+    "Seo et al. · Paper2Code Benchmark",
+    "https://github.com/going-doer/Paper2Code/blob/main/data/paper2code/README.md"
+   ],
+   [
+    "Seo et al. · PaperCoder",
+    "https://github.com/going-doer/Paper2Code"
    ]
   ],
   "zh": {
@@ -2966,7 +3223,28 @@
    "method": "Read down from the headings Full Implementation, Realistic Software Development and Scalability to the caption of Table 11. The adjacent Table 10 does contain SWE-Bench but compares different attributes, including task source.",
    "effect": "Readers cannot find the three promised SWE-Bench entries in Table 11. The caption could drop SWE-Bench or the table could supply the missing row.",
    "limits": "This is a caption check. It does not infer any missing values."
-  }
+  },
+  "additional": [
+   {
+    "tier": 3,
+    "zh": {
+     "heading": "表 1 将 Paper2Code 基准写成 Paper2Coder",
+     "where": "第 3 页表 1 中 Seo 等（2025）一行和第 12 页 Minju Seo 等的参考文献。",
+     "finding": "表 1 列出名为 Paper2Coder、含 90 个实例的基准。被引作者将该基准命名为 Paper2Code，将生成代码的系统命名为 PaperCoder。表中的写法与这两个专名都不同。",
+     "method": "从第 12 页文献题名和编号 2504.17192 找到 Seo 等的项目。数据说明明确列出 Paper2Code Benchmark，所选 90 篇论文来自三个会议，每会 30 篇。项目首页另将系统称为 PaperCoder。",
+     "effect": "按比较列的含义和实例数，这里应当使用基准名 Paper2Code，以便读者准确查找对应数据集。",
+     "limits": "表中的 90 与原作者说明一致。仅指出基准名称误写，未发现这一行的数量有误。"
+    },
+    "en": {
+     "heading": "Table 1 labels the Paper2Code benchmark as Paper2Coder",
+     "where": "Page 3, Table 1, the row citing Seo et al. (2025), and the Minju Seo et al. reference on page 12.",
+     "finding": "Table 1 lists a 90-instance benchmark called Paper2Coder. The cited authors call their benchmark Paper2Code and their code generation system PaperCoder. Neither name matches the table label.",
+     "method": "Follow the title and identifier 2504.17192 on page 12 to the project by Seo et al. The dataset description names the Paper2Code Benchmark and specifies 30 papers from each of three conferences, 90 in all. The main project page separately identifies the system as PaperCoder.",
+     "effect": "The benchmark column and instance count identify Paper2Code as the name to use for readers looking up the data.",
+     "limits": "The count of 90 agrees with the cited authors. This correction concerns only the benchmark name."
+    }
+   }
+  ]
  },
  {
   "id": "I096",
