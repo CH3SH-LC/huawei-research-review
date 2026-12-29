@@ -10,8 +10,8 @@
 
 | 版本说明 | I | II | III | 合计 |
 |---|---:|---:|---:|---:|
-| 其他署名预印本 | 3 | 158 | 40 | 201 |
-| 全部 | 3 | 158 | 40 | 201 |
+| 其他署名预印本 | 4 | 160 | 42 | 206 |
+| 全部 | 4 | 160 | 42 | 206 |
 
 I · 主要结论须修正或补充条件
 
@@ -26,6 +26,7 @@ III · 标注、引文或排印问题
 | I | [Analytical Provisioning for Attention-FFN Disaggregated LLM Serving under Stochastic Workloads](reports/R260121351.md)<br>2601.21351v4 | r = 24 时，论文的高斯修正无法解释图 3 的吞吐差距 | [PDF](papers/R260121351.pdf) · [核验](checks/R260121351.py) |
 | I | [Tensor Network Moral Graph Recovery of Discrete Probability Distributions](reports/R260909258.md)<br>2609.09258v1 | 精确表示可以任意降低惩罚，附录 B 所取的最小值未必存在 | [PDF](papers/R260909258.pdf) · [核验](checks/R260909258.py) |
 | I | [DCRL: Decoupling and Coupling Reinforcement Learning via Policy-Reward Manifold Alignment](reports/R260927572.md)<br>2609.27572v1 | 定理 3.3 从提示变化推到策略与奖励分布之差，缺少一个等式 | [PDF](papers/R260927572.pdf) · [核验](checks/R260927572.py) |
+| I | [Trust Matters: Unbiased Interleaving for Ranker Selection Under User Trust Bias](reports/R261141307.md)<br>2611.41307v1 | 定理 2 的误删概率上界在允许的两轮设置中失效 | [PDF](papers/R261141307.pdf) · [核验](checks/R261141307.py) |
 | II | [SWE-Lego: Pushing the Limits of Supervised Fine-tuning for Software Issue Resolving](reports/R260101426.md)<br>2601.01426v2 | 图 11a 的两条曲线在 K = 1 和 2 重合，未显示所有 K 下都领先 | [PDF](papers/R260101426.pdf) · [核验](checks/R260101426.py) |
 | II | [Punctuation-aware Hybrid Trainable Sparse Attention for Large Language Models](reports/R260102819.md)<br>2601.02819v1 | 表 2 的 48.28 只对应稠密推理，表 3 的 Top-K=4 排名按分项等权计算会翻转 | [PDF](papers/R260102819.pdf) · [核验](checks/R260102819.py) |
 | II | [HAPS: Hierarchical LLM Routing with Joint Architecture and Parameter Search](reports/R260105903.md)<br>2601.05903v2 | 按 500 道二元题和三个种子，HAPS 的 47.40 ± 0.90 不能同时成立 | [PDF](papers/R260105903.pdf) · [核验](checks/R260105903.py) |
@@ -184,6 +185,8 @@ III · 标注、引文或排印问题
 | II | [LegoReview: Scaling Code Review Data with Verification from Pull Request Histories](reports/R261200862.md)<br>2612.00862v1 | 表 9 的高优先级记录占 30.8%，正文写作 32.4% | [PDF](papers/R261200862.pdf) · [核验](checks/R261200862.py) |
 | II | [From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents](reports/R261216865.md)<br>2612.16865v1 | 表 26 两行配对数采用不同的计数单位 | [PDF](papers/R261216865.pdf) · [核验](checks/R261216865.py) |
 | II | [RePair: Mining Multi-Directional Regional Preferences from Imperfect Pairs](reports/R261224868.md)<br>2612.24868v2 | 表 5 中偏好强度加权一行的五项均分约为 0.532，表列 0.536 | [PDF](papers/R261224868.pdf) · [核验](checks/R261224868.py) |
+| II | [BranchMem: A Shared Page Pool for Efficient Reads in Branching Databases](reports/R261235121.md)<br>2612.35121v1 | 表 2 的四类来源未覆盖所列访问总数 | [PDF](papers/R261235121.pdf) · [核验](checks/R261235121.py) |
+| II | [PlateauTree: Hardware-Tile-Aligned Draft-Tree Speculative Decoding on Ascend NPUs](reports/R261240521.md)<br>2612.40521v1 | 表 6 中 DocVQA 吞吐量下降，超出正文所称的一致增益范围 | [PDF](papers/R261240521.pdf) · [核验](checks/R261240521.py) |
 | III | [EDCO: Dynamic Curriculum Orchestration for Domain-specific Large Language Model Fine-tuning](reports/R260103725.md)<br>2601.03725v1 | 38.70% 的适用范围写成了两个领域 | [PDF](papers/R260103725.pdf) · [核验](checks/R260103725.py) |
 | III | [The Post-Training Dilemma: Why We Should Rethink the Sequential SFT-RL Paradigm](reports/R260107389.md)<br>2601.07389v3 | 表 1 的六行只有五种步数组合，附录另报了 7B 模型结果 | [PDF](papers/R260107389.pdf) · [核验](checks/R260107389.py) |
 | III | [ICo3D: An Interactive Conversational 3D Virtual Human](reports/R260113148.md)<br>2601.13148v1 | Macron 的最低值属于 Sync-E，正文写为 Sync-C | [PDF](papers/R260113148.pdf) · [核验](checks/R260113148.py) |
@@ -220,7 +223,9 @@ III · 标注、引文或排印问题
 | III | [IDs That Mean Something: A Hands-On Tutorial on Semantic IDs for Recommender Systems](reports/R261104140.md)<br>2611.04140v1 | 表 1 的 SIGIR 2024 教程引文指向另一篇综述 | [PDF](papers/R261104140.pdf) · [核验](checks/R261104140.py) |
 | III | [VidUEU-Agent: A Data-Curation Agent for Multimodal Understanding, Editing, and Unified Tasks](reports/R261104418.md)<br>2611.04418v1 | 第 7 页的 compared 在行中被拆开，附录列出的 Average 也未见于表 2 | [PDF](papers/R261104418.pdf) · [核验](checks/R261104418.py) |
 | III | [MACaQ: Fast, Model Agnostic Calibrated Quantization for Low-Precision Weights and Activations](reports/R261110649.md)<br>2611.10649v2 | 表 4 的短序列长度是 1，正文写作 512 | [PDF](papers/R261110649.pdf) · [核验](checks/R261110649.py) |
+| III | [DLA: Decomposed Latent Attention for Looped Language Models](reports/R261202990.md)<br>2612.02990v2 | 首页作者栏有上标 3，单位栏重复使用 2 | [PDF](papers/R261202990.pdf) · [核验](checks/R261202990.py) |
 | III | [AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs](reports/R261203065.md)<br>2612.03065v1 | 附录 F 介绍运行记录时留下未解析的附录编号 | [PDF](papers/R261203065.pdf) · [核验](checks/R261203065.py) |
 | III | [ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents](reports/R261203336.md)<br>2612.03336v1 | SWE-rebench 与 SWE-smith 的论文集年份均为 2025，参考文献写成了 2026 | [PDF](papers/R261203336.pdf) · [核验](checks/R261203336.py) |
+| III | [Computationally Efficient Human Blockage Model for High Frequency Bands](reports/R261205856.md)<br>2612.05856v1 | 图 4 下排中央的时间单位标为 2 | [PDF](papers/R261205856.pdf) · [核验](checks/R261205856.py) |
 | III | [Directed Multi-Relational GCNs for Premise Selection in Lean](reports/R261207376.md)<br>2612.07376v1 | Tree-based Search 在 Test-B 上的 Recall@5 和 F1@5 不能同时成立 | [PDF](papers/R261207376.pdf) · [核验](checks/R261207376.py) |
 | III | [Propose-and-Refine: Multi-Turn LLM Routing for Long-Horizon Tasks with Virtual-Rollout MCTS](reports/R261234174.md)<br>2612.34174v1 | 第 8 页指向的表 11 缺少 SeqRouter 和 DialRouter 的分偏好结果 | [PDF](papers/R261234174.pdf) · [核验](checks/R261234174.py) |

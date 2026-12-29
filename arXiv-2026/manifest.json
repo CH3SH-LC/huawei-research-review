@@ -698,6 +698,140 @@
   "retrieval_url": "https://arxiv.org/pdf/2609.27572v1"
  },
  {
+  "id": "R261141307",
+  "uid": "H6A00F2A60072C0",
+  "venue": "arXiv",
+  "title": "Trust Matters: Unbiased Interleaving for Ranker Selection Under User Trust Bias",
+  "authors": "Dario Simionato; Andrea Tonon; Mingxue Wang; Xiaoyue Li; Tong Gui; Xijian Ju",
+  "doi": "10.48550/arxiv.2611.41307",
+  "record": "https://arxiv.org/abs/2611.41307v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2611.41307v1",
+  "source": "https://export.arxiv.org/pdf/2611.41307",
+  "obtained": "2026-12-26T19:18:38+00:00",
+  "sha256": "338eeae349b309524a3c4259ede7a07354d383451690ccec32040bd0ff2ed641",
+  "pages": 13,
+  "size": 1029742,
+  "tier": 1,
+  "review": "reports/R261141307.md",
+  "paper": "papers/R261141307.pdf",
+  "check": "checks/R261141307.py",
+  "clips": [
+   {
+    "file": "evidence/R261141307/01-p1.png",
+    "page": 1,
+    "box": [
+     40.0,
+     48.0,
+     568.0,
+     253.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261141307/02-p6.png",
+    "page": 6,
+    "box": [
+     45.0,
+     446.0,
+     307.0,
+     682.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261141307/03-p8.png",
+    "page": 8,
+    "box": [
+     308.0,
+     563.0,
+     566.0,
+     704.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261141307/04-p10.png",
+    "page": 10,
+    "box": [
+     311.0,
+     117.0,
+     564.0,
+     615.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261141307/05-p11.png",
+    "page": 11,
+    "box": [
+     43.0,
+     412.0,
+     305.0,
+     731.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261141307/06-p11.png",
+    "page": 11,
+    "box": [
+     310.0,
+     67.0,
+     568.0,
+     221.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2611.41307v1",
+    "https://arxiv.org/pdf/2611.41307v1"
+   ]
+  ],
+  "zh": {
+   "heading": "定理 2 的误删概率上界在允许的两轮设置中失效",
+   "aff": "第 1 页 Dario Simionato、Andrea Tonon 和 Mingxue Wang 列 Huawei Ireland Research Centre，Xiaoyue Li、Tong Gui 和 Xijian Ju 列 Huawei Nanjing R&D Center。",
+   "where": "第 6 页定理 2，第 8 页结论列出的第二项贡献，第 10 页算法 1 第 15–21 行，第 11 页附录 D 对误删事件的定义。",
+   "finding": "定理将真正前 k 名中有人被剪掉的概率限制为至多 α。证明只计显著性检验造成的淘汰。算法第 6–7 行先检查轮数再将 t 加一，因此末轮 t=T 仍会执行第 20 行，按累计胜场加剩余轮数淘汰。即使真正第一名从不落败，这项条件也可能单独使误删概率超过 α。",
+   "method": "取四个有严格优劣顺序的候选，k=1、T=2、α=5%。每场较强者以 40% 获胜，其余为平局，各场独立。强者的期望得分为 0.7，弱者为 0.3。第一名败率为零，符合附录的至多 1/3。考虑第一名两轮都平、首轮另一对分出胜负的事件，概率为 0.6×0.4×0.6=14.4%。首轮剩一轮，最高均分至多 1，且一败的检验值也有 1/3，无人淘汰。末轮第一名零败，检验值为 1，但胜场加剩余轮数为 0，低于最高均分（至少 0.5）。首轮赢家至少有一胜、至多一败，两项均不会触发，故轮到第一名时仍有多于一名候选。",
+   "effect": "仅这一事件就给出了 14.4% 的误删概率下界，超过 5%。再限定次轮两对均平，概率仍有 0.6×0.4×0.6²=8.64%。首轮赢家均分 0.75，真正第一名均分 0.50，即使将平局计入分数也会被剪。两个概率指包含关系，不能相加。",
+   "limits": "算法允许任意正整数轮数。反例只针对第二项贡献中的定理 2，未测算默认八轮的风险。若只讨论显著性分支，这一反例不适用。它不估计实际试验的误删率，也不评价另一项交错排序方法的无偏性。"
+  },
+  "en": {
+   "heading": "The pruning bound in Theorem 2 fails in an allowed two-round setting",
+   "aff": "Page 1 lists Dario Simionato, Andrea Tonon and Mingxue Wang at Huawei Ireland Research Centre, and Xiaoyue Li, Tong Gui and Xijian Ju at Huawei Nanjing R&D Center.",
+   "where": "See Theorem 2 on page 6, the second contribution on page 8, Algorithm 1 lines 15–21 on page 10 and the definition of the elimination event in Appendix D on page 11.",
+   "finding": "The theorem bounds the probability of pruning a true top-k ranker by α. The proof counts only eliminations by the significance test. Lines 6–7 check the round limit before incrementing t. Line 20 therefore still prunes by wins plus remaining rounds when t=T. This branch can violate the bound even if the best ranker never loses.",
+   "method": "Take four strictly ordered rankers with k=1, T=2 and α=5%. Independently in each match, the better ranker wins with probability 0.4 and ties otherwise. Expected scores are 0.7 and 0.3. The best ranker has zero loss probability, satisfying the stated upper bound of 1/3. Suppose it ties both rounds and the other first-round pair has a winner. This event has probability 0.6×0.4×0.6=14.4%. Nobody is pruned in round one since a round remains, the highest mean score is at most 1 and even a loss gives p=1/3. At the end the best ranker has p=1 but zero wins and no rounds left, below the highest mean score of at least 0.5. The first-round winner has at least one win and at most one loss, so it survives both tests. The pool therefore still has more than one ranker when the best is examined.",
+   "effect": "This event alone gives a 14.4% lower bound on erroneous pruning, above 5%. Requiring both second-round matches to tie still gives 0.6×0.4×0.6²=8.64%. The first-round winner averages 0.75 and the true best averages 0.50, so even crediting ties would leave the best below the cutoff. These events are nested and their probabilities must not be added.",
+   "limits": "The algorithm permits any positive round count. This example addresses only Theorem 2 of the second contribution. It gives no risk estimate for the default eight rounds. It does not apply to the significance branch alone, estimate empirical error rates or assess the separate unbiasedness claim."
+  },
+  "version": "2611.41307v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2611.41307"
+ },
+ {
   "id": "R260101426",
   "uid": "ARXIV2601.01426",
   "venue": "arXiv",
@@ -21134,6 +21268,204 @@
   "retrieval_url": "https://arxiv.org/pdf/2612.24868v2"
  },
  {
+  "id": "R261235121",
+  "uid": "HEB58321CD26EF4",
+  "venue": "arXiv",
+  "title": "BranchMem: A Shared Page Pool for Efficient Reads in Branching Databases",
+  "authors": "Arsalan Khan; Hamid Alian; Denghong Liao; Yifei Qi; Xi Chen",
+  "doi": "10.48550/arxiv.2612.35121",
+  "record": "https://arxiv.org/abs/2612.35121v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2612.35121v1",
+  "source": "https://export.arxiv.org/pdf/2612.35121",
+  "obtained": "2026-12-26T19:14:24+00:00",
+  "sha256": "2e1de4892d0b58b49c78e47d43707caa0241729cdeaf9c9e4fa27d22b49d2d7a",
+  "pages": 13,
+  "size": 1238325,
+  "tier": 2,
+  "review": "reports/R261235121.md",
+  "paper": "papers/R261235121.pdf",
+  "check": "checks/R261235121.py",
+  "clips": [
+   {
+    "file": "evidence/R261235121/01-p1.png",
+    "page": 1,
+    "box": [
+     45.0,
+     53.0,
+     566.0,
+     215.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261235121/02-p7.png",
+    "page": 7,
+    "box": [
+     310.0,
+     238.0,
+     567.0,
+     466.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261235121/03-p8.png",
+    "page": 8,
+    "box": [
+     44.0,
+     77.0,
+     310.0,
+     169.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2612.35121v1",
+    "https://arxiv.org/pdf/2612.35121v1"
+   ]
+  ],
+  "zh": {
+   "heading": "表 2 的四类来源未覆盖所列访问总数",
+   "aff": "第 1 页 Arsalan Khan、Hamid Alian、Denghong Liao 和 Xi Chen 各自列 Huawei。",
+   "where": "第 7 页 Methodology 的页面访问归类说明和第 8 页表 2 的 Baseline、UB-Pool 两行。",
+   "finding": "论文说每次访问均按来源归类。基线的四项合计为 39,369,970 次，距该行总数 39,383,423 次少 13,453 次。UB-Pool 的四项合计为 38,773,461 次，距总数 38,786,601 次少 13,140 次。",
+   "method": "在每行分别相加本地缓冲命中、LFC 命中、共享池命中和 PageServer 抓取。末列 Absorbed 是比例，不参与求和。表内各项按整数列示。",
+   "effect": "表内计数无法完整说明两组访问的去向。核对原始计数器时需要说明是否还有未列的来源，或总数另含其他阶段。",
+   "limits": "这两处差额不能确定是哪列有误。单用抓取列的 231,471 和 14,281 仍可算出约 93.8% 的下降。未混入另一次追踪运行。"
+  },
+  "en": {
+   "heading": "Four sources leave part of each access total unexplained in Table 2",
+   "aff": "Arsalan Khan, Hamid Alian, Denghong Liao and Xi Chen each list Huawei on page 1.",
+   "where": "See Methodology on page 7 and the Baseline and UB-Pool rows of Table 2 on page 8.",
+   "finding": "The authors describe assigning every access to a source. The baseline counts sum to 39,369,970, leaving 13,453 of the reported 39,383,423 accesses unexplained. The UB-Pool counts sum to 38,773,461, leaving 13,140 of 38,786,601 unexplained.",
+   "method": "Within each row add local buffer hits, LFC hits, pool hits and PageServer fetches. The counts are integers. Absorbed is a percentage and is excluded from the sum.",
+   "effect": "The reported counts leave a gap in both arms. Checking the counters could reveal an omitted source or a difference in the phases counted.",
+   "limits": "The gaps do not identify a faulty cell. The fetch counts alone, 231,471 and 14,281, still yield a reduction of about 93.8%. The calculation excludes the separate tracing run."
+  },
+  "version": "2612.35121v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2612.35121"
+ },
+ {
+  "id": "R261240521",
+  "uid": "HCC1939B247F3B3",
+  "venue": "arXiv",
+  "title": "PlateauTree: Hardware-Tile-Aligned Draft-Tree Speculative Decoding on Ascend NPUs",
+  "authors": "Ahmet Emin Yetkin; Huang Zijun; Li Jinxi",
+  "doi": "10.48550/arxiv.2612.40521",
+  "record": "https://arxiv.org/abs/2612.40521v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2612.40521v1",
+  "source": "https://export.arxiv.org/pdf/2612.40521",
+  "obtained": "2026-12-26T19:14:11+00:00",
+  "sha256": "f7529f5b65626be9e79188f4abc2a65e548dd0fef1c6dc574b72afcdf9034e72",
+  "pages": 18,
+  "size": 725414,
+  "tier": 2,
+  "review": "reports/R261240521.md",
+  "paper": "papers/R261240521.pdf",
+  "check": "checks/R261240521.py",
+  "clips": [
+   {
+    "file": "evidence/R261240521/01-p1.png",
+    "page": 1,
+    "box": [
+     53.0,
+     83.0,
+     555.0,
+     302.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261240521/02-p10.png",
+    "page": 10,
+    "box": [
+     57.0,
+     556.0,
+     555.0,
+     679.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261240521/03-p12.png",
+    "page": 12,
+    "box": [
+     57.0,
+     368.0,
+     555.0,
+     436.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261240521/04-p13.png",
+    "page": 13,
+    "box": [
+     57.0,
+     71.0,
+     555.0,
+     231.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2612.40521v1",
+    "https://arxiv.org/abs/2612.40521v1"
+   ]
+  ],
+  "zh": {
+   "heading": "表 6 中 DocVQA 吞吐量下降，超出正文所称的一致增益范围",
+   "aff": "第 1 页 Ahmet Emin Yetkin 署 Huawei Turkiye R&D，Huang Zijun 和 Li Jinxi 署 Huawei R&D。",
+   "where": "第 10 页表 3，第 12 页表 5 下方指向表 6 的段落，第 13 页表 6。",
+   "finding": "正文称 Qwen3.8-27B 配 MTP-5 在并发数 1、BF16 条件下，样本量 50 或 25 的各基准端到端吞吐量均提升 4.1%–6.0%。其引用的表 6 中，DocVQA 的 50 个样本从每秒 60.6 个词元降至 59.8 个，表内标为 −1.3%。该行标注首次输出耗时 1 秒，正文没有说明排除该行。",
+   "method": "保持 FULL_DECODE_ONLY、异步执行和 BF16 不变，按 100×(Comb-16/Stock−1) 复算得 −1.32%。考虑一位小数舍入，59.85 仍低于 60.55。另看每个输出词元的解码时间 TPOT，DocVQA 从 7.67 降至 7.51 ms，表列下降 2.0%。表 3 汇总的 5.1%–6.5% 降幅也没有覆盖表 6 中 MathVista 开启思考的 4.8% 和 MMMU 关闭思考的 8.2%。",
+   "effect": "在这组 DocVQA 上，每个词元解码时间缩短与端到端吞吐量下降同时出现。若只想概括有正增益的子集，需要明示比较范围。",
+   "limits": "核查限定 arXiv:2612.40521v1，内页页眉自标 V2.0。摘要所列最高增益 6.0% 在表 6 可见。此处只核范围及方向，不判断性能变化原因，也没有运行模型。"
+  },
+  "en": {
+   "heading": "DocVQA throughput falls outside the range of consistent gains claimed for Table 6",
+   "aff": "Page 1 lists Ahmet Emin Yetkin with Huawei Turkiye R&D and Huang Zijun and Li Jinxi with Huawei R&D.",
+   "where": "Table 3 on page 10, the paragraph citing Table 6 under Table 5 on page 12, and Table 6 on page 13.",
+   "finding": "The prose reports consistent end-to-end BF16 gains of 4.1%–6.0% across n=50/25 benchmarks on Qwen3.8-27B with MTP-5 at concurrency one. In the cited Table 6, DocVQA with 50 examples falls from 60.6 to 59.8 tokens per second, reported as −1.3%. The row notes a one-second time to first token. The claim does not state an exclusion for this row.",
+   "method": "Hold FULL_DECODE_ONLY, asynchronous execution and BF16 fixed. Compute 100×(Comb-16/Stock−1) to get −1.32%. Even 59.85 remains below 60.55 after allowing for rounding. Decode time per output token (TPOT) falls from 7.67 to 7.51 ms on DocVQA, a reported 2.0% cut. The Table 3 summary range of 5.1%–6.5% for TPOT reductions also misses Table 6’s 4.8% for MathVista with thinking on and 8.2% for MMMU with thinking off.",
+   "effect": "Faster decoding per output token coexists with lower end-to-end throughput for this DocVQA run. A summary of positive cases alone needs to specify its subset.",
+   "limits": "Limited to arXiv:2612.40521v1, with V2.0 in the running header. Table 6 supports the abstract’s peak 6.0% gain. This checks the range and direction only. It does not diagnose the cause or involve running a model."
+  },
+  "version": "2612.40521v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2612.40521"
+ },
+ {
   "id": "R260103725",
   "uid": "H3F594BD3403A28",
   "venue": "arXiv",
@@ -24958,6 +25290,70 @@
   "retrieval_url": "https://export.arxiv.org/pdf/2611.10649"
  },
  {
+  "id": "R261202990",
+  "uid": "H914337702C53A6",
+  "venue": "arXiv",
+  "title": "DLA: Decomposed Latent Attention for Looped Language Models",
+  "authors": "Zhenhe Wu; Weihua He; Xinlai Kang; Yaping Jin; Haoyu Wang; Hanlin Xu; Weizhe Lin; Yonghan Dong; Yihang Lou; Xianjie Wu; Yaoyuan Wang; Jie Hu; Hanting Chen",
+  "doi": "10.48550/arxiv.2612.02990",
+  "record": "https://arxiv.org/abs/2612.02990v2",
+  "publisher_pdf": "https://arxiv.org/pdf/2612.02990v2",
+  "source": "https://export.arxiv.org/pdf/2612.02990",
+  "obtained": "2026-12-26T19:18:05+00:00",
+  "sha256": "dc7a7d9ea16321a52e24bd471ed2aef7a7e10eb9009765896f0c7cf3f2f023fb",
+  "pages": 12,
+  "size": 533592,
+  "tier": 3,
+  "review": "reports/R261202990.md",
+  "paper": "papers/R261202990.pdf",
+  "check": "checks/R261202990.py",
+  "clips": [
+   {
+    "file": "evidence/R261202990/01-p1.png",
+    "page": 1,
+    "box": [
+     35.0,
+     48.0,
+     563.0,
+     195.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2612.02990v2",
+    "https://arxiv.org/pdf/2612.02990v2"
+   ]
+  ],
+  "zh": {
+   "heading": "首页作者栏有上标 3，单位栏重复使用 2",
+   "aff": "Zhenhe Wu、Weihua He、Xinlai Kang 等姓名后的 1 明确对应 Huawei Technologies。",
+   "where": "第 1 页题名下的两行作者和单位行。",
+   "finding": "Xianjie Wu 的上标为 3，单位栏依次为 1 Huawei Technologies、2 Peking University 和 2 Beijing Information Science & Technology University。单位 2 对应两处，3 没有对应项。",
+   "method": "逐一核对 Yihang Lou 和 Xianjie Wu 的上标 2、3，再对照三家单位前的数字。",
+   "effect": "按印出的编号，读者不能唯一确定两名作者各自的单位。",
+   "limits": "只记录编号冲突。未给这两位作者另行指定单位。上标 1 的华为署名仍然清楚。"
+  },
+  "en": {
+   "heading": "Author marker 3 has no match and affiliation marker 2 appears twice",
+   "aff": "Marker 1 explicitly links Zhenhe Wu, Weihua He, Xinlai Kang and other authors to Huawei Technologies.",
+   "where": "See the two author lines and the affiliation line under the title on page 1.",
+   "finding": "Xianjie Wu carries marker 3. The affiliations read 1 Huawei Technologies, 2 Peking University and 2 Beijing Information Science & Technology University. Marker 2 has two entries and 3 has none.",
+   "method": "Compare markers 2 and 3 beside Yihang Lou and Xianjie Wu with the numbers preceding the three institutions.",
+   "effect": "Readers cannot uniquely match these two authors to their institutions using the printed key.",
+   "limits": "The finding is limited to numbering. We infer no affiliation for either person. Marker 1 still identifies the Huawei authors."
+  },
+  "version": "2612.02990v2",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2612.02990"
+ },
+ {
   "id": "R261203065",
   "uid": "HF222B8F7E1FAE8",
   "venue": "arXiv",
@@ -25207,6 +25603,98 @@
     "url": "https://proceedings.neurips.cc/paper_files/paper/33220-/bibtex"
    }
   ]
+ },
+ {
+  "id": "R261205856",
+  "uid": "HDF86AF27165FA9",
+  "venue": "arXiv",
+  "title": "Computationally Efficient Human Blockage Model for High Frequency Bands",
+  "authors": "Lutfi Samara; Carla Reinhardt; Mate Boban; Thomas Kürner",
+  "doi": "10.48550/arxiv.2612.05856",
+  "record": "https://arxiv.org/abs/2612.05856v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2612.05856v1",
+  "source": "https://export.arxiv.org/pdf/2612.05856",
+  "obtained": "2026-12-26T19:17:48+00:00",
+  "sha256": "d1878d50077d02e62d9bb88750eb973ca72931cb8eff9e2e4cb7839a6d6e67d6",
+  "pages": 5,
+  "size": 409064,
+  "tier": 3,
+  "review": "reports/R261205856.md",
+  "paper": "papers/R261205856.pdf",
+  "check": "checks/R261205856.py",
+  "clips": [
+   {
+    "file": "evidence/R261205856/01-p1.png",
+    "page": 1,
+    "box": [
+     37.0,
+     46.0,
+     562.0,
+     177.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261205856/02-p5.png",
+    "page": 5,
+    "box": [
+     34.0,
+     39.0,
+     565.0,
+     241.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261205856/03-p5.png",
+    "page": 5,
+    "box": [
+     42.0,
+     542.0,
+     298.0,
+     635.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2612.05856v1",
+    "https://arxiv.org/pdf/2612.05856v1"
+   ]
+  ],
+  "zh": {
+   "heading": "图 4 下排中央的时间单位标为 2",
+   "aff": "第 1 页 Lutfi Samara 和 Mate Boban 的星号对应 Heisenberg Research Center, Huawei Technologies Duesseldorf GmbH。",
+   "where": "第 5 页图 4，下排左起第三幅横轴。附录 B 说明十幅图对应十次测量。",
+   "finding": "十幅图的横轴都是时间，九幅标为 Time [s]，下排中央一幅标为 Time [2]。数字 2 无法说明时间单位。",
+   "method": "放大下排中间三幅图，比较横轴标签的方括号内容。脚本同时核对标签数量及错标所在的位置。",
+   "effect": "读者需参照相邻图判断时间单位。",
+   "limits": "仅确认一处单位标签误排，不能由此认定曲线或测量值有误。"
+  },
+  "en": {
+   "heading": "The middle plot in the bottom row of Figure 4 gives 2 as the time unit",
+   "aff": "The asterisks for Lutfi Samara and Mate Boban on page 1 refer to the Heisenberg Research Center, Huawei Technologies Duesseldorf GmbH.",
+   "where": "See the third horizontal axis from the left in the bottom row of Figure 4 on page 5. Appendix B describes the ten measurements.",
+   "finding": "All ten horizontal axes show time. Nine read Time [s]. The middle one in the lower row reads Time [2], where the numeral supplies no time unit.",
+   "method": "Enlarge the middle three plots in the bottom row and compare the bracketed labels. The script checks their counts and positions.",
+   "effect": "The reader has to infer the unit from adjacent plots.",
+   "limits": "The finding concerns one unit label only. It gives no evidence of an error in the underlying curves or measurements."
+  },
+  "version": "2612.05856v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2612.05856"
  },
  {
   "id": "R261207376",

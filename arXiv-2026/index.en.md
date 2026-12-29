@@ -10,8 +10,8 @@ Each paper counts once at its highest verified tier. The findings establish neit
 
 | Author status | I | II | III | Total |
 |---|---:|---:|---:|---:|
-| Other signed preprints | 3 | 158 | 40 | 201 |
-| All | 3 | 158 | 40 | 201 |
+| Other signed preprints | 4 | 160 | 42 | 206 |
+| All | 4 | 160 | 42 | 206 |
 
 I · A main claim needs revision or qualification
 
@@ -26,6 +26,7 @@ III · Label, citation or typographical issue
 | I | [Analytical Provisioning for Attention-FFN Disaggregated LLM Serving under Stochastic Workloads](reports/R260121351.md)<br>2601.21351v4 | At r = 24, the Gaussian correction cannot account for the throughput gap in Figure 3 | [PDF](papers/R260121351.pdf) · [Code](checks/R260121351.py) |
 | I | [Tensor Network Moral Graph Recovery of Discrete Probability Distributions](reports/R260909258.md)<br>2609.09258v1 | Exact representations can approach zero penalty without attaining the minimum used in Appendix B | [PDF](papers/R260909258.pdf) · [Code](checks/R260909258.py) |
 | I | [DCRL: Decoupling and Coupling Reinforcement Learning via Policy-Reward Manifold Alignment](reports/R260927572.md)<br>2609.27572v1 | Theorem 3.3 needs an extra equality to turn a prompt bound into a policy–reward bound | [PDF](papers/R260927572.pdf) · [Code](checks/R260927572.py) |
+| I | [Trust Matters: Unbiased Interleaving for Ranker Selection Under User Trust Bias](reports/R261141307.md)<br>2611.41307v1 | The pruning bound in Theorem 2 fails in an allowed two-round setting | [PDF](papers/R261141307.pdf) · [Code](checks/R261141307.py) |
 | II | [SWE-Lego: Pushing the Limits of Supervised Fine-tuning for Software Issue Resolving](reports/R260101426.md)<br>2601.01426v2 | Figure 11a shows ties at K = 1 and 2, so it does not show a lead at every K | [PDF](papers/R260101426.pdf) · [Code](checks/R260101426.py) |
 | II | [Punctuation-aware Hybrid Trainable Sparse Attention for Large Language Models](reports/R260102819.md)<br>2601.02819v1 | Table 2 assigns 48.28 to dense inference alone, and equal weighting reverses the Top-K=4 ranking in Table 3 | [PDF](papers/R260102819.pdf) · [Code](checks/R260102819.py) |
 | II | [HAPS: Hierarchical LLM Routing with Joint Architecture and Parameter Search](reports/R260105903.md)<br>2601.05903v2 | HAPS’s 47.40 ± 0.90 is incompatible with 500 binary scores per seed and three seeds | [PDF](papers/R260105903.pdf) · [Code](checks/R260105903.py) |
@@ -184,6 +185,8 @@ III · Label, citation or typographical issue
 | II | [LegoReview: Scaling Code Review Data with Verification from Pull Request Histories](reports/R261200862.md)<br>2612.00862v1 | Table 9 implies a high-priority share of 30.8%, compared with 32.4% in the text | [PDF](papers/R261200862.pdf) · [Code](checks/R261200862.py) |
 | II | [From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents](reports/R261216865.md)<br>2612.16865v1 | Table 26 counts pairs in different units across two rows | [PDF](papers/R261216865.pdf) · [Code](checks/R261216865.py) |
 | II | [RePair: Mining Multi-Directional Regional Preferences from Imperfect Pairs](reports/R261224868.md)<br>2612.24868v2 | The Preference-Strength row of Table 5 averages 0.5322 across dimensions, versus 0.536 reported | [PDF](papers/R261224868.pdf) · [Code](checks/R261224868.py) |
+| II | [BranchMem: A Shared Page Pool for Efficient Reads in Branching Databases](reports/R261235121.md)<br>2612.35121v1 | Four sources leave part of each access total unexplained in Table 2 | [PDF](papers/R261235121.pdf) · [Code](checks/R261235121.py) |
+| II | [PlateauTree: Hardware-Tile-Aligned Draft-Tree Speculative Decoding on Ascend NPUs](reports/R261240521.md)<br>2612.40521v1 | DocVQA throughput falls outside the range of consistent gains claimed for Table 6 | [PDF](papers/R261240521.pdf) · [Code](checks/R261240521.py) |
 | III | [EDCO: Dynamic Curriculum Orchestration for Domain-specific Large Language Model Fine-tuning](reports/R260103725.md)<br>2601.03725v1 | The reported 38.70% applies to Wireless alone | [PDF](papers/R260103725.pdf) · [Code](checks/R260103725.py) |
 | III | [The Post-Training Dilemma: Why We Should Rethink the Sequential SFT-RL Paradigm](reports/R260107389.md)<br>2601.07389v3 | Table 1 has six rows but five step-count settings, and the appendix also reports 7B results | [PDF](papers/R260107389.pdf) · [Code](checks/R260107389.py) |
 | III | [ICo3D: An Interactive Conversational 3D Virtual Human](reports/R260113148.md)<br>2601.13148v1 | Macron has the lowest Sync-E but ranks second in Sync-C | [PDF](papers/R260113148.pdf) · [Code](checks/R260113148.py) |
@@ -220,7 +223,9 @@ III · Label, citation or typographical issue
 | III | [IDs That Mean Something: A Hands-On Tutorial on Semantic IDs for Recommender Systems](reports/R261104140.md)<br>2611.04140v1 | Table 1 points to a different survey for a SIGIR 2024 tutorial | [PDF](papers/R261104140.pdf) · [Code](checks/R261104140.py) |
 | III | [VidUEU-Agent: A Data-Curation Agent for Multimodal Understanding, Editing, and Unified Tasks](reports/R261104418.md)<br>2611.04418v1 | A split word on page 7 and an Average label absent from Table 2 | [PDF](papers/R261104418.pdf) · [Code](checks/R261104418.py) |
 | III | [MACaQ: Fast, Model Agnostic Calibrated Quantization for Low-Precision Weights and Activations](reports/R261110649.md)<br>2611.10649v2 | The short sequence length in Table 4 is 1, while the text lists 512 | [PDF](papers/R261110649.pdf) · [Code](checks/R261110649.py) |
+| III | [DLA: Decomposed Latent Attention for Looped Language Models](reports/R261202990.md)<br>2612.02990v2 | Author marker 3 has no match and affiliation marker 2 appears twice | [PDF](papers/R261202990.pdf) · [Code](checks/R261202990.py) |
 | III | [AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs](reports/R261203065.md)<br>2612.03065v1 | Appendix F leaves an unresolved reference in the directions to run records | [PDF](papers/R261203065.pdf) · [Code](checks/R261203065.py) |
 | III | [ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents](reports/R261203336.md)<br>2612.03336v1 | SWE-rebench and SWE-smith are dated 2026 in the references, but both proceedings entries give 2025 | [PDF](papers/R261203336.pdf) · [Code](checks/R261203336.py) |
+| III | [Computationally Efficient Human Blockage Model for High Frequency Bands](reports/R261205856.md)<br>2612.05856v1 | The middle plot in the bottom row of Figure 4 gives 2 as the time unit | [PDF](papers/R261205856.pdf) · [Code](checks/R261205856.py) |
 | III | [Directed Multi-Relational GCNs for Premise Selection in Lean](reports/R261207376.md)<br>2612.07376v1 | Tree-based Search’s Test-B Recall@5 and F1@5 cannot both be correct | [PDF](papers/R261207376.pdf) · [Code](checks/R261207376.py) |
 | III | [Propose-and-Refine: Multi-Turn LLM Routing for Long-Horizon Tasks with Virtual-Rollout MCTS](reports/R261234174.md)<br>2612.34174v1 | Table 11 lacks the per-preference results for SeqRouter and DialRouter cited on page 8 | [PDF](papers/R261234174.pdf) · [Code](checks/R261234174.py) |
