@@ -1,0 +1,43 @@
+{
+  "ref": "6d850aded3666e34e57ed7dce52cf6400bd75144",
+  "files": [
+    {
+      "url": "https://github.com/ckxhp/magicseg/blob/6d850aded3666e34e57ed7dce52cf6400bd75144/train_code/ZegCLIP-main/configs/magicseg/vpt_seg_fully_vit-b_512x512_20k_12_10.py",
+      "blob": "1e6970504e64f2e07c28c94db0801c428afb2ac2",
+      "lines": {
+        "58": "        loss_decode=dict(",
+        "59": "            type='SegLossPlus', num_classes=num_classes, dec_layers=3, ",
+        "60": "            mask_weight=100.0, #20.0",
+        "61": "            dice_weight=1.0,",
+        "62": "            loss_weight=1.0),"
+      }
+    },
+    {
+      "url": "https://github.com/ckxhp/magicseg/blob/6d850aded3666e34e57ed7dce52cf6400bd75144/train_code/ZegCLIP-main/models/losses/atm_loss.py",
+      "blob": "89135e72fe52dc0ca3c4e22bc1fff7e3ac248d9b",
+      "lines": {
+        "20": "        weight_dict = {\"loss_mask\": mask_weight, \"loss_dice\": dice_weight}",
+        "26": "        self.criterion = SegPlusCriterion(",
+        "28": "            weight_dict=weight_dict,",
+        "41": "        self.ignore_index = ignore_index",
+        "45": "        for k in list(losses.keys()):",
+        "46": "            if k in self.criterion.weight_dict:",
+        "47": "                losses[k] = losses[k] * self.criterion.weight_dict[k] * self.loss_weight"
+      }
+    },
+    {
+      "url": "https://github.com/ckxhp/magicseg/blob/6d850aded3666e34e57ed7dce52cf6400bd75144/train_code/ZegCLIP-main/models/losses/criterion.py",
+      "blob": "f5d94e40dc0f92813380614df921bc4595a013e9",
+      "lines": {
+        "21": "def dice_loss(inputs, targets, num_masks):",
+        "31": "    inputs = inputs.sigmoid()",
+        "32": "    inputs = inputs.flatten(1)",
+        "33": "    numerator = 2 * (inputs * targets).sum(-1)",
+        "34": "    denominator = inputs.sum(-1) + targets.sum(-1)",
+        "35": "    loss = 1 - (numerator + 1) / (denominator + 1)",
+        "36": "    return loss.sum() / num_masks",
+        "152": "            \"loss_dice\": dice_loss(src_masks_dice, target_masks_dice, num_masks),"
+      }
+    }
+  ]
+}
