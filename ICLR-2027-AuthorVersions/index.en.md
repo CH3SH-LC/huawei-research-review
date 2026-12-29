@@ -14,9 +14,9 @@ These totals include the manuscripts linked to author announcements at the end o
 
 | Author status | I | II | III | Total |
 |---|---:|---:|---:|---:|
-| Authors report acceptance or conference publication | 0 | 16 | 6 | 22 |
+| Authors report acceptance or conference publication | 0 | 17 | 5 | 22 |
 | Authors report submission or review only | 0 | 4 | 1 | 5 |
-| All | 0 | 20 | 7 | 27 |
+| All | 0 | 21 | 6 | 27 |
 
 I · A main claim needs revision or qualification
 
@@ -28,10 +28,10 @@ III · Label, citation or typographical issue
 
 | Tier | Paper and review | Finding | Files |
 |---|---|---|---|
+| II | [DiffMath: Symbol- and Graph-Aware Latent Diffusion Transformer for Handwritten Mathematical Expression Generation](reports/R260619939.md)<br>2606.19939v3 | Three Table 2 exact-match rates cannot be obtained by counting each test expression once | [PDF](papers/R260619939.pdf) · [Code](checks/R260619939.py) |
 | II | [The Non-Player Character Bank](reports/R261228679.md)<br>2612.28679v1 | The state-following count in Table 32 falls 34 cases short of the total in Figure 3 | [PDF](papers/R261228679.pdf) · [Code](checks/R261228679.py) |
 | II | [Flexible Reveal-Orders for Reinforcement Learning of Masked Diffusion Language Models](reports/R261235007.md)<br>2612.35007v1 | Three points below the baseline in Figure 3 have positive gains in Table 5 | [PDF](papers/R261235007.pdf) · [Code](checks/R261235007.py) |
 | II | [SIEVE: Estimate-Aware Clustering in the Query-Induced Space for Sparse Attention](reports/R261240324.md)<br>2612.40324v1 | Algorithm 1 can normalize a zero vector even with positive definite query matrices | [PDF](papers/R261240324.pdf) · [Code](checks/R261240324.py) |
-| III | [DiffMath: Symbol- and Graph-Aware Latent Diffusion Transformer for Handwritten Mathematical Expression Generation](reports/R260619939.md)<br>2606.19939v3 | The text directs readers to Table 3 for examples in Figure 3 | [PDF](papers/R260619939.pdf) · [Code](checks/R260619939.py) |
 | III | [AnyEnhance2: Controlling Generative Freedom for Faithful and Universal Audio Restoration](reports/R261237562.md)<br>2612.37562v1 | Table 17 points to Table 1 for a word error rate that Table 1 does not report | [PDF](papers/R261237562.pdf) · [Code](checks/R261237562.py) |
 | III | [InkFlow: Beyond Style Transfer via Writing Flow Learning for Online Handwriting Generation](reports/R261239032.md)<br>2612.39032v1 | Figure 5 drops the final B from the dataset name | [PDF](papers/R261239032.pdf) · [Code](checks/R261239032.py) |
 

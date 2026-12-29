@@ -1,5 +1,165 @@
 [
  {
+  "id": "R260619939",
+  "uid": "HD2285C12BB0F6B",
+  "venue": "arXiv",
+  "title": "DiffMath: Symbol- and Graph-Aware Latent Diffusion Transformer for Handwritten Mathematical Expression Generation",
+  "authors": "Wei Pan; Xuhan Zheng; Huiguo He; Yilin Shi; Hiuyi Cheng; Dezhi Peng; Minghui Liao; Lianwen Jin",
+  "doi": "10.48550/arxiv.2606.19939",
+  "record": "https://arxiv.org/abs/2606.19939v3",
+  "publisher_pdf": "https://arxiv.org/pdf/2606.19939v3",
+  "source": "https://export.arxiv.org/pdf/2606.19939",
+  "obtained": "2026-12-26T19:45:18+00:00",
+  "sha256": "4fde98353bf8aaca2e915ef3b1af5ff3e1d3e4f57e77177ea3f5a1baf146aef6",
+  "pages": 22,
+  "size": 4754313,
+  "tier": 2,
+  "review": "reports/R260619939.md",
+  "paper": "papers/R260619939.pdf",
+  "check": "checks/R260619939.py",
+  "clips": [
+   {
+    "file": "evidence/R260619939/01-p1.png",
+    "page": 1,
+    "box": [
+     103.0,
+     79.0,
+     510.0,
+     217.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260619939/02-p4.png",
+    "page": 4,
+    "box": [
+     103.0,
+     76.0,
+     510.0,
+     343.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260619939/03-p9.png",
+    "page": 9,
+    "box": [
+     103.0,
+     76.0,
+     510.0,
+     212.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260619939/04-p8.png",
+    "page": 8,
+    "box": [
+     103.0,
+     77.0,
+     510.0,
+     204.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260619939/05-p18.png",
+    "page": 18,
+    "box": [
+     103.0,
+     682.0,
+     510.0,
+     739.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260619939/06-p19.png",
+    "page": 19,
+    "box": [
+     103.0,
+     322.0,
+     510.0,
+     422.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv PDF",
+    "https://arxiv.org/pdf/2606.19939v3"
+   ],
+   [
+    "arXiv · version record",
+    "https://arxiv.org/abs/2606.19939v3"
+   ]
+  ],
+  "zh": {
+   "heading": "按全测试集逐式计一次，表 2 有三项命中率无法复算",
+   "aff": "第 1 页将 Dezhi Peng 和 Minghui Liao 的上标 2 对应到 Huawei Technologies Co., Ltd.。",
+   "where": "第 8 页表 2 中 Exp.% 列，第 18 页末段的测试集规模及第 19 页 Handwritten Formula Generation 对 ExpRate 的定义。",
+   "finding": "文中称各方法在完整的 7,644 个测试样本上评测，并把 ExpRate 定义为逐式精确匹配的准确率。若每式计一次、等权汇总后保留两位小数，表中 One-DM 的 39.66%、SD-XL 的 35.00% 和 FLUX.1 的 53.12% 都没有对应的整数命中数。",
+   "method": "以 FLUX.1 为例，命中 4,060 式得 53.113553%，命中 4,061 式得 53.126635%，分别显示为 53.11% 和 53.13%。One-DM 相邻的 3,031 和 3,032 次命中分别显示为 39.65% 和 39.67%，SD-XL 相邻的 2,675 和 2,676 次分别为 34.99% 和 35.01%。脚本用整数比较舍入区间，另七行均有解，含 DiffMath 的 5,404 次命中。",
+   "effect": "三项基线的汇总方法需要补充说明，读者才能按披露的样本规模复算末位数字。这一精度的差异不足以改变 DiffMath 在该列的首位。",
+   "limits": "结论限于单轮等权、直接四舍五入的读法。若取两轮完整测试的平均，分母为 15,288，三项均可实现。该版没有为表 2 说明这样的平均或中间舍入步骤。无法据此判断实际运行次数或原始命中数。用户偏好允许分票，不在此次核查范围内。"
+  },
+  "en": {
+   "heading": "Three Table 2 exact-match rates cannot be obtained by counting each test expression once",
+   "aff": "Page 1 links Dezhi Peng and Minghui Liao, marked 2, to Huawei Technologies Co., Ltd.",
+   "where": "The Exp.% column of Table 2 on p. 8, the test size at the end of p. 18 and the definition of ExpRate under Handwritten Formula Generation on p. 19.",
+   "finding": "The paper specifies the complete test set of 7,644 samples and defines ExpRate as expression-level exact-match accuracy. Counting each expression once with equal weight and rounding the final percentage to two decimals gives no integer hit count for One-DM at 39.66%, SD-XL at 35.00% or FLUX.1 at 53.12%.",
+   "method": "For FLUX.1, 4,060 and 4,061 hits give 53.113553% and 53.126635%, displayed as 53.11% and 53.13%. For One-DM, 3,031 and 3,032 hits display as 39.65% and 39.67%. For SD-XL, 2,675 and 2,676 display as 34.99% and 35.01%. The script compares rounding intervals using integers. The other seven rows all admit a count, including 5,404 for DiffMath.",
+   "effect": "Readers need the aggregation procedure to reproduce the last digit of these three baseline values from the stated test size. Differences at this precision would leave DiffMath first in this column.",
+   "limits": "The finding assumes one equally weighted pass and direct rounding. Averaging two complete passes gives a denominator of 15,288 and allows all three rates. This version does not specify such averaging or an intermediate rounding step for Table 2. Actual run and hit counts remain unknown. The user study allows split votes and is outside this check."
+  },
+  "additional": [
+   {
+    "tier": 3,
+    "zh": {
+     "heading": "词元示例被写成表 3，实际位于图 3",
+     "where": "第 4 页第 3.3 节标题前一句、同页右上方图 3，以及第 9 页表 3。",
+     "finding": "正文用“Table 3”指引读者查找符号与关系词元示例。第 4 页图 3 列出了这些词元，第 9 页表 3 则是 MathVAE 和 MathDiT 的消融实验。",
+     "method": "核对两处标题和内容，再点击正文中 Table 后的数字 3。PDF 的命名目标为 figure.caption.3，跳到第 4 页的插图区域。",
+     "effect": "按印刷编号检索会找到另一组实验。将可见文字改为“Figure 3”即可。",
+     "limits": "链接本身已指向包含示例的页面。这一误引不改变实验数值，结论限于公开稿 2606.19939v3。"
+    },
+    "en": {
+     "heading": "The text directs readers to Table 3 for examples in Figure 3",
+     "where": "Page 4, the sentence immediately before Section 3.3 and Figure 3 at top right. Compare Table 3 on page 9.",
+     "finding": "The text cites “Table 3” for examples of symbol and relation tokens. Figure 3 on page 4 lists these examples. Table 3 on page 9 reports ablations of MathVAE and MathDiT.",
+     "method": "Compare both captions and their contents, then follow the linked numeral 3 in that sentence. Its PDF destination, figure.caption.3, leads to the illustrations on page 4.",
+     "effect": "Readers using the printed reference reach a different experiment. The visible label should read “Figure 3”.",
+     "limits": "The hyperlink already leads to the page with the examples. This is a wording error with no effect on the experimental values. The review covers only public manuscript 2606.19939v3."
+    }
+   }
+  ],
+  "version": "2606.19939v3",
+  "stage": "accepted",
+  "attestation_zh": "稿件首页",
+  "attestation_en": "first page",
+  "retrieval_url": "https://export.arxiv.org/pdf/2606.19939",
+  "arxiv_comment": "Accepted by ICLR 2027"
+ },
+ {
   "id": "R261228679",
   "uid": "ARXIV2612.28679",
   "venue": "arXiv",
@@ -555,99 +715,6 @@
   "attestation_en": "first page",
   "retrieval_url": "https://arxiv.org/pdf/2612.40324v1",
   "arxiv_comment": "40 pages, ICLR 2027 accepted paper"
- },
- {
-  "id": "R260619939",
-  "uid": "HD2285C12BB0F6B",
-  "venue": "arXiv",
-  "title": "DiffMath: Symbol- and Graph-Aware Latent Diffusion Transformer for Handwritten Mathematical Expression Generation",
-  "authors": "Wei Pan; Xuhan Zheng; Huiguo He; Yilin Shi; Hiuyi Cheng; Dezhi Peng; Minghui Liao; Lianwen Jin",
-  "doi": "10.48550/arxiv.2606.19939",
-  "record": "https://arxiv.org/abs/2606.19939v3",
-  "publisher_pdf": "https://arxiv.org/pdf/2606.19939v3",
-  "source": "https://export.arxiv.org/pdf/2606.19939",
-  "obtained": "2026-12-26T19:45:18+00:00",
-  "sha256": "4fde98353bf8aaca2e915ef3b1af5ff3e1d3e4f57e77177ea3f5a1baf146aef6",
-  "pages": 22,
-  "size": 4754313,
-  "tier": 3,
-  "review": "reports/R260619939.md",
-  "paper": "papers/R260619939.pdf",
-  "check": "checks/R260619939.py",
-  "clips": [
-   {
-    "file": "evidence/R260619939/01-p1.png",
-    "page": 1,
-    "box": [
-     103.0,
-     79.0,
-     510.0,
-     207.0
-    ],
-    "scale": [
-     2.2,
-     2.2
-    ]
-   },
-   {
-    "file": "evidence/R260619939/02-p4.png",
-    "page": 4,
-    "box": [
-     103.0,
-     76.0,
-     510.0,
-     343.0
-    ],
-    "scale": [
-     2.2,
-     2.2
-    ]
-   },
-   {
-    "file": "evidence/R260619939/03-p9.png",
-    "page": 9,
-    "box": [
-     103.0,
-     76.0,
-     510.0,
-     212.0
-    ],
-    "scale": [
-     2.2,
-     2.2
-    ]
-   }
-  ],
-  "references": [
-   [
-    "arXiv 2606.19939v3",
-    "https://arxiv.org/pdf/2606.19939v3"
-   ]
-  ],
-  "zh": {
-   "heading": "词元示例被写成表 3，实际位于图 3",
-   "aff": "第 1 页，Dezhi Peng 和 Minghui Liao 的上标 2 对应 Huawei Technologies Co., Ltd.。",
-   "where": "第 4 页第 3.3 节标题前一句、同页右上方图 3，以及第 9 页表 3。",
-   "finding": "正文用“Table 3”指引读者查找符号与关系词元示例。第 4 页图 3 列出了这些词元，第 9 页表 3 则是 MathVAE 和 MathDiT 的消融实验。",
-   "method": "核对两处标题和内容，再点击正文中 Table 后的数字 3。PDF 的命名目标为 figure.caption.3，跳到第 4 页的插图区域。",
-   "effect": "按印刷编号检索会找到另一组实验。将可见文字改为“Figure 3”即可。",
-   "limits": "链接本身已指向包含示例的页面。这一误引不改变实验数值，结论限于公开稿 2606.19939v3。"
-  },
-  "en": {
-   "heading": "The text directs readers to Table 3 for examples in Figure 3",
-   "aff": "On page 1, superscript 2 links Dezhi Peng and Minghui Liao to Huawei Technologies Co., Ltd.",
-   "where": "Page 4, the sentence immediately before Section 3.3 and Figure 3 at top right. Compare Table 3 on page 9.",
-   "finding": "The text cites “Table 3” for examples of symbol and relation tokens. Figure 3 on page 4 lists these examples. Table 3 on page 9 reports ablations of MathVAE and MathDiT.",
-   "method": "Compare both captions and their contents, then follow the linked numeral 3 in that sentence. Its PDF destination, figure.caption.3, leads to the illustrations on page 4.",
-   "effect": "Readers using the printed reference reach a different experiment. The visible label should read “Figure 3”.",
-   "limits": "The hyperlink already leads to the page with the examples. This is a wording error with no effect on the experimental values. The review covers only public manuscript 2606.19939v3."
-  },
-  "version": "2606.19939v3",
-  "stage": "accepted",
-  "attestation_zh": "稿件首页",
-  "attestation_en": "first page",
-  "retrieval_url": "https://export.arxiv.org/pdf/2606.19939",
-  "arxiv_comment": "Accepted by ICLR 2027"
  },
  {
   "id": "R261237562",

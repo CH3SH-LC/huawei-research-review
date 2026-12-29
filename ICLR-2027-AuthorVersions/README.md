@@ -14,9 +14,9 @@
 
 | 版本说明 | I | II | III | 合计 |
 |---|---:|---:|---:|---:|
-| 作者标为录用或会议论文 | 0 | 16 | 6 | 22 |
+| 作者标为录用或会议论文 | 0 | 17 | 5 | 22 |
 | 作者仅标为投稿或在审 | 0 | 4 | 1 | 5 |
-| 全部 | 0 | 20 | 7 | 27 |
+| 全部 | 0 | 21 | 6 | 27 |
 
 I · 主要结论须修正或补充条件
 
@@ -28,10 +28,10 @@ III · 标注、引文或排印问题
 
 | 层级 | 署名稿与报告 | 可核实问题 | 材料 |
 |---|---|---|---|
+| II | [DiffMath: Symbol- and Graph-Aware Latent Diffusion Transformer for Handwritten Mathematical Expression Generation](reports/R260619939.md)<br>2606.19939v3 | 按全测试集逐式计一次，表 2 有三项命中率无法复算 | [PDF](papers/R260619939.pdf) · [核验](checks/R260619939.py) |
 | II | [The Non-Player Character Bank](reports/R261228679.md)<br>2612.28679v1 | 表 32 的状态跟随案例数比图 3 分项合计少 34 | [PDF](papers/R261228679.pdf) · [核验](checks/R261228679.py) |
 | II | [Flexible Reveal-Orders for Reinforcement Learning of Masked Diffusion Language Models](reports/R261235007.md)<br>2612.35007v1 | 图 3 有三个点低于基线，表 5 的对应增益却为正 | [PDF](papers/R261235007.pdf) · [核验](checks/R261235007.py) |
 | II | [SIEVE: Estimate-Aware Clustering in the Query-Induced Space for Sparse Attention](reports/R261240324.md)<br>2612.40324v1 | 算法 1 在查询矩阵正定时仍可能把零向量除以零 | [PDF](papers/R261240324.pdf) · [核验](checks/R261240324.py) |
-| III | [DiffMath: Symbol- and Graph-Aware Latent Diffusion Transformer for Handwritten Mathematical Expression Generation](reports/R260619939.md)<br>2606.19939v3 | 词元示例被写成表 3，实际位于图 3 | [PDF](papers/R260619939.pdf) · [核验](checks/R260619939.py) |
 | III | [AnyEnhance2: Controlling Generative Freedom for Faithful and Universal Audio Restoration](reports/R261237562.md)<br>2612.37562v1 | 表 17 的词错率说明指向了未列词错率的表 1 | [PDF](papers/R261237562.pdf) · [核验](checks/R261237562.py) |
 | III | [InkFlow: Beyond Style Transfer via Writing Flow Learning for Online Handwriting Generation](reports/R261239032.md)<br>2612.39032v1 | 图 5 的数据集缩写少了末尾的 B | [PDF](papers/R261239032.pdf) · [核验](checks/R261239032.py) |
 
