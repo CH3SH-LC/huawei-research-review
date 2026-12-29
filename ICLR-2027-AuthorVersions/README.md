@@ -8,15 +8,15 @@
 
 每篇按影响最大的确证问题计一次。核查未判断作者动机，也不能据此认定学术不端。
 
-本页共链接 20 份报告。9 份由稿件或题录标明会议，另有 11 份以作者公告为据。后一组与预印本目录共用报告。
+本页共链接 22 份报告。9 份由稿件或题录标明会议，另有 13 份以作者公告为据。后一组与预印本目录共用报告。
 
 下表已包含页面末尾由作者公告确认会议关联的稿件。
 
 | 版本说明 | I | II | III | 合计 |
 |---|---:|---:|---:|---:|
-| 作者标为录用或会议论文 | 0 | 11 | 5 | 16 |
+| 作者标为录用或会议论文 | 0 | 12 | 6 | 18 |
 | 作者仅标为投稿或在审 | 0 | 3 | 1 | 4 |
-| 全部 | 0 | 14 | 6 | 20 |
+| 全部 | 0 | 15 | 7 | 22 |
 
 I · 主要结论须修正或补充条件
 
@@ -52,6 +52,7 @@ III · 标注、引文或排印问题
 | II | [CLI-Gym: Scalable CLI Task Generation via Agentic Environment Inversion](../arXiv-2026/reports/R260210999.md)<br>2602.10999v1 | 表 9 的 29 个仓库合计 1,616 个任务，比表题少 39 个 | [作者说明](https://github.com/LiberCoders/CLI-Gym/blob/77e94db8abc45ee5cb1bc6eb5240eadca7065699/README.md#L28)<br>作者公告 · [PDF](../arXiv-2026/papers/R260210999.pdf) · [核验](../arXiv-2026/checks/R260210999.py) |
 | II | [BrowseComp-$V^3$: A Visual, Vertical, and Verifiable Benchmark for Multimodal Browsing Agents](../arXiv-2026/reports/R260212876.md)<br>2602.12876v2 | 表 2 的四个平均成功率无法按图 2 的题数复算 | [作者说明](https://jiepengzhou.github.io/)<br>Jiepeng Zhou 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R260212876.pdf) · [核验](../arXiv-2026/checks/R260212876.py) |
 | II | [OmniaBench: Benchmarking General AI Agents Across Diverse Scenarios](../arXiv-2026/reports/R260714989.md)<br>2607.14989v1 | 两张数据集统计表中的工具数和实体数无法按任务数复得 | [作者说明](https://gao-hongcheng.github.io/)<br>Hongcheng Gao 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R260714989.pdf) · [核验](../arXiv-2026/checks/R260714989.py) |
+| II | [RoboHarness: Memory-Driven Orchestration of Heterogeneous Robot Policies for Long-Horizon Planning](../arXiv-2026/reports/R260718060.md)<br>2607.18060v3 | 表 1 中两条基线的总分不符合表注的统一加权规则 | [作者说明](https://github.com/markli1hoshipu/markli1hoshipu/blob/2c9108d71ca40f640c05bc9048552998c381fdd5/README.md)<br>Zhiyuan Li 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R260718060.pdf) · [核验](../arXiv-2026/checks/R260718060.py) |
 | II | [AdaFlash: Adaptive Speculative Decoding via On-Policy Distilled Diffusion Drafters](../arXiv-2026/reports/R260719223.md)<br>2607.19223v3 | 按数据集逐项看，表 1 和表 8 各有一项未取得正文所述的加速优势 | [作者说明](https://www.lamda.nju.edu.cn/qianyy/)<br>Yu-Yang Qian 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R260719223.pdf) · [核验](../arXiv-2026/checks/R260719223.py) |
 | II | [ReCAP: Retrieval-Guided Capability Reuse for Multimodal Continual Instruction Tuning](../arXiv-2026/reports/R260937889.md)<br>2609.37889v1 | 表 8 默认行的六项成绩不能得到所列均值 70.67 | [作者说明](https://www.lamda.nju.edu.cn/zhoudw/publication.html)<br>Da-Wei Zhou 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R260937889.pdf) · [核验](../arXiv-2026/checks/R260937889.py) |
 | II | [D-Loop: Looped Diffusion Drafting for Speculative Decoding](../arXiv-2026/reports/R261006011.md)<br>2610.06011v1 | 表 5 的接受长度在六项和五项上提高，正文分别少数一项 | [作者说明](https://tonyckc.github.io/)<br>Kecheng Chen 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R261006011.pdf) · [核验](../arXiv-2026/checks/R261006011.py) |
@@ -59,4 +60,5 @@ III · 标注、引文或排印问题
 | II | [QRAE: Query-Relevant Attention Entropy for Context Compression in DeepSearch Agents](../arXiv-2026/reports/R261107976.md)<br>2611.07976v2 | 表 1 五项基线成功率无法按公开题数和单次判分口径舍入得到 | [作者说明](https://wangyaqing.github.io/publications/)<br>Yaqing Wang 的论文目录，题名与全部作者相符，未指定预印本版本 · [PDF](../arXiv-2026/papers/R261107976.pdf) · [核验](../arXiv-2026/checks/R261107976.py) |
 | II | [LegoReview: Scaling Code Review Data with Verification from Pull Request Histories](../arXiv-2026/reports/R261200862.md)<br>2612.00862v1 | 表 9 的高优先级记录占 30.8%，正文写作 32.4% | [作者说明](https://elvin-yiming-du.github.io/)<br>作者个人主页，2026 年 12 月 22 日 · [PDF](../arXiv-2026/papers/R261200862.pdf) · [核验](../arXiv-2026/checks/R261200862.py) |
 | III | [Action-Space Shaping for LLM Agents: Measuring and Mitigating Tool-Schema Bias](../arXiv-2026/reports/R260934971.md)<br>2609.34971v2 | 同一项消融结果在表 11 中为 0.08，正文写成 0.09 | [作者说明](https://cartus.github.io/publications/)<br>Zhijiang Guo 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R260934971.pdf) · [核验](../arXiv-2026/checks/R260934971.py) |
+| III | [Spatial Grafting: Grounding 3D Features for Flow-Matching Robot Policies](../arXiv-2026/reports/R260935249.md)<br>2609.35249v1 | 表 VIII 缺少正文承诺的 Spatial Forcing 逐任务成绩 | [作者说明](https://github.com/markli1hoshipu/markli1hoshipu/blob/2c9108d71ca40f640c05bc9048552998c381fdd5/README.md)<br>Zhiyuan Li 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R260935249.pdf) · [核验](../arXiv-2026/checks/R260935249.py) |
 | III | [UniAVC: Unified Audio-Video Creation via Progressive Training and Asymmetric Scheduling](../arXiv-2026/reports/R261024791.md)<br>2610.24791v3 | 两处消融分析对音频质量指标 AQ 的分类不一致 | [作者说明](https://github.com/HKUST-LongGroup/uniavc-model/blob/85cad75e449a3d1fd5837ce3a7a4d9d9b993ddc4/README.md#L22)<br>作者公告 · [PDF](../arXiv-2026/papers/R261024791.pdf) · [核验](../arXiv-2026/checks/R261024791.py) |
