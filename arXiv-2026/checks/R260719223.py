@@ -14,3 +14,23 @@ for table,a,b,dataset in [
     j=['MathQA','GSM8K','OpenCodeInstruct','CodeAlpaca'].index(dataset)
     assert a[j]<b[j] and sum(a)>sum(b)
     print(table,dataset,a[j]/100,b[j]/100,'means',sum(a)/len(a)/100,sum(b)/len(b)/100)
+
+import fitz, re
+with fitz.open(pdf) as doc:
+    assert 'COLM 2026 Workshop' in doc[0].get_text() and 'Huawei Foundation Model Dept' in doc[0].get_text()
+    pg=doc[7]
+    assert 'The best results are highlighted in bold' in ' '.join(pg.get_text().split())
+    spans=[s for block in pg.get_text('dict',flags=0)['blocks'] for line in block.get('lines',[]) for s in line['spans']]
+    for y,val,bold in [(343.45,'1.59',True),(316.92,'1.60',False)]:
+        hit=[s for s in spans if abs(s['bbox'][0]-239.13)<.2 and abs(s['bbox'][1]-y)<.2 and s['text']==val]
+        assert len(hit)==1 and ('Bold' in hit[0]['font'])==bold
+        print('Table 1, Q3-30B, C=32, GSM8K',val,hit[0]['font'])
+    for page,group,expected in ((8,6,32),(19,6,16),(21,4,16),(22,4,8)):
+        text=' '.join(doc[page-1].get_text().split())
+        rows=re.findall(r'(?<![.\d])(1|32|64|128) ((?:\d\.\d\d× \d\.\d\d ?){'+str(group+1)+'})',text)
+        assert len(rows)==expected
+        for i,(concurrency,row) in enumerate(rows):
+            v=[int(t.replace('.','')) for t in re.findall(r'\d\.\d\d',row)]
+            for values in (v[::2],v[1::2]):
+                assert abs(sum(values[:-1])-group*values[-1])<group
+        print('Rounding check, page / rows checked',page,len(rows))
