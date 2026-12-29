@@ -1,0 +1,658 @@
+[
+ {
+  "id": "A020",
+  "uid": "H1A48270D2E73DF",
+  "venue": "AAAI",
+  "title": "Dereflection Any Image with Diffusion Priors and Diversified Data",
+  "authors": "Jichen Hu; Chen Yang; Zanwei Zhou; Jiemin Fang; Qi Tian; Wei Shen",
+  "doi": "10.1609/aaai.v40i6.42489",
+  "record": "https://doi.org/10.1609/aaai.v40i6.42489",
+  "publisher_pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/42489/46450",
+  "source": "https://ojs.aaai.org/index.php/AAAI/article/download/42489/46450",
+  "obtained": "2026-12-26T16:39:58+00:00",
+  "sha256": "c8c9f32495d3616b43e7491ad2139b5f9f26c91fc94e5b0fe89c47256ba53f06",
+  "pages": 9,
+  "size": 4445224,
+  "tier": 2,
+  "review": "reports/A020.md",
+  "paper": "papers/A020.pdf",
+  "check": "checks/A020.py",
+  "clips": [
+   {
+    "file": "evidence/A020/01-p3.png",
+    "page": 3,
+    "box": [
+     46.0,
+     371.0,
+     302.0,
+     491.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A020/02-p4.png",
+    "page": 4,
+    "box": [
+     46.0,
+     107.0,
+     302.0,
+     217.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A020/03-p5.png",
+    "page": 5,
+    "box": [
+     46.0,
+     618.0,
+     302.0,
+     708.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A020/04-p1.png",
+    "page": 1,
+    "box": [
+     43.0,
+     40.0,
+     570.0,
+     196.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [],
+  "zh": {
+   "heading": "同一组 400 对测试图像对应两个场景数",
+   "aff": "第 1 页的 Jiemin Fang 和 Qi Tian 标注单位 2，即 Huawei Inc.。",
+   "where": "第 3 页表 1 的 DRR 列，第 4 页数据划分段，以及第 5 页评测说明。",
+   "finding": "同为 400 对图像，数据划分段给出 40 个测试场景，评测段写 20 个。表 1 的测试列支持前一个数。",
+   "method": "将训练集与测试集分开读。表 1 的 Pairs 为 23303/400，Scenes 为 217/40。第 4 页分别列出训练集的 217 个场景、23,303 对图像和测试集的 40 个场景、400 对图像。第 5 页再次给出 400 对，却只写 20 个场景。两种计数对应每个场景平均 10 对和 20 对。",
+   "effect": "评测究竟覆盖多少独立场景，无法由这三处描述唯一确定。更正时需要指出实际评测的场景数和计数单位。",
+   "limits": "不能排除另选子集或合并场景的可能，文中未说明在这两处转换口径。材料不能证明图像重复、泄漏或分数改变。"
+  },
+  "en": {
+   "heading": "Two scene counts for the 400 test pairs",
+   "aff": "On page 1, Jiemin Fang and Qi Tian carry affiliation 2, Huawei Inc.",
+   "where": "Page 3, Table 1, DRR column. Compare the split description on page 4 with the evaluation details on page 5.",
+   "finding": "The split description gives 40 test scenes and the evaluation description gives 20. Both refer to 400 image pairs. Table 1 supports 40.",
+   "method": "Read the training and test entries separately. Table 1 lists 23303/400 pairs and 217/40 scenes. Page 4 assigns 217 scenes and 23,303 pairs to training and 40 scenes and 400 pairs to testing. Page 5 repeats 400 pairs but specifies 20 scenes. The two counts imply 10 and 20 pairs per scene on average.",
+   "effect": "The descriptions do not uniquely specify the scene coverage of the evaluation. A correction needs to state the scene count and how scenes were counted.",
+   "limits": "A subset or a regrouping of scenes remains possible. The cited passages give no such change of unit. Nothing here establishes duplicated images, leakage or a change in scores."
+  }
+ },
+ {
+  "id": "A022",
+  "uid": "H1ABDB4EAF677D8",
+  "venue": "AAAI",
+  "title": "GenVidBench: A 6-Million Benchmark for AI-Generated Video Detection",
+  "authors": "Zhenliang Ni; Qiangyu Yan; Mouxiao Huang; Tianning Yuan; Yehui Tang; Hailin Hu; Xinghao Chen; Yunhe Wang",
+  "doi": "10.1609/aaai.v40i18.38587",
+  "record": "https://doi.org/10.1609/aaai.v40i18.38587",
+  "publisher_pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/38587/42549",
+  "source": "https://ojs.aaai.org/index.php/AAAI/article/download/38587/42549",
+  "obtained": "2026-12-26T16:28:00+00:00",
+  "sha256": "011ece73cfc376b8403a02915d754b433ce37996c16f860d38737034bf1a6fe7",
+  "pages": 9,
+  "size": 2040317,
+  "tier": 2,
+  "review": "reports/A022.md",
+  "paper": "papers/A022.pdf",
+  "check": "checks/A022.py",
+  "clips": [
+   {
+    "file": "evidence/A022/01-p6.png",
+    "page": 6,
+    "box": [
+     45.0,
+     44.0,
+     566.0,
+     222.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A022/02-p7.png",
+    "page": 7,
+    "box": [
+     46.0,
+     149.0,
+     302.0,
+     278.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A022/03-p7.png",
+    "page": 7,
+    "box": [
+     310.0,
+     354.0,
+     566.0,
+     501.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A022/04-p1.png",
+    "page": 1,
+    "box": [
+     43.0,
+     40.0,
+     570.0,
+     196.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [],
+  "zh": {
+   "heading": "两张表的汇总分都无法用同一组非负权重还原",
+   "aff": "第 1 页将 Zhenliang Ni 等全部作者列在 Huawei Noah’s Ark Lab 名下。",
+   "where": "第 7 页表 10 和分场景实验段，第 6 页表 5 及第 7 页的总体排名说明。",
+   "finding": "表 10 的 Mean 列无法由五个分项按一套适用于各行的权重得到。表 5 的七个分项和 Top-1 列也有同样问题，两张表即使允许各用一套权重仍然不行。",
+   "method": "表 10 取三行，逐列计算 2 × VideoSwin − 2 × SlowFast − UniFormerV2。五列依次得到 −61.22、−52.66、−7.42、−38.61、−46.47，Mean 列却是 −69.64。如果各行使用相同的非负权重且权重和为 1，先合并行再加权的结果至少是 −61.22。相差 8.42，远大于各数保留两位小数时两侧合计 0.05 的最大舍入影响。表 5 另取 2 × SlowFast − 2 × TPN + TimeSformer + UniFormerV2 − 3 × MViTv2-S，七列最低 −94.72，汇总列为 −96.85。",
+   "effect": "正文据表 10 将 VideoSwin 排在末位。五项等权时 VideoSwin 为 60.91，UniFormerV2 为 51.46，末位会改变。该例说明排名依赖未解释的汇总方式。",
+   "limits": "若各模型筛掉的样本不同、汇总另含表外类别，或汇总用另一种指标，就需要相应定义。检验排除的是共同加权解释，不能指定哪一格是原始错误，也不能把等权排名当作唯一正确排名。"
+  },
+  "en": {
+   "heading": "Neither summary column admits common nonnegative weights",
+   "aff": "The affiliation block on page 1 places Zhenliang Ni and the other authors at Huawei Noah’s Ark Lab.",
+   "where": "Table 10 and the scenario-specific discussion on page 7. See also Table 5 on page 6 and the overall ranking on page 7.",
+   "finding": "No common set of weights on the five component columns yields the Mean column in Table 10. The seven components and Top-1 column of Table 5 fail the same test, even allowing a separate weighting rule for each table.",
+   "method": "In Table 10 compute 2 × VideoSwin − 2 × SlowFast − UniFormerV2 column by column. The five results are −61.22, −52.66, −7.42, −38.61 and −46.47. The Mean column gives −69.64. With common nonnegative weights summing to one, the combined result cannot be below −61.22. The gap of 8.42 exceeds the two-sided rounding allowance of 0.05 at two decimals. In Table 5 use 2 × SlowFast − 2 × TPN + TimeSformer + UniFormerV2 − 3 × MViTv2-S. The minimum of the seven results is −94.72, whereas Top-1 gives −96.85.",
+   "effect": "The discussion ranks VideoSwin last in Table 10. Equal means give 60.91 for VideoSwin and 51.46 for UniFormerV2, changing last place. The ranking depends on the aggregation rule.",
+   "limits": "Model-specific filtering, unlisted categories or a different aggregate metric would need to be specified. This test rules out common weighting. It cannot identify the source cell or establish equal weights as the intended rule."
+  }
+ },
+ {
+  "id": "A025",
+  "uid": "H1C4A6FB7DF34ED",
+  "venue": "AAAI",
+  "title": "Drive-R1: Bridging Reasoning and Planning in VLMs for Autonomous Driving with Reinforcement Learning",
+  "authors": "Yue Li; Meng Tian; Dechang Zhu; Jiangtong Zhu; Zhenyu Lin; Zhiwei Xiong; Xinhai Zhao",
+  "doi": "10.1609/aaai.v40i8.37602",
+  "record": "https://doi.org/10.1609/aaai.v40i8.37602",
+  "publisher_pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/37602/41564",
+  "source": "https://ojs.aaai.org/index.php/AAAI/article/download/37602/41564",
+  "obtained": "2026-12-26T16:39:52+00:00",
+  "sha256": "5f0a2cadf639a2206a5c59ba021f3788fae2695c1f98d042d9d94997c8a4254f",
+  "pages": 9,
+  "size": 1428885,
+  "tier": 2,
+  "review": "reports/A025.md",
+  "paper": "papers/A025.pdf",
+  "check": "checks/A025.py",
+  "clips": [
+   {
+    "file": "evidence/A025/01-p7.png",
+    "page": 7,
+    "box": [
+     46.0,
+     273.0,
+     302.0,
+     418.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A025/02-p7.png",
+    "page": 7,
+    "box": [
+     46.0,
+     489.0,
+     302.0,
+     632.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A025/03-p1.png",
+    "page": 1,
+    "box": [
+     43.0,
+     40.0,
+     570.0,
+     196.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [],
+  "zh": {
+   "heading": "24 次采样的碰撞指标在同一页有两个数值",
+   "aff": "第 1 页 Zhenyu Lin 和 Xinhai Zhao 标注单位 3，即 Huawei Noah’s Ark Lab。",
+   "where": "第 7 页表 3 的最后两行及其下方讨论采样次数的段落。",
+   "finding": "正文写采样次数从 12 增至 24，碰撞指标从 0.11 降至 0.10。表 3 的 Avg 列却从 0.11 降至 0.08。",
+   "method": "两行都勾选同样的三组奖励。24 次行的三个时点为 0.00、0.03、0.21，等权均值是 0.08。12 次行的 0.00、0.03、0.25 等权均值为 0.0933。即使三个输入分别增加 0.005，均值仍小于 0.099，不能舍入为 0.11。",
+   "effect": "依照同一页的两个版本，降幅分别是 0.01 和 0.03。二者方向相同，改善幅度不同。另须说明 Avg 是否为三个时点的算术平均。",
+   "limits": "论文说明 24 次的结果取自训练崩溃前。无法排除记录来自不同检查点或使用其他汇总规则。不能据此评估实际道路安全或否定其他实验。"
+  },
+  "en": {
+   "heading": "Two collision values for 24 rollouts on the same page",
+   "aff": "On page 1, Zhenyu Lin and Xinhai Zhao list affiliation 3, Huawei Noah’s Ark Lab.",
+   "where": "Page 7, the last two rows of Table 3 and the discussion of rollout counts below it.",
+   "finding": "The text describes a drop from 0.11 to 0.10 when moving from 12 to 24 rollouts. The Avg column instead goes from 0.11 to 0.08.",
+   "method": "Both rows use the same three reward selections. At 24 rollouts the three time points are 0.00, 0.03 and 0.21, averaging 0.08. At 12 rollouts the values 0.00, 0.03 and 0.25 average 0.0933. Adding 0.005 to every input still leaves the mean below 0.099, too low to round to 0.11.",
+   "effect": "The two accounts imply drops of 0.01 and 0.03. The direction agrees but the magnitude differs. It also matters whether Avg is a simple mean across the three horizons.",
+   "limits": "The paper says the 24-rollout result precedes training collapse. Different checkpoints or another aggregation rule cannot be excluded. The comparison does not establish road safety or invalidate other experiments."
+  }
+ },
+ {
+  "id": "A029",
+  "uid": "H39CB1149D8945D",
+  "venue": "AAAI",
+  "title": "Goal-Oriented Time-Series Forecasting: Foundation Framework Design",
+  "authors": "Luca-Andrei Fechete; Mohamed Sana; Fadhel Ayed; Nicola Piovesan; Wenjie Li; Antonio De Domenico; Tareq Si Salem",
+  "doi": "10.1609/aaai.v40i25.39249",
+  "record": "https://doi.org/10.1609/aaai.v40i25.39249",
+  "publisher_pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/39249/43210",
+  "source": "https://ojs.aaai.org/index.php/AAAI/article/download/39249/43210",
+  "obtained": "2026-12-26T16:40:32+00:00",
+  "sha256": "5d2f7b9cdf5bb124ceeed43fe5400b0bd1106aba171e4821872f62005c661e96",
+  "pages": 9,
+  "size": 866620,
+  "tier": 2,
+  "review": "reports/A029.md",
+  "paper": "papers/A029.pdf",
+  "check": "checks/A029.py",
+  "clips": [
+   {
+    "file": "evidence/A029/01-p7.png",
+    "page": 7,
+    "box": [
+     45.0,
+     45.0,
+     566.0,
+     460.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A029/02-p1.png",
+    "page": 1,
+    "box": [
+     43.0,
+     40.0,
+     570.0,
+     196.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [],
+  "zh": {
+   "heading": "表 1 有三处改进率与同组最低误差不符，八处粗体指向了较高的误差",
+   "aff": "第 1 页 Mohamed Sana、Fadhel Ayed 等作者的上标 2 对应 Paris Research Center, Huawei Technologies。",
+   "where": "第 7 页表 1，按表中实际列序 DLinear、TimeMixer、PatchTST、iTransformer。每组有五种策略的平均绝对误差（MAE），随后是相对第四列 B 的改进率。表注明确要求取最低 MAE。",
+   "finding": "Traffic 的 I₂ 行 iTransformer 组从 1.50 降至 1.13，改进约 24.67%，表列 20.7%。Weather 的 I₁ 行 TimeMixer 组从 1.00 降至 0.71，改进 29.00%，表列 27.0%。Electricity 的 I₄ 行 DLinear 组从 0.399 降至 0.353，改进约 11.53%，表列 7.52%。",
+   "method": "检验 29 行 × 4 组。公式为 100 × (1 − 最低 MAE / B)。每个显示值各放宽末位的半个单位，三组改进率可取范围依次约为 24.08%–25.25%、28.14%–29.85%、11.29%–11.77%，均未覆盖所列百分数的舍入区间。原表三项百分数分别与取 1.19、0.73、0.369 相容，但这三个值均非各组最小值。",
+   "effect": "前两组还把 1.19 和 0.73 标成最佳。另六组也把较大的 MAE 加粗，分别是 Traffic 的 I₁、I₃ 两行中 PatchTST 与 iTransformer 两组，I₄ 的 iTransformer 组，以及 Weather 汇总行的 iTransformer 组。合计八处标记，和三处改进率错误有两处重合。应修正相应数字及策略标识。三处改进仍为正。",
+   "limits": "仅核对表注与已刊数字、字体的对应关系。未判断各策略原始预测是否正确，也未假设不同区间等权。"
+  },
+  "en": {
+   "heading": "Three improvements in Table 1 disagree with the smallest errors, and eight best-result marks point to larger errors",
+   "aff": "On page 1, superscript 2 links Mohamed Sana, Fadhel Ayed and other authors to Paris Research Center, Huawei Technologies.",
+   "where": "Page 7, Table 1. The printed model order is DLinear, TimeMixer, PatchTST and iTransformer. Each block shows five mean absolute errors (MAEs), followed by the improvement over B in column four. The caption specifies the best policy, which minimizes MAE.",
+   "finding": "Traffic I₂, iTransformer, goes from 1.50 to 1.13, a 24.67% improvement, against 20.7% printed. Weather I₁, TimeMixer, goes from 1.00 to 0.71, giving 29.00% against 27.0%. Electricity I₄, DLinear, goes from 0.399 to 0.353, giving about 11.53% against 7.52%.",
+   "method": "For each of 29 rows and four models, compute 100 × (1 − minimum MAE / B). Give every displayed value a half-unit tolerance in its last digit. The feasible intervals are approximately 24.08%–25.25%, 28.14%–29.85% and 11.29%–11.77%. None overlaps the rounding interval of its reported percentage. Using 1.19, 0.73 and 0.369 would explain the percentages, but none is a minimum.",
+   "effect": "The first two groups mark 1.19 and 0.73 as best. Six more groups bold a larger error. These are PatchTST and iTransformer in Traffic I₁ and I₃, iTransformer in Traffic I₄, and iTransformer in the Weather summary row. Two of the eight marking errors overlap with the three percentage errors. The affected figures and policy labels need correction. All three improvements remain positive.",
+   "limits": "This checks the caption, published values and typefaces. It does not assess raw predictions or assume equal weights across intervals."
+  }
+ },
+ {
+  "id": "A033",
+  "uid": "H43DC5F72C11F10",
+  "venue": "AAAI",
+  "title": "ArchRAG: Attributed Community-based Hierarchical Retrieval-Augmented Generation",
+  "authors": "Shu Wang; Yixiang Fang; Yingli Zhou; Xilin Liu; Yuchi Ma",
+  "doi": "10.1609/aaai.v40i19.38619",
+  "record": "https://doi.org/10.1609/aaai.v40i19.38619",
+  "publisher_pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/38619/42581",
+  "source": "https://ojs.aaai.org/index.php/AAAI/article/download/38619/42581",
+  "obtained": "2026-12-26T16:39:44+00:00",
+  "sha256": "79b95b9c37904fbc766f49f54c62e3a0f9805f18bd049db3d8bd63633c42f233",
+  "pages": 9,
+  "size": 1093727,
+  "tier": 2,
+  "review": "reports/A033.md",
+  "paper": "papers/A033.pdf",
+  "check": "checks/A033.py",
+  "clips": [
+   {
+    "file": "evidence/A033/01-p6.png",
+    "page": 6,
+    "box": [
+     310.0,
+     517.0,
+     566.0,
+     678.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A033/02-p1.png",
+    "page": 1,
+    "box": [
+     43.0,
+     40.0,
+     570.0,
+     196.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [],
+  "zh": {
+   "heading": "同一句给出的两项令牌用量相除约为 273 倍，文中写作 250 倍",
+   "aff": "第 1 页 Xilin Liu 和 Yuchi Ma 的上标 2 对应 Huawei Cloud Computing Technologies。",
+   "where": "第 6 页右栏讨论 HotpotQA 在线检索成本的段落，比较 GraphRAG-Global 与 ArchRAG。",
+   "finding": "原文用 250 倍概括从 1,394 百万到 5.1 百万的令牌用量变化。按同一句给出的端点，原用量为新用量的 273.33 倍。",
+   "method": "两端同为百万，单位约去。即使按显示精度分别容许 ±0.5 百万和 ±0.05 百万，比值下界 1,393.5 / 5.15 约为 270.58，上界 1,394.5 / 5.05 约为 276.14。若严格按 250 倍换算，终值应为 5.576 百万，不会显示成 5.1 百万。",
+   "effect": "若保留两端用量，正文宜改为约 273 倍，或明确写成超过 250 倍。成本大幅下降的方向不变。",
+   "limits": "250 倍可以理解为保守的粗略量级。这里只指出原句未标明近似程度且无法从同句端点按常规舍入得到该倍数。未核实计费、令牌日志或运行成本。"
+  },
+  "en": {
+   "heading": "The stated token counts imply a factor of about 273 where the text gives 250",
+   "aff": "On page 1, superscript 2 links Xilin Liu and Yuchi Ma to Huawei Cloud Computing Technologies.",
+   "where": "Page 6, right column, discussion of online query costs on HotpotQA. The sentence compares GraphRAG-Global and ArchRAG.",
+   "finding": "The paper describes a change from 1,394 million tokens to 5.1 million as a factor of 250. The endpoints in that sentence imply that the original usage was 273.33 times the new usage.",
+   "method": "Both counts are in millions. Allow ±0.5 million and ±0.05 million at the respective precisions. The lower bound is 1,393.5 / 5.15 ≈ 270.58 and the upper bound is 1,394.5 / 5.05 ≈ 276.14. A factor of exactly 250 would imply 5.576 million, which would not round to 5.1 million.",
+   "effect": "If both endpoints stand, say approximately 273 times or explicitly state a factor above 250. The direction of the large reduction is unchanged.",
+   "limits": "A factor of 250 could be a conservative rough description. The narrow issue is the unqualified factor and its incompatibility with normal rounding of the supplied endpoints. This check does not establish billing, token logs or running costs."
+  }
+ },
+ {
+  "id": "A034",
+  "uid": "H49156A48CBA6B4",
+  "venue": "AAAI",
+  "title": "YOLO-IOD: Towards Real Time Incremental Object Detection",
+  "authors": "Shizhou Zhang; Xueqiang Lv; Yinghui Xing; Qirui Wu; Di Xu; Chen Zhao; Yanning Zhang",
+  "doi": "10.1609/aaai.v40i15.38271",
+  "record": "https://doi.org/10.1609/aaai.v40i15.38271",
+  "publisher_pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/38271/42233",
+  "source": "https://ojs.aaai.org/index.php/AAAI/article/download/38271/42233",
+  "obtained": "2026-12-26T16:40:30+00:00",
+  "sha256": "91941d96b485f1919e78b492e939ca8953e0d4a6b231915cd7f4fcd27aff3737",
+  "pages": 9,
+  "size": 8694626,
+  "tier": 2,
+  "review": "reports/A034.md",
+  "paper": "papers/A034.pdf",
+  "check": "checks/A034.py",
+  "clips": [
+   {
+    "file": "evidence/A034/01-p5.png",
+    "page": 5,
+    "box": [
+     45.0,
+     40.0,
+     566.0,
+     427.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A034/02-p6.png",
+    "page": 6,
+    "box": [
+     45.0,
+     205.0,
+     566.0,
+     378.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A034/03-p1.png",
+    "page": 1,
+    "box": [
+     43.0,
+     40.0,
+     570.0,
+     196.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [],
+  "zh": {
+   "heading": "表 1 的 GCD 与联合训练基线相差 10.5 点，表中写成 8.5 点",
+   "aff": "第 1 页 Di Xu 的上标 2 对应 Huawei, China。",
+   "where": "第 5 页表 1 的 70+10 设置，GCD 行。对照同表上部 Grounding Dino 联合训练行和第 6 页对两项 Gap 指标的定义。",
+   "finding": "同一检测器的联合训练 AP 为 57.2，GCD 为 46.7。两者相差 10.5 个 AP 点，相对差距约为 18.36%。GCD 行末两列给出 8.5 和 14.8%。",
+   "method": "按文中联合训练基线逐项相减并除以该基线。两项 AP 各允许 ±0.05，绝对差距仍在 10.4 至 10.6 之间，相对差距约在 18.20% 至 18.52% 之间。即便另选一个共同基线，46.7 加 8.5 也仅得到 55.2，此时 8.5 / 55.2 约为 15.40%。",
+   "effect": "这会改变 70+10 设置下 GCD 与联合训练的距离。该行属于对照方法。只订正两项差距，不会改变直接按 AP 排出的次序。",
+   "limits": "表注说明部分数字来自既有论文。这里只检查本表列值与定义能否同时成立，无法由此判断哪一项原始结果需要替换。"
+  },
+  "en": {
+   "heading": "Table 1 gives an 8.5-point gap for GCD where the joint-training comparison yields 10.5",
+   "aff": "On page 1, superscript 2 links Di Xu to Huawei, China.",
+   "where": "Page 5, Table 1, GCD under 70+10. Compare the Grounding Dino joint-training entry at the top with the definitions of the gap metrics on page 6.",
+   "finding": "Joint training gives 57.2 AP and GCD gives 46.7 for the same detector. This is a gap of 10.5 AP points or about 18.36% of joint-training AP. The final columns report 8.5 and 14.8%.",
+   "method": "Subtract GCD AP from the joint-training AP and divide the difference by that baseline. Allowing ±0.05 on each AP gives a gap of 10.4–10.6 and a relative gap of about 18.20%–18.52%. Even selecting another common baseline would give 46.7 + 8.5 = 55.2 and 8.5 / 55.2 ≈ 15.40%.",
+   "effect": "This changes the stated distance from joint training for a comparison method under 70+10. Correcting only these two gaps leaves the ranking by raw AP unchanged.",
+   "limits": "The caption says some values come from earlier work. This is an internal check against the definitions. It does not identify which source value, if any, should be replaced."
+  }
+ },
+ {
+  "id": "A036",
+  "uid": "H535D7610614AED",
+  "venue": "AAAI",
+  "title": "EoH-S: Evolution of Heuristic Set Using LLMs for Automated Heuristic Design",
+  "authors": "Fei Liu; Yilu Liu; Qingfu Zhang; Tong Xialiang; Mingxuan Yuan",
+  "doi": "10.1609/aaai.v40i43.41038",
+  "record": "https://doi.org/10.1609/aaai.v40i43.41038",
+  "publisher_pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/41038/44999",
+  "source": "https://ojs.aaai.org/index.php/AAAI/article/download/41038/44999",
+  "obtained": "2026-12-26T16:32:00+00:00",
+  "sha256": "150a05379384fa0f5b1c2ed9f1f5708f815162c1a15ffdcb6bf73bca46720ca5",
+  "pages": 9,
+  "size": 443823,
+  "tier": 2,
+  "review": "reports/A036.md",
+  "paper": "papers/A036.pdf",
+  "check": "checks/A036.py",
+  "clips": [
+   {
+    "file": "evidence/A036/01-p6.png",
+    "page": 6,
+    "box": [
+     46.0,
+     40.0,
+     302.0,
+     352.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A036/02-p6.png",
+    "page": 6,
+    "box": [
+     46.0,
+     388.0,
+     302.0,
+     515.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A036/03-p1.png",
+    "page": 1,
+    "box": [
+     43.0,
+     40.0,
+     570.0,
+     196.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [],
+  "zh": {
+   "heading": "表 2 不支持各规模最优性差距均缩小 50% 至 60%",
+   "aff": "第 1 页 Xialiang Tong、Mingxuan Yuan 的上标 2 对应 Huawei Noah’s Ark Lab。",
+   "where": "第 6 页表 2 上半部分 TSP 和下半部分 CVRP，以及表后第一段。",
+   "finding": "正文称 EoH-S 在 50 至 500 个节点的 TSP 各测试规模上相对第二名缩小了 50% 至 60% 的最优性差距。按表中每列的第二名复算，四档分别约为 49.37%、38.10%、27.42% 和 29.30%。后三档明显低于所称范围。",
+   "method": "逐列比较所有方法，含 Top10。50、100、200、500 个节点的次低值分别为 0.079、0.105、0.124、0.157，EoH-S 分别为 0.040、0.065、0.090、0.111。用两者之差除以次低值。各数容许 ±0.0005，后三档的最大降幅仍分别低于 39%、29% 和 30%。另在 CVRP 的 200 节点列，ReEvo Top10 的 0.173 优于 EoH-S 的 0.180，表中也按此标记。",
+   "effect": "TSP 四列的第一名仍是 EoH-S。应修正降幅，谈及 CVRP 测试结果时也要区分跨规模表现和逐列最优。",
+   "limits": "50 节点一列的舍入区间包含 50%，不单独判错。这里只核对三次运行均值的表内比较，不能推断单次运行表现或显著性。"
+  },
+  "en": {
+   "heading": "Table 2 does not support a 50% to 60% gap reduction at every problem size",
+   "aff": "On page 1, superscript 2 links Xialiang Tong and Mingxuan Yuan to Huawei Noah’s Ark Lab.",
+   "where": "Page 6, Table 2, TSP above and CVRP below, and the first paragraph discussing the table.",
+   "finding": "The text reports a 50% to 60% reduction in the TSP optimality gap against the runner-up across test sizes from 50 to 500 nodes. The four reductions from the published columns are about 49.37%, 38.10%, 27.42% and 29.30%. The last three fall well below the stated range.",
+   "method": "Rank all methods in each column, including Top10. At 50, 100, 200 and 500 nodes the second-lowest gaps are 0.079, 0.105, 0.124 and 0.157. EoH-S has 0.040, 0.065, 0.090 and 0.111. Divide each difference by the runner-up’s value. Allow ±0.0005 per number. The last three upper bounds remain below 39%, 29% and 30%, respectively. In CVRP at 200 nodes, ReEvo Top10 has 0.173 against 0.180 for EoH-S. The table correctly highlights this exception.",
+   "effect": "EoH-S still leads all four TSP columns. Revise the size of the reductions and distinguish aggregate CVRP performance from winning every column.",
+   "limits": "Rounding permits a 50% reduction at 50 nodes, so that column is not counted separately. The comparison uses the displayed three-run means and cannot establish individual runs or statistical significance."
+  }
+ },
+ {
+  "id": "A037",
+  "uid": "H545AE4B03C38C7",
+  "venue": "AAAI",
+  "title": "A2Flow: Automating Agentic Workflow Generation via Self-Adaptive Abstraction Operators",
+  "authors": "Mingming Zhao; Xiaokang Wei; Yuanqi Shao; Kaiwen Zhou; Lin Yang; Siwei Rao; Junhui Zhan; Zhitang Chen",
+  "doi": "10.1609/aaai.v40i35.40240",
+  "record": "https://doi.org/10.1609/aaai.v40i35.40240",
+  "publisher_pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/40240/44201",
+  "source": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-aaai/resolve/5a489ff0c750b068ba87095af112ebc978d74a80/pdfs/aaai/2026/89/8900449c139bd717.pdf",
+  "obtained": "2026-12-26T22:15:09+00:00",
+  "sha256": "e42b62957d380545834f7538764cd1aae9e87ea70f86b0a4a8c9e80aa6089b8a",
+  "pages": 9,
+  "size": 984553,
+  "tier": 2,
+  "review": "reports/A037.md",
+  "paper": "papers/A037.pdf",
+  "check": "checks/A037.py",
+  "clips": [
+   {
+    "file": "evidence/A037/01-p5.png",
+    "page": 5,
+    "box": [
+     310.0,
+     452.0,
+     566.0,
+     676.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A037/02-p6.png",
+    "page": 6,
+    "box": [
+     45.0,
+     42.0,
+     566.0,
+     247.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A037/03-p1.png",
+    "page": 1,
+    "box": [
+     43.0,
+     40.0,
+     570.0,
+     196.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [],
+  "zh": {
+   "heading": "把 HumanEval 列为唯一例外，与表 1 的六项排名不符",
+   "aff": "第 1 页 Mingming Zhao、Xiaokang Wei 等作者的上标 1 对应 Huawei Noah’s Ark Lab。",
+   "where": "第 5 页实验结果段落及第 6 页表 1。HumanEval 为第三个任务，评价指标为 pass@1。",
+   "finding": "结果段将 HumanEval 单列为未领先的一项。表中该列最高对照为 91.6，CoT SC 与 MedPrompt 并列，A²Flow 为 92.4，反而高出 0.8 个点。",
+   "method": "固定 GPT-4o-mini 执行模型，去掉 Avg. 列。依次取八个对照在 HotpotQA、DROP、HumanEval、MBPP、GSM8K、MATH 六列的最大值，得到 73.5、80.6、91.6、83.4、93.5、56.2。本文一行依次为 74.1、85.1、92.4、85.0、93.8、58.5，六处差值全为正。即使两项各允许 0.05 的舍入误差，HumanEval 仍至少高 0.7 个点。",
+   "effect": "按文中给出的比较对象，应删去这一例外，或补列支撑该例外的外部比较。表内领先的项目数由文字暗示的五项变为六项。",
+   "limits": "这里仅判断论文所列对照的排序，不主张在全部公开方法中均排名第一。三次运行的均值也不足以证明差异显著。"
+  },
+  "en": {
+   "heading": "The HumanEval exception conflicts with all six rankings in Table 1",
+   "aff": "On page 1, superscript 1 links Mingming Zhao, Xiaokang Wei and other authors to Huawei Noah’s Ark Lab.",
+   "where": "The results paragraph on page 5 and Table 1 on page 6. HumanEval is the third task and uses pass@1.",
+   "finding": "The discussion singles out HumanEval as the only task without a lead. The highest comparison score is 91.6, shared by CoT SC and MedPrompt. A²Flow has 92.4, a lead of 0.8 points.",
+   "method": "Hold the GPT-4o-mini executor fixed and omit Avg. Across eight baselines the maxima for HotpotQA, DROP, HumanEval, MBPP, GSM8K and MATH are 73.5, 80.6, 91.6, 83.4, 93.5 and 56.2. The corresponding scores in the last row are 74.1, 85.1, 92.4, 85.0, 93.8 and 58.5. All six differences are positive. With 0.05 rounding tolerance on each number, the HumanEval lead is at least 0.7 points.",
+   "effect": "For the comparisons shown, remove the exception or document the external comparison supporting it. The table gives six leads where the prose implies five.",
+   "limits": "The ranking is limited to the baselines in the paper. This does not establish a lead over every published method or statistical significance from the three-run averages."
+  }
+ }
+]
