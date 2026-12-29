@@ -1,0 +1,59 @@
+[
+ {
+  "id": "ALOD",
+  "tier": 2,
+  "title": "Real-Time Rendering Methods With Adaptive Levels of Detail for Fast Rendering of Parametric Objects on Modern GPUs",
+  "authors": "Johannes Unterguggenberger, Lukas Lipp, Michael Wimmer, Markus Steinberger, Bernhard Kerbl, Markus Schütz",
+  "issue": "IEEE TVCG 32(7), 4931–4944 (2026)",
+  "url": "https://doi.org/10.1109/tvcg.2025.3638697",
+  "source": "https://www.cg.tuwien.ac.at/research/publications/2026/UNTERGUGGENBERGER-2026-ALOD/UNTERGUGGENBERGER-2026-ALOD-paper.pdf",
+  "sha256": "77b50e5c3c5ec4fca914651a0d119abedae33037ffa0413d5f3d8eded846a91f",
+  "pages": 14,
+  "clips": [
+   [
+    1,
+    31,
+    524,
+    294,
+    726
+   ],
+   [
+    1,
+    31,
+    22,
+    558,
+    177
+   ],
+   [
+    5,
+    32,
+    161,
+    563,
+    241
+   ],
+   [
+    5,
+    32,
+    244,
+    295,
+    414
+   ],
+   [
+    7,
+    31,
+    397,
+    295,
+    743
+   ],
+   [
+    7,
+    297,
+    57,
+    558,
+    218
+   ]
+  ],
+  "zh": "将每行的分组数当成了采样总数",
+  "en": "The number of groups per row is described as the total sample count"
+ }
+]

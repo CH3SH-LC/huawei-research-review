@@ -1,10 +1,10 @@
-# 2026 · 另存版本与在线优先 / Separate manuscripts and online-first papers
+# 2026 · 另存版本、在线优先与企业刊物 / Manuscripts, online-first articles and corporate publications
 
 [首页 / Home](README.md)　·　[CSV](2026-versions.csv)
 
-另有 50 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。
+另有 51 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。企业刊物不计入学术期刊。
 
-The 50 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately.
+The 51 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately. Corporate publications are outside the academic journal count.
 
 出版记录用于对照题名与出版信息。报告只涉及所附文件，未确认作者稿与出版稿逐字相同。 / Publication records identify the corresponding works. Each finding applies only to the attached file. Author manuscripts have not been established as identical to the published versions.
 
@@ -101,10 +101,10 @@ The 50 reviews below apply to the versions supplied. They are excluded from the 
 
 | 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
 |---|---|---|---|---|
-| II | [Markovian Dynamics of Single-Rebit Open Quantum Systems with Applications to Colour Perception](Journal-Copies-2026/reports/Rebit.zh.md)<br>[中文](Journal-Copies-2026/reports/Rebit.zh.md) · [English](Journal-Copies-2026/reports/Rebit.en.md) | 满足式（5）全部明列条件的连续半群仍可把状态送出单位圆盘<br>A continuous semigroup passing the explicit tests in (5) can leave the state disk | 期刊关联作者稿 / Journal-linked manuscript | [PDF](Journal-Copies-2026/papers/Rebit.pdf) · [核验 / Code](Journal-Copies-2026/checks/Rebit.py) · [题录 / Record](https://doi.org/10.1007/s10773-026-06379-1) |
-| II | [Tensor Decompositions for Signal Processing: Theory, Advances, and Applications](Journal-Copies-2026/reports/Tensor.zh.md)<br>[中文](Journal-Copies-2026/reports/Tensor.zh.md) · [English](Journal-Copies-2026/reports/Tensor.en.md) | 式（13）的三个独立求和只能生成秩至多为一的张量<br>Three independent sums in Equation (13) produce at most a rank-one tensor | 期刊关联作者稿 / Journal-linked manuscript | [PDF](Journal-Copies-2026/papers/Tensor.pdf) · [核验 / Code](Journal-Copies-2026/checks/Tensor.py) · [题录 / Record](https://doi.org/10.1016/j.sigpro.2025.110191) |
-| II | [3D Wi-Fi Signal Measurement in Realistic Digital Twin Testbed Environments Using Ray Tracing](Journal-Copies-2026/reports/WiFi.zh.md)<br>[中文](Journal-Copies-2026/reports/WiFi.zh.md) · [English](Journal-Copies-2026/reports/WiFi.en.md) | 两条中心视距链路的信干噪比一升一降<br>The two central line-of-sight links move in opposite directions on SINR | 期刊关联作者稿 / Journal-linked manuscript | [PDF](Journal-Copies-2026/papers/WiFi.pdf) · [核验 / Code](Journal-Copies-2026/checks/WiFi.py) · [题录 / Record](https://doi.org/10.1109/tim.2026.3660422) |
-| III | [A Real-Time Energy-Efficient Monitoring and Management Framework for Sustainability of F5G-Advanced Networks](Journal-Copies-2026/reports/F5G.zh.md)<br>[中文](Journal-Copies-2026/reports/F5G.zh.md) · [English](Journal-Copies-2026/reports/F5G.en.md) | 图 6 的纵轴写每秒包数，图注写每分钟包数<br>Figure 6 labels packets per second on its axis and packets per minute in its caption | 期刊关联作者稿 / Journal-linked manuscript | [PDF](Journal-Copies-2026/papers/F5G.pdf) · [核验 / Code](Journal-Copies-2026/checks/F5G.py) · [题录 / Record](https://doi.org/10.1109/mcom.001.2500288) |
+| II | [Markovian Dynamics of Single-Rebit Open Quantum Systems with Applications to Colour Perception](Journal-Copies-2026/reports/Rebit.zh.md)<br>[中文](Journal-Copies-2026/reports/Rebit.zh.md) · [English](Journal-Copies-2026/reports/Rebit.en.md) | 满足式（5）全部明列条件的连续半群仍可把状态送出单位圆盘<br>A continuous semigroup passing the explicit tests in (5) can leave the state disk | 作者或机构托管的期刊版本 / Journal copy hosted by authors or institutions | [PDF](Journal-Copies-2026/papers/Rebit.pdf) · [核验 / Code](Journal-Copies-2026/checks/Rebit.py) · [题录 / Record](https://doi.org/10.1007/s10773-026-06379-1) |
+| II | [Tensor Decompositions for Signal Processing: Theory, Advances, and Applications](Journal-Copies-2026/reports/Tensor.zh.md)<br>[中文](Journal-Copies-2026/reports/Tensor.zh.md) · [English](Journal-Copies-2026/reports/Tensor.en.md) | 式（13）的三个独立求和只能生成秩至多为一的张量<br>Three independent sums in Equation (13) produce at most a rank-one tensor | 作者或机构托管的期刊版本 / Journal copy hosted by authors or institutions | [PDF](Journal-Copies-2026/papers/Tensor.pdf) · [核验 / Code](Journal-Copies-2026/checks/Tensor.py) · [题录 / Record](https://doi.org/10.1016/j.sigpro.2025.110191) |
+| II | [3D Wi-Fi Signal Measurement in Realistic Digital Twin Testbed Environments Using Ray Tracing](Journal-Copies-2026/reports/WiFi.zh.md)<br>[中文](Journal-Copies-2026/reports/WiFi.zh.md) · [English](Journal-Copies-2026/reports/WiFi.en.md) | 两条中心视距链路的信干噪比一升一降<br>The two central line-of-sight links move in opposite directions on SINR | 作者或机构托管的期刊版本 / Journal copy hosted by authors or institutions | [PDF](Journal-Copies-2026/papers/WiFi.pdf) · [核验 / Code](Journal-Copies-2026/checks/WiFi.py) · [题录 / Record](https://doi.org/10.1109/tim.2026.3660422) |
+| III | [A Real-Time Energy-Efficient Monitoring and Management Framework for Sustainability of F5G-Advanced Networks](Journal-Copies-2026/reports/F5G.zh.md)<br>[中文](Journal-Copies-2026/reports/F5G.zh.md) · [English](Journal-Copies-2026/reports/F5G.en.md) | 图 6 的纵轴写每秒包数，图注写每分钟包数<br>Figure 6 labels packets per second on its axis and packets per minute in its caption | 作者或机构托管的期刊版本 / Journal copy hosted by authors or institutions | [PDF](Journal-Copies-2026/papers/F5G.pdf) · [核验 / Code](Journal-Copies-2026/checks/F5G.py) · [题录 / Record](https://doi.org/10.1109/mcom.001.2500288) |
 
 ## 机器学习与代码 / Machine learning and code
 
@@ -143,3 +143,11 @@ The 50 reviews below apply to the versions supplied. They are excluded from the 
 | 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
 |---|---|---|---|---|
 | II | [Communication-aware Robot Motion Planning via Online Estimation of Radio Maps](Proceedings-Manuscripts-2026/reports/RadioMaps.zh.md)<br>[中文](Proceedings-Manuscripts-2026/reports/RadioMaps.zh.md) · [English](Proceedings-Manuscripts-2026/reports/RadioMaps.en.md) | 图 4(a) 第一组服务质量满足率的比值约为 2.30，超出正文的 1.5–2 倍<br>The first QoS satisfaction ratio in Figure 4(a) is about 2.30 times baseline, outside the stated 1.5–2 range | 研讨会作者稿 / Workshop author manuscript | [PDF](Proceedings-Manuscripts-2026/papers/RadioMaps.pdf) · [核验 / Code](Proceedings-Manuscripts-2026/checks/RadioMaps.py) · [题录 / Record](https://doi.org/10.1109/infocom59046.2026.11571354) |
+
+## 期刊另存稿补查 / Further journal copies
+
+[中文](Journal-Copies-Supplement-2026/README.md) · [English](Journal-Copies-Supplement-2026/index.en.md)
+
+| 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
+|---|---|---|---|---|
+| II | [Real-Time Rendering Methods With Adaptive Levels of Detail for Fast Rendering of Parametric Objects on Modern GPUs](Journal-Copies-Supplement-2026/reports/ALOD.zh.md)<br>[中文](Journal-Copies-Supplement-2026/reports/ALOD.zh.md) · [English](Journal-Copies-Supplement-2026/reports/ALOD.en.md) | 将每行的分组数当成了采样总数<br>The number of groups per row is described as the total sample count | 作者或机构托管的期刊版本 / Journal copy hosted by authors or institutions | [PDF](Journal-Copies-Supplement-2026/papers/ALOD.pdf) · [核验 / Code](Journal-Copies-Supplement-2026/checks/ALOD.py) · [题录 / Record](https://doi.org/10.1109/tvcg.2025.3638697) |
