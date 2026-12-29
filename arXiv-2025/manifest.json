@@ -1,0 +1,532 @@
+[
+ {
+  "id": "R250905165",
+  "uid": "HCD4158ABF9F488",
+  "venue": "arXiv",
+  "title": "KVCompose: Efficient Structured KV Cache Compression with Composite Tokens",
+  "authors": "Dmitry Akulov; Mohamed Sana; Antonio De Domenico; Tareq Si Salem; Nicola Piovesan; Fadhel Ayed",
+  "doi": "10.48550/arxiv.2509.05165",
+  "record": "https://arxiv.org/abs/2509.05165v2",
+  "publisher_pdf": "https://arxiv.org/pdf/2509.05165v2",
+  "source": "https://arxiv.org/pdf/2509.05165",
+  "obtained": "2026-12-29T12:14:36Z",
+  "sha256": "65f74f48287d2d5852c8846a5b0d49f889f3e34942cb4b42ce3553d2a6b8fb41",
+  "pages": 21,
+  "size": 899088,
+  "tier": 2,
+  "review": "reports/R250905165.md",
+  "paper": "papers/R250905165.pdf",
+  "check": "checks/R250905165.py",
+  "clips": [
+   {
+    "file": "evidence/R250905165/01-p1.png",
+    "page": 1,
+    "box": [
+     47.0,
+     83.0,
+     568.0,
+     224.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R250905165/02-p8.png",
+    "page": 8,
+    "box": [
+     63.0,
+     621.0,
+     551.0,
+     675.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R250905165/03-p9.png",
+    "page": 9,
+    "box": [
+     58.0,
+     74.0,
+     550.0,
+     232.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2509.05165v2",
+    "https://arxiv.org/abs/2509.05165v2"
+   ]
+  ],
+  "zh": {
+   "heading": "正文把对 PyramidKV 的平均 AUC 优势写成了 15.5 点",
+   "aff": "第 1 页六名作者共列 Paris Research Center, Huawei Technologies, Boulogne-Billancourt, France。",
+   "where": "arXiv 2509.05165v2 第 8 页结果分析第 2 点和第 9 页表 3 的 Avg. perf. 栏。",
+   "finding": "正文根据表 3 概括平均 AUC，称 KVCompose 比 TOVA 高 8.9 点、比 PyramidKV 高 15.5 点。后一个差值对不上所指方法。",
+   "method": "同一列中 KVCompose 为 82.3，TOVA 为 73.4，PyramidKV 为 61.5。相减得到 8.9 和 20.8。表中另一个方法 DuoAttention 为 66.8，82.3−66.8 才是 15.5。即使两端各允许 0.05 点舍入误差，PyramidKV 的差值也在 20.7 至 20.9 之间。",
+   "effect": "按表列均值，正文少报了 5.3 点优势。KVCompose 的平均 AUC 仍最高，在六个单项中领先五项的描述也与表 3 一致。",
+   "limits": "仅核对 v2 的表述与已列数字。15.5 与另一行相符不足以确定差异成因，也无法据此检验原始测量。"
+  },
+  "en": {
+   "heading": "The text gives a 15.5-point mean AUC lead over PyramidKV",
+   "aff": "Page 1 lists all six authors under Paris Research Center, Huawei Technologies, Boulogne-Billancourt, France.",
+   "where": "arXiv 2509.05165v2, result 2 on page 8 and the Avg. perf. column of Table 3 on page 9.",
+   "finding": "The text summarizes Table 3 with gains of 8.9 points over TOVA and 15.5 over PyramidKV. The latter figure does not match the named comparator.",
+   "method": "The averages are 82.3 for KVCompose, 73.4 for TOVA and 61.5 for PyramidKV. Subtraction gives 8.9 and 20.8 points. DuoAttention has 66.8, giving 82.3−66.8=15.5. Even with 0.05 points of rounding at each end, the PyramidKV gap lies between 20.7 and 20.9.",
+   "effect": "The prose understates the displayed lead by 5.3 points. KVCompose still has the highest mean AUC and leads in five of the six settings, as reported.",
+   "limits": "This comparison covers the text and numbers of v2. The match to another row cannot establish how the discrepancy arose or verify the original measurements."
+  },
+  "version": "2509.05165v2",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://arxiv.org/pdf/2509.05165"
+ },
+ {
+  "id": "R250922546",
+  "uid": "H22BB1CFFA8D07F",
+  "venue": "arXiv",
+  "title": "Think Socially via Cognitive Reasoning",
+  "authors": "Jinfeng Zhou; Zheyu Chen; Shuai Wang; Quanyu Dai; Zhenhua Dong; Hongning Wang; Minlie Huang",
+  "doi": "10.48550/arxiv.2509.22546",
+  "record": "https://arxiv.org/abs/2509.22546v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2509.22546v1",
+  "source": "https://arxiv.org/pdf/2509.22546",
+  "obtained": "2026-12-29T12:14:32Z",
+  "sha256": "d1c6a0b7b9ffe8d5f43fdb8452e0037f46aec481d52acf59bffd6fd1ab53dc13",
+  "pages": 28,
+  "size": 3997060,
+  "tier": 2,
+  "review": "reports/R250922546.md",
+  "paper": "papers/R250922546.pdf",
+  "check": "checks/R250922546.py",
+  "clips": [
+   {
+    "file": "evidence/R250922546/01-p1.png",
+    "page": 1,
+    "box": [
+     73.0,
+     70.0,
+     541.0,
+     168.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R250922546/02-p6.png",
+    "page": 6,
+    "box": [
+     91.0,
+     510.0,
+     526.0,
+     613.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R250922546/03-p23.png",
+    "page": 23,
+    "box": [
+     91.0,
+     548.0,
+     524.0,
+     587.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R250922546/04-p26.png",
+    "page": 26,
+    "box": [
+     91.0,
+     198.0,
+     524.0,
+     321.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R250922546/05-p26.png",
+    "page": 26,
+    "box": [
+     91.0,
+     560.0,
+     523.0,
+     637.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2509.22546v1",
+    "https://arxiv.org/abs/2509.22546v1"
+   ]
+  ],
+  "zh": {
+   "heading": "表 7 首行的胜平负比例不能按所述样本数和多数票规则还原",
+   "aff": "第 1 页 Shuai Wang、Quanyu Dai、Zhenhua Dong 对应单位 2，署名中明确写有 Huawei。",
+   "where": "arXiv 2509.22546v1 第 6 页 §4.2，第 23 页测试集难度分布，第 26 页表 7 首行及其说明。",
+   "finding": "文中对 500 个实例的每一对回答请三位专家评判，经多数票得到最终标签。困难组有 131 例。CogFlow 对 Simulated-CogFlow 的困难组胜、平、负分别为 50.6%、1.9%、47.4%。按每例一个最终标签，131 个结果无法产生这三个比例。",
+   "method": "逐个枚举分母并允许一位小数的舍入误差。能同时给出三个比例的最小整数分母是 154，超过困难组全部 131 例。直接合并 393 张专家票也不相容，平票 7 张为 1.78%，8 张为 2.04%。另按易、中、难组的 137、232、131 例加权，首行胜率为 (137×56.9+232×43.1+131×50.6)/500=48.8462%，与 Overall 的 49.1% 相差 0.2538 个百分点，超出两次舍入的 0.10 个百分点。",
+   "effect": "依该版本公布的计数和多数票规则，无法重建这组人工偏好分布。只剔除部分未达成多数票的实例也不能解决困难组的最小分母问题。",
+   "limits": "若表 7 另行按专家分组平均、加权或采用不同样本，需补充口径。未取得逐票记录。核对仅限表 7 的直接胜平负比例，不据此判断图 3 的 Bradley–Terry 拟合、模型能力或研究动机。"
+  },
+  "en": {
+   "heading": "Table 7’s first row cannot be recovered from the stated sample counts and majority rule",
+   "aff": "Page 1 gives Shuai Wang, Quanyu Dai and Zhenhua Dong affiliation 2, which explicitly names Huawei.",
+   "where": "arXiv 2509.22546v1, §4.2 on page 6, the difficulty split on page 23, and the first row and description of Table 7 on page 26.",
+   "finding": "Three experts judge every response pair on each of 500 instances. A majority vote sets the final label. The Hard group has 131 instances. For CogFlow versus Simulated-CogFlow, the reported Hard win, tie and loss rates of 50.6%, 1.9% and 47.4% cannot come from 131 final labels.",
+   "method": "Allowing rounding to one decimal, the smallest integer denominator giving all three percentages is 154. Pooling all 393 individual votes also fails, since seven ties give 1.78% and eight give 2.04%. Weighting by the stated Easy, Medium and Hard counts gives (137×56.9+232×43.1+131×50.6)/500=48.8462% wins. The gap to 49.1% overall is 0.2538 points, above the 0.10-point allowance for two rounding steps.",
+   "effect": "The stated counts and voting protocol do not recover this preference distribution. Dropping instances without a majority would only reduce the Hard denominator further.",
+   "limits": "Separate expert averages, weighting or a different sample would need clarification. Individual ballots were unavailable. This concerns the direct Table 7 percentages only and makes no inference about the Bradley–Terry fit in Figure 3, model quality or intent."
+  },
+  "version": "2509.22546v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://arxiv.org/pdf/2509.22546"
+ },
+ {
+  "id": "R251016045",
+  "uid": "H0366C8C2AE737E",
+  "venue": "arXiv",
+  "title": "AMS-QUANT: Adaptive Mantissa Sharing for Floating-point Quantization",
+  "authors": "Mengtao Lv; Ruiqi Zhu; Xinyu Wang; Yun Li",
+  "doi": "10.48550/arxiv.2510.16045",
+  "record": "https://arxiv.org/abs/2510.16045v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2510.16045v1",
+  "source": "https://arxiv.org/pdf/2510.16045",
+  "obtained": "2026-12-29T12:14:47Z",
+  "sha256": "97d2f1bdfa93d21b10bb67c5755b6ceae8a6dd06e1f3d56ea7112408ddc0eaa3",
+  "pages": 12,
+  "size": 914746,
+  "tier": 2,
+  "review": "reports/R251016045.md",
+  "paper": "papers/R251016045.pdf",
+  "check": "checks/R251016045.py",
+  "clips": [
+   {
+    "file": "evidence/R251016045/01-p1.png",
+    "page": 1,
+    "box": [
+     93.0,
+     71.0,
+     521.0,
+     169.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R251016045/02-p9.png",
+    "page": 9,
+    "box": [
+     90.0,
+     75.0,
+     520.0,
+     445.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R251016045/03-p10.png",
+    "page": 10,
+    "box": [
+     93.0,
+     76.0,
+     522.0,
+     180.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R251016045/04-p3.png",
+    "page": 3,
+    "box": [
+     90.0,
+     73.0,
+     521.0,
+     195.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2510.16045v1",
+    "https://arxiv.org/abs/2510.16045v1"
+   ]
+  ],
+  "zh": {
+   "heading": "表 3 列出 3.30 倍加速，正文把同一基准的最高值写为 3.08 倍",
+   "aff": "第 1 页 Mengtao Lv、Ruiqi Zhu、Xinyu Wang、Yun Li 的单位为 Huawei Inc.。",
+   "where": "arXiv 2510.16045v1 第 9 页表 3、第 10 页结果段，另见第 3 页表 1 的 E2M3 列。",
+   "finding": "结果段说明按 FP16 cuBLAS 归一化，并称 FP4.25 相对该基准最高加速 3.08 倍。表 3 在 Qwen3-32B 的批量 1 和 2 均列 3.30 倍。另有两条 E2M3 次正规数等式的乘积不成立。",
+   "method": "逐列比较表 3 的 FP4.25 行。Qwen3-32B 对应 3.30、3.30、3.25、3.21、3.21、2.90 倍，其中五项超过 3.08。表 1 中按所印正数一侧计算，2⁻¹×0.875=0.4375，2⁻¹×0.125=0.0625，与右侧印出的 0.875 和 0.125 分别相差一倍。",
+   "effect": "按表格，所报的 FP4.25 峰值偏低。表 1 的读者也不能同时照用乘式与末端数值。",
+   "limits": "仅核对 v1 中同一基准下的算子计时和表内算式，不能将其直接外推为完整模型加速。未运行任何模型或算子，也不判断实际代码如何处理次正规数。"
+  },
+  "en": {
+   "heading": "Table 3 shows 3.30× while the results paragraph gives a maximum of 3.08× against the same baseline",
+   "aff": "Page 1 lists Mengtao Lv, Ruiqi Zhu, Xinyu Wang and Yun Li under Huawei Inc.",
+   "where": "arXiv 2510.16045v1, Table 3 on page 9 and the results on page 10. See also the E2M3 column of Table 1 on page 3.",
+   "finding": "The results identify FP16 cuBLAS as the normalization baseline and state a maximum speedup of 3.08× for FP4.25 against it. Table 3 shows 3.30× for both batch sizes 1 and 2 on Qwen3-32B. Two E2M3 subnormal products also disagree with their displayed results.",
+   "method": "Read the FP4.25 rows of Table 3. The six Qwen3-32B entries are 3.30, 3.30, 3.25, 3.21, 3.21 and 2.90. Five exceed 3.08. Taking the positive signs in Table 1 gives 2⁻¹×0.875=0.4375 and 2⁻¹×0.125=0.0625. The printed right sides of 0.875 and 0.125 are twice those products.",
+   "effect": "The text understates the peak in Table 3. Readers also cannot use both the subnormal expressions and their printed results as written.",
+   "limits": "This checks the reported kernel timings and arithmetic in v1. Kernel speedup does not directly establish end-to-end acceleration. No model or kernel was run and no inference is made about the handling of subnormals in code."
+  },
+  "version": "2510.16045v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://arxiv.org/pdf/2510.16045"
+ },
+ {
+  "id": "R251203377",
+  "uid": "ARXIV2512.03377",
+  "venue": "arXiv",
+  "title": "Nexus: Higher-Order Attention Mechanisms in Transformers",
+  "authors": "Hanting Chen; Chong Zhu; Kai Han; Yuchuan Tian; Yuchen Liang; Tianyu Guo; Xinghao Chen; Dacheng Tao; Yunhe Wang",
+  "doi": "10.48550/arXiv.2512.03377",
+  "record": "https://arxiv.org/abs/2512.03377v2",
+  "publisher_pdf": "https://arxiv.org/pdf/2512.03377v2",
+  "source": "https://arxiv.org/pdf/2512.03377v2",
+  "obtained": "2026-12-29T12:28:44Z",
+  "sha256": "ed10a57fda0265c5248cc90666f67b9c3a1a8dbb8d2fc868b1c3c5f63931c0eb",
+  "pages": 12,
+  "size": 746798,
+  "tier": 2,
+  "review": "reports/R251203377.md",
+  "paper": "papers/R251203377.pdf",
+  "check": "checks/R251203377.py",
+  "clips": [
+   {
+    "file": "evidence/R251203377/01-p1.png",
+    "page": 1,
+    "box": [
+     53.0,
+     87.0,
+     556.0,
+     177.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R251203377/02-p1.png",
+    "page": 1,
+    "box": [
+     52.0,
+     660.0,
+     303.0,
+     721.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R251203377/03-p6.png",
+    "page": 6,
+    "box": [
+     50.0,
+     70.0,
+     561.0,
+     147.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R251203377/04-p6.png",
+    "page": 6,
+    "box": [
+     305.0,
+     637.0,
+     555.0,
+     722.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2512.03377v2",
+    "https://arxiv.org/abs/2512.03377v2"
+   ]
+  ],
+  "zh": {
+   "heading": "70M 模型在 SciQ 上的增幅与表 1 不符",
+   "aff": "第 1 页 Hanting Chen、Chong Zhu、Kai Han 等作者的上标 1 对应页脚 Huawei Noah’s Ark Lab。",
+   "where": "第 6 页表 1 的 70M 组，SciQ 列及同页右栏第 4.1 节末段。",
+   "finding": "正文将 70M 模型在 SciQ 上的提升写为 +6%。表中 Pythia 为 0.615，Nexus 为 0.685，相差 7.0 个百分点。以 Pythia 为基准，相对提升约 11.38%。",
+   "method": "按表中三位小数各留 ±0.0005 的舍入余量。绝对增幅在 6.90 至 7.10 个百分点之间，相对增幅介于约 11.21% 与 11.55% 之间。两种算法按通常规则四舍五入到整数都得不到 6。",
+   "effect": "受影响的是一个任务的提升幅度。表中 70M 的六项平均值从 0.397 升至 0.417，SciQ 上的领先方向也不变。",
+   "limits": "第 4.1 节紧接表 1 讨论结果，未说明采用另一组数或向下截断。若先取未公开的略低于 7 个百分点的差值再舍去小数，可能写成 6。这里只核对指定版本的公开数字，无法判断原始得分。"
+  },
+  "en": {
+   "heading": "The reported 70M SciQ gain disagrees with Table 1",
+   "aff": "On page 1, superscript 1 next to Hanting Chen, Chong Zhu, Kai Han and others refers to Huawei Noah’s Ark Lab in the footnote.",
+   "where": "Page 6, Table 1, SciQ column for 70M, and the last paragraph of Section 4.1 in the right column on that page.",
+   "finding": "The text reports +6% on SciQ at 70M. Pythia scores 0.615 and Nexus scores 0.685 in the table. That is a gain of 7.0 percentage points, or about 11.38% relative to Pythia.",
+   "method": "Allow ±0.0005 for each three-decimal score. The absolute gain ranges from 6.90 to 7.10 points and the relative gain from about 11.21% to 11.55%. Neither rounds to 6 at whole-number precision.",
+   "effect": "This affects the magnitude of one task gain. Nexus still leads on SciQ and the reported six-task average at 70M rises from 0.397 to 0.417.",
+   "limits": "Section 4.1 discusses Table 1 without specifying different scores or truncation. Discarding the fractional part of an unpublished gain just below 7 points could give 6. This check concerns only the figures printed in this version. The underlying scores are unknown."
+  },
+  "version": "2512.03377v2",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://arxiv.org/pdf/2512.03377v2"
+ },
+ {
+  "id": "R251115256",
+  "uid": "HBAFF90AF62B6E9",
+  "venue": "arXiv",
+  "title": "GRPO-RM: Fine-Tuning Representation Models via GRPO-Driven Reinforcement Learning",
+  "authors": "Yanchen Xu; Ziheng Jiao; Hongyuan Zhang; Xuelong Li",
+  "doi": "10.48550/arxiv.2511.15256",
+  "record": "https://arxiv.org/abs/2511.15256v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2511.15256v1",
+  "source": "https://arxiv.org/pdf/2511.15256",
+  "obtained": "2026-12-29T12:14:39Z",
+  "sha256": "c1d97294a4ca5b04737ec90afd52031bfbf6f033481f3b5eb8fb8ae700660892",
+  "pages": 11,
+  "size": 1132844,
+  "tier": 3,
+  "review": "reports/R251115256.md",
+  "paper": "papers/R251115256.pdf",
+  "check": "checks/R251115256.py",
+  "clips": [
+   {
+    "file": "evidence/R251115256/01-p1.png",
+    "page": 1,
+    "box": [
+     40.0,
+     94.0,
+     574.0,
+     242.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R251115256/02-p5.png",
+    "page": 5,
+    "box": [
+     307.0,
+     69.0,
+     572.0,
+     372.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R251115256/03-p6.png",
+    "page": 6,
+    "box": [
+     53.0,
+     75.0,
+     565.0,
+     199.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R251115256/04-p7.png",
+    "page": 7,
+    "box": [
+     43.0,
+     67.0,
+     305.0,
+     364.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2511.15256v1",
+    "https://arxiv.org/abs/2511.15256v1"
+   ]
+  ],
+  "zh": {
+   "heading": "数据集名 CIFAR-100 和方法名 GRPO-RM 各有一处拼写不一致",
+   "aff": "第 1 页 Ziheng Jiao 的上标 3 指向 HuaWei Technologies Co., Ltd.。",
+   "where": "arXiv 2511.15256v1 第 5 页表 1 和 §4.1，第 6 页表 2，第 7 页表 4 和其下方结果段。",
+   "finding": "表 1 的 100 类数据集写作 CIFAR0-100，§4.1 列为 CIFAR-100。第 7 页介绍表 2 和表 4 的句子写作 GPRO-RM，所引表格和题名都用 GRPO-RM。",
+   "method": "按数据集类别数及表号交叉核对。前者多了一个 0，后者把 R 和 P 的位置调换。两张结果表还都列出 GRPO-RM 的 10% 训练版本，能确定所指对象。",
+   "effect": "这两处会影响按原名搜索和查表，结合上下文可以辨认。",
+   "limits": "仅涉及 v1 排印。表 3 前四个分类数据集的 SR 与 kNN 平均增益可复算为 4.26 和 3.905 个百分点，没有据此认定实验用了其他模型或数据。"
+  },
+  "en": {
+   "heading": "Inconsistent spellings of CIFAR-100 and GRPO-RM",
+   "aff": "Page 1 links Ziheng Jiao to affiliation 3, HuaWei Technologies Co., Ltd.",
+   "where": "arXiv 2511.15256v1, Table 1 and §4.1 on page 5, Table 2 on page 6 and Table 4 with its discussion on page 7.",
+   "finding": "Table 1 spells the 100-class dataset CIFAR0-100, while §4.1 gives CIFAR-100. The sentence introducing the results of Tables 2 and 4 on page 7 uses GPRO-RM. Both tables and the title use GRPO-RM.",
+   "method": "Match the dataset by its class count and the model by the cited table numbers. The first name contains an extra zero. The second transposes R and P. Both results tables also identify the 10% training variant as GRPO-RM.",
+   "effect": "The spellings affect exact-name searches and table lookup. Context identifies both names.",
+   "limits": "This is a typesetting finding in v1. The first four classification datasets in Table 3 reproduce mean gains of 4.26 and 3.905 points for SR and kNN. The spellings give no basis to infer a different model or dataset was used."
+  },
+  "version": "2511.15256v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://arxiv.org/pdf/2511.15256"
+ }
+]

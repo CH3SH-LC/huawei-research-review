@@ -116,6 +116,12 @@ No repository-wide license is granted for third-party papers, excerpts or source
 
 这些核查仅针对各自的存档版本，未计入会议和期刊篇数。 / These findings apply to the archived preprints and are excluded from conference and journal totals.
 
+## 2025 年首发的预印本 / Preprints first posted in 2025
+
+[中文索引](arXiv-2025/README.md)　·　[English index](arXiv-2025/index.en.md)　·　[CSV](arXiv-2025/confirmed.csv)
+
+首发年份取自 arXiv 编号，每份报告标注实际核验的版本。 / The year follows the arXiv identifier. Each review specifies the version checked.
+
 ## 另存版本与在线优先 / Separate manuscripts and online-first papers
 
 另有 31 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。
