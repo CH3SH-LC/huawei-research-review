@@ -2,11 +2,11 @@
 
 [English index](index.en.md) · [离线检索](index.html) · [仓库首页](../README.md) · [核验说明](VERIFY.md) · [问题清单](confirmed.csv) · [学术讨论](discussions.csv) · [题录与来源](sources.csv)
 
-2026-12-29 复核，**71 篇确认有问题，另列 2 篇学术讨论**。均以 [PMLR 第 306 卷](https://proceedings.mlr.press/v306/)收录的主会定稿为准。点击问题标题查看双语报告、首页署名、证据页与结论边界。收录 73 份完整 PDF，共 1,772 页。u65 仅核第 6 页表 1 题注末句。
+2026-12-29 复核，**74 篇确认有问题，另列 2 篇学术讨论**。均以 [PMLR 第 306 卷](https://proceedings.mlr.press/v306/)收录的主会定稿为准。点击问题标题查看双语报告、首页署名、证据页与结论边界。收录 76 份完整 PDF，共 1,827 页。u65 仅核第 6 页表 1 题注末句。
 
 一级中，223、489、995 给出对定理或引理的反例，379 指出下界证明缺少条件。370、371 回应作者明确提出但未证明的假说或猜想，独立列作学术讨论，不定级、不计入问题论文。理论论证中的问题不能直接否定实验表现。本复核不推断动机或学术不端。
 
-[一级 4](#tier1) · [二级 58](#tier2) · [三级 9](#tier3) · [学术讨论 2](#discussion) · [纳入与分级](#criteria)
+[一级 4](#tier1) · [二级 61](#tier2) · [三级 9](#tier3) · [学术讨论 2](#discussion) · [纳入与分级](#criteria)
 
 <a id="tier1"></a>
 
@@ -83,6 +83,9 @@
 | 1065 | **[递归模型图 10 对准确率高低的描述与曲线相反](reports/1065.md#zh)**<br>One Step Forward and K Steps Back: Better Reasoning with Denoising Recursion Models | [PDF](papers/1065.pdf) |
 | u53 | **[表 3 的偏好票数超出了每人每段投一票的上限](reports/u53.md#zh)**<br>LiteVSR: Lightweight Adaptation of Frozen Diffusion Transformers for Video Super-Resolution | [PDF](papers/u53.pdf) |
 | liu26eh | **[CondiQuant 式（1）连续两次乘量化比例，无法还原区间端点](reports/liu26eh.md#zh)**<br>Condition Number Based Low-Bit Quantization for Image Super-Resolution | [PDF](papers/liu26eh.pdf) |
+| lu26aj | **[引理 B.3 将带偏置网络的插值结论用于无偏置网络](reports/lu26aj.md#zh)**<br>Contextual Rollout Bandits for Reinforcement Learning with Verifiable Rewards | [PDF](papers/lu26aj.pdf) |
+| lv26k | **[表 5 中五项基线 mAP 与同一行 20 类 AP 的均值不符](reports/lv26k.md#zh)**<br>Knowing the Unknown: Interpretable Open-World Object Detection via Concept Decomposition Model | [PDF](papers/lv26k.pdf) |
+| zhang26hm | **[VaSMP 的整数分配可能越过参数加权的位宽预算](reports/zhang26hm.md#zh)**<br>Q-DiT4SR: Exploration of Detail-Preserving Diffusion Transformer Quantization for Real-World Image Super-Resolution | [PDF](papers/zhang26hm.pdf) |
 
 <a id="tier3"></a>
 

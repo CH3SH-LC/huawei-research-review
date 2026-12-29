@@ -285,6 +285,28 @@ liu26eh Tier 2 CondiQuant Eq. (1) applies the same multiplier twice and fails to
 PDF and page text checked: [2, 3, 4]
 printed, source, inverse 9 1 1
 
+lu26aj Tier 2 Lemma B.3 applies a memorization result to a network without biases
+PDF and page text checked: [6, 15, 16, 17, 18, 19]
+width condition 100 second label forced by homogeneity 2 given 1
+
+lv26k Tier 2 Five baseline mAP entries in Table 5 disagree with the means of their 20 class APs
+PDF and page text checked: [12, 13]
+10+10 CROWD 73.495 73.5 0.005
+10+10 IPOW 73.845 73.8 0.045
+15+5 OW-DETR 69.115 69.4 0.285
+15+5 CAT 71.515 72.2 0.685
+15+5 OrthogonalDet 71.87 72.6 0.73
+15+5 CROWD 74.37 74.4 0.03
+15+5 IPOW 74.96 75.0 0.04
+19+1 OW-DETR 69.775 70.2 0.425
+19+1 CAT 73.695 73.8 0.105
+19+1 CROWD 74.23 74.2 0.03
+19+1 IPOW 74.53 74.5 0.03
+
+zhang26hm Tier 2 VaSMP can exceed the parameter-weighted budget during integer allocation
+PDF and page text checked: [4, 5]
+budget, integer cost per N, mean 12 13 13/3
+
 330 Tier 3 Two different component counts are given for SAKE Figure 4
 PDF and page text checked: [16, 19]
 Manual comparison. No arithmetic assertion.
@@ -330,5 +352,5 @@ loss upper, gain lower, net lower in B 101/400 318157211327528133/10240000000000
 PDF and page text checked: [5, 6, 7, 21]
 0.015835029465213236
 
-Findings: 71 Discussions: 2 Calculation blocks across both: 65
+Findings: 74 Discussions: 2 Calculation blocks across both: 68
 Use the reports to check assumptions, transcriptions, proofs and inferences.

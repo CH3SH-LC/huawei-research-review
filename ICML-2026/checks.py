@@ -521,6 +521,55 @@ def case_liu26eh():
     assert mm(I,W)==W and mm(I,I)!=W
 
 
+def case_lu26aj():
+    L,m,N=3,10,2
+    labels=(1,1)
+    assert L>=3 and 4*(m//2)**2>=N and all(-1<=y<=1 for y in labels)
+    required=2*labels[0]
+    print('width condition',4*(m//2)**2,'second label forced by homogeneity',required,'given',labels[1])
+    assert required!=labels[1]
+
+
+def case_lv26k():
+    rows=[
+        ('10+10 CROWD', '84.1 84.5 73.9 60.0 65.1 80.1 89.3 82.7 53.3 77.4 63.4 78.5 80.9 83.4 83.9 46.5 72.6 60.9 77.9 71.5 73.5', False),
+        ('10+10 IPOW', '79.8 83.7 78.0 63.1 65.1 81.3 87.0 84.8 62.0 71.3 64.9 82.5 79.0 79.1 83.8 48.6 66.0 67.8 74.9 74.2 73.8', False),
+        ('15+5 OW-DETR', '77.1 76.5 69.2 51.3 61.3 79.8 84.2 81.0 49.7 79.6 58.1 79.0 83.1 67.8 85.4 33.2 65.1 62.0 73.9 65.0 69.4', True),
+        ('15+5 CAT', '75.3 81.0 84.4 64.5 56.6 74.4 84.1 86.6 53.0 70.1 72.4 83.4 85.5 81.6 81.0 32.0 58.6 60.7 81.6 63.5 72.2', True),
+        ('15+5 OrthogonalDet', '81.8 79.3 71.0 71.0 58.8 62.1 82.6 89.7 79.8 47.0 80.5 61.1 79.9 80.2 81.6 44.2 65.5 71.5 75.6 74.2 72.6', True),
+        ('15+5 CROWD', '82.8 80.6 72.5 59.6 61.3 83.1 89.3 83 49.2 86.1 62.2 83.7 86 80.3 82.8 46.1 80 63.7 79.5 75.6 74.4', False),
+        ('15+5 IPOW', '77.9 79.5 77.0 65.7 63.0 82.2 86.2 87.7 56.6 82.8 68.9 86.7 85.9 79.6 84.8 44.6 71.7 68.6 74.6 75.2 75.0', False),
+        ('19+1 OW-DETR', '70.5 77.2 73.8 54.0 55.6 79.0 80.8 80.6 43.2 80.4 53.5 77.5 89.5 82.0 74.7 43.3 71.9 66.6 79.4 62.0 70.2', True),
+        ('19+1 CAT', '86.0 85.8 78.8 65.3 61.3 71.4 84.8 84.8 52.9 78.4 71.6 82.7 83.8 81.2 80.7 43.7 75.9 58.5 85.2 61.1 73.8', True),
+        ('19+1 CROWD', '81.7 80.3 77.4 57.2 66.8 80.7 87.1 67.9 49.4 87.3 65.6 84.2 85.4 79.9 81.6 48.6 77.0 69.0 82.2 75.3 74.2', False),
+        ('19+1 IPOW', '81.1 78.7 78.2 56.3 63.5 77.2 86.2 86.8 59.5 79.8 64.7 86.3 83.0 78.8 83.2 49.3 74.4 71.6 81.0 71.0 74.5', False),
+    ] 
+    for name,data,mismatch in rows:
+        values=nums(data)
+        assert len(values)==21
+        mean=avg(values[:20])
+        gap=abs(mean-values[-1])
+        print(name, float(mean),float(values[-1]),float(gap))
+        assert (gap>F(1,10))==mismatch
+    assert sum(r[-1] for r in rows)==5
+
+
+def case_zhang26hm():
+    weights=(1,2)
+    logs=(-10,-7)
+    avglog=F(sum(w*x for w,x in zip(weights,logs)),sum(weights))
+    real=[4+(x-avglog)/2 for x in logs]
+    assert real==[3,F(9,2)]
+    bits=[math.floor(x) for x in real]
+    budget=sum(weights)*4
+    cost=lambda v:sum(w*b for w,b in zip(weights,v))
+    priority=[F(2)**x*F(4)**(-b) for x,b in zip(logs,bits)]
+    assert priority[1]==2*priority[0] and cost(bits)==11<budget
+    bits[1]+=1
+    print('budget, integer cost per N, mean',budget,cost(bits),F(cost(bits),sum(weights)))
+    assert cost(bits)==13>budget==cost([4,4])
+
+
 def case_369():
     assert avg(nums("82.9 94.0 93.1"))==90
     print(F("91.5")-90,F("91.5")-F("90.1"))

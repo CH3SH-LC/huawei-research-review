@@ -2,11 +2,11 @@
 
 [中文索引](README.md) · [Offline search](index.html) · [Repository](../README.md) · [Verification](VERIFY.md) · [Findings](confirmed.csv) · [Discussions](discussions.csv) · [Sources](sources.csv)
 
-Reviewed 2026-12-29. **71 papers with findings** and **2 separate academic discussions** refer to the final papers in [PMLR volume 306](https://proceedings.mlr.press/v306/). Open a finding to see the bilingual report, author–affiliation match, cited pages, evidence and limits. This directory contains 73 complete PDFs totaling 1,772 pages. For u65 the finding covers only the last sentence of the Table 1 caption on p. 6.
+Reviewed 2026-12-29. **74 papers with findings** and **2 separate academic discussions** refer to the final papers in [PMLR volume 306](https://proceedings.mlr.press/v306/). Open a finding to see the bilingual report, author–affiliation match, cited pages, evidence and limits. This directory contains 76 complete PDFs totaling 1,827 pages. For u65 the finding covers only the last sentence of the Table 1 caption on p. 6.
 
 Tier 1 covers counterexamples to theorems or lemmas (223, 489, 995) and a gap in a lower-bound argument (379). Reports 370 and 371 respond to hypotheses explicitly left open by the authors. Neither counts as a finding or receives a tier. An error in a proof or a conjecture does not determine the outcome of an experiment. No inference of misconduct is made.
 
-[Tier 1 · 4](#tier1) · [Tier 2 · 58](#tier2) · [Tier 3 · 9](#tier3) · [Academic discussions · 2](#discussion) · [Criteria](#criteria)
+[Tier 1 · 4](#tier1) · [Tier 2 · 61](#tier2) · [Tier 3 · 9](#tier3) · [Academic discussions · 2](#discussion) · [Criteria](#criteria)
 
 <a id="tier1"></a>
 
@@ -83,6 +83,9 @@ Tier 1 covers counterexamples to theorems or lemmas (223, 489, 995) and a gap in
 | 1065 | **[Figure 10 reverses the accuracy comparison between the recursion model and Transformer](reports/1065.md#en)**<br>One Step Forward and K Steps Back: Better Reasoning with Denoising Recursion Models | [PDF](papers/1065.pdf) |
 | u53 | **[Table 3 cannot come from one preference vote per person per clip](reports/u53.md#en)**<br>LiteVSR: Lightweight Adaptation of Frozen Diffusion Transformers for Video Super-Resolution | [PDF](papers/u53.pdf) |
 | liu26eh | **[CondiQuant Eq. (1) applies the same multiplier twice and fails to recover an endpoint](reports/liu26eh.md#en)**<br>Condition Number Based Low-Bit Quantization for Image Super-Resolution | [PDF](papers/liu26eh.pdf) |
+| lu26aj | **[Lemma B.3 applies a memorization result to a network without biases](reports/lu26aj.md#en)**<br>Contextual Rollout Bandits for Reinforcement Learning with Verifiable Rewards | [PDF](papers/lu26aj.pdf) |
+| lv26k | **[Five baseline mAP entries in Table 5 disagree with the means of their 20 class APs](reports/lv26k.md#en)**<br>Knowing the Unknown: Interpretable Open-World Object Detection via Concept Decomposition Model | [PDF](papers/lv26k.pdf) |
+| zhang26hm | **[VaSMP can exceed the parameter-weighted budget during integer allocation](reports/zhang26hm.md#en)**<br>Q-DiT4SR: Exploration of Detail-Preserving Diffusion Transformer Quantization for Real-World Image Super-Resolution | [PDF](papers/zhang26hm.pdf) |
 
 <a id="tier3"></a>
 

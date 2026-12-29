@@ -8,7 +8,7 @@ ROOT=Path(__file__).resolve().parent
 
 def fetch(url):
     parts=urlsplit(url)
-    if parts.scheme!='https' or parts.hostname not in ('raw.githubusercontent.com','huggingface.co','arxiv.org','www.huawei.com','stability.ai'):
+    if parts.scheme!='https' or parts.hostname not in ('raw.githubusercontent.com','huggingface.co','arxiv.org','www.huawei.com','stability.ai','proceedings.neurips.cc'):
         raise ValueError('Unexpected URL '+url)
     request=Request(url,headers={'User-Agent':'PublicScholarshipReview/1.0 (public paper verification)'})
     with urlopen(request,timeout=45) as res:
@@ -20,6 +20,7 @@ def fetch(url):
 def check_snippets(n,name,data):
     # Compare strings without importing or evaluating downloaded source.
     tests={
+      'zhang26hm-qdit4sr_quantization_allocation.py.txt':['while current < budget:', 'current += parameters[index]', 'bits[index] += 1'],
       'liu26eh-basicsr_archs_quant_arch.py.txt':['input = (input - lb)/s','input = input * s + lb'],
       '151-README.md.txt':['283,648','1,050,112'],
       '477-train_remain_length_reg_auto_layer.py.txt':['Ridge(alpha=float(aa)'],
