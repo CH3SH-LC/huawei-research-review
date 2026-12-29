@@ -1,0 +1,238 @@
+[
+ {
+  "id": "RubikFS",
+  "tier": 2,
+  "title": "Towards Condensed and Efficient Read-Only File System via Sort-Enhanced Compression",
+  "authors": "Hao Huang, Yifeng Zhang, Yanqi Pan, Wen Xia, Xiangyu Zou, Darong Yang, Jubin Zhong, Hua Liao",
+  "issue": "FAST 2026",
+  "url": "https://www.usenix.org/conference/fast26/presentation/huang",
+  "source": "https://www.usenix.org/system/files/fast26-huang.pdf",
+  "sha256": "223941d786238df1888b79f925ea94a98c524f234d9077397e1d0f5a70a0c187",
+  "pages": 18,
+  "clips": [
+   [
+    1,
+    32,
+    235,
+    580,
+    383
+   ],
+   [
+    12,
+    312,
+    308,
+    566,
+    621
+   ],
+   [
+    14,
+    47,
+    355,
+    303,
+    441
+   ]
+  ],
+  "zh": "表 3 六个镜像的总生成耗时降幅都低于正文列出的下限",
+  "en": "All six total image build time reductions fall below the stated lower bound"
+ },
+ {
+  "id": "CacheSlide",
+  "tier": 2,
+  "title": "CacheSlide: Unlocking Cross Position-Aware KV Cache Reuse for Accelerating LLM Serving",
+  "authors": "Yang Liu, Yunfei Gu, Liqiang Zhang, Chentao Wu, Guangtao Xue, Jie Li, Minyi Guo, Junhao Hu, Jie Meng",
+  "issue": "FAST 2026",
+  "url": "https://www.usenix.org/conference/fast26/presentation/liu-yang",
+  "source": "https://www.usenix.org/system/files/fast26-liu-yang.pdf",
+  "sha256": "45d679439d68a9ec133dfe386467fe091bbce3330b641a6b03ebe3e8fbaee927",
+  "pages": 18,
+  "clips": [
+   [
+    1,
+    32,
+    232,
+    583,
+    395
+   ],
+   [
+    11,
+    46,
+    66,
+    567,
+    317
+   ],
+   [
+    11,
+    313,
+    474,
+    566,
+    612
+   ],
+   [
+    6,
+    47,
+    215,
+    303,
+    381
+   ],
+   [
+    9,
+    45,
+    429,
+    302,
+    515
+   ],
+   [
+    9,
+    48,
+    639,
+    302,
+    728
+   ],
+   [
+    9,
+    313,
+    69,
+    566,
+    507
+   ]
+  ],
+  "zh": "图 10 把相对 PromptCache 的首词元等待时间方向写反",
+  "en": "Figure 10 reverses the time-to-first-token comparison with PromptCache"
+ },
+ {
+  "id": "RosenBridge",
+  "tier": 2,
+  "title": "RosenBridge: A Framework for Enabling Express I/O Paths Across the Virtualization Boundary",
+  "authors": "Shi Qiu, Li Wang, Jianqin Yan, Ruofan Xiong, Leping Yang, Xin Yao, Renhai Chen, Gong Zhang, Dongsheng Li, Jiwu Shu, Yiming Zhang",
+  "issue": "FAST 2026",
+  "url": "https://www.usenix.org/conference/fast26/presentation/qiu",
+  "source": "https://www.usenix.org/system/files/fast26-qiu.pdf",
+  "sha256": "50976016b8a02c03467219777aa12025b36939db1d5cd0d5b393749bce9beff7",
+  "pages": 18,
+  "clips": [
+   [
+    1,
+    32,
+    231,
+    584,
+    413
+   ],
+   [
+    4,
+    312,
+    211,
+    566,
+    413
+   ],
+   [
+    13,
+    312,
+    67,
+    566,
+    219
+   ],
+   [
+    13,
+    48,
+    473,
+    301,
+    549
+   ]
+  ],
+  "zh": "表 1 的五项时延比合计少 12.5 微秒，图 14 的降幅范围也与正文不符",
+  "en": "The five latencies in Table 1 fall 12.5 microseconds short of the total, and Figure 14 gives a different reduction range"
+ },
+ {
+  "id": "AITurbo",
+  "tier": 2,
+  "title": "Fast Cloud Storage for AI Jobs via Grouped I/O API with Transparent Read/Write Optimizations",
+  "authors": "Yingyi Hao, Ting Yao, Xingda Wei, Dingyan Zhang, Tianle Sun, Yiwen Zhang, Zhiyong Fu, Huatao Wu, Rong Chen",
+  "issue": "FAST 2026",
+  "url": "https://www.usenix.org/conference/fast26/presentation/hao",
+  "source": "https://www.usenix.org/system/files/fast26-hao.pdf",
+  "sha256": "05fa53a11c6a63778361fbbfbc6fe2efb5e50024484d4360c578ce35c5beabee",
+  "pages": 17,
+  "clips": [
+   [
+    1,
+    30,
+    235,
+    586,
+    376
+   ],
+   [
+    11,
+    47,
+    66,
+    302,
+    211
+   ],
+   [
+    11,
+    47,
+    677,
+    302,
+    729
+   ],
+   [
+    11,
+    312,
+    68,
+    565,
+    206
+   ],
+   [
+    11,
+    312,
+    380,
+    566,
+    602
+   ],
+   [
+    12,
+    47,
+    264,
+    302,
+    409
+   ]
+  ],
+  "zh": "38B 未启用 ZeRO 时，AITurbo 的 XPU 时间损耗高于文中 Gemini 对照",
+  "en": "Without ZeRO at 38B, AITurbo wastes more XPU time than the paper’s Gemini baseline"
+ },
+ {
+  "id": "TapeOBS",
+  "tier": 2,
+  "title": "Cost-efficient Archive Cloud Storage with Tape: Design and Deployment",
+  "authors": "Qing Wang, Fan Yang, Qiang Liu, Geng Xiao, Yongpeng Chen, Hao Lan, Leiming Chen, Bangzhu Chen, Chenrui Liu, Pingchang Bai, Bin Huang, Zigan Luo, Mingyu Xie, Yu Wang, Youyou Lu, Huatao Wu, Jiwu Shu",
+  "issue": "FAST 2026",
+  "url": "https://www.usenix.org/conference/fast26/presentation/wang",
+  "source": "https://www.usenix.org/system/files/fast26-wang.pdf",
+  "sha256": "e6835204002dc5adf7d6079a6f63998324a8a48032a65ea61e722ceb0ac52c3a",
+  "pages": 17,
+  "clips": [
+   [
+    1,
+    33,
+    236,
+    580,
+    405
+   ],
+   [
+    5,
+    313,
+    67,
+    566,
+    174
+   ],
+   [
+    7,
+    47,
+    109,
+    302,
+    349
+   ]
+  ],
+  "zh": "换带算例中，80 秒乘以 360 MB/s 应为 28.8 GB",
+  "en": "The tape-switch example gives 23.2 GB for 80 seconds at 360 MB/s, which yields 28.8 GB"
+ }
+]
