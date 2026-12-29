@@ -8,15 +8,15 @@ The status labels reflect the authors’ statements. The counts do not establish
 
 Each paper counts once at its highest verified tier. The findings establish neither intent nor misconduct.
 
-This index links to 22 distinct reports. The manuscript or its record identifies the conference for 9. Author announcements supply the link for 13 more, which share reports with the preprint directory.
+This index links to 23 distinct reports. The manuscript or its record identifies the conference for 10. Author announcements supply the link for 13 more, which share reports with the preprint directory.
 
 These totals include the manuscripts linked to author announcements at the end of this page.
 
 | Author status | I | II | III | Total |
 |---|---:|---:|---:|---:|
 | Authors report acceptance or conference publication | 0 | 12 | 6 | 18 |
-| Authors report submission or review only | 0 | 3 | 1 | 4 |
-| All | 0 | 15 | 7 | 22 |
+| Authors report submission or review only | 0 | 4 | 1 | 5 |
+| All | 0 | 16 | 7 | 23 |
 
 I · A main claim needs revision or qualification
 
@@ -40,6 +40,7 @@ III · Label, citation or typographical issue
 |---|---|---|---|
 | II | [Redundant or Necessary? A Benchmark for Detecting Redundant Steps in Agent Trajectories](reports/R260529893.md)<br>2605.29893v2 | The Phase 1 mean does not reconcile with the final sample count | [PDF](papers/R260529893.pdf) · [Code](checks/R260529893.py) |
 | II | [AIM-ZO: Activation-Informed Subspace Maintenance for Zeroth-Order LLM Fine-Tuning](reports/R260935257.md)<br>2609.35257v1 | Five seeds reproduce Table 29’s RTE result, while the text specifies three | [PDF](papers/R260935257.pdf) · [Code](checks/R260935257.py) |
+| II | [The Domain Is a Residue: Adapting Self-Supervised Features, Not Generators](reports/R260937330.md)<br>2609.37330v1 | A detection score of 0.153 does not establish that one sixth of the objects survived | [PDF](papers/R260937330.pdf) · [Code](checks/R260937330.py) |
 | II | [Probability-Signature Dynamics: Unpacking Modular Addition Learning Within Two-Layer Networks](reports/R261011833.md)<br>2610.11833v1 | Proposition 2 allows tied blow-up times, but the proof assigns all energy to one frequency | [PDF](papers/R261011833.pdf) · [Code](checks/R261011833.py) |
 | III | [Salvation Lies Within: Eliciting Inherent Style Transfer in Step-Distilled Diffusion Models](reports/R261005066.md)<br>2610.05066v4 | Two background citations point to retrosynthesis prediction and language model decoding | [PDF](papers/R261005066.pdf) · [Code](checks/R261005066.py) |
 

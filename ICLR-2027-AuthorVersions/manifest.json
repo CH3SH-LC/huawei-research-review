@@ -830,6 +830,202 @@
   ]
  },
  {
+  "id": "R260937330",
+  "uid": "ARXIV2609.37330",
+  "venue": "arXiv",
+  "title": "The Domain Is a Residue: Adapting Self-Supervised Features, Not Generators",
+  "authors": "Thomas Deixelberger; Markus Steinberger",
+  "doi": "10.48550/arXiv.2609.37330",
+  "record": "https://arxiv.org/abs/2609.37330v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2609.37330v1",
+  "source": "https://arxiv.org/pdf/2609.37330v1",
+  "obtained": "2026-12-29T13:09:07Z",
+  "sha256": "74ed20ca34a758ef54d3eb0689e93b0196842bdcab567b758dafb79c38cb61cb",
+  "pages": 26,
+  "size": 47205119,
+  "tier": 2,
+  "review": "reports/R260937330.md",
+  "paper": "papers/R260937330.pdf",
+  "check": "checks/R260937330.py",
+  "clips": [
+   {
+    "file": "evidence/R260937330/01-p1.png",
+    "page": 1,
+    "box": [
+     96.0,
+     69.0,
+     516.0,
+     197.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260937330/02-p8.png",
+    "page": 8,
+    "box": [
+     96.0,
+     449.0,
+     516.0,
+     542.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260937330/03-p21.png",
+    "page": 21,
+    "box": [
+     96.0,
+     488.0,
+     516.0,
+     737.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260937330/04-p22.png",
+    "page": 22,
+    "box": [
+     96.0,
+     81.0,
+     516.0,
+     257.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260937330/05-p5.png",
+    "page": 5,
+    "box": [
+     96.0,
+     462.0,
+     516.0,
+     541.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260937330/06-p22.png",
+    "page": 22,
+    "box": [
+     96.0,
+     267.0,
+     516.0,
+     527.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260937330/07-p14.png",
+    "page": 14,
+    "box": [
+     96.0,
+     249.0,
+     516.0,
+     311.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "COCO 官方实现，精度与召回率取点 / COCO reference, interpolated precision",
+    "https://github.com/cocodataset/cocoapi/blob/8c9bcc3cf640524c4c20a9c40e89cb6a2f2fa0e9/PythonAPI/pycocotools/cocoeval.py#L371-L409"
+   ],
+   [
+    "COCO 官方实现，汇总与阈值 / Aggregation and thresholds",
+    "https://github.com/cocodataset/cocoapi/blob/8c9bcc3cf640524c4c20a9c40e89cb6a2f2fa0e9/PythonAPI/pycocotools/cocoeval.py#L427-L513"
+   ],
+   [
+    "作者项目页 / Author project",
+    "https://d3ixi.github.io/RepresentationFeatureAdapter/"
+   ]
+  ],
+  "zh": {
+   "heading": "检测得分 0.153 不能说明仅保留了约六分之一的物体",
+   "aff": "第 1 页在 Thomas Deixelberger 与 Markus Steinberger 两名作者下方并列 Huawei, Austria 和 Graz University of Technology, Austria。原文没有用上标区分两人的单位。",
+   "where": "第 8 页第 6.3 节，第 21 页附录 G 和第 22 页表 12 的 PreSIL → Mapillary 列。",
+   "finding": "附录 G 将 COCO mAP 解释为原图可检出物体在变换后仍留在原位的比例。正文据此称 RFA 保留了约六分之一，REGEN 和 HyPER-GAN 保留了约三分之二至四分之三。对应表格报告的是 0.153、0.661 和 0.754。计算 mAP 时，误检、置信度排序和定位精度都会影响得分。将得分直接读作物体比例缺少依据。",
+   "method": "沿用附录的 100 张裁图、962 个参考框。构造两个单类别例子，误检都排在正确匹配之前，正确框完全重合，误检框不相交。按 COCO 的 101 个召回率取点和 10 个交并比阈值计算。若先有 5 个误检再有 153 个匹配，16 个召回率取点非零，AP 为 (16/101) × (153/158) ≈ 0.153403，匹配率约 15.9%。若先有 5,326 个误检再匹配全部 962 个框，AP 为 962/6,288 ≈ 0.152990，匹配率为 100%。均可让每图预测数少于 100。两个得分保留三位小数都为 0.153。",
+   "effect": "可以据表比较检测得分。要报告保留比例，还需指定匹配和置信度规则，提供成功匹配的框数或相应召回率。此处不改变表中各方法的 mAP 排序。",
+   "limits": "例子只检验能否从 mAP 推出一个比例。它们没有重建作者的预测，也不拟合表中其他列。原文的参考框取自同一检测器对未变换图像的输出。未核实实际匹配数，也不依据检测器信号判断物体是否真的消失。"
+  },
+  "en": {
+   "heading": "A detection score of 0.153 does not establish that one sixth of the objects survived",
+   "aff": "Page 1 lists Huawei, Austria and Graz University of Technology, Austria below Thomas Deixelberger and Markus Steinberger. The byline has no individual affiliation markers.",
+   "where": "Section 6.3 on page 8, Appendix G on page 21 and the PreSIL → Mapillary columns in Table 12 on page 22.",
+   "finding": "Appendix G interprets COCO mAP as the share of detectable source objects that remain in place. The text estimates about one sixth for RFA and two thirds to three quarters for REGEN and HyPER-GAN. The corresponding scores are 0.153, 0.661 and 0.754. False positives, confidence ranking and localization quality also affect mAP. The scores alone cannot identify those fractions.",
+   "method": "Use 100 crops and 962 reference boxes as in Appendix G. In two single-class examples all false positives outrank the exact matches. False positives have zero overlap with references. Apply the 101 COCO recall levels at all 10 IoU thresholds. Five false positives followed by 153 matches give 16 nonzero recall levels, so AP is (16/101) × (153/158) ≈ 0.153403 with 15.9% of boxes matched. With 5,326 false positives followed by all 962 matches, AP is 962/6,288 ≈ 0.152990 with 100% matched. Both examples fit below 100 detections per image. Both scores round to 0.153.",
+   "effect": "The table supports comparisons of detection scores. Estimating object retention would require a matching rule, a confidence threshold and matched counts or the corresponding recall. The reported mAP ranking is unchanged.",
+   "limits": "These examples test the inference from mAP alone. They neither reconstruct model predictions nor fit other columns of Table 12. The same detector supplied the reference boxes on untranslated images. The actual match counts and physical survival of the objects remain unknown."
+  },
+  "additional": [
+   {
+    "tier": 2,
+    "zh": {
+     "heading": "表 13 的夜间 KID 差值无法由同一行两项分数相减得到",
+     "where": "第 22 页附录 H 表 13 的 BDD night 行，以及第 5 页第 5 节的随机重评分说明。",
+     "finding": "表注将配对差定义为 RFA 减基线。夜间行给出 0.013、0.023 和 −0.008。前两项直接相减为 −0.010。附录用所列差值和 0.005 的标准误得到 1.6 个标准误。",
+     "method": "按各项保留末位的一半向外放宽，前两项之差在 [−0.011, −0.009] 内，第三项在 [−0.0085, −0.0075] 内。两区间不相交。对表中七行、两项指标逐项核算，其余 13 组可与显示精度相容。",
+     "effect": "需要说明差值是否另行抽取子集估计，或更正相应数字。现有信息不足以给出修订后的标准误倍数。",
+     "limits": "这里没有把表 2 和表 13 混用。第 5 节说明重评分会波动。若配对差另经独立抽样或偏差校正，它可以不同于两列点估计之差。本文只确认表内按注明的减法不能复算，未推断原始估计错误。"
+    },
+    "en": {
+     "heading": "The night KID contrast in Table 13 cannot be obtained from its two displayed estimates",
+     "where": "Appendix H, Table 13, BDD night row on page 22, and the rescoring note in Section 5 on page 5.",
+     "finding": "The caption specifies RFA minus baseline. The night row reports 0.013, 0.023 and −0.008. Subtracting the two estimates gives −0.010. The appendix uses the reported contrast with a standard error of 0.005 to obtain 1.6 standard errors.",
+     "method": "Allow half of each last printed unit on either side. The first two estimates imply a contrast in [−0.011, −0.009]. The printed contrast implies [−0.0085, −0.0075]. These intervals are disjoint. The other 13 contrasts across seven rows and two metrics are compatible with rounding.",
+     "effect": "Clarify whether a separate subsample supplied this estimate or correct the affected numbers. The available data do not determine a revised standardized difference.",
+     "limits": "All three estimates come from Table 13. Section 5 notes variation on rescoring. An independently resampled or bias-corrected contrast could differ from the difference of the point estimates. This check establishes a failure to reproduce the stated subtraction within the table. It does not establish an error in the underlying estimator."
+    }
+   },
+   {
+    "tier": 3,
+    "zh": {
+     "heading": "逐像素一致的措辞与非零平均绝对误差不相容",
+     "where": "第 14 页表 6 下方的去雾基线复现说明。",
+     "finding": "原文称逐像素复现已发表的示例帧，紧接着给出 MAE 0.018 和相关系数 1.000。",
+     "method": "若比较的各像素数值完全相同，每项绝对差均为零，其平均值也必定为零。相关系数即使等于 1 也不能证明数值相等。",
+     "effect": "若原意是视觉上或数值上非常接近，宜直接报告误差和比较尺度。",
+     "limits": "这里只核实字面上的完全相同。没有取得双方图像，无法判断视觉差异或误差来源。"
+    },
+    "en": {
+     "heading": "The claim of pixel-for-pixel reproduction is inconsistent with a positive MAE",
+     "where": "Page 14, paragraph on reproducing the haze baseline below Table 6.",
+     "finding": "The paper describes the published example frame as reproduced pixel for pixel, then reports MAE 0.018 and correlation 1.000.",
+     "method": "Exact equality of all compared pixel values makes every absolute difference zero, hence the mean must be zero. Even a correlation of one cannot establish equality.",
+     "effect": "If close agreement was intended, state the comparison scale and measured error directly.",
+     "limits": "This concerns literal equality only. The two images were unavailable for assessing visual differences or tracing the error."
+    }
+   }
+  ],
+  "version": "2609.37330v1",
+  "stage": "submitted",
+  "attestation_zh": "稿件首页",
+  "attestation_en": "first page",
+  "retrieval_url": "https://arxiv.org/pdf/2609.37330v1"
+ },
+ {
   "id": "R261011833",
   "uid": "H3D079F241957CB",
   "venue": "arXiv",
