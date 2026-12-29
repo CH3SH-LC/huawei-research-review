@@ -8,15 +8,15 @@ The status labels reflect the authors’ statements. The counts do not establish
 
 Each paper counts once at its highest verified tier. The findings establish neither intent nor misconduct.
 
-This index links to 19 distinct reports. The manuscript or its record identifies the conference for 9. Author announcements supply the link for 10 more, which share reports with the preprint directory.
+This index links to 20 distinct reports. The manuscript or its record identifies the conference for 9. Author announcements supply the link for 11 more, which share reports with the preprint directory.
 
 These totals include the manuscripts linked to author announcements at the end of this page.
 
 | Author status | I | II | III | Total |
 |---|---:|---:|---:|---:|
-| Authors report acceptance or conference publication | 0 | 10 | 5 | 15 |
+| Authors report acceptance or conference publication | 0 | 11 | 5 | 16 |
 | Authors report submission or review only | 0 | 3 | 1 | 4 |
-| All | 0 | 13 | 6 | 19 |
+| All | 0 | 14 | 6 | 20 |
 
 I · A main claim needs revision or qualification
 
@@ -50,6 +50,7 @@ The archived manuscript may predate the announcement. Each review applies only t
 | Tier | Paper and review | Finding | Evidence |
 |---|---|---|---|
 | II | [CLI-Gym: Scalable CLI Task Generation via Agentic Environment Inversion](../arXiv-2026/reports/R260210999.md)<br>2602.10999v1 | Table 9 lists 1,616 tasks across 29 repositories, 39 fewer than its caption | [Author statement](https://github.com/LiberCoders/CLI-Gym/blob/77e94db8abc45ee5cb1bc6eb5240eadca7065699/README.md#L28)<br>Author announcement · [PDF](../arXiv-2026/papers/R260210999.pdf) · [Code](../arXiv-2026/checks/R260210999.py) |
+| II | [BrowseComp-$V^3$: A Visual, Vertical, and Verifiable Benchmark for Multimodal Browsing Agents](../arXiv-2026/reports/R260212876.md)<br>2602.12876v2 | Four mean success rates in Table 2 do not reconcile with the question counts in Figure 2 | [Author statement](https://jiepengzhou.github.io/)<br>Jiepeng Zhou · entry links to preprint · [PDF](../arXiv-2026/papers/R260212876.pdf) · [Code](../arXiv-2026/checks/R260212876.py) |
 | II | [OmniaBench: Benchmarking General AI Agents Across Diverse Scenarios](../arXiv-2026/reports/R260714989.md)<br>2607.14989v1 | Tool and entity averages disagree with task counts in both dataset summaries | [Author statement](https://gao-hongcheng.github.io/)<br>Hongcheng Gao · entry links to preprint · [PDF](../arXiv-2026/papers/R260714989.pdf) · [Code](../arXiv-2026/checks/R260714989.py) |
 | II | [AdaFlash: Adaptive Speculative Decoding via On-Policy Distilled Diffusion Drafters](../arXiv-2026/reports/R260719223.md)<br>2607.19223v3 | Tables 1 and 8 each contain a dataset-level exception to the stated speedup advantage | [Author statement](https://www.lamda.nju.edu.cn/qianyy/)<br>Yu-Yang Qian · entry links to preprint · [PDF](../arXiv-2026/papers/R260719223.pdf) · [Code](../arXiv-2026/checks/R260719223.py) |
 | II | [ReCAP: Retrieval-Guided Capability Reuse for Multimodal Continual Instruction Tuning](../arXiv-2026/reports/R260937889.md)<br>2609.37889v1 | The six scores in Table 8’s default row cannot yield 70.67 | [Author statement](https://www.lamda.nju.edu.cn/zhoudw/publication.html)<br>Da-Wei Zhou · entry links to preprint · [PDF](../arXiv-2026/papers/R260937889.pdf) · [Code](../arXiv-2026/checks/R260937889.py) |

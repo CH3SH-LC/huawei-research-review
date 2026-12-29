@@ -8,15 +8,15 @@
 
 每篇按影响最大的确证问题计一次。核查未判断作者动机，也不能据此认定学术不端。
 
-本页共链接 19 份报告。9 份由稿件或题录标明会议，另有 10 份以作者公告为据。后一组与预印本目录共用报告。
+本页共链接 20 份报告。9 份由稿件或题录标明会议，另有 11 份以作者公告为据。后一组与预印本目录共用报告。
 
 下表已包含页面末尾由作者公告确认会议关联的稿件。
 
 | 版本说明 | I | II | III | 合计 |
 |---|---:|---:|---:|---:|
-| 作者标为录用或会议论文 | 0 | 10 | 5 | 15 |
+| 作者标为录用或会议论文 | 0 | 11 | 5 | 16 |
 | 作者仅标为投稿或在审 | 0 | 3 | 1 | 4 |
-| 全部 | 0 | 13 | 6 | 19 |
+| 全部 | 0 | 14 | 6 | 20 |
 
 I · 主要结论须修正或补充条件
 
@@ -50,6 +50,7 @@ III · 标注、引文或排印问题
 | 层级 | 署名稿与报告 | 问题 | 证据 |
 |---|---|---|---|
 | II | [CLI-Gym: Scalable CLI Task Generation via Agentic Environment Inversion](../arXiv-2026/reports/R260210999.md)<br>2602.10999v1 | 表 9 的 29 个仓库合计 1,616 个任务，比表题少 39 个 | [作者说明](https://github.com/LiberCoders/CLI-Gym/blob/77e94db8abc45ee5cb1bc6eb5240eadca7065699/README.md#L28)<br>作者公告 · [PDF](../arXiv-2026/papers/R260210999.pdf) · [核验](../arXiv-2026/checks/R260210999.py) |
+| II | [BrowseComp-$V^3$: A Visual, Vertical, and Verifiable Benchmark for Multimodal Browsing Agents](../arXiv-2026/reports/R260212876.md)<br>2602.12876v2 | 表 2 的四个平均成功率无法按图 2 的题数复算 | [作者说明](https://jiepengzhou.github.io/)<br>Jiepeng Zhou 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R260212876.pdf) · [核验](../arXiv-2026/checks/R260212876.py) |
 | II | [OmniaBench: Benchmarking General AI Agents Across Diverse Scenarios](../arXiv-2026/reports/R260714989.md)<br>2607.14989v1 | 两张数据集统计表中的工具数和实体数无法按任务数复得 | [作者说明](https://gao-hongcheng.github.io/)<br>Hongcheng Gao 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R260714989.pdf) · [核验](../arXiv-2026/checks/R260714989.py) |
 | II | [AdaFlash: Adaptive Speculative Decoding via On-Policy Distilled Diffusion Drafters](../arXiv-2026/reports/R260719223.md)<br>2607.19223v3 | 按数据集逐项看，表 1 和表 8 各有一项未取得正文所述的加速优势 | [作者说明](https://www.lamda.nju.edu.cn/qianyy/)<br>Yu-Yang Qian 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R260719223.pdf) · [核验](../arXiv-2026/checks/R260719223.py) |
 | II | [ReCAP: Retrieval-Guided Capability Reuse for Multimodal Continual Instruction Tuning](../arXiv-2026/reports/R260937889.md)<br>2609.37889v1 | 表 8 默认行的六项成绩不能得到所列均值 70.67 | [作者说明](https://www.lamda.nju.edu.cn/zhoudw/publication.html)<br>Da-Wei Zhou 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R260937889.pdf) · [核验](../arXiv-2026/checks/R260937889.py) |
