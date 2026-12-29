@@ -1,0 +1,152 @@
+[
+  {
+    "id": "PDnoise",
+    "tier": 2,
+    "title": "Proposed Baseline for 400GPL 500m objectives",
+    "authors": "Xiaojie Fan, Ping Liao, Yu Xu · Huawei Technologies",
+    "issue": "P802.3dv · November 2026 plenary · 10 Nov 2026 (index)",
+    "url": "https://www.ieee802.org/3/dv/public/2611/index.html",
+    "source": "https://www.ieee802.org/3/dv/public/2611/fan_x_3dv_01a_2611.pdf",
+    "sha256": "12b2042afdb7246f38a264809411b842d49ac7826f7aaac2e5624b0dbc29866d",
+    "pages": 10,
+    "clips": [
+      [
+        1,
+        0.0,
+        0.0,
+        960.0,
+        540.0
+      ],
+      [
+        3,
+        0.0,
+        0.0,
+        960.0,
+        540.0
+      ],
+      [
+        4,
+        0.0,
+        0.0,
+        960.0,
+        540.0
+      ]
+    ],
+    "zh": "第 3 页完整信噪比公式把瓦特平方与安培平方相加",
+    "en": "The full SNR denominator on page 3 adds watts squared to amperes squared",
+    "versions": [
+      {
+        "index": "https://www.ieee802.org/3/dv/public/2611/index.html",
+        "index_sha256": "eed5a6d6284e16d360c7d5842743bda79bf8043da6910fe0a52a4b83107e0fd4",
+        "text": "Proposed                Baseline for 400GPL 500m objectives",
+        "href": "fan_x_3dv_01a_2611.pdf",
+        "time": "",
+        "row": "Proposed Baseline for 400GPL 500m objectives fan_x_01 10 Nov 2026 Xiaojie Fan Ping Liao Yu Xu Huawei Technologies Huawei Technologies Huawei Technologies",
+        "source": "https://www.ieee802.org/3/dv/public/2611/fan_x_3dv_01a_2611.pdf",
+        "sha256": "12b2042afdb7246f38a264809411b842d49ac7826f7aaac2e5624b0dbc29866d",
+        "pages": 10,
+        "local": "PDnoise.pdf"
+      }
+    ]
+  },
+  {
+    "id": "FR4link",
+    "tier": 3,
+    "title": "1.6TBASE-FR4 for 400G/lane AI scale-out network: Addressing fiber efficiency",
+    "authors": "Guangcan Mi (Huawei), John Johnson (Broadcom), Roberto Rodes (Coherent), Maxim Kuschnerov (Huawei)",
+    "issue": "Ethernet for AI · 25 Aug 2026 · 24 Aug 2026 (index)",
+    "url": "https://www.ieee802.org/3/ad_hoc/E4AI/public/26_0825/index.html",
+    "source": "https://www.ieee802.org/3/ad_hoc/E4AI/public/26_0825/mi_e4ai_01_260825.pdf",
+    "sha256": "cf3764257ac1a316019f0967f91ad8ecbb4fcd61d88ccd518347996f4b24f484",
+    "pages": 11,
+    "clips": [
+      [
+        1,
+        0.0,
+        0.0,
+        960.0,
+        540.0
+      ],
+      [
+        3,
+        0.0,
+        0.0,
+        960.0,
+        540.0
+      ],
+      [
+        5,
+        0.0,
+        0.0,
+        960.0,
+        540.0
+      ]
+    ],
+    "zh": "第 3、5 页的同一条引用指向 6 月目录，文件列在 8 月议程",
+    "en": "Pages 3 and 5 direct readers to June for a file listed in August",
+    "versions": [
+      {
+        "index": "https://www.ieee802.org/3/ad_hoc/E4AI/public/26_0825/index.html",
+        "index_sha256": "e25ad1d4a726ddf87f9cbedd45d35f9f4ebf3ac5957e080994a7d078157f1b45",
+        "text": "1.6TE-FR4 for 400G/lane AI scale-out network:     addressing fiber efficiency",
+        "href": "mi_e4ai_01_260825.pdf",
+        "time": "",
+        "row": "1.6TE-FR4 for 400G/lane AI scale-out network: addressing fiber efficiency 24-Aug-2026 Guangcan Mi John Johnson Roberto Rodes Maxim Kuschnerov Huawei Broadcom Coherent Huawei",
+        "source": "https://www.ieee802.org/3/ad_hoc/E4AI/public/26_0825/mi_e4ai_01_260825.pdf",
+        "sha256": "cf3764257ac1a316019f0967f91ad8ecbb4fcd61d88ccd518347996f4b24f484",
+        "pages": 11,
+        "local": "FR4link.pdf"
+      }
+    ]
+  },
+  {
+    "id": "HCFunit",
+    "tier": 3,
+    "title": "Analysis of 448Gbps/lane optical signal transmission based on different types of fiber",
+    "authors": "Xiaojie Fan, Ping Liao · Huawei Technologies",
+    "issue": "Ethernet for AI · 24 Feb 2026 · 23 Feb 2026 (index)",
+    "url": "https://www.ieee802.org/3/ad_hoc/E4AI/public/26_0224/index.html",
+    "source": "https://www.ieee802.org/3/ad_hoc/E4AI/public/26_0224/fan_e4ai_01_260224.pdf",
+    "sha256": "ea1b749cf38f4b82494c757bc3eb13bd9bfe3adbde14fdab940af33e91ab0d4c",
+    "pages": 11,
+    "clips": [
+      [
+        1,
+        0.0,
+        0.0,
+        960.0,
+        540.0
+      ],
+      [
+        8,
+        0.0,
+        0.0,
+        960.0,
+        540.0
+      ],
+      [
+        9,
+        0.0,
+        0.0,
+        960.0,
+        540.0
+      ]
+    ],
+    "zh": "第 9 页 HCF 表把距离单位 km 印成 kmm",
+    "en": "The HCF row on page 9 prints kmm for km",
+    "versions": [
+      {
+        "index": "https://www.ieee802.org/3/ad_hoc/E4AI/public/26_0224/index.html",
+        "index_sha256": "3c188bc8b1f8e214bb5b2b55007f39aa3a90ecc49ff40c44dc771c5598b664fa",
+        "text": "Analysis of 448Gbps/lane optical signal   \t transmission based on different types of fiber",
+        "href": "fan_e4ai_01_260224.pdf",
+        "time": "",
+        "row": "Analysis of 448Gbps/lane optical signal transmission based on different types of fiber 23-Feb-2026 Xiaojie Fan Ping Liao Huawei",
+        "source": "https://www.ieee802.org/3/ad_hoc/E4AI/public/26_0224/fan_e4ai_01_260224.pdf",
+        "sha256": "ea1b749cf38f4b82494c757bc3eb13bd9bfe3adbde14fdab940af33e91ab0d4c",
+        "pages": 11,
+        "local": "HCFunit.pdf"
+      }
+    ]
+  }
+]

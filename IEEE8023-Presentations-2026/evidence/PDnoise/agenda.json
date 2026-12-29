@@ -1,0 +1,16 @@
+{
+  "files": [
+    {
+      "index": "https://www.ieee802.org/3/dv/public/2611/index.html",
+      "index_sha256": "eed5a6d6284e16d360c7d5842743bda79bf8043da6910fe0a52a4b83107e0fd4",
+      "text": "Proposed                Baseline for 400GPL 500m objectives",
+      "href": "fan_x_3dv_01a_2611.pdf",
+      "time": "",
+      "row": "Proposed Baseline for 400GPL 500m objectives fan_x_01 10 Nov 2026 Xiaojie Fan Ping Liao Yu Xu Huawei Technologies Huawei Technologies Huawei Technologies",
+      "source": "https://www.ieee802.org/3/dv/public/2611/fan_x_3dv_01a_2611.pdf",
+      "sha256": "12b2042afdb7246f38a264809411b842d49ac7826f7aaac2e5624b0dbc29866d",
+      "pages": 10,
+      "local": "PDnoise.pdf"
+    }
+  ]
+}

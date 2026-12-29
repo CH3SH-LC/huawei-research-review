@@ -1,0 +1,16 @@
+{
+  "files": [
+    {
+      "index": "https://www.ieee802.org/3/ad_hoc/E4AI/public/26_0224/index.html",
+      "index_sha256": "3c188bc8b1f8e214bb5b2b55007f39aa3a90ecc49ff40c44dc771c5598b664fa",
+      "text": "Analysis of 448Gbps/lane optical signal   \t transmission based on different types of fiber",
+      "href": "fan_e4ai_01_260224.pdf",
+      "time": "",
+      "row": "Analysis of 448Gbps/lane optical signal transmission based on different types of fiber 23-Feb-2026 Xiaojie Fan Ping Liao Huawei",
+      "source": "https://www.ieee802.org/3/ad_hoc/E4AI/public/26_0224/fan_e4ai_01_260224.pdf",
+      "sha256": "ea1b749cf38f4b82494c757bc3eb13bd9bfe3adbde14fdab940af33e91ab0d4c",
+      "pages": 11,
+      "local": "HCFunit.pdf"
+    }
+  ]
+}

@@ -1,10 +1,10 @@
-# 2026 · 另存版本、在线优先与企业刊物 / Manuscripts, online-first articles and corporate publications
+# 2026 · 另存版本、在线优先、企业刊物与工作组汇报 / Manuscripts, online-first articles, corporate publications and working-group reports
 
 [首页 / Home](README.md)　·　[CSV](2026-versions.csv)
 
-另有 55 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。企业刊物不计入学术期刊。
+另有 58 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。企业刊物不计入学术期刊。其中有 3 份技术汇报。
 
-The 55 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately. Corporate publications are outside the academic journal count.
+The 58 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately. Corporate publications are outside the academic journal count. This section includes 3 technical presentations.
 
 出版记录用于对照题名与出版信息。报告只涉及所附文件，未确认作者稿与出版稿逐字相同。 / Publication records identify the corresponding works. Each finding applies only to the attached file. Author manuscripts have not been established as identical to the published versions.
 
@@ -14,7 +14,7 @@ The 55 reviews below apply to the versions supplied. They are excluded from the 
 
 [中文](SIGIR-2026/README.md) · [English](SIGIR-2026/index.en.md)
 
-| 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
+| 层级 / Tier | 文稿 / Document | 问题 / Finding | 版本 / Version | 材料 / Files |
 |---|---|---|---|---|
 | I | [Modular Representation Compression: Adapting LLMs for Efficient and Effective Recommendations](SIGIR-2026/reports/S08.md)<br>[中文](SIGIR-2026/reports/S08.md) · [English](SIGIR-2026/reports/S08.md) | 式 (9) 的正号与正文增强表示依赖的目标相反<br>The positive sign in Eq. (9) opposes the stated dependency objective | 首页有出版 DOI 的署名版 / Byline and DOI on first page | [PDF](SIGIR-2026/originals/S08.pdf) · [核验 / Code](SIGIR-2026/checks/S08.py) · [题录 / Record](https://doi.org/10.1145/3805712.3809681) |
 | II | [M-DaQ: Retrieving Samples with Multilingual Diversity and Quality for Instruction Fine-Tuning Datasets](SIGIR-2026/reports/S04.md)<br>[中文](SIGIR-2026/reports/S04.md) · [English](SIGIR-2026/reports/S04.md) | 图 4 和正文对两档扩容后的胜率降幅排序相反<br>Figure 4 and the text reverse the order of the two win-rate declines | 首页有出版 DOI 的署名版 / Byline and DOI on first page | [PDF](SIGIR-2026/originals/S04.pdf) · [核验 / Code](SIGIR-2026/checks/S04.py) · [题录 / Record](https://doi.org/10.1145/3805712.3809946) |
@@ -28,7 +28,7 @@ The 55 reviews below apply to the versions supplied. They are excluded from the 
 
 [中文](ICTIR-2026/README.md) · [English](ICTIR-2026/index.en.md)
 
-| 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
+| 层级 / Tier | 文稿 / Document | 问题 / Finding | 版本 / Version | 材料 / Files |
 |---|---|---|---|---|
 | II | [RAMP: Robust Ad Recommendation Under Limited Personalized-Feature Availability via Masking and Alignment Pathways](ICTIR-2026/reports/S10.md)<br>[中文](ICTIR-2026/reports/S10.md) · [English](ICTIR-2026/reports/S10.md) | 表 2 标为 PNN 的 PP 数值与表 4 的 FCN 行一致<br>The PP values labeled PNN in Table 2 match the FCN row of Table 4 | 首页有出版 DOI 的署名版 / Byline and DOI on first page | [PDF](ICTIR-2026/originals/S10.pdf) · [核验 / Code](ICTIR-2026/checks/S10.py) · [题录 / Record](https://doi.org/10.1145/3805713.3820399) |
 
@@ -36,7 +36,7 @@ The 55 reviews below apply to the versions supplied. They are excluded from the 
 
 [中文](WWW-2026/README.md) · [English](WWW-2026/index.en.md)
 
-| 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
+| 层级 / Tier | 文稿 / Document | 问题 / Finding | 版本 / Version | 材料 / Files |
 |---|---|---|---|---|
 | II | [Generative Data Transformation: From Mixed to Unified Data](WWW-2026/reports/W06.md)<br>[中文](WWW-2026/reports/W06.md) · [English](WWW-2026/reports/W06.md) | 三种基线在四个领域的前十名指标无法来自同一组排名<br>Three baselines have incompatible top-ten metrics across four domains | 首页有出版 DOI 的署名版 / Byline and DOI on first page | [PDF](WWW-2026/originals/W06.pdf) · [核验 / Code](WWW-2026/checks/W06.py) · [题录 / Record](https://doi.org/10.1145/3774904.3792124) |
 | II | [GraphRAG-R1: Graph Retrieval-Augmented Generation with Process-Constrained Reinforcement Learning](WWW-2026/reports/W11.md)<br>[中文](WWW-2026/reports/W11.md) · [English](WWW-2026/reports/W11.md) | 69.50% 对应三类指标合计的增幅，无法由 F1 一项得到<br>The 69.50% gain matches all three metrics combined | 首页有出版 DOI 的署名版 / Byline and DOI on first page | [PDF](WWW-2026/originals/W11.pdf) · [核验 / Code](WWW-2026/checks/W11.py) · [题录 / Record](https://doi.org/10.1145/3774904.3792589) |
@@ -49,7 +49,7 @@ The 55 reviews below apply to the versions supplied. They are excluded from the 
 
 [中文](KDD-2026/README.md) · [English](KDD-2026/index.en.md)
 
-| 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
+| 层级 / Tier | 文稿 / Document | 问题 / Finding | 版本 / Version | 材料 / Files |
 |---|---|---|---|---|
 | II | [FCN: Fusing Exponential and Linear Cross Network for Click-Through Rate Prediction](KDD-2026/reports/K03.md)<br>[中文](KDD-2026/reports/K03.md) · [English](KDD-2026/reports/K03.md) | 平均概率和平均原始分数可以给出相反排序<br>Averaging probabilities and averaging logits can reverse a ranking | 首页有出版 DOI 的署名版 / Byline and DOI on first page | [PDF](KDD-2026/originals/K03.pdf) · [核验 / Code](KDD-2026/checks/K03.py) · [题录 / Record](https://doi.org/10.1145/3770854.3780177) |
 | II | [Exploring Recommender System Evaluation: A Multi-Modal User Agent Framework for A/B Testing](KDD-2026/reports/K04.md)<br>[中文](KDD-2026/reports/K04.md) · [English](KDD-2026/reports/K04.md) | 案例中的动画片与原评分片单中的同号电影相隔 46 年<br>The featured cartoon shares a rating identifier with a film released 46 years earlier | 首页有出版 DOI 的署名版 / Byline and DOI on first page | [PDF](KDD-2026/originals/K04.pdf) · [核验 / Code](KDD-2026/checks/K04.py) · [题录 / Record](https://doi.org/10.1145/3770854.3785688) |
@@ -68,7 +68,7 @@ The 55 reviews below apply to the versions supplied. They are excluded from the 
 
 [中文](Journal-Manuscripts-2026/README.md) · [English](Journal-Manuscripts-2026/index.en.md)
 
-| 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
+| 层级 / Tier | 文稿 / Document | 问题 / Finding | 版本 / Version | 材料 / Files |
 |---|---|---|---|---|
 | II | [FedBNR: A Fully Global Federated Gaussian Process](Journal-Manuscripts-2026/reports/FedBNR.zh.md)<br>[中文](Journal-Manuscripts-2026/reports/FedBNR.zh.md) · [English](Journal-Manuscripts-2026/reports/FedBNR.en.md) | 定理 3.5 把必然发生的误差事件的概率限定在 6.85% 以下<br>Theorem 3.5 bounds a certain event by less than 6.85% | 期刊关联作者稿 / Journal-linked manuscript | [PDF](Journal-Manuscripts-2026/papers/FedBNR.pdf) · [核验 / Code](Journal-Manuscripts-2026/checks/FedBNR.py) · [题录 / Record](https://doi.org/10.1007/s10994-025-06936-5) |
 | II | [GUIGroup: Enabling Functional Layout Grouping With Multimodal Large Language Models](Journal-Manuscripts-2026/reports/GUIGroup.zh.md)<br>[中文](Journal-Manuscripts-2026/reports/GUIGroup.zh.md) · [English](Journal-Manuscripts-2026/reports/GUIGroup.en.md) | 四种消融版本中三种低于最强基线，完整模型的 F1 仍然最高<br>Three ablations fall below the strongest baseline while the full model still leads | 期刊关联作者稿 / Journal-linked manuscript | [PDF](Journal-Manuscripts-2026/papers/GUIGroup.pdf) · [核验 / Code](Journal-Manuscripts-2026/checks/GUIGroup.py) · [题录 / Record](https://doi.org/10.1109/tse.2026.3688725) |
@@ -79,7 +79,7 @@ The 55 reviews below apply to the versions supplied. They are excluded from the 
 
 [中文](Online-First-2026/README.md) · [English](Online-First-2026/index.en.md)
 
-| 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
+| 层级 / Tier | 文稿 / Document | 问题 / Finding | 版本 / Version | 材料 / Files |
 |---|---|---|---|---|
 | II | [Antifragile perimeter control: Thriving on disruptions through reinforcement learning](Online-First-2026/reports/AntifragileRL.zh.md)<br>[中文](Online-First-2026/reports/AntifragileRL.zh.md) · [English](Online-First-2026/reports/AntifragileRL.en.md) | 供给扰动下的最终偏度在图 10 中为 0.54，结论却写成 0.46<br>Final skewness under supply disruption is 0.54 in Figure 10 and 0.46 in the conclusion | 2026 年在线，2027 年卷期 / Online 2026, issue 2027 | [PDF](Online-First-2026/papers/AntifragileRL.pdf) · [核验 / Code](Online-First-2026/checks/AntifragileRL.py) · [题录 / Record](https://doi.org/10.1016/j.ress.2026.113194) |
 
@@ -87,7 +87,7 @@ The 55 reviews below apply to the versions supplied. They are excluded from the 
 
 [中文](ML-Manuscripts-2026/README.md) · [English](ML-Manuscripts-2026/index.en.md)
 
-| 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
+| 层级 / Tier | 文稿 / Document | 问题 / Finding | 版本 / Version | 材料 / Files |
 |---|---|---|---|---|
 | II | [Reconstruction of SINR Maps From Sparse Measurements Using Group Equivariant Non-Expansive Operators](ML-Manuscripts-2026/reports/SINR.zh.md)<br>[中文](ML-Manuscripts-2026/reports/SINR.zh.md) · [English](ML-Manuscripts-2026/reports/SINR.en.md) | 高斯函数直接相加，可靠性既可能超过 1，也不一定是二值<br>The Gaussian sum can exceed one and need not be binary | 期刊关联作者稿 / Journal-linked manuscript | [PDF](ML-Manuscripts-2026/papers/SINR.pdf) · [核验 / Code](ML-Manuscripts-2026/checks/SINR.py) · [题录 / Record](https://doi.org/10.1109/tmlcn.2026.3716686) |
 | II | [Refining Ground Truth Poses in Autonomous Driving Datasets via Neural Rendering](ML-Manuscripts-2026/reports/MOISST.zh.md)<br>[中文](ML-Manuscripts-2026/reports/MOISST.zh.md) · [English](ML-Manuscripts-2026/reports/MOISST.en.md) | PandaSet 上两张表的完整方法数值不同，三项比较的领先方随之改变<br>Two PandaSet tables give different full-method scores and reverse all three comparisons | 期刊关联作者稿 / Journal-linked manuscript | [PDF](ML-Manuscripts-2026/papers/MOISST.pdf) · [核验 / Code](ML-Manuscripts-2026/checks/MOISST.py) · [题录 / Record](https://doi.org/10.1109/lra.2026.3732898) |
@@ -99,7 +99,7 @@ The 55 reviews below apply to the versions supplied. They are excluded from the 
 
 [中文](Journal-Copies-2026/README.md) · [English](Journal-Copies-2026/index.en.md)
 
-| 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
+| 层级 / Tier | 文稿 / Document | 问题 / Finding | 版本 / Version | 材料 / Files |
 |---|---|---|---|---|
 | II | [Markovian Dynamics of Single-Rebit Open Quantum Systems with Applications to Colour Perception](Journal-Copies-2026/reports/Rebit.zh.md)<br>[中文](Journal-Copies-2026/reports/Rebit.zh.md) · [English](Journal-Copies-2026/reports/Rebit.en.md) | 满足式（5）全部明列条件的连续半群仍可把状态送出单位圆盘<br>A continuous semigroup passing the explicit tests in (5) can leave the state disk | 作者或机构托管的期刊版本 / Journal copy hosted by authors or institutions | [PDF](Journal-Copies-2026/papers/Rebit.pdf) · [核验 / Code](Journal-Copies-2026/checks/Rebit.py) · [题录 / Record](https://doi.org/10.1007/s10773-026-06379-1) |
 | II | [Tensor Decompositions for Signal Processing: Theory, Advances, and Applications](Journal-Copies-2026/reports/Tensor.zh.md)<br>[中文](Journal-Copies-2026/reports/Tensor.zh.md) · [English](Journal-Copies-2026/reports/Tensor.en.md) | 式（13）的三个独立求和只能生成秩至多为一的张量<br>Three independent sums in Equation (13) produce at most a rank-one tensor | 作者或机构托管的期刊版本 / Journal copy hosted by authors or institutions | [PDF](Journal-Copies-2026/papers/Tensor.pdf) · [核验 / Code](Journal-Copies-2026/checks/Tensor.py) · [题录 / Record](https://doi.org/10.1016/j.sigpro.2025.110191) |
@@ -110,7 +110,7 @@ The 55 reviews below apply to the versions supplied. They are excluded from the 
 
 [中文](ML-Code-2026/README.md) · [English](ML-Code-2026/index.en.md)
 
-| 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
+| 层级 / Tier | 文稿 / Document | 问题 / Finding | 版本 / Version | 材料 / Files |
 |---|---|---|---|---|
 | II | [EffiReasonTrans: RL-Optimized Reasoning for Code Translation](ML-Code-2026/reports/EffiReasonTrans.zh.md)<br>[中文](ML-Code-2026/reports/EffiReasonTrans.zh.md) · [English](ML-Code-2026/reports/EffiReasonTrans.en.md) | 稍短的输出在算法 2 中能获得奖励，在公开函数中却一律为零<br>A slightly shorter output earns credit in Algorithm 2 but always receives zero in the released function | 期刊关联作者稿 / Journal-linked manuscript | [PDF](ML-Code-2026/papers/EffiReasonTrans.pdf) · [核验 / Code](ML-Code-2026/checks/EffiReasonTrans.py) · [题录 / Record](https://doi.org/10.1109/tse.2026.3693795) |
 
@@ -118,7 +118,7 @@ The 55 reviews below apply to the versions supplied. They are excluded from the 
 
 [中文](AI-Systems-2026/README.md) · [English](AI-Systems-2026/index.en.md)
 
-| 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
+| 层级 / Tier | 文稿 / Document | 问题 / Finding | 版本 / Version | 材料 / Files |
 |---|---|---|---|---|
 | III | [Physical Artificial Intelligence in Consumer Electronics](AI-Systems-2026/reports/GR00T.zh.md)<br>[中文](AI-Systems-2026/reports/GR00T.zh.md) · [English](AI-Systems-2026/reports/GR00T.en.md) | GR00T N1 的输入帧尺寸与 NVIDIA 模型卡不符<br>The GR00T N1 input dimensions differ from NVIDIA’s model card | 期刊关联作者稿 / Journal-linked manuscript | [PDF](AI-Systems-2026/papers/GR00T.pdf) · [核验 / Code](AI-Systems-2026/checks/GR00T.py) · [题录 / Record](https://doi.org/10.1109/mce.2025.3588306) |
 | II | [Automating code generation for a new ecosystem: establishing baselines with large language model based code generation for ArkTS and HarmonyOS](AI-Systems-2026/reports/ArkTS.zh.md)<br>[中文](AI-Systems-2026/reports/ArkTS.zh.md) · [English](AI-Systems-2026/reports/ArkTS.en.md) | 指定的 ArkTS-Test 文件只有指令列，没有单列参考实现<br>The designated ArkTS-Test file has one instruction column and no separate reference implementations | 期刊关联作者稿 / Journal-linked manuscript | [PDF](AI-Systems-2026/papers/ArkTS.pdf) · [核验 / Code](AI-Systems-2026/checks/ArkTS.py) · [题录 / Record](https://doi.org/10.1007/s10515-026-00599-9) |
@@ -127,7 +127,7 @@ The 55 reviews below apply to the versions supplied. They are excluded from the 
 
 [中文](Proceedings-Copies-2026/README.md) · [English](Proceedings-Copies-2026/index.en.md)
 
-| 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
+| 层级 / Tier | 文稿 / Document | 问题 / Finding | 版本 / Version | 材料 / Files |
 |---|---|---|---|---|
 | II | [RealisticTritonBench: A Benchmark for Triton-Kernel Generation in Real-World AI Frameworks](Proceedings-Copies-2026/reports/RealisticTritonBench.zh.md)<br>[中文](Proceedings-Copies-2026/reports/RealisticTritonBench.zh.md) · [English](Proceedings-Copies-2026/reports/RealisticTritonBench.en.md) | 表 4 的新内核补丁平均应用率高出约 1.21 个百分点<br>The mean new-kernel patch application rate in Table 4 is about 1.21 percentage points too high | 机构或作者托管的出版排版件 / Typeset copy hosted by the author or institution | [PDF](Proceedings-Copies-2026/papers/RealisticTritonBench.pdf) · [核验 / Code](Proceedings-Copies-2026/checks/RealisticTritonBench.py) · [题录 / Record](https://doi.org/10.1145/3832783.3837457) |
 | II | [CoreCapture: Anomaly-Aware System Trace Sampling for Resource-Constrained Mobile Devices](Proceedings-Copies-2026/reports/CoreCapture.zh.md)<br>[中文](Proceedings-Copies-2026/reports/CoreCapture.zh.md) · [English](Proceedings-Copies-2026/reports/CoreCapture.en.md) | 移除语义流与移除时间流的 F1 降幅在正文中对调<br>The text swaps the F1 drops for removing the semantic and temporal streams | 机构或作者托管的出版排版件 / Typeset copy hosted by the author or institution | [PDF](Proceedings-Copies-2026/papers/CoreCapture.pdf) · [核验 / Code](Proceedings-Copies-2026/checks/CoreCapture.py) · [题录 / Record](https://doi.org/10.1145/3828523.3857128) |
@@ -140,7 +140,7 @@ The 55 reviews below apply to the versions supplied. They are excluded from the 
 
 [中文](Proceedings-Manuscripts-2026/README.md) · [English](Proceedings-Manuscripts-2026/index.en.md)
 
-| 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
+| 层级 / Tier | 文稿 / Document | 问题 / Finding | 版本 / Version | 材料 / Files |
 |---|---|---|---|---|
 | II | [Communication-aware Robot Motion Planning via Online Estimation of Radio Maps](Proceedings-Manuscripts-2026/reports/RadioMaps.zh.md)<br>[中文](Proceedings-Manuscripts-2026/reports/RadioMaps.zh.md) · [English](Proceedings-Manuscripts-2026/reports/RadioMaps.en.md) | 图 4(a) 第一组服务质量满足率的比值约为 2.30，超出正文的 1.5–2 倍<br>The first QoS satisfaction ratio in Figure 4(a) is about 2.30 times baseline, outside the stated 1.5–2 range | 研讨会作者稿 / Workshop author manuscript | [PDF](Proceedings-Manuscripts-2026/papers/RadioMaps.pdf) · [核验 / Code](Proceedings-Manuscripts-2026/checks/RadioMaps.py) · [题录 / Record](https://doi.org/10.1109/infocom59046.2026.11571354) |
 
@@ -148,7 +148,7 @@ The 55 reviews below apply to the versions supplied. They are excluded from the 
 
 [中文](Journal-Copies-Supplement-2026/README.md) · [English](Journal-Copies-Supplement-2026/index.en.md)
 
-| 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
+| 层级 / Tier | 文稿 / Document | 问题 / Finding | 版本 / Version | 材料 / Files |
 |---|---|---|---|---|
 | II | [Real-Time Rendering Methods With Adaptive Levels of Detail for Fast Rendering of Parametric Objects on Modern GPUs](Journal-Copies-Supplement-2026/reports/ALOD.zh.md)<br>[中文](Journal-Copies-Supplement-2026/reports/ALOD.zh.md) · [English](Journal-Copies-Supplement-2026/reports/ALOD.en.md) | 将每行的分组数当成了采样总数<br>The number of groups per row is described as the total sample count | 作者或机构托管的期刊版本 / Journal copy hosted by authors or institutions | [PDF](Journal-Copies-Supplement-2026/papers/ALOD.pdf) · [核验 / Code](Journal-Copies-Supplement-2026/checks/ALOD.py) · [题录 / Record](https://doi.org/10.1109/tvcg.2025.3638697) |
 
@@ -156,7 +156,7 @@ The 55 reviews below apply to the versions supplied. They are excluded from the 
 
 [中文](Journal-Manuscripts-Supplement-2026/README.md) · [English](Journal-Manuscripts-Supplement-2026/index.en.md)
 
-| 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
+| 层级 / Tier | 文稿 / Document | 问题 / Finding | 版本 / Version | 材料 / Files |
 |---|---|---|---|---|
 | I | [Best of both worlds: contextual feature explanation](Journal-Manuscripts-Supplement-2026/reports/CCE.zh.md)<br>[中文](Journal-Manuscripts-Supplement-2026/reports/CCE.zh.md) · [English](Journal-Manuscripts-Supplement-2026/reports/CCE.en.md) | 静态解释的近似系数可以小于 1，在线算法的线性竞争比也无法按定理 4 排除<br>The static approximation factor can fall below one, and Theorem 4 cannot rule out a linear competitive ratio | 期刊关联作者稿 / Journal-linked manuscript | [PDF](Journal-Manuscripts-Supplement-2026/papers/CCE.pdf) · [核验 / Code](Journal-Manuscripts-Supplement-2026/checks/CCE.py) · [题录 / Record](https://doi.org/10.1007/s00778-026-00998-0) |
 | III | [Efficient On-Device Domain Learning for Keyword Spotting on Ultra-Low-Power Platforms](Journal-Manuscripts-Supplement-2026/reports/ODDA.zh.md)<br>[中文](Journal-Manuscripts-Supplement-2026/reports/ODDA.zh.md) · [English](Journal-Manuscripts-Supplement-2026/reports/ODDA.en.md) | 正文称为 N6 的对照平台在表 IX 写成 N7<br>The comparison platform called N6 in the text is labeled N7 in Table IX | 期刊关联作者稿 / Journal-linked manuscript | [PDF](Journal-Manuscripts-Supplement-2026/papers/ODDA.pdf) · [核验 / Code](Journal-Manuscripts-Supplement-2026/checks/ODDA.py) · [题录 / Record](https://doi.org/10.1109/jiot.2026.3654437) |
@@ -165,7 +165,17 @@ The 55 reviews below apply to the versions supplied. They are excluded from the 
 
 [中文](HuaweiTech-2026/README.md) · [English](HuaweiTech-2026/index.en.md)
 
-| 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
+| 层级 / Tier | 文稿 / Document | 问题 / Finding | 版本 / Version | 材料 / Files |
 |---|---|---|---|---|
 | II | [AItoB：全面拥抱智能，驱动运营商B2B增长新引擎 / AItoB: Embracing Intelligence to Drive New B2B Growth for Carriers](HuaweiTech-2026/reports/HT101-05.zh.md)<br>[中文](HuaweiTech-2026/reports/HT101-05.zh.md) · [English](HuaweiTech-2026/reports/HT101-05.en.md) | 2025 年研发投入同比增长约 7.0%，文中写成超过 10%<br>The article reports over 10% growth in R&amp;D investment, compared with 7.0% in the annual report | 企业刊物 / Corporate publication | [PDF](HuaweiTech-2026/papers/HT101-05.pdf) · [核验 / Code](HuaweiTech-2026/checks/HT101-05.py) · [题录 / Record](https://www.huawei.com/cn/huaweitech/publication/202601/aitob-new-growth-for-carriers) |
 | II | [小生意大市场：南部非洲小店的数字化机遇 / Small Businesses, Big Markets: Digital Opportunities for MSMEs in Southern Africa](HuaweiTech-2026/reports/HT101-39.zh.md)<br>[中文](HuaweiTech-2026/reports/HT101-39.zh.md) · [English](HuaweiTech-2026/reports/HT101-39.en.md) | 图 5 中服装店的需求占比更高，柱子却更矮<br>Figure 5 gives clothing stores a higher percentage but a shorter bar | 企业刊物 / Corporate publication | [PDF](HuaweiTech-2026/papers/HT101-39.pdf) · [核验 / Code](HuaweiTech-2026/checks/HT101-39.py) · [题录 / Record](https://www.huawei.com/cn/huaweitech/publication/202601/digital-opportunities-for-msmes-in-southern-africa) |
+
+## IEEE 802.3 · 技术汇报 / Technical presentations
+
+[中文](IEEE8023-Presentations-2026/README.md) · [English](IEEE8023-Presentations-2026/index.en.md)
+
+| 层级 / Tier | 文稿 / Document | 问题 / Finding | 版本 / Version | 材料 / Files |
+|---|---|---|---|---|
+| II | [Proposed Baseline for 400GPL 500m objectives](IEEE8023-Presentations-2026/reports/PDnoise.zh.md)<br>[中文](IEEE8023-Presentations-2026/reports/PDnoise.zh.md) · [English](IEEE8023-Presentations-2026/reports/PDnoise.en.md) | 第 3 页完整信噪比公式把瓦特平方与安培平方相加<br>The full SNR denominator on page 3 adds watts squared to amperes squared | 标准工作组技术汇报 / Technical presentation to a standards group | [PDF](IEEE8023-Presentations-2026/papers/PDnoise.pdf) · [核验 / Code](IEEE8023-Presentations-2026/checks/PDnoise.py) · [题录 / Record](https://www.ieee802.org/3/dv/public/2611/index.html) |
+| III | [1.6TBASE-FR4 for 400G/lane AI scale-out network: Addressing fiber efficiency](IEEE8023-Presentations-2026/reports/FR4link.zh.md)<br>[中文](IEEE8023-Presentations-2026/reports/FR4link.zh.md) · [English](IEEE8023-Presentations-2026/reports/FR4link.en.md) | 第 3、5 页的同一条引用指向 6 月目录，文件列在 8 月议程<br>Pages 3 and 5 direct readers to June for a file listed in August | 标准工作组技术汇报 / Technical presentation to a standards group | [PDF](IEEE8023-Presentations-2026/papers/FR4link.pdf) · [核验 / Code](IEEE8023-Presentations-2026/checks/FR4link.py) · [题录 / Record](https://www.ieee802.org/3/ad_hoc/E4AI/public/26_0825/index.html) |
+| III | [Analysis of 448Gbps/lane optical signal transmission based on different types of fiber](IEEE8023-Presentations-2026/reports/HCFunit.zh.md)<br>[中文](IEEE8023-Presentations-2026/reports/HCFunit.zh.md) · [English](IEEE8023-Presentations-2026/reports/HCFunit.en.md) | 第 9 页 HCF 表把距离单位 km 印成 kmm<br>The HCF row on page 9 prints kmm for km | 标准工作组技术汇报 / Technical presentation to a standards group | [PDF](IEEE8023-Presentations-2026/papers/HCFunit.pdf) · [核验 / Code](IEEE8023-Presentations-2026/checks/HCFunit.py) · [题录 / Record](https://www.ieee802.org/3/ad_hoc/E4AI/public/26_0224/index.html) |

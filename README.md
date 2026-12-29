@@ -147,11 +147,11 @@ No repository-wide license is granted for third-party papers, excerpts or source
 
 首发年份取自 arXiv 编号，每份报告标注实际核验的版本。 / The year follows the arXiv identifier. Each review specifies the version checked.
 
-## 另存版本、在线优先与企业刊物 / Manuscripts, online-first articles and corporate publications
+## 另存版本、在线优先、企业刊物与工作组汇报 / Manuscripts, online-first articles, corporate publications and working-group reports
 
-另有 55 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。企业刊物不计入学术期刊。
+另有 58 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。企业刊物不计入学术期刊。其中有 3 份技术汇报。
 
-The 55 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately. Corporate publications are outside the academic journal count.
+The 58 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately. Corporate publications are outside the academic journal count. This section includes 3 technical presentations.
 
 [逐篇目录 / Individual reviews](2026-versions.md)　·　[CSV](2026-versions.csv)
 
@@ -184,3 +184,5 @@ KDD 2026 · 12　[中文](KDD-2026/README.md) · [English](KDD-2026/index.en.md)
 期刊作者稿补查 / Further journal manuscripts · 2　[中文](Journal-Manuscripts-Supplement-2026/README.md) · [English](Journal-Manuscripts-Supplement-2026/index.en.md)
 
 《华为技术》 / HuaweiTech · 2　[中文](HuaweiTech-2026/README.md) · [English](HuaweiTech-2026/index.en.md)
+
+IEEE 802.3 · 技术汇报 / Technical presentations · 3　[中文](IEEE8023-Presentations-2026/README.md) · [English](IEEE8023-Presentations-2026/index.en.md)

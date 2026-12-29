@@ -1,0 +1,33 @@
+{
+  "files": [
+    {
+      "index": "https://www.ieee802.org/3/ad_hoc/E4AI/public/26_0825/index.html",
+      "index_sha256": "e25ad1d4a726ddf87f9cbedd45d35f9f4ebf3ac5957e080994a7d078157f1b45",
+      "text": "1.6TE-FR4 for 400G/lane AI scale-out network:     addressing fiber efficiency",
+      "href": "mi_e4ai_01_260825.pdf",
+      "time": "",
+      "row": "1.6TE-FR4 for 400G/lane AI scale-out network: addressing fiber efficiency 24-Aug-2026 Guangcan Mi John Johnson Roberto Rodes Maxim Kuschnerov Huawei Broadcom Coherent Huawei",
+      "source": "https://www.ieee802.org/3/ad_hoc/E4AI/public/26_0825/mi_e4ai_01_260825.pdf",
+      "sha256": "cf3764257ac1a316019f0967f91ad8ecbb4fcd61d88ccd518347996f4b24f484",
+      "pages": 11,
+      "local": "FR4link.pdf"
+    }
+  ],
+  "request": {
+    "url": "https://www.ieee802.org/3/ad_hoc/E4AI/public/26_0611/dambrosia_e4ai_03_260825.pdf",
+    "date": "Tue, 29 Dec 2026 14:37:58 GMT",
+    "status": 404,
+    "body_sha": "cc0b4e42510d49c6decd464123ecf3b14ae9b47f9b4ed2ee64893e2d6520a264"
+  },
+  "same_name": {
+    "index": "https://www.ieee802.org/3/ad_hoc/E4AI/public/26_0825/index.html",
+    "index_sha256": "e25ad1d4a726ddf87f9cbedd45d35f9f4ebf3ac5957e080994a7d078157f1b45",
+    "text": "Update - Going Forward",
+    "href": "dambrosia_e4ai_03_260825.pdf",
+    "time": "",
+    "row": "Update - Going Forward 24-Aug-2026 John D'Ambrosia Futurewei, U.S. Subsidiary of Huawei",
+    "source": "https://www.ieee802.org/3/ad_hoc/E4AI/public/26_0825/dambrosia_e4ai_03_260825.pdf",
+    "sha256": "95b5347b7873d861b315133b2741634a20464d269f84ef251f1a7288a22670e6",
+    "pages": 22
+  }
+}
