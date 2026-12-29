@@ -2,15 +2,15 @@
 
 [中文索引](README.md)　·　[Repository](../README.md)　·　[Verification](VERIFY.md)　·　[Bilingual data](confirmed.csv)　·　[Sources and hashes](sources.csv)
 
-This release contains **11 papers**. Each lists a Huawei affiliation in the byline and has at least one issue verifiable from the supplied evidence. Each paper counts once at its highest supported tier.
+This release contains **21 papers**. Each lists a Huawei affiliation in the byline and has at least one issue verifiable from the supplied evidence. Each paper counts once at its highest supported tier.
 
 The findings concern specific published statements. They do not establish intent or misconduct. Screening continues. The included count cannot estimate a venue-wide or institution-wide issue rate.
 
 | Tier | Papers |
 |---|---:|
 | I · A main claim needs revision or qualification | 0 |
-| II · Local substantive issue | 10 |
-| III · Label, citation or typographical issue | 1 |
+| II · Local substantive issue | 18 |
+| III · Label, citation or typographical issue | 3 |
 
 ## II · Local substantive issue
 
@@ -26,9 +26,19 @@ The findings concern specific published statements. They do not establish intent
 | E028 | [DARL: Efficient Document-to-Markup Generation via Look-Ahead Diffusion Trajectory Sampling](reports/E028.md) | DARL leads the cited autoregressive baseline in three of eight Table 2 categories | [PDF](papers/E028.pdf) · [Code](checks/E028.py) |
 | E035 | [Stabilizing Ultra-Low-Bit Quantization of Multimodal LLMs via Global Bit Allocation](reports/E035.md) | Table 3 reverses the two baseline averages and affects the claimed 15.5 gain | [PDF](papers/E035.pdf) · [Code](checks/E035.py) |
 | E036 | [TRINITY: A Multi-Perspective Benchmark for Personal-Style Video Highlight Detection](reports/E036.md) | The D2 averages in Table 5 disagree with the three perspective scores | [PDF](papers/E036.pdf) · [Code](checks/E036.py) |
+| E047 | [S-VAM: Shortcut Video-Action Model by Self-Distilling Geometric and Semantic Foresight](reports/E047.md) | Five MetaWorld baseline averages do not reconcile with the 50 tasks in Table 2 | [PDF](papers/E047.pdf) · [Code](checks/E047.py) |
+| E048 | [Unified Panoramic–Gaussian Representation for Monocular 4D Scene Synthesis](reports/E048.md) | Panoramic expansion closes about one third of the uPSNR gap | [PDF](papers/E048.pdf) · [Code](checks/E048.py) |
+| E049 | [Global-Local Dual Perception for MLLMs in High-Resolution Text-Rich Image Translation](reports/E049.md) | The COMET average gap exceeds all component gaps, and Table 3 does not support a 141.0% gain | [PDF](papers/E049.pdf) · [Code](checks/E049.py) |
+| E050 | [SyncLoop: A Multimodal Dual-Loop Framework for Self-Improving Mathematical Reasoning](reports/E050.md) | The second-round result from the initial model beats both warm starts, reversing the text’s comparison | [PDF](papers/E050.pdf) · [Code](checks/E050.py) |
+| E051 | [Bridging Visual Representation and Reinforcement Learning from Verifiable Rewards in Large Vision-Language Models](reports/E051.md) | Figure 7 and the text give opposite directions for the change in time per step | [PDF](papers/E051.pdf) · [Code](checks/E051.py) |
+| E055 | [DreamCAD: Scaling Multi-modal CAD Generation using Differentiable Parametric Surfaces](reports/E055.md) | Two Chamfer distance reductions in the results differ from Table 2 | [PDF](papers/E055.pdf) · [Code](checks/E055.py) |
+| E057 | [SA-ResGS: Self-Augmented Residual 3D Gaussian Splatting for Next Best View Selection](reports/E057.md) | The text and Figure 7 assign different view-selection rules to the same AUSE result | [PDF](papers/E057.pdf) · [Code](checks/E057.py) |
+| E059 | [PASTEL: Panoramic Alignment for Monocular 4D Scene Reconstruction](reports/E059.md) | PASTEL trails USPLAT4D on full-image SSIM in Table 1 | [PDF](papers/E059.pdf) · [Code](checks/E059.py) |
 
 ## III · Label, citation or typographical issue
 
 | ID | Paper and review | Verified finding | Files |
 |---|---|---|---|
 | E004 | [Control-DINO: Feature Space Conditioning for Controllable Image-to-Video Diffusion](reports/E004.md) | Table 3 does not show the guidance-scale comparison cited in the discussion | [PDF](papers/E004.pdf) · [Code](checks/E004.py) |
+| E043 | [X-Stream: Exploring MLLMs as Multiplexers for Multi-Stream Understanding](reports/E043.md) | Cross-references for model capabilities, stream count and audio point to the wrong displays | [PDF](papers/E043.pdf) · [Code](checks/E043.py) |
+| E053 | [TriMotion: Modality-Agnostic Camera Control for Video Generation](reports/E053.md) | Table 1 links CamCloneMaster to a different paper in its video-to-video block | [PDF](papers/E053.pdf) · [Code](checks/E053.py) |
