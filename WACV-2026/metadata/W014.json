@@ -1,0 +1,85 @@
+{
+  "DOI": "10.1109/wacv61042.2026.00396",
+  "title": [
+    "WALDO: Where Unseen Model-based 6D Pose Estimation Meets Occlusion"
+  ],
+  "author": [
+    {
+      "given": "Sajjad",
+      "family": "Pakdamansavoji",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Huawei Technologies,Canada"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Yintao",
+      "family": "Ma",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Technologies,Canada"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Amir",
+      "family": "Rasouli",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Technologies,Canada"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Tongtong",
+      "family": "Cao",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Technologies,Canada"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    }
+  ],
+  "publisher": "IEEE",
+  "container-title": [
+    "2026 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        3,
+        6
+      ]
+    ]
+  }
+}

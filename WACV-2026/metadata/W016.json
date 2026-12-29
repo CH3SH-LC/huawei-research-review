@@ -1,0 +1,117 @@
+{
+  "DOI": "10.1109/wacv61042.2026.00556",
+  "title": [
+    "Grounding Degradations in Natural Language for All-In-One Video Restoration"
+  ],
+  "author": [
+    {
+      "given": "Muhammad Kamran",
+      "family": "Janjua",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Huawei Technologies,Canada"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Amirhosein",
+      "family": "Ghasemabadi",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "University of Alberta,Canada"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kunlin",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Technologies,Canada"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mohammad",
+      "family": "Salameh",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Technologies,Canada"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Chao",
+      "family": "Gao",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Technologies,Canada"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Di",
+      "family": "Niu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "University of Alberta,Canada"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "publisher": "IEEE",
+  "container-title": [
+    "2026 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        3,
+        6
+      ]
+    ]
+  }
+}

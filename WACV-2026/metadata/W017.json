@@ -1,0 +1,117 @@
+{
+  "DOI": "10.1109/wacv61042.2026.00677",
+  "title": [
+    "ScoreNet: Netting Lightweight Quality Scores for Better Visual Assessment with Large Multi-Modality Models"
+  ],
+  "author": [
+    {
+      "given": "Bahador",
+      "family": "Rashidi",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Huawei Technologies Canada Co., Ltd."
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Kiarash",
+      "family": "Aghakasiri",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Technologies Canada Co., Ltd."
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Shupei",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Technologies Canada Co., Ltd."
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Amirmohsen",
+      "family": "Sattarifard",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Technologies Canada Co., Ltd."
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Yue",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Technologies Canada Co., Ltd."
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Chao",
+      "family": "Gao",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Technologies Canada Co., Ltd."
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    }
+  ],
+  "publisher": "IEEE",
+  "container-title": [
+    "2026 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        3,
+        6
+      ]
+    ]
+  }
+}

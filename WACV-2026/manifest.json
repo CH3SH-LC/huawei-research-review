@@ -1,0 +1,202 @@
+[
+  {
+    "code": "W013",
+    "tier": 2,
+    "title": "ChameleonTuner: Automatic ISP Color Tuning in Subjective Scenarios",
+    "issue_zh": "ChameleonTuner 在 DPED 的 12 项比较中领先 11 项，iPhone 的 LPIPS 例外",
+    "issue_en": "ChameleonTuner leads 11 of 12 DPED comparisons. The exception is iPhone LPIPS",
+    "pages": 11,
+    "file": "papers/W013.pdf",
+    "report": "reports/W013.md",
+    "sha256": "814ac185346ff87afe0ba9ed6fca1626bd7bab32d3df24003e77cb10100de370",
+    "doi": "10.1109/wacv61042.2026.00037",
+    "cvf": "https://openaccess.thecvf.com/content/WACV2026/html/Tan_ChameleonTuner_Automatic_ISP_Color_Tuning_in_Subjective_Scenarios_WACV_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/WACV2026/papers/Tan_ChameleonTuner_Automatic_ISP_Color_Tuning_in_Subjective_Scenarios_WACV_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-wacv/resolve/7c069f5bb190a525ae6e686f15834759ca50340a/pdfs/wacv/2026/5f/5f9ae344b678466b.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/wacv61042.2026.00037",
+    "author_example": "Zijie Tan",
+    "legacy": "731",
+    "evidence": [
+      {
+        "file": "evidence/W013-0.png",
+        "page": 1,
+        "rect": [
+          40,
+          97,
+          570,
+          190
+        ]
+      },
+      {
+        "file": "evidence/W013-1.png",
+        "page": 6,
+        "rect": [
+          307,
+          385,
+          572,
+          635
+        ]
+      },
+      {
+        "file": "evidence/W013-2.png",
+        "page": 6,
+        "rect": [
+          38,
+          592,
+          305,
+          716
+        ]
+      },
+      {
+        "file": "evidence/W013-3.png",
+        "page": 7,
+        "rect": [
+          46,
+          281,
+          568,
+          455
+        ]
+      }
+    ]
+  },
+  {
+    "code": "W014",
+    "tier": 2,
+    "title": "WALDO: Where Unseen Model-based 6D Pose Estimation Meets Occlusion",
+    "issue_zh": "WALDO 的动态采样公式给远点更高权重，正文要求近点权重更高",
+    "issue_en": "WALDO gives distant samples more weight in Equation 4 and less in the text",
+    "pages": 10,
+    "file": "papers/W014.pdf",
+    "report": "reports/W014.md",
+    "sha256": "0bb962580b39449f84f12a7e66a7a81a0eb45a79684dc225a243e3edd70cf16b",
+    "doi": "10.1109/wacv61042.2026.00396",
+    "cvf": "https://openaccess.thecvf.com/content/WACV2026/html/Pakdamansavoji_WALDO_Where_Unseen_Model-based_6D_Pose_Estimation_Meets_Occlusion_WACV_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/WACV2026/papers/Pakdamansavoji_WALDO_Where_Unseen_Model-based_6D_Pose_Estimation_Meets_Occlusion_WACV_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-wacv/resolve/7c069f5bb190a525ae6e686f15834759ca50340a/pdfs/wacv/2026/08/0835619d5fbb1ceb.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/wacv61042.2026.00396",
+    "author_example": "Sajjad Pakdamansavoji",
+    "legacy": "703",
+    "evidence": [
+      {
+        "file": "evidence/W014-0.png",
+        "page": 1,
+        "rect": [
+          40,
+          97,
+          570,
+          178
+        ]
+      },
+      {
+        "file": "evidence/W014-1.png",
+        "page": 4,
+        "rect": [
+          307,
+          315,
+          570,
+          532
+        ]
+      }
+    ]
+  },
+  {
+    "code": "W016",
+    "tier": 2,
+    "title": "Grounding Degradations in Natural Language for All-In-One Video Restoration",
+    "issue_zh": "RONIN 表 2 的两项均值低于全部分项，正文也高估了对第二名的领先幅度",
+    "issue_en": "Two averages in RONIN Table 2 fall below every component, and the text overstates the margins",
+    "pages": 10,
+    "file": "papers/W016.pdf",
+    "report": "reports/W016.md",
+    "sha256": "e22868bb52b309f541869334141e19ec53d9606224466b46ecf09817388abe02",
+    "doi": "10.1109/wacv61042.2026.00556",
+    "cvf": "https://openaccess.thecvf.com/content/WACV2026/html/Janjua_Grounding_Degradations_in_Natural_Language_for_All-In-One_Video_Restoration_WACV_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/WACV2026/papers/Janjua_Grounding_Degradations_in_Natural_Language_for_All-In-One_Video_Restoration_WACV_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-wacv/resolve/7c069f5bb190a525ae6e686f15834759ca50340a/pdfs/wacv/2026/6c/6c50b6514384857f.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/wacv61042.2026.00556",
+    "author_example": "Muhammad Kamran Janjua",
+    "legacy": "768",
+    "evidence": [
+      {
+        "file": "evidence/W016-0.png",
+        "page": 1,
+        "rect": [
+          37,
+          96,
+          574,
+          219
+        ]
+      },
+      {
+        "file": "evidence/W016-1.png",
+        "page": 5,
+        "rect": [
+          38,
+          68,
+          574,
+          275
+        ]
+      },
+      {
+        "file": "evidence/W016-2.png",
+        "page": 5,
+        "rect": [
+          307,
+          582,
+          574,
+          715
+        ]
+      }
+    ]
+  },
+  {
+    "code": "W017",
+    "tier": 2,
+    "title": "ScoreNet: Netting Lightweight Quality Scores for Better Visual Assessment with Large Multi-Modality Models",
+    "issue_zh": "ScoreNet 将 DMC 上的强相关限于两种方法，遗漏了两项系数都高于 Q-Align 的对照",
+    "issue_en": "The DMC claim in ScoreNet omits a method that exceeds Q-Align on both correlations",
+    "pages": 11,
+    "file": "papers/W017.pdf",
+    "report": "reports/W017.md",
+    "sha256": "141fd1bfc5364e3c9a7fc47ae1a615371322aedafa92651356f7b76c55c32472",
+    "doi": "10.1109/wacv61042.2026.00677",
+    "cvf": "https://openaccess.thecvf.com/content/WACV2026/html/Rashidi_ScoreNet_Netting_Lightweight_Quality_Scores_for_Better_Visual_Assessment_with_WACV_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/WACV2026/papers/Rashidi_ScoreNet_Netting_Lightweight_Quality_Scores_for_Better_Visual_Assessment_with_WACV_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-wacv/resolve/7c069f5bb190a525ae6e686f15834759ca50340a/pdfs/wacv/2026/35/356cb103e6f2e229.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/wacv61042.2026.00677",
+    "author_example": "Bahador Rashidi",
+    "legacy": "704",
+    "evidence": [
+      {
+        "file": "evidence/W017-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          96,
+          574,
+          242
+        ]
+      },
+      {
+        "file": "evidence/W017-1.png",
+        "page": 7,
+        "rect": [
+          39,
+          70,
+          573,
+          258
+        ]
+      },
+      {
+        "file": "evidence/W017-2.png",
+        "page": 7,
+        "rect": [
+          37,
+          421,
+          304,
+          563
+        ]
+      }
+    ]
+  }
+]
