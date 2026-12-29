@@ -24,3 +24,17 @@ z=[u*i+v*j for i,j in zip(x,y)]
 assert cov(z,z)==h+2*u*v*c==F(656,10000)>v1>h
 print('variances, covariance, weights, diagonal, full',*[float(t) for t in (v1,v2,c,u,v,h,cov(z,z))])
 
+# Author-version DOI and ISBN fields. Check actual link targets offline.
+# Verify the publication record separately using the linked Crossref entry.
+from pathlib import Path
+import fitz
+original=Path(__file__).resolve().parents[1]/'originals'/'S01.pdf'
+with fitz.open(original)as src:
+    targets=[a for a in src[0].get_links() if 'doi.org/' in a.get('uri','')]
+    assert {v['uri'] for v in targets}=={'https://doi.org/10.1145/nnnnnnn.nnnnnnn'}
+    assert any(v['from'].x0<300 and v['from'].y0>690 for v in targets)
+    assert any(v['from'].x0>300 for v in targets)
+    assert 'ACM ISBN 978-x-xxxx-xxxx-x/YYYY/MM' in ' '.join(src[0].get_text().split())
+    if original.stem=='S01':
+        assert 'Conference’17' in src[1].get_text() and 'July 2017' in src[1].get_text()
+    print('Both DOI annotations point to the same template value.')
