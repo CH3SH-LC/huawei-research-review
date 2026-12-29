@@ -7,7 +7,7 @@ pdf=Path(sys.argv[1]) if len(sys.argv)>1 else Path(__file__).resolve().parents[1
 assert hashlib.sha256(pdf.read_bytes()).hexdigest()=='e0870f3a7a68b628a34eeb7aa0f9d39ca1b80370f10b53dabcd8ea2b5b57c947'
 with fitz.open(pdf) as doc:
     assert len(doc)==20
-    text={n:' '.join(doc[n-1].get_text().split()) for n in [1, 9, 10, 11, 15, 18]}
+    text={n:' '.join(doc[n-1].get_text().split()) for n in [1, 8, 9, 10, 11, 13, 14, 15, 17, 18]}
 def p(n):return text[n]
 assert 'Huawei' in p(1)
 print('R261037186 PDF verified')
@@ -44,3 +44,10 @@ c=[1,-5,-2,3,-4,5]
 D=[sum(k*(r[j][0]-r[7][0])for k,r in zip(c,T[3:9]))for j in range(7)]
 assert min(D)==141>sum(map(abs,c))
 print('weighted PLCC residuals',D)
+
+
+assert all(z in p(17) for z in ['798 high-resolution','698 images','remaining 120 HR images','Stage 2 (MLLM-driven candidate generation)'])
+assert 698+120-798==20 and 'Stage 1: Candidate Generation' in p(8)
+for n,s in [(13,'Nima: Neural image assessment'),(14,'Teaching large language models to regress'),(14,'Descriptive image quality assessment in the wild')]:assert p(n).count(s)==2
+print('C.1 excess',698+120-798)
+

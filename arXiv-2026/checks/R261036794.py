@@ -7,7 +7,7 @@ pdf=Path(sys.argv[1]) if len(sys.argv)>1 else Path(__file__).resolve().parents[1
 assert hashlib.sha256(pdf.read_bytes()).hexdigest()=='30da54123c87e782149528a87f75b9978bf6a2136258b73b921e5a59b8788137'
 with fitz.open(pdf) as doc:
     assert len(doc)==13
-    text={n:' '.join(doc[n-1].get_text().split()) for n in [1, 2, 4, 6, 12]}
+    text={n:' '.join(doc[n-1].get_text().split()) for n in [1, 2, 3, 4, 6, 12]}
 def p(n):return text[n]
 assert 'Huawei' in p(1)
 print('R261036794 PDF verified')
@@ -24,3 +24,13 @@ assert sum(before)==T and sum(x>M for x in before)==1
 avg=sum(after)/T
 assert avg==F(10,32)+F(31,1055)==1-sum(max(x-M,0)for x in before)/T
 print('T, pre-clip multipliers, post-clip mean',T,before[:2],avg,float(avg))
+
+
+with fitz.open(pdf) as doc:
+ curve=next(x['items'] for x in doc[2].get_drawings() if 463<x['rect'].x0<465 and x['rect'].width>79 and len(x['items'])==3)
+ ys=[curve[0][1].y]+[x[2].y for x in curve]
+ vals=[round(38-8*(y-96.784)/(146.863-96.784),1) for y in ys]
+ print('Figure 1b',vals)
+ assert vals==[37.8,34.4,33.6,29.6] and '34.8% down to 29.6%' in p(3)
+assert all(t in p(6) for t in ['33.4 IP-TTT','33.6 Select-TTT','39.55 IP-TTT','38.90 Select-TTT','39.55 to 38.90'])
+

@@ -7,7 +7,7 @@ pdf=Path(sys.argv[1]) if len(sys.argv)>1 else Path(__file__).resolve().parents[1
 assert hashlib.sha256(pdf.read_bytes()).hexdigest()=='7e70a86c6ef01168d43c7d2a965094f45103d5d87aa648a98f62f98894b0a860'
 with fitz.open(pdf) as doc:
     assert len(doc)==12
-    text={n:' '.join(doc[n-1].get_text().split()) for n in [1, 7, 8, 9]}
+    text={n:' '.join(doc[n-1].get_text().split()) for n in [1, 6, 7, 8, 9]}
 def p(n):return text[n]
 assert 'Huawei' in p(1)
 print('R261101936 PDF verified')
@@ -28,3 +28,5 @@ for j in range(14):
     if j==6:assert counts==[[113],[118],[77],[511]]
     if j==8:assert counts==[[123],[105],[77],[516]]
 assert bad==[3,4,5,7,8,9,14]
+
+assert '(a) Mutiple Buffer (b) Multiple Buffer' in p(6)

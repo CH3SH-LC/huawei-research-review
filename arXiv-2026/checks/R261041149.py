@@ -7,7 +7,7 @@ pdf=Path(sys.argv[1]) if len(sys.argv)>1 else Path(__file__).resolve().parents[1
 assert hashlib.sha256(pdf.read_bytes()).hexdigest()=='07a9a79d2b961ec5cee70c52c923e68b8507920daaa42387c565a5ac9942d400'
 with fitz.open(pdf) as doc:
     assert len(doc)==20
-    text={n:' '.join(doc[n-1].get_text().split()) for n in [1, 4, 11, 12]}
+    text={n:' '.join(doc[n-1].get_text().split()) for n in [1, 4, 5, 6, 11, 12]}
 def p(n):return text[n]
 assert 'Huawei' in p(1)
 print('R261041149 PDF verified')
@@ -33,3 +33,8 @@ b=0
 v=1
 assert (b+v*(1-rho))/(b+2*v*(1-rho))==lam
 print('zero separation, rho, quadratic coefficients, unique optimum:',b,rho,A,B,C,lam)
+
+
+assert 'three frontier API models' in p(5) and 'four frontier API judges' in p(6)
+assert 'a single zero-shot run' in p(6) and '10-run means' in p(6)
+
