@@ -10,8 +10,8 @@
 
 | 版本说明 | I | II | III | 合计 |
 |---|---:|---:|---:|---:|
-| 其他署名预印本 | 5 | 183 | 47 | 235 |
-| 全部 | 5 | 183 | 47 | 235 |
+| 其他署名预印本 | 6 | 191 | 47 | 244 |
+| 全部 | 6 | 191 | 47 | 244 |
 
 I · 主要结论须修正或补充条件
 
@@ -24,6 +24,7 @@ III · 标注、引文或排印问题
 | 层级 | 署名稿与报告 | 可核实问题 | 材料 |
 |---|---|---|---|
 | I | [Analytical Provisioning for Attention-FFN Disaggregated LLM Serving under Stochastic Workloads](reports/R260121351.md)<br>2601.21351v4 | r = 24 时，论文的高斯修正无法解释图 3 的吞吐差距 | [PDF](papers/R260121351.pdf) · [核验](checks/R260121351.py) |
+| I | [HiFA4: Training-Free 4-bit FlashAttention on Ascend HIF4 NPUs for LLM Inference](reports/R260704302.md)<br>2607.04302v1 | 摘要所称恢复 37.5% 的分母与四项准确率不符 | [PDF](papers/R260704302.pdf) · [核验](checks/R260704302.py) |
 | I | [PUe: Biased Positive-Unlabeled Learning Enhancement by Causal Inference](reports/R260713428.md)<br>2607.13428v1 | PUe 的归一化偏差界与定理 1 的概率界在同一个十样本例子中失效 | [PDF](papers/R260713428.pdf) · [核验](checks/R260713428.py) |
 | I | [Tensor Network Moral Graph Recovery of Discrete Probability Distributions](reports/R260909258.md)<br>2609.09258v1 | 精确表示可以任意降低惩罚，附录 B 所取的最小值未必存在 | [PDF](papers/R260909258.pdf) · [核验](checks/R260909258.py) |
 | I | [DCRL: Decoupling and Coupling Reinforcement Learning via Policy-Reward Manifold Alignment](reports/R260927572.md)<br>2609.27572v1 | 定理 3.3 从提示变化推到策略与奖励分布之差，缺少一个等式 | [PDF](papers/R260927572.pdf) · [核验](checks/R260927572.py) |
@@ -98,6 +99,8 @@ III · 标注、引文或排印问题
 | II | [HPO: Hysteretic Policy Optimization for Stable and Efficient Training under Sparse-Reward Regime](reports/R260530201.md)<br>2605.30201v1 | 一组中间对照无法分别隔离三项改动 | [PDF](papers/R260530201.pdf) · [核验](checks/R260530201.py) |
 | II | [TunerDiT: Training-free Progressive Steering of Diffusion Transformer for Consistent Multi-Event Video Generation](reports/R260531590.md)<br>2605.31590v1 | 表 1b 的人评人数分别写成 18 和 14，另有一处指标名混用 | [PDF](papers/R260531590.pdf) · [核验](checks/R260531590.py) |
 | II | [What Makes Interaction Trajectories Effective for Training Terminal Agents?](reports/R260603461.md)<br>2606.03461v1 | 表 24 所列四类合计比标称总数少 558 条，另有两处效果量不一致 | [PDF](papers/R260603461.pdf) · [核验](checks/R260603461.py) |
+| II | [Beyond the Literal: Decomposing Pragmatic Intent in Multimodal Meme Understanding](reports/R260603604.md)<br>2606.03604v1 | Qwen3-VL-8B 在三个任务的全量 ROUGE-L 前后不同 | [PDF](papers/R260603604.pdf) · [核验](checks/R260603604.py) |
+| II | [MADE: Beyond Scoring via a Multilingual Agentic Diagnosing Engine for Fine-Grained Evaluation Insights](reports/R260607020.md)<br>2606.07020v1 | 表 16 的 genericagent 质量时间指数应约为 0.30 | [PDF](papers/R260607020.pdf) · [核验](checks/R260607020.py) |
 | II | [IEA: Amateur-Friendly Conversational Image Editing Agent via Three Stages of Multitask Alignment](reports/R260608016.md)<br>2606.08016v1 | 表 2 的四个负值超出工具有效性奖励的范围 | [PDF](papers/R260608016.pdf) · [核验](checks/R260608016.py) |
 | II | [AlloSpatial: Agentic Harness Framework for Spatial Reasoning in Foundation Models](reports/R260608952.md)<br>2606.08952v1 | MindCube 表中 Think3D 的总分高于全部分项，与计入 BLINK 的跨基准均分一致 | [PDF](papers/R260608952.pdf) · [核验](checks/R260608952.py) |
 | II | [FlashTTS: Fast Streaming TTS with MTP Acceleration and X-pred Mean Flow Distillation](reports/R260609141.md)<br>2606.09141v2 | 正文称逐项报告 95% 置信区间，表 1 仅列 CMOS 点估计 | [PDF](papers/R260609141.pdf) · [核验](checks/R260609141.py) |
@@ -106,9 +109,12 @@ III · 标注、引文或排印问题
 | II | [OmniOPSD: Rationale-Privileged On-Policy Self-Distillation for Affective Computing](reports/R260615920.md)<br>2606.15920v3 | 表 1 的 OPPO 九项均分与列出的分数不符 | [PDF](papers/R260615920.pdf) · [核验](checks/R260615920.py) |
 | II | [Training-free sparse attention based on cumulative energy filtering](reports/R260616317.md)<br>2606.16317v1 | 表 2 在 λ=−8 时有三项降幅超过 5 个百分点，正文却说各项损失都低于 5% | [PDF](papers/R260616317.pdf) · [核验](checks/R260616317.py) |
 | II | [STAR-NT: Spatiotemporal Acceleration of Real-Time Neural Transparency Rendering](reports/R260616747.md)<br>2606.16747v1 | 结论写旧款硬件最高加速 64%，表 2 的 Hairball 帧时间却缩短约 76% | [PDF](papers/R260616747.pdf) · [核验](checks/R260616747.py) |
+| II | [ChLogic: Evaluating Robustness of Logical Reasoning in Chinese Expressions](reports/R260617905.md)<br>2606.17905v1 | 按模板数汇总，Qwen3-14B 的口语与扰动中文准确率排序反转 | [PDF](papers/R260617905.pdf) · [核验](checks/R260617905.py) |
 | II | [Reasoning as Intersection: Consensus-Frame Alignment for Visual Focus in Video-MLLMs](reports/R260618441.md)<br>2606.18441v1 | 图 3 的帧集合和权重算不出右侧的先验概率 | [PDF](papers/R260618441.pdf) · [核验](checks/R260618441.py) |
 | II | [Score Approximation for Diffusion Models on Arbitrary Low-Dimensional Structures](reports/R260619894.md)<br>2606.19894v2 | 附录的采样规则得不到两组各 16,384 个原子 | [PDF](papers/R260619894.pdf) · [核验](checks/R260619894.py) |
+| II | [Towards Fast Domain Adaptation and Fine-Grained User Simulation for Evaluating Conversational Recommender Systems](reports/R260622803.md)<br>2606.22803v2 | 4o-mini 比较优化提示与初始提示时，六个维度的胜平负均合计 105.25 | [PDF](papers/R260622803.pdf) · [核验](checks/R260622803.py) |
 | II | [R$^2$-Searcher: Calibrating Retrieval and Reasoning Boundaries for Agentic Search](reports/R260628566.md)<br>2606.28566v1 | 表 1 的两行平均 F1 不相容，图 4(d) 的相对增幅也与正文不同 | [PDF](papers/R260628566.pdf) · [核验](checks/R260628566.py) |
+| II | [Beyond Uniform Experts: Cost-Aware Expert Execution for Efficient Multi-Device MoE Inference](reports/R260629982.md)<br>2606.29982v1 | 表 II 同列的四个首词延迟降幅都换了分母 | [PDF](papers/R260629982.pdf) · [核验](checks/R260629982.py) |
 | II | [MEPA: Multi-Scale Representation Alignment for Visual Autoregressive Modeling with Mixture of Experts](reports/R260700371.md)<br>2607.00371v1 | 式（4）把概率相加，式（6）与（10）会漏掉选中的专家 | [PDF](papers/R260700371.pdf) · [核验](checks/R260700371.py) |
 | II | [HAPS as a Hypercell: Enabling Coverage and Capacity Carrier Shutdown in Cellular Networks](reports/R260706072.md)<br>2607.06072v2 | 低流量时 HAPS-NH 的均衡方案降幅高于激进方案，与正文排序不符 | [PDF](papers/R260706072.pdf) · [核验](checks/R260706072.py) |
 | II | [UBEP: Re-architecting Expert Parallelism Communication Library for Production Superpods](reports/R260706202.md)<br>2607.06202v2 | 算法 1 在只剩一个候选专家时仍可反复进入同一状态 | [PDF](papers/R260706202.pdf) · [核验](checks/R260706202.py) |
@@ -198,8 +204,11 @@ III · 标注、引文或排印问题
 | II | [O$^2$PD: Overlap-Gated On-Policy Distillation on Reliable Prefix](reports/R261107731.md)<br>2611.07731v1 | ESR 在第二组低于 OPD，算法 1 也漏掉了前缀损失的累加 | [PDF](papers/R261107731.pdf) · [核验](checks/R261107731.py) |
 | II | [QRAE: Query-Relevant Attention Entropy for Context Compression in DeepSearch Agents](reports/R261107976.md)<br>2611.07976v2 | 表 1 五项基线成功率无法按公开题数和单次判分口径舍入得到 | [PDF](papers/R261107976.pdf) · [核验](checks/R261107976.py) |
 | II | [Where Autonomy Belongs: A Separation of Powers for Agentic Program Evolution](reports/R261115309.md)<br>2611.15309v2 | 表 11 两组样本标准差低于三次运行所允许的下界 | [PDF](papers/R261115309.pdf) · [核验](checks/R261115309.py) |
+| II | [HIMX: mixed-format matrix multiplication based on customized HIFLOAT4 representations](reports/R261118641.md)<br>2611.18641v1 | 按图 5(b) 直接左移可得到 12，超过 S3P2 的正数范围 | [PDF](papers/R261118641.pdf) · [核验](checks/R261118641.py) |
+| II | [Augmenting Pretrained Language Models with N-gram Embeddings through Incremental Training](reports/R261120415.md)<br>2611.20415v1 | 把全部 n 元词序列计成了不重复的无序组合 | [PDF](papers/R261120415.pdf) · [核验](checks/R261120415.py) |
 | II | [RegimeCouncil: Paired-Evidence Routing For Memory Conflict Governance In LLM Agents](reports/R261122113.md)<br>2611.22113v4 | 正文给出的刷新间隔增益范围漏掉两轮刷新时的结果 | [PDF](papers/R261122113.pdf) · [核验](checks/R261122113.py) |
 | II | [Context Has a Price: Adding and Removing Context for LLM Coding Agents under Prefix Caching](reports/R261122238.md)<br>2611.22238v2 | KFET-1 的 3.8 个百分点对应 XR 基线，六种计费下的成本区间还漏了两列 | [PDF](papers/R261122238.pdf) · [核验](checks/R261122238.py) |
+| II | [How well does graph superoptimization transfer? Adapting tensor-graph superoptimizer to a Triton-based NPU](reports/R261122844.md)<br>2611.22844v1 | 表 1 把两类生成的对照实现也列在 Manual 栏 | [PDF](papers/R261122844.pdf) · [核验](checks/R261122844.py) |
 | II | [Optimize the Cob, Then the Kernel: Optimizing Beam Search for Generative Recommendation Inference](reports/R261123339.md)<br>2611.23339v2 | 表 I(e) 的端到端时延比分项之和多 0.8 毫秒 | [PDF](papers/R261123339.pdf) · [核验](checks/R261123339.py) |
 | II | [From Rewarding What Models Say to How They Think: Attention Process Reward Model for LLM Reinforcement Learning](reports/R261130627.md)<br>2611.30627v1 | 表 7 对注意力建模增益的说明混用了两行结果 | [PDF](papers/R261130627.pdf) · [核验](checks/R261130627.py) |
 | II | [From Memory Access to Evidence Sufficiency: Diagnosing and Addressing Demand--Evidence Misalignment](reports/R261132088.md)<br>2611.32088v1 | 图 4 的 189 项未覆盖需求不足以分给 221 道未完全覆盖的题 | [PDF](papers/R261132088.pdf) · [核验](checks/R261132088.py) |

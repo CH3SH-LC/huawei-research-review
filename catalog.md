@@ -8,9 +8,9 @@ For ICLR 2027, 49 public manuscripts list a Huawei affiliation and specify the c
 
 ## 怎么查 / Using the catalogue
 
-[总表](catalog.csv)把 ICLR 2027 放在最前面。可按题名、编号或 SHA-256 查找原文、双语报告、复算方法和来源。每个文件只占一行，合计 847 个核查对象。相同研究的不同版本可能各占一行。工作组材料单列。此表不能用来推算问题率或认定学术不端。
+[总表](catalog.csv)把 ICLR 2027 放在最前面。可按题名、编号或 SHA-256 查找原文、双语报告、复算方法和来源。每个文件只占一行，合计 856 个核查对象。相同研究的不同版本可能各占一行。工作组材料单列。此表不能用来推算问题率或认定学术不端。
 
-[Search](catalog.csv) by title, ID or SHA-256 for the PDF, report in both languages, checks and sources. ICLR 2027 appears first. The 847 entries count distinct files selected for review with a documented finding. Different versions of one work can occupy several rows. Working group records are marked separately. This table cannot establish a prevalence rate or misconduct.
+[Search](catalog.csv) by title, ID or SHA-256 for the PDF, report in both languages, checks and sources. ICLR 2027 appears first. The 856 entries count distinct files selected for review with a documented finding. Different versions of one work can occupy several rows. Working group records are marked separately. This table cannot establish a prevalence rate or misconduct.
 
 ## 同一文件的补充核查 / Additional checks on the same files
 
@@ -27,7 +27,7 @@ For ICLR 2027, 49 public manuscripts list a Huawei affiliation and specify the c
 | 类别 / Scope | 原件 / Files |
 |---|---:|
 | 企业期刊 / Corporate publication | 2 |
-| 作者稿 / Author manuscript | 255 |
+| 作者稿 / Author manuscript | 264 |
 | 出版记录 / Publication index | 531 |
 | 单列版本 / Separate versions | 52 |
 | 工作组文件 / Working group record | 4 |
@@ -35,9 +35,9 @@ For ICLR 2027, 49 public manuscripts list a Huawei affiliation and specify the c
 
 在同版重合时，总表以合并了交叉核验的作者稿为入口。2026 年会议、期刊及其他版本的原有分组保留各自口径。 / For overlaps, the catalogue uses the author manuscript review with links to the other checks. Venue and version indexes retain their own scope.
 
-各组 papers 和 originals 目录共 858 条 PDF 路径，按文件内容去重为 855 份。下列 8 份不另计一项，包括同组修订、证明出处和对猜想的讨论。猜想遇到反例不等于论文有误。
+各组 papers 和 originals 目录共 867 条 PDF 路径，按文件内容去重为 864 份。下列 8 份不另计一项，包括同组修订、证明出处和对猜想的讨论。猜想遇到反例不等于论文有误。
 
-The papers and originals directories contain 858 paths and 855 distinct PDFs. The 8 items below are retained as revisions, proof sources or discussions. A counterexample to a conjecture alone does not count as a paper error.
+The papers and originals directories contain 867 paths and 864 distinct PDFs. The 8 items below are retained as revisions, proof sources or discussions. A counterexample to a conjecture alone does not count as a paper error.
 
 | 用途 / Use | 存档 / Archive | 来源 / Source |
 |---|---|---|
