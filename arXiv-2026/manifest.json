@@ -4998,6 +4998,154 @@
   "retrieval_url": "https://export.arxiv.org/pdf/2607.06202"
  },
  {
+  "id": "R260712656",
+  "uid": "H6129AE2F13918E",
+  "venue": "arXiv",
+  "title": "SpeedyGS: Content-Aware 3D Gaussian Splatting Compression via Two-Stage Optimization",
+  "authors": "Junteng Zhang; Tong Chen; Yuxin Zhao; Yibo Shi; Jing Wang; Zhan Ma",
+  "doi": "10.48550/arxiv.2607.12656",
+  "record": "https://arxiv.org/abs/2607.12656v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2607.12656v1",
+  "source": "https://export.arxiv.org/pdf/2607.12656",
+  "obtained": "2026-12-26T19:41:14+00:00",
+  "sha256": "55526e5597c1d9a95e571e73469707020c6b5e37bdb31ba14dfdc9f06a19e58d",
+  "pages": 20,
+  "size": 16427387,
+  "tier": 2,
+  "review": "reports/R260712656.md",
+  "paper": "papers/R260712656.pdf",
+  "check": "checks/R260712656.py",
+  "clips": [
+   {
+    "file": "evidence/R260712656/01-p1.png",
+    "page": 1,
+    "box": [
+     41.0,
+     76.0,
+     572.0,
+     251.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260712656/02-p6.png",
+    "page": 6,
+    "box": [
+     306.0,
+     554.0,
+     574.0,
+     655.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260712656/03-p7.png",
+    "page": 7,
+    "box": [
+     42.0,
+     80.0,
+     574.0,
+     337.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260712656/04-p16.png",
+    "page": 16,
+    "box": [
+     45.0,
+     82.0,
+     571.0,
+     161.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260712656/05-p16.png",
+    "page": 16,
+    "box": [
+     45.0,
+     433.0,
+     571.0,
+     506.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260712656/06-p18.png",
+    "page": 18,
+    "box": [
+     43.0,
+     77.0,
+     574.0,
+     156.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260712656/07-p18.png",
+    "page": 18,
+    "box": [
+     43.0,
+     512.0,
+     574.0,
+     643.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2607.12656v1",
+    "https://arxiv.org/abs/2607.12656v1"
+   ]
+  ],
+  "zh": {
+   "heading": "Ours-Fast 的高码率大小分别写成 7.03 和 7.23 MB",
+   "aff": "第 1 页 Yuxin Zhao、Yibo Shi 和 Jing Wang 均署名 Huawei Technologies，北京。",
+   "where": "arXiv 2607.12656v1 第 6 页右栏的压缩倍数，第 7 页表 1，第 16 页表 6 的 Mip-NeRF360 列和第 18 页表 7 的 λ = 2.5 × 10⁻⁵ 分组。",
+   "finding": "表 1 将本方法的高码率点指定为 λ = 2.5 × 10⁻⁵，Ours-Fast 的大小为 7.03 MB。表 6 同数据集的 Ours-Fast (high-rate) 以及表 7 对应参数组的 Fast 平均值均为 7.23 MB。表 1 和表 7 的 Fast 训练与解码时间都为 538 秒和 2.14 秒。",
+   "method": "在表 7 最后一组的 Size 下只取中间的 Fast 列。从 bicycle 至 treehill 依次为 9.01、4.30、4.54、8.49、11.71、5.84、3.08、10.15、7.97 MB。总计 65.09 MB，除以 9 得 7.2322… MB。即便每项上下浮动 0.005 MB，均值也无法舍入到 7.03 MB。",
+   "effect": "用表中同一 3DGS 基准 744.70 MB 分别相除，7.03 对应约 105.93 倍，与第 6 页约 106 倍相符。7.23 对应约 103.00 倍。两处给出的压缩幅度不同。",
+   "limits": "结论限于 v1 中相同数据集、变体和码率标签下的两组汇总。未核验原始文件，也无法判断是否另有独立运行或计量口径。两组数据都支持显著压缩。"
+  },
+  "en": {
+   "heading": "Ours-Fast at the high-rate setting is listed at both 7.03 and 7.23 MB",
+   "aff": "Page 1 lists Yuxin Zhao, Yibo Shi and Jing Wang with Huawei Technologies in Beijing.",
+   "where": "arXiv 2607.12656v1, compression ratios on page 6, Table 1 on page 7, the Mip-NeRF360 block of Table 6 on page 16 and the λ = 2.5 × 10⁻⁵ block of Table 7 on page 18.",
+   "finding": "Table 1 specifies λ = 2.5 × 10⁻⁵ as the high-rate setting and gives Ours-Fast a size of 7.03 MB. For the same dataset, Table 6 lists Ours-Fast (high-rate) at 7.23 MB and Table 7 gives Fast the same 7.23 MB average at that λ. Tables 1 and 7 agree on 538 seconds for training and 2.14 seconds for decoding.",
+   "method": "Use the middle Size column, Fast, in the final block of Table 7. From bicycle to treehill the values are 9.01, 4.30, 4.54, 8.49, 11.71, 5.84, 3.08, 10.15 and 7.97 MB. Their sum is 65.09 MB and their mean is 7.2322… MB. Even ±0.005 MB per entry cannot bring that mean into the rounding interval for 7.03 MB.",
+   "effect": "Dividing the same 744.70 MB 3DGS baseline by 7.03 gives 105.93×, consistent with the approximately 106× stated on page 6. Dividing by 7.23 gives 103.00×. The two summaries imply different compression ratios.",
+   "limits": "This finding concerns the summaries under the same dataset, variant and rate labels in v1. The underlying files were unavailable for this check. Separate runs or accounting conventions cannot be ruled out. Both values support substantial compression."
+  },
+  "version": "2607.12656v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2607.12656"
+ },
+ {
   "id": "R260714989",
   "uid": "ARXIV2607.14989",
   "venue": "arXiv",
@@ -5552,6 +5700,112 @@
   "retrieval_url": "https://export.arxiv.org/pdf/2607.19223"
  },
  {
+  "id": "R260721291",
+  "uid": "HB5292F7B827ACD",
+  "venue": "arXiv",
+  "title": "Adaptive Depth Sparse Framework: Similarity-Driven Resource Allocation for Pre-Trained LLMs",
+  "authors": "Yidu Wu; Xiang Wang; Kejie Zhao; Zhangchi Wang; Qinghai Guo; Xiaoying Tang",
+  "doi": "10.48550/arxiv.2607.21291",
+  "record": "https://arxiv.org/abs/2607.21291v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2607.21291v1",
+  "source": "https://export.arxiv.org/pdf/2607.21291",
+  "obtained": "2026-12-26T19:39:35+00:00",
+  "sha256": "ff1f75ac60c0c600c3a8f193cb159242c43e6708648987b3eebcfb223b4ca291",
+  "pages": 12,
+  "size": 592689,
+  "tier": 2,
+  "review": "reports/R260721291.md",
+  "paper": "papers/R260721291.pdf",
+  "check": "checks/R260721291.py",
+  "clips": [
+   {
+    "file": "evidence/R260721291/01-p1.png",
+    "page": 1,
+    "box": [
+     101.0,
+     90.0,
+     511.0,
+     302.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260721291/02-p2.png",
+    "page": 2,
+    "box": [
+     108.0,
+     119.0,
+     506.0,
+     203.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260721291/03-p7.png",
+    "page": 7,
+    "box": [
+     108.0,
+     490.0,
+     506.0,
+     600.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260721291/04-p9.png",
+    "page": 9,
+    "box": [
+     108.0,
+     134.0,
+     506.0,
+     356.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2607.21291v1",
+    "https://arxiv.org/abs/2607.21291v1"
+   ]
+  ],
+  "zh": {
+   "heading": "保留率为 90% 时，表 2 的最低困惑度属于 DLO",
+   "aff": "第 1 页 Xiang Wang 和 Qinghai Guo 的上标 2 对应 ACS Lab, Huawei Technologies Co., Ltd., Shenzhen, China。",
+   "where": "arXiv 2607.21291v1 第 2 页引言，第 7 页第 4.2 节 Experiments on GPT-Neox 段，第 9 页表 2。",
+   "finding": "作者在引言中明确把 DLO 归入深度稀疏方法。第 4.2 节比较 MoD、D-LLM 和 DLO 后称 AdaDSF 在每档压缩水平上都取得稀疏方法中最低的 PPL。表 2 的 90% 保留率组却将 DLO 的 18.3 加粗，AdaDSF 为 18.5。",
+   "method": "在同一保留率内比较 Wikitext103 PPL，表头向下箭头表示越低越好。90% 组另两项为 19.9 和 1955.3。18.5 与 18.3 相差 0.2，各自允许 0.05 的取整误差也不会改变次序。80% 和 70% 两组的最低值分别为 AdaDSF 的 18.9 和 19.9。",
+   "effect": "“每档最低”应限于有数据支持的档位。90% 档 AdaDSF 的归一化 FLOPs 为 0.886，低于 DLO 的 1.110，这一计算量优势仍成立。",
+   "limits": "DLO 在该档的 FLOPs 高于稠密基线 1.000。如果另设 FLOPs 必须低于稠密基线的筛选条件，AdaDSF 在该子集中最低。文中该句以稀疏方法和保留率界定比较，未写出这个筛选条件。只核 v1 的表述范围。"
+  },
+  "en": {
+   "heading": "DLO has the lowest perplexity at 90% retention in Table 2",
+   "aff": "On page 1, superscript 2 links Xiang Wang and Qinghai Guo to ACS Lab, Huawei Technologies Co., Ltd., Shenzhen, China.",
+   "where": "arXiv 2607.21291v1, introduction on page 2, the Experiments on GPT-Neox paragraph in Section 4.2 on page 7, and Table 2 on page 9.",
+   "finding": "The introduction explicitly classifies DLO as a depth-sparse method. Section 4.2 compares AdaDSF with MoD, D-LLM and DLO and says it achieves the lowest perplexity among sparse methods at every compression level. At 90% retention, Table 2 bolds DLO at 18.3 while AdaDSF scores 18.5.",
+   "method": "Compare Wikitext103 PPL within each retention group, following the downward arrow. The other two scores at 90% are 19.9 and 1955.3. A difference of 0.2 between 18.5 and 18.3 survives rounding of ±0.05 per entry. AdaDSF does have the lowest PPL at 80% and 70%, with 18.9 and 19.9 respectively.",
+   "effect": "The claim needs a qualification at 90% retention. AdaDSF still uses fewer normalized FLOPs at this level, 0.886 versus 1.110 for DLO.",
+   "limits": "DLO exceeds the dense baseline of 1.000 FLOPs here. If restricted to methods below the dense compute cost, AdaDSF would lead this subset. The sentence in v1 compares sparse methods by retention level without stating such a cutoff."
+  },
+  "version": "2607.21291v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2607.21291"
+ },
+ {
   "id": "R260724062",
   "uid": "H17F1EA79C76D82",
   "venue": "arXiv",
@@ -6010,6 +6264,98 @@
   "attestation_zh": "公开署名稿",
   "attestation_en": "author manuscript",
   "retrieval_url": "https://export.arxiv.org/pdf/2608.07088"
+ },
+ {
+  "id": "R260807581",
+  "uid": "HEC2089C757C22F",
+  "venue": "arXiv",
+  "title": "Multi-Branch Policy Optimization for Multimodal Large Language Models",
+  "authors": "Shuai Lyu; Yuning Gong; Ruiling Gao; Xiaoran Shang; Zhonghong Ou; Ping Zong; Yifan Zhu; Yuan Sun; Yang Qin; Peng Hu",
+  "doi": "10.48550/arxiv.2608.07581",
+  "record": "https://arxiv.org/abs/2608.07581v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2608.07581v1",
+  "source": "https://export.arxiv.org/pdf/2608.07581",
+  "obtained": "2026-12-26T19:37:57+00:00",
+  "sha256": "c9650e9f3da4d9df63a4dcd973e3a3570edd0efdf4b88bf4d944f3429b5c9d90",
+  "pages": 10,
+  "size": 1612611,
+  "tier": 2,
+  "review": "reports/R260807581.md",
+  "paper": "papers/R260807581.pdf",
+  "check": "checks/R260807581.py",
+  "clips": [
+   {
+    "file": "evidence/R260807581/01-p1.png",
+    "page": 1,
+    "box": [
+     41.0,
+     66.0,
+     574.0,
+     319.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260807581/02-p5.png",
+    "page": 5,
+    "box": [
+     310.0,
+     617.0,
+     565.0,
+     722.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260807581/03-p6.png",
+    "page": 6,
+    "box": [
+     42.0,
+     413.0,
+     571.0,
+     572.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2608.07581v1",
+    "https://arxiv.org/abs/2608.07581v1"
+   ]
+  ],
+  "zh": {
+   "heading": "表 2、表 3 各有一项未领先，另有一处增幅与分数不符",
+   "aff": "第 1 页 Yang Qin 的署名单位为 Huawei Technologies Ltd.。",
+   "where": "arXiv 2608.07581v1 第 5 页右栏 Performance Comparison with RL Methods 段，第 6 页表 2、表 3。",
+   "finding": "正文称 MBPO 在两个数据集所报的所有指标上都优于 GRPO、DAPO 和 GSPO。表 2 的 Geo3K、Qwen-7B 组，Math Avg. 为 53.79，低于 GSPO 的 53.89。表 3 的 K12、Qwen-3B 组，HallBench 为 64.77，低于 DAPO 的 64.88。两表都将对手的较高分加粗。",
+   "method": "固定表号、模型规模和列，再用 Ours 减去同组对手，分别得到 −0.10 和 −0.11。即便两端各允许 0.005 的舍入误差，排序仍相同。另看表 2 的 Qwen-3B 组，Math Avg. 相较 GSPO 从 47.68 增至 49.35，相差 1.67 个百分点，相对增幅约 3.50%。正文的 1.63% 与二者均不符，同句相较 GRPO 的 2.89 则与 49.35−46.46 一致。",
+   "effect": "两个分组各有一项落后，因而“所有指标均领先”的范围过宽。第三处差异影响增幅，未改变该组对 GSPO 的领先方向。",
+   "limits": "仅核对 v1 印出的分数和概括。未评估差异是否具有统计显著性，也不据此推翻其他指标上的提升。"
+  },
+  "en": {
+   "heading": "Two exceptions to the claim of a lead on every metric, plus a gain that does not match Table 2",
+   "aff": "Page 1 lists Yang Qin with Huawei Technologies Ltd.",
+   "where": "arXiv 2608.07581v1, page 5, right column, Performance Comparison with RL Methods, and page 6, Tables 2 and 3.",
+   "finding": "The text says MBPO beats GRPO, DAPO and GSPO across all reported metrics on both datasets. For Qwen-7B on Geo3K, Table 2 gives MBPO a Math Avg. of 53.79 against 53.89 for GSPO. For Qwen-3B on K12, Table 3 gives MBPO a HallBench score of 64.77 against 64.88 for DAPO. Both tables bold the higher competing score.",
+   "method": "Subtract the comparator from Ours within each block and column. The differences of −0.10 and −0.11 remain negative with ±0.005 rounding per score. In the Qwen-3B block of Table 2, Math Avg. rises from 47.68 for GSPO to 49.35 for MBPO. The gain is 1.67 percentage points or about 3.50% relative. Neither matches 1.63% in the text. The adjacent gain of 2.89 over GRPO agrees with 49.35 minus 46.46.",
+   "effect": "The two exceptions rule out a lead on every metric. The third discrepancy affects the size of the advantage over GSPO in that comparison, with its direction unchanged.",
+   "limits": "This check compares the printed scores with the summary in v1. It does not test statistical significance or negate gains on other metrics."
+  },
+  "version": "2608.07581v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2608.07581"
  },
  {
   "id": "R260807726",
@@ -6862,6 +7208,165 @@
   "attestation_zh": "公开署名稿",
   "attestation_en": "author manuscript",
   "retrieval_url": "https://export.arxiv.org/pdf/2609.05576"
+ },
+ {
+  "id": "R260907258",
+  "uid": "HB1EE5564EFED74",
+  "venue": "arXiv",
+  "title": "MV-STRIDE: Enabling MLLMs to Master Multi-View Spatial Reasoning via Hierarchical Capability Modeling",
+  "authors": "Jin Xu; Xiaojian Huang; Zhuodong Luo; Zhihong Zhang; Xin Liu; Jiansheng Wei; Xinzhi Wang; Jie Zhao; Xuejin Chen",
+  "doi": "10.48550/arxiv.2609.07258",
+  "record": "https://arxiv.org/abs/2609.07258v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2609.07258v1",
+  "source": "https://export.arxiv.org/pdf/2609.07258",
+  "obtained": "2026-12-26T19:34:25+00:00",
+  "sha256": "53df983579737a922776d88ff0050627069f7b1de41fba47193f5aa86f18ceb4",
+  "pages": 49,
+  "size": 26910089,
+  "tier": 2,
+  "review": "reports/R260907258.md",
+  "paper": "papers/R260907258.pdf",
+  "check": "checks/R260907258.py",
+  "clips": [
+   {
+    "file": "evidence/R260907258/01-p1.png",
+    "page": 1,
+    "box": [
+     98.0,
+     108.0,
+     528.0,
+     282.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260907258/02-p10.png",
+    "page": 10,
+    "box": [
+     104.0,
+     110.0,
+     512.0,
+     169.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260907258/03-p19.png",
+    "page": 19,
+    "box": [
+     121.0,
+     345.0,
+     496.0,
+     439.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260907258/04-p11.png",
+    "page": 11,
+    "box": [
+     86.0,
+     110.0,
+     529.0,
+     327.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260907258/05-p20.png",
+    "page": 20,
+    "box": [
+     102.0,
+     412.0,
+     517.0,
+     476.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260907258/06-p22.png",
+    "page": 22,
+    "box": [
+     85.0,
+     109.0,
+     529.0,
+     280.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2609.07258v1",
+    "https://arxiv.org/abs/2609.07258v1"
+   ],
+   [
+    "ViewSpatial-Bench · InternVL2.5 (8B)",
+    "https://huggingface.co/datasets/lidingm/ViewSpatial-Bench"
+   ]
+  ],
+  "zh": {
+   "heading": "第二阶段的预热比例在正文和附录相差一倍",
+   "aff": "第 1 页 Xin Liu、Jiansheng Wei 和 Xinzhi Wang 的上标 2 对应 Huawei Noah’s Ark Lab。",
+   "where": "第 10 页首段与第 19 页表 A.1 的 Warmup 列。",
+   "finding": "正文将第一、第二阶段的预热比例同时写为 0.1。表 A.1 的第一阶段为 0.1，第二阶段 Cold-start 为 0.05。",
+   "method": "先按 Stage 2 定位，再核对同一行全局批量为 256。第三阶段两处都为 0.01，排除了把第二阶段读作第三阶段的可能。",
+   "effect": "若按同一总步数计算，正文给出的第二阶段预热时长是表值对应时长的两倍。",
+   "limits": "此处仅核对 v1 的两份配置说明。没有训练日志，无法确定实际使用的值或对成绩的影响。"
+  },
+  "en": {
+   "heading": "The Stage 2 warmup ratios differ by a factor of two",
+   "aff": "On page 1 Xin Liu, Jiansheng Wei and Xinzhi Wang carry marker 2 for Huawei Noah’s Ark Lab.",
+   "where": "Opening paragraph on page 10 and the Warmup column of Table A.1 on page 19.",
+   "finding": "The text assigns 0.1 to both Stage 1 and Stage 2. Table A.1 gives 0.1 for Stage 1 and 0.05 for the Stage 2 cold start.",
+   "method": "Match Stage 2 and confirm the global batch of 256. Both sources specify 0.01 for Stage 3, distinguishing it from Stage 2.",
+   "effect": "At the same total step count, the text specifies twice as long a Stage 2 warmup as the table.",
+   "limits": "This comparison covers the settings reported in v1. Without training logs it cannot identify the value used or its effect on the results."
+  },
+  "additional": [
+   {
+    "tier": 3,
+    "zh": {
+     "heading": "ViewSpatial-Bench 的 43.24 在主表与分项表中对应不同版本的 InternVL",
+     "where": "第 11 页表 1 的 VS 列、第 20 页附录 B.1 和第 22 页表 B.3 的 Avg. 列。",
+     "finding": "表 1 将 43.24 列在 InternVL3.5-8B [41] 一行。附录 B.1 将读者指向分项表，但表 B.3 给出 43.24 的行却标为 InternVL2.5-8B [8]，未列 3.5-8B 的分项。",
+     "method": "在表 B.3 按列读出 41.27、49.41、46.79、42.04、32.85。对照 ViewSpatial-Bench 数据集页的 InternVL2.5 (8B) 行，按指标名称对齐，交换相机视角的前两项并略去两个分组均值，五项和总分全部相符。",
+     "effect": "按主表的模型名，读者无法在指定附录中找到相应分项。若按 43.24 查行，则会切换到另一版模型和另一条引文。",
+     "limits": "不同模型可以同分。这里仅记录附录与主表的标签不对应，不判定 3.5-8B 的真实成绩，也不替作者修改总分。"
+    },
+    "en": {
+     "heading": "The main and detailed tables label the 43.24 ViewSpatial-Bench score with different InternVL versions",
+     "where": "Page 11, Table 1, VS column. Page 20, Appendix B.1. Page 22, Table B.3, Avg. column.",
+     "finding": "Table 1 gives 43.24 for InternVL3.5-8B [41]. Appendix B.1 directs readers to the detailed tables. The row with 43.24 in Table B.3 is labeled InternVL2.5-8B [8]. There is no breakdown for 3.5-8B.",
+     "method": "The five values in Table B.3 are 41.27, 49.41, 46.79, 42.04 and 32.85. Match the column names to the InternVL2.5 (8B) row on the ViewSpatial-Bench dataset page. Reversing the two camera columns and omitting the two subgroup averages yields the same five values and overall score.",
+     "effect": "Looking up the model by name in the specified appendix fails to recover its breakdown. Looking up 43.24 leads to a different version and citation.",
+     "limits": "Two models may receive identical scores. The discrepancy is limited to the labels and missing correspondence. It does not establish the true 3.5-8B score or justify revising the total."
+    }
+   }
+  ],
+  "version": "2609.07258v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2609.07258"
  },
  {
   "id": "R260915820",
@@ -7993,6 +8498,170 @@
   "attestation_zh": "公开署名稿",
   "attestation_en": "author manuscript",
   "retrieval_url": "https://arxiv.org/pdf/2609.38536v1"
+ },
+ {
+  "id": "R260939494",
+  "uid": "HEE7FBD76194360",
+  "venue": "arXiv",
+  "title": "Disentangling Self-Distillation: Measuring and Modeling Acquisition and Retention",
+  "authors": "Luis Zuin; Alexis Huet; Dario Rossi; Zied Ben Houidi",
+  "doi": "10.48550/arxiv.2609.39494",
+  "record": "https://arxiv.org/abs/2609.39494v2",
+  "publisher_pdf": "https://arxiv.org/pdf/2609.39494v2",
+  "source": "https://export.arxiv.org/pdf/2609.39494",
+  "obtained": "2026-12-26T19:31:35+00:00",
+  "sha256": "4b6435952be4ee82e79557dfde28e8402b03e207c6df6bf2ab1f2922b3285213",
+  "pages": 43,
+  "size": 1065429,
+  "tier": 2,
+  "review": "reports/R260939494.md",
+  "paper": "papers/R260939494.pdf",
+  "check": "checks/R260939494.py",
+  "clips": [
+   {
+    "file": "evidence/R260939494/01-p1.png",
+    "page": 1,
+    "box": [
+     96.0,
+     73.0,
+     516.0,
+     165.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260939494/02-p6.png",
+    "page": 6,
+    "box": [
+     96.0,
+     79.0,
+     516.0,
+     259.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260939494/03-p8.png",
+    "page": 8,
+    "box": [
+     96.0,
+     506.0,
+     516.0,
+     645.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260939494/04-p9.png",
+    "page": 9,
+    "box": [
+     96.0,
+     74.0,
+     516.0,
+     267.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260939494/05-p28.png",
+    "page": 28,
+    "box": [
+     96.0,
+     153.0,
+     516.0,
+     253.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260939494/06-p28.png",
+    "page": 28,
+    "box": [
+     96.0,
+     519.0,
+     516.0,
+     728.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260939494/07-p2.png",
+    "page": 2,
+    "box": [
+     96.0,
+     699.0,
+     516.0,
+     738.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "作者公告的公开检索入口，未取得独立帖子链接 / Indexed author announcement, no permanent post URL",
+    "https://fr.linkedin.com/in/luiszuin/fr"
+   ],
+   [
+    "公告中的原稿短链，未指定版本 / Unversioned preprint link from the announcement",
+    "https://lnkd.in/eJVyicGz"
+   ],
+   [
+    "作者的运行记录读取脚本 / Authors’ run loader",
+    "https://github.com/lhzuin/disentangling_self_distillation/blob/352f0898616e2a8b1b2c24419f25ae133b48d2a6/figures/load_runs.py#L79-L82"
+   ],
+   [
+    "图 2 的横轴如何生成 / Rate selection for Figure 2",
+    "https://github.com/lhzuin/disentangling_self_distillation/blob/352f0898616e2a8b1b2c24419f25ae133b48d2a6/figures/fig2.py#L80-L95"
+   ],
+   [
+    "复核所需的文件 / Required experiment artifacts",
+    "https://github.com/lhzuin/disentangling_self_distillation/blob/352f0898616e2a8b1b2c24419f25ae133b48d2a6/figures/README.md#L24-L28"
+   ]
+  ],
+  "zh": {
+   "heading": "表 3a 的五档更新率没有涵盖图 2a 结论所用的最高档",
+   "aff": "第 1 页 Luis Zuin 等四名作者共列 Huawei Technologies Co., Ltd., Paris, France。",
+   "where": "第 6 页表 3a、第 8 页第 6.2 节、第 9 页图 2a。对照第 28 页第 D.4.1 节、图 9a 和第 2 页脚注 1 的代码链接。",
+   "finding": "表 3a 列出 0、0.02、0.05、0.10、0.25 五档，按 2 × 5 × 2 得出 20 种配置及 1,200 次训练。第 6.2 节说到最高档时，图 2a 中各任务准确率都降到了未训练水平或以下。图中实际还有第六档 0.5。若只看表中最高的 0.25，五条线都在零线上方。读者按表复核，会对这句话得出相反的判断。",
+   "method": "从图 2a 的 PDF 矢量路径读取五条线，每条都有六个横坐标。以纵轴 0 和 1 校准，0.25 处五项归一化增益约为 0.059 至 0.490。到 0.5 时，五条路径才都落到零线或以下。其中一条线在绘图区下沿截断，脚本只用其方向和正负号。图 9a 中完整参考答案的两条实线也延伸到 0.5，提示条件的两条虚线则止于 0.25。作者的读数脚本专门处理 0.5，绘图脚本从筛选后的记录提取更新率。",
+   "effect": "需要说明 0.5 适用于哪些设置、有无计入 1,200 次，以及正文中最高档的取值。额外一档影响对高更新率下表现的解释。图中不同任务在不同位置达到峰值的总体观察仍成立。",
+   "limits": "第 2 页脚注提到全部运行结果。所核代码版本的 figures/README.md 明示未附实验产物，未取得逐次数据。矢量坐标只能复核作图内容。0.5 可能是补充实验，不能把六档直接乘遍整个网格，也不能据此认定总次数有误。"
+  },
+  "en": {
+   "heading": "The five rates in Table 3a omit the upper endpoint used in the discussion of Figure 2a",
+   "aff": "On page 1, Luis Zuin and the other three authors list Huawei Technologies Co., Ltd., Paris, France.",
+   "where": "Table 3a on page 6, Section 6.2 on page 8 and Figure 2a on page 9. Compare Section D.4.1 and Figure 9a on page 28 and the repository in footnote 1 on page 2.",
+   "finding": "Table 3a gives rates of 0, 0.02, 0.05, 0.10 and 0.25. The authors count 2 × 5 × 2 = 20 configurations and 1,200 runs. Section 6.2 says that at the fastest rate every task in Figure 2a is at or below its untrained accuracy. The figure includes a sixth rate, 0.5. At the maximum in the table, 0.25, all five curves are above zero. A reader using the tabulated maximum would reach the opposite conclusion about this endpoint.",
+   "method": "Each of the five PDF paths in Figure 2a has six x coordinates. Calibrating against the zero and one gridlines gives normalized gains of about 0.059 to 0.490 at 0.25. Only at 0.5 are all five paths at or below zero. The plot clips one line at its lower edge, so the check uses only the sign for that endpoint. In Figure 9a the two solid full-reference lines extend to 0.5 and the two dashed hint lines stop at 0.25. The authors’ loader explicitly handles 0.5 and the plotting script derives the rates from filtered records.",
+   "effect": "Readers need the settings in which 0.5 was used, whether those runs enter the total of 1,200 and the value meant by the fastest rate. The discrepancy affects interpretation at high rates. The general observation that the curves peak at different rates across tasks still holds.",
+   "limits": "Footnote 1 mentions all run results. The inspected revision of figures/README.md says that experiment artifacts are absent. Individual runs were unavailable. Path geometry checks the plot only. The sixth rate could be supplementary. There is no basis for multiplying the whole design by six rates or declaring the reported total wrong."
+  },
+  "version": "2609.39494v2",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2609.39494"
  },
  {
   "id": "R261000332",
@@ -9872,6 +10541,126 @@
   "attestation_zh": "公开署名稿",
   "attestation_en": "author manuscript",
   "retrieval_url": "https://export.arxiv.org/pdf/2610.40109"
+ },
+ {
+  "id": "R261041822",
+  "uid": "H45C08F2D44B4C8",
+  "venue": "arXiv",
+  "title": "Trainable Vector Quantization for Large Language Models",
+  "authors": "Anastasiia Prutianova; Alina Bogdanova; Mikhail Shutov; Dmitrii Poimanov; Anatoly Gorkov; Ilia Zharikov",
+  "doi": "10.48550/arxiv.2610.41822",
+  "record": "https://arxiv.org/abs/2610.41822v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2610.41822v1",
+  "source": "https://export.arxiv.org/pdf/2610.41822",
+  "obtained": "2026-12-26T19:22:38+00:00",
+  "sha256": "b0a7d93410e2038a87ce42a2912191cbbe512253c206fb29c40e124d09cb4fe3",
+  "pages": 23,
+  "size": 708234,
+  "tier": 2,
+  "review": "reports/R261041822.md",
+  "paper": "papers/R261041822.pdf",
+  "check": "checks/R261041822.py",
+  "clips": [
+   {
+    "file": "evidence/R261041822/01-p1.png",
+    "page": 1,
+    "box": [
+     94.0,
+     106.0,
+     524.0,
+     238.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261041822/02-p9.png",
+    "page": 9,
+    "box": [
+     94.0,
+     124.0,
+     524.0,
+     253.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261041822/03-p9.png",
+    "page": 9,
+    "box": [
+     94.0,
+     567.0,
+     524.0,
+     666.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261041822/04-p10.png",
+    "page": 10,
+    "box": [
+     94.0,
+     119.0,
+     524.0,
+     208.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261041822/05-p10.png",
+    "page": 10,
+    "box": [
+     94.0,
+     330.0,
+     524.0,
+     470.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2610.41822v1",
+    "https://arxiv.org/abs/2610.41822v1"
+   ]
+  ],
+  "zh": {
+   "heading": "Llama2-70B 上的 QuIP# 配对比较有一处反例",
+   "aff": "第 1 页六名作者共列 Huawei Technologies Co. Ltd.。",
+   "where": "arXiv 2610.41822v1 第 9 页表 1 的表头和 Llama2-70B 分组，第 10 页第 4.2 节首段及列出三组配对的段落。",
+   "finding": "作者将 TVQ+QuIP# 与 QuIP# 列为只改变优化方法的一对，在总结配对结果时使用“consistently outperforms”。按本节明确采用的去掉 HellaSwag 的口径，Llama2-70B 的 QA 平均准确率从 QuIP# 的 70.6 降至 TVQ+QuIP# 的 70.2。该节说这两种基线不提供 HellaSwag 指标，但此处 QuIP# 行实际列了 62.5，QTIP 行才是横线。",
+   "method": "固定 Llama2-70B 和 2.00 bits，依次取 WG、PQ、AE、AC。QuIP# 的四项为 75.9、80.3、77.3、48.7，均值 70.55。TVQ+QuIP# 是 75.5、80.5、76.4、48.4，均值 70.20。即使每个分项允许上下 0.05，差距仍至少 0.25 个百分点。若把 HS 的 62.5 与 62.1 分别加回，两组五项均值为 68.94 和 68.58。",
+   "effect": "若把配对结论用于每个模型和每种量化方案的组合，这一组的变化方向相反。表内另一个配置 TVQ+BasicVQ 的五项均分 69.5 仍高于 QuIP#，不能用它替代同方案配对。",
+   "limits": "第 4.2 节另报跨模型平均增益，且其他行确有缺失的 HS。若“consistently”只概括整体趋势，此处反例不否定该趋势，也不能推翻 Llama3-70B 上的增益。结论限于 v1 的比较范围与所列分项。"
+  },
+  "en": {
+   "heading": "The Llama2-70B QuIP# pair runs counter to the reported advantage",
+   "aff": "The six authors share one affiliation on page 1, Huawei Technologies Co. Ltd.",
+   "where": "arXiv 2610.41822v1, page 9, Table 1, header and Llama2-70B block. See the opening paragraph of Section 4.2 and the three pairwise comparisons on page 10.",
+   "finding": "Section 4.2 identifies TVQ+QuIP# versus QuIP# as a pair differing only in optimization and says TVQ “consistently outperforms” the original strategies. Excluding HellaSwag as specified there, mean QA accuracy for Llama2-70B falls from 70.6 for QuIP# to 70.2 for TVQ+QuIP#. The stated reason for excluding HellaSwag is that the baselines lack that metric. Here QuIP# reports 62.5 and QTIP shows a dash.",
+   "method": "For Llama2-70B at 2.00 bits, average WG, PQ, AE and AC. QuIP# scores 75.9, 80.3, 77.3 and 48.7, averaging 70.55. TVQ+QuIP# scores 75.5, 80.5, 76.4 and 48.4, averaging 70.20. Allowing ±0.05 per entry leaves a gap of at least 0.25 percentage points. Including HS scores of 62.5 and 62.1 yields five-task means of 68.94 and 68.58.",
+   "effect": "The direction reverses for this pair if the claim applies to each model and quantization scheme. TVQ+BasicVQ still scores 69.5 on five tasks, above QuIP#, but changes the scheme in this comparison.",
+   "limits": "Section 4.2 separately reports gains averaged over models. Other rows do lack HS scores. If “consistently” describes a general trend, this exception does not refute that trend or the gains on Llama3-70B. This check concerns the stated scope and printed scores in v1."
+  },
+  "version": "2610.41822v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2610.41822"
  },
  {
   "id": "R261102956",
@@ -12286,6 +13075,126 @@
   "retrieval_url": "https://export.arxiv.org/pdf/2606.07116"
  },
  {
+  "id": "R260628226",
+  "uid": "HAA3B4848044421",
+  "venue": "arXiv",
+  "title": "Exposure Bias Can Alleviate Itself via Directional and Frequency Rectification in Flow Matching",
+  "authors": "Guanbo Huang; Jingjia Mao; Fanding Huang; Fengkai Liu; Xiangyang Luo; Yaoyuan Liang; Jiasheng Lu; Xiaoe Wang; Pei Liu; Ruiliu Fu; Ruqi Huang; Shao-Lun Huang",
+  "doi": "10.48550/arxiv.2606.28226",
+  "record": "https://arxiv.org/abs/2606.28226v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2606.28226v1",
+  "source": "https://export.arxiv.org/pdf/2606.28226",
+  "obtained": "2026-12-26T19:44:04+00:00",
+  "sha256": "3bd7ddcfee1360a662d649abc1a9a1866016f4b7cc59d9baca281850b7e6db13",
+  "pages": 34,
+  "size": 16883008,
+  "tier": 3,
+  "review": "reports/R260628226.md",
+  "paper": "papers/R260628226.pdf",
+  "check": "checks/R260628226.py",
+  "clips": [
+   {
+    "file": "evidence/R260628226/01-p1.png",
+    "page": 1,
+    "box": [
+     107.0,
+     106.0,
+     506.0,
+     244.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260628226/02-p12.png",
+    "page": 12,
+    "box": [
+     116.0,
+     109.0,
+     495.0,
+     268.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260628226/03-p25.png",
+    "page": 25,
+    "box": [
+     114.0,
+     400.0,
+     497.0,
+     486.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260628226/04-p25.png",
+    "page": 25,
+    "box": [
+     114.0,
+     600.0,
+     497.0,
+     655.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260628226/05-p26.png",
+    "page": 26,
+    "box": [
+     114.0,
+     229.0,
+     497.0,
+     359.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2606.28226v1",
+    "https://arxiv.org/abs/2606.28226v1"
+   ]
+  ],
+  "zh": {
+   "heading": "表 10 的训练次数说明没有涵盖 250k 一列",
+   "aff": "第 1 页 Jiasheng Lu、Xiaoe Wang、Pei Liu 和 Ruiliu Fu 等人的上标 2 对应 Central Media Technology Institute, Huawei。",
+   "where": "arXiv 2606.28226v1 第 26 页表 10，对照第 12 页表 1 的 ImageNet-256 分组和第 25 页附录 B.4。",
+   "finding": "表 10 题注统一写模型训练了 500k 次迭代，表头却将两个结果栏分别标成 Ours(250k) 和 Ours(500k)。题注又把 50 NFE 的展开标成训练阶段，表 1 则将 50 NFE 明确列作采样步数。",
+   "method": "在表 10 的 50 步行读取两列 FID 和 IS，分别为 29.81、58.81 和 28.34、58.94。按表 1 题注取斜杠右侧的有 CFG 结果，两组值分别对应训练 250k 和 500k 的 DEFAR。附录 B.4 另称主训练设置模拟一步。",
+   "effect": "题注没有解释第一栏是否取自中间检查点，也没有区分训练时模拟的步数和生成时的采样步数。读者如只按题注记录两栏，就会丢失训练进度的区别。",
+   "limits": "同一训练运行可以在 250k 和 500k 取两个检查点，不能据此断言另做过一次训练。此处只认定 v1 题注范围不完整，不改动分数，也不推定实际训练设置。"
+  },
+  "en": {
+   "heading": "The training description in Table 10 does not account for the 250k column",
+   "aff": "On page 1, superscript 2 links Jiasheng Lu, Xiaoe Wang, Pei Liu and Ruiliu Fu, among others, to Central Media Technology Institute, Huawei.",
+   "where": "arXiv 2606.28226v1, Table 10 on page 26, the ImageNet-256 block of Table 1 on page 12, and Appendix B.4 on page 25.",
+   "finding": "The caption describes a model trained for 500k iterations. The table distinguishes Ours(250k) from Ours(500k). The caption also describes 50 NFEs as an unroll during training, whereas Table 1 specifies 50 NFEs for sampling.",
+   "method": "Read FID and IS at 50 steps in Table 10. The two pairs are 29.81 and 58.81, then 28.34 and 58.94. In Table 1, the entries after the slash denote results with CFG. These pairs match the 250k and 500k DEFAR rows respectively. Appendix B.4 describes a one-step simulation as the main training setting.",
+   "effect": "The caption does not say whether the first column uses an intermediate checkpoint or distinguish the training simulation from the generation budget. Recording both columns solely from the caption would lose the difference in training progress.",
+   "limits": "A single run could supply checkpoints at both 250k and 500k. The finding is limited to incomplete labeling in v1. It does not establish how many runs occurred, change the scores or determine the actual training settings."
+  },
+  "version": "2606.28226v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2606.28226"
+ },
+ {
   "id": "R260630248",
   "uid": "HDCB92729FFBA55",
   "venue": "arXiv",
@@ -12664,32 +13573,32 @@
   "retrieval_url": "https://arxiv.org/pdf/2607.00020v1"
  },
  {
-  "id": "R260907258",
-  "uid": "HB1EE5564EFED74",
+  "id": "R260801178",
+  "uid": "H2FE3BFED1ED87F",
   "venue": "arXiv",
-  "title": "MV-STRIDE: Enabling MLLMs to Master Multi-View Spatial Reasoning via Hierarchical Capability Modeling",
-  "authors": "Jin Xu; Xiaojian Huang; Zhuodong Luo; Zhihong Zhang; Xin Liu; Jiansheng Wei; Xinzhi Wang; Jie Zhao; Xuejin Chen",
-  "doi": "10.48550/arxiv.2609.07258",
-  "record": "https://arxiv.org/abs/2609.07258v1",
-  "publisher_pdf": "https://arxiv.org/pdf/2609.07258v1",
-  "source": "https://export.arxiv.org/pdf/2609.07258",
-  "obtained": "2026-12-26T19:34:25+00:00",
-  "sha256": "53df983579737a922776d88ff0050627069f7b1de41fba47193f5aa86f18ceb4",
-  "pages": 49,
-  "size": 26910089,
+  "title": "DynActiveGS: Active Gaussian Splatting for Dynamic Scene Reconstruction",
+  "authors": "Hongbo Duan; Pengting Luo; Chengzhi Zhao; Yuanhao Chiang; Fangming Liu; Xueqian Wang",
+  "doi": "10.48550/arxiv.2608.01178",
+  "record": "https://arxiv.org/abs/2608.01178v2",
+  "publisher_pdf": "https://arxiv.org/pdf/2608.01178v2",
+  "source": "https://export.arxiv.org/pdf/2608.01178",
+  "obtained": "2026-12-26T19:38:37+00:00",
+  "sha256": "abe76c97a2b342d12ba668f5f5697f46b60a9a3c29e8201c21cc2c3887587937",
+  "pages": 11,
+  "size": 5070780,
   "tier": 3,
-  "review": "reports/R260907258.md",
-  "paper": "papers/R260907258.pdf",
-  "check": "checks/R260907258.py",
+  "review": "reports/R260801178.md",
+  "paper": "papers/R260801178.pdf",
+  "check": "checks/R260801178.py",
   "clips": [
    {
-    "file": "evidence/R260907258/01-p1.png",
+    "file": "evidence/R260801178/01-p1.png",
     "page": 1,
     "box": [
-     98.0,
-     108.0,
-     528.0,
-     282.0
+     43.0,
+     71.0,
+     570.0,
+     191.0
     ],
     "scale": [
      2.2,
@@ -12697,41 +13606,13 @@
     ]
    },
    {
-    "file": "evidence/R260907258/02-p11.png",
-    "page": 11,
+    "file": "evidence/R260801178/02-p5.png",
+    "page": 5,
     "box": [
-     86.0,
-     110.0,
-     529.0,
-     327.0
-    ],
-    "scale": [
-     2.2,
-     2.2
-    ]
-   },
-   {
-    "file": "evidence/R260907258/03-p20.png",
-    "page": 20,
-    "box": [
-     102.0,
-     412.0,
-     517.0,
-     476.0
-    ],
-    "scale": [
-     2.2,
-     2.2
-    ]
-   },
-   {
-    "file": "evidence/R260907258/04-p22.png",
-    "page": 22,
-    "box": [
-     85.0,
-     109.0,
-     529.0,
-     280.0
+     44.0,
+     235.0,
+     306.0,
+     360.0
     ],
     "scale": [
      2.2,
@@ -12741,37 +13622,33 @@
   ],
   "references": [
    [
-    "arXiv 2609.07258v1",
-    "https://arxiv.org/abs/2609.07258v1"
-   ],
-   [
-    "ViewSpatial-Bench · InternVL2.5 (8B)",
-    "https://huggingface.co/datasets/lidingm/ViewSpatial-Bench"
+    "arXiv 2608.01178v2",
+    "https://arxiv.org/abs/2608.01178v2"
    ]
   ],
   "zh": {
-   "heading": "ViewSpatial-Bench 的 43.24 在主表与分项表中对应不同版本的 InternVL",
-   "aff": "第 1 页 Xin Liu、Jiansheng Wei 和 Xinzhi Wang 的上标 2 对应 Huawei Noah’s Ark Lab。",
-   "where": "第 11 页表 1 的 VS 列、第 20 页附录 B.1 和第 22 页表 B.3 的 Avg. 列。",
-   "finding": "表 1 将 43.24 列在 InternVL3.5-8B [41] 一行。附录 B.1 将读者指向分项表，但表 B.3 给出 43.24 的行却标为 InternVL2.5-8B [8]，未列 3.5-8B 的分项。",
-   "method": "在表 B.3 按列读出 41.27、49.41、46.79、42.04、32.85。对照 ViewSpatial-Bench 数据集页的 InternVL2.5 (8B) 行，按指标名称对齐，交换相机视角的前两项并略去两个分组均值，五项和总分全部相符。",
-   "effect": "按主表的模型名，读者无法在指定附录中找到相应分项。若按 43.24 查行，则会切换到另一版模型和另一条引文。",
-   "limits": "不同模型可以同分。这里仅记录附录与主表的标签不对应，不判定 3.5-8B 的真实成绩，也不替作者修改总分。"
+   "heading": "第 5 页指向补充材料的算法号显示为两个问号",
+   "aff": "第 1 页 Pengting Luo 署名 Huawei Technologies Ltd，深圳。",
+   "where": "arXiv 2608.01178v2 第 5 页左栏，第 4 节 Experiments 标题正上方。",
+   "finding": "作者介绍每次探索更新地图、选择目标并执行路径，随后说循环在步数预算耗尽时结束。该句末尾让读者查阅补充材料，却只印出“Algorithm ??”。",
+   "method": "在第 5 页找到“exploration step budget”，顺着该句读至最后一行。原页可见的两个问号与 PDF 文字层一致。",
+   "effect": "读者可从上下文判断应查找探索循环，但不能据此引用直接定位补充材料里的算法编号。",
+   "limits": "仅确认 v2 正文的交叉引用缺号。不判断补充材料中是否有相应算法，也不据此评价算法或实验。"
   },
   "en": {
-   "heading": "The main and detailed tables label the 43.24 ViewSpatial-Bench score with different InternVL versions",
-   "aff": "On page 1 Xin Liu, Jiansheng Wei and Xinzhi Wang carry marker 2 for Huawei Noah’s Ark Lab.",
-   "where": "Page 11, Table 1, VS column. Page 20, Appendix B.1. Page 22, Table B.3, Avg. column.",
-   "finding": "Table 1 gives 43.24 for InternVL3.5-8B [41]. Appendix B.1 directs readers to the detailed tables. The row with 43.24 in Table B.3 is labeled InternVL2.5-8B [8]. There is no breakdown for 3.5-8B.",
-   "method": "The five values in Table B.3 are 41.27, 49.41, 46.79, 42.04 and 32.85. Match the column names to the InternVL2.5 (8B) row on the ViewSpatial-Bench dataset page. Reversing the two camera columns and omitting the two subgroup averages yields the same five values and overall score.",
-   "effect": "Looking up the model by name in the specified appendix fails to recover its breakdown. Looking up 43.24 leads to a different version and citation.",
-   "limits": "Two models may receive identical scores. The discrepancy is limited to the labels and missing correspondence. It does not establish the true 3.5-8B score or justify revising the total."
+   "heading": "The reference to the supplementary algorithm ends in two question marks",
+   "aff": "Page 1 lists Pengting Luo with Huawei Technologies Ltd, Shenzhen.",
+   "where": "arXiv 2608.01178v2, page 5, left column, immediately above Section 4, Experiments.",
+   "finding": "The paragraph describes updating the map, selecting a target and executing a path until the exploration step budget is exhausted. Its reference to the supplementary material reads “Algorithm ??”.",
+   "method": "Find “exploration step budget” and read to the end of the sentence. The two visible question marks match the PDF text layer.",
+   "effect": "The context identifies the exploration loop, but the reference gives readers no algorithm number to look up.",
+   "limits": "This check concerns the cross-reference in v2 only. It establishes neither whether the supplement contains that algorithm nor how the algorithm performs."
   },
-  "version": "2609.07258v1",
+  "version": "2608.01178v2",
   "stage": "preprint",
   "attestation_zh": "公开署名稿",
   "attestation_en": "author manuscript",
-  "retrieval_url": "https://export.arxiv.org/pdf/2609.07258"
+  "retrieval_url": "https://export.arxiv.org/pdf/2608.01178"
  },
  {
   "id": "R260922106",

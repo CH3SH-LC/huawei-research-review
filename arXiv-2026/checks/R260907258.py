@@ -27,6 +27,14 @@ def check(pdf):
     assert 'InternVL2.5-8B [8] '+' '.join(values) in pages[21]
     print('Table 1: InternVL3.5-8B [41], 43.24. Table B.3: InternVL2.5-8B [8],',*values)
 
+    assert 'For Stage 1 and Stage 2, the global batch size is set to 256, with a warmup ratio of 0.1' in pages[9]
+    assert 'In Stage 3, a warmup ratio of 0.01' in pages[9]
+    assert 'Global Batch Warmup Scheduler' in pages[18]
+    for stage, ratio in [('1: SFT','0.1'),('2: Cold-start','0.05'),('3: RL','0.01')]:
+        target = pages[18].split('Stage '+stage,1)[1].split('Cosine',1)[0]
+        assert '256 '+ratio+' ' in target
+        print('Table A.1',stage,ratio)
+
 if __name__ == "__main__":
     paper = Path(__file__).resolve().parents[1] / "papers" / "R260907258.pdf"
     check(Path(sys.argv[1]) if len(sys.argv) > 1 else paper)
