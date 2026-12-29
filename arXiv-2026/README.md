@@ -10,8 +10,8 @@
 
 | 版本说明 | I | II | III | 合计 |
 |---|---:|---:|---:|---:|
-| 其他署名预印本 | 0 | 45 | 13 | 58 |
-| 全部 | 0 | 45 | 13 | 58 |
+| 其他署名预印本 | 1 | 50 | 15 | 66 |
+| 全部 | 1 | 50 | 15 | 66 |
 
 I · 主要结论须修正或补充条件
 
@@ -23,14 +23,19 @@ III · 标注、引文或排印问题
 
 | 层级 | 署名稿与报告 | 可核实问题 | 材料 |
 |---|---|---|---|
+| I | [Analytical Provisioning for Attention-FFN Disaggregated LLM Serving under Stochastic Workloads](reports/R260121351.md)<br>2601.21351v4 | r = 24 时，论文的高斯修正无法解释图 3 的吞吐差距 | [PDF](papers/R260121351.pdf) · [核验](checks/R260121351.py) |
 | II | [CLI-Gym: Scalable CLI Task Generation via Agentic Environment Inversion](reports/R260210999.md)<br>2602.10999v1 | 表 9 的 29 个仓库合计 1,616 个任务，比表题少 39 个 | [PDF](papers/R260210999.pdf) · [核验](checks/R260210999.py) |
 | II | [Automated Optimization Modeling via a Localizable Error-Driven Perspective](reports/R260211164.md)<br>2602.11164v1 | 表 1 中两项基线的宏平均与六项成绩不符 | [PDF](papers/R260211164.pdf) · [核验](checks/R260211164.py) |
 | II | [BrowseComp-$V^3$: A Visual, Vertical, and Verifiable Benchmark for Multimodal Browsing Agents](reports/R260212876.md)<br>2602.12876v2 | 表 2 的四个平均成功率无法按图 2 的题数复算 | [PDF](papers/R260212876.pdf) · [核验](checks/R260212876.py) |
 | II | [FastCode: Fast and Cost-Efficient Code Understanding and Reasoning](reports/R260301012.md)<br>2603.01012v2 | LongCodeQA 的美元费用随长度翻倍，正文称按平方增长 | [PDF](papers/R260301012.pdf) · [核验](checks/R260301012.py) |
 | II | [MagicSeg: Open-World Segmentation Pretraining via Counterfactural Diffusion-Based Auto-Generation](reports/R260319575.md)<br>2603.19575v1 | 提高前景预测概率时，式（4）的 Dice 项增大，公开实现却减小 | [PDF](papers/R260319575.pdf) · [核验](checks/R260319575.py) |
 | II | [RLVR Training of LLMs Does Not Improve Thinking Ability for General QA: Evaluation Method and a Simple Solution](reports/R260320799.md)<br>2603.20799v1 | 19.29% 的增益对应更换回答阶段，正文却标为更换思考阶段 | [PDF](papers/R260320799.pdf) · [核验](checks/R260320799.py) |
+| II | [OP-GRPO: Efficient Off-Policy GRPO for Flow-Matching Models](reports/R260404142.md)<br>2604.04142v1 | 表 2 的 0.567 无法由同一行六项等权平均得到 | [PDF](papers/R260404142.pdf) · [核验](checks/R260404142.py) |
 | II | [StreamCacheVGGT: Streaming Visual Geometry Transformers with Robust Scoring and Hybrid Cache Compression](reports/R260415237.md)<br>2604.15237v2 | ETH3D 的 200K 结果优于 OVGGT 同预算行，但未超过表中全部基线 | [PDF](papers/R260415237.pdf) · [核验](checks/R260415237.py) |
+| II | [FocuSFT: Bilevel Optimization for Dilution-Aware Long-Context Fine-Tuning](reports/R260509932.md)<br>2605.09932v1 | GPQA 的两项 pass@1 不能由 198 题各投出一个答案得到 | [PDF](papers/R260509932.pdf) · [核验](checks/R260509932.py) |
+| II | [CAM-Bench: A Benchmark for Computational and Applied Mathematics in Lean](reports/R260517255.md)<br>2605.17255v1 | Kimi-k2.6 的 2.25% 与按 778 个文件逐个计分的规则不相容 | [PDF](papers/R260517255.pdf) · [核验](checks/R260517255.py) |
 | II | [Claw-Anything: Benchmarking Always-On Personal Assistants with Broader Access to User's Digital World](reports/R260526086.md)<br>2605.26086v1 | Claude Sonnet 4.5 的分组通过率无法合成表 2 的 28.0% | [PDF](papers/R260526086.pdf) · [核验](checks/R260526086.py) |
+| II | [TunerDiT: Training-free Progressive Steering of Diffusion Transformer for Consistent Multi-Event Video Generation](reports/R260531590.md)<br>2605.31590v1 | 表 1b 的人评人数分别写成 18 和 14，另有一处指标名混用 | [PDF](papers/R260531590.pdf) · [核验](checks/R260531590.py) |
 | II | [IMUG-Bench: Benchmarking Unified Multimodal Models on Interleaved Understanding and Generation](reports/R260609169.md)<br>2606.09169v1 | 表 5 有五项任务只列单一输出模态，与“每个样本”图文交错的描述不符 | [PDF](papers/R260609169.pdf) · [核验](checks/R260609169.py) |
 | II | [Internalizing Geometric Law: Learning from Solver Residuals for Precision-Critical Generation](reports/R260609278.md)<br>2606.09278v1 | 内心示例给满足全部几何条件的初始点加了 50,000 的惩罚 | [PDF](papers/R260609278.pdf) · [核验](checks/R260609278.py) |
 | II | [OmniOPSD: Rationale-Privileged On-Policy Self-Distillation for Affective Computing](reports/R260615920.md)<br>2606.15920v3 | 表 1 的 OPPO 九项均分与列出的分数不符 | [PDF](papers/R260615920.pdf) · [核验](checks/R260615920.py) |
@@ -56,6 +61,7 @@ III · 标注、引文或排印问题
 | II | [D-Loop: Looped Diffusion Drafting for Speculative Decoding](reports/R261006011.md)<br>2610.06011v1 | 表 5 的接受长度在六项和五项上提高，正文分别少数一项 | [PDF](papers/R261006011.pdf) · [核验](checks/R261006011.py) |
 | II | [Climbing the Design Ladder: Sequential Knowledge Distillation for Early-Stage Circuit Timing Prediction](reports/R261008457.md)<br>2610.08457v1 | 一次异常就能改变 178 个绝对误差的中位数 | [PDF](papers/R261008457.pdf) · [核验](checks/R261008457.py) |
 | II | [Kronecker Product Attention: Memory-Efficient KV Compression via Structured Factorization](reports/R261012657.md)<br>2610.12657v1 | 式 (10) 下头数拆分越不均衡，压缩倍数并不总是越高 | [PDF](papers/R261012657.pdf) · [核验](checks/R261012657.py) |
+| II | [Diffusion Precipitation Generation with Medium-range Weather Forecasting](reports/R261012976.md)<br>2610.12976v1 | 图 9 中 GraphCast 的七个逐日差值平均约为 0.428，标注为 0.425 | [PDF](papers/R261012976.pdf) · [核验](checks/R261012976.py) |
 | II | [CrossPortrait: Cross-Species Portrait Animation via Adversarial Motion Alignment](reports/R261017532.md)<br>2610.17532v2 | 按文中计票规则，部分偏好结果已至少需要 571 次比较，超过所报 500 次 | [PDF](papers/R261017532.pdf) · [核验](checks/R261017532.py) |
 | II | [PrismaCoder: Pushing the Boundaries of Open Multimodal Code Intelligence through Decomposed Rubric Synthesis](reports/R261020538.md)<br>2610.20538v1 | 三项基线分数在主表与附录中不同，HTML 最低错误率也被同时归给两个模型 | [PDF](papers/R261020538.pdf) · [核验](checks/R261020538.py) |
 | II | [Compaction-Aware Reinforcement Learning For Ascend Triton Kernel Generation](reports/R261023950.md)<br>2610.23950v1 | 表 3 未列出表题所称的奖励消融，Level 2 的起点也与正文不同 | [PDF](papers/R261023950.pdf) · [核验](checks/R261023950.py) |
@@ -81,3 +87,5 @@ III · 标注、引文或排印问题
 | III | [UniAVC: Unified Audio-Video Creation via Progressive Training and Asymmetric Scheduling](reports/R261024791.md)<br>2610.24791v3 | 两处消融分析对音频质量指标 AQ 的分类不一致 | [PDF](papers/R261024791.pdf) · [核验](checks/R261024791.py) |
 | III | [DramaVQA: Probing Detailed Understanding of Ultra-Long TV Dramas](reports/R261100769.md)<br>2611.00769v2 | 表 4 的 DramaVQA-XL 人脸框数写有两个小数点 | [PDF](papers/R261100769.pdf) · [核验](checks/R261100769.py) |
 | III | [AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs](reports/R261203065.md)<br>2612.03065v1 | 附录 F 介绍运行记录时留下未解析的附录编号 | [PDF](papers/R261203065.pdf) · [核验](checks/R261203065.py) |
+| III | [Directed Multi-Relational GCNs for Premise Selection in Lean](reports/R261207376.md)<br>2612.07376v1 | Tree-based Search 在 Test-B 上的 Recall@5 和 F1@5 不能同时成立 | [PDF](papers/R261207376.pdf) · [核验](checks/R261207376.py) |
+| III | [Propose-and-Refine: Multi-Turn LLM Routing for Long-Horizon Tasks with Virtual-Rollout MCTS](reports/R261234174.md)<br>2612.34174v1 | 第 8 页指向的表 11 缺少 SeqRouter 和 DialRouter 的分偏好结果 | [PDF](papers/R261234174.pdf) · [核验](checks/R261234174.py) |

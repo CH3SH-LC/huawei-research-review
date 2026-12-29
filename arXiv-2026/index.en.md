@@ -10,8 +10,8 @@ Each paper counts once at its highest verified tier. The findings establish neit
 
 | Author status | I | II | III | Total |
 |---|---:|---:|---:|---:|
-| Other signed preprints | 0 | 45 | 13 | 58 |
-| All | 0 | 45 | 13 | 58 |
+| Other signed preprints | 1 | 50 | 15 | 66 |
+| All | 1 | 50 | 15 | 66 |
 
 I · A main claim needs revision or qualification
 
@@ -23,14 +23,19 @@ III · Label, citation or typographical issue
 
 | Tier | Paper and review | Finding | Files |
 |---|---|---|---|
+| I | [Analytical Provisioning for Attention-FFN Disaggregated LLM Serving under Stochastic Workloads](reports/R260121351.md)<br>2601.21351v4 | At r = 24, the Gaussian correction cannot account for the throughput gap in Figure 3 | [PDF](papers/R260121351.pdf) · [Code](checks/R260121351.py) |
 | II | [CLI-Gym: Scalable CLI Task Generation via Agentic Environment Inversion](reports/R260210999.md)<br>2602.10999v1 | Table 9 lists 1,616 tasks across 29 repositories, 39 fewer than its caption | [PDF](papers/R260210999.pdf) · [Code](checks/R260210999.py) |
 | II | [Automated Optimization Modeling via a Localizable Error-Driven Perspective](reports/R260211164.md)<br>2602.11164v1 | Two baseline macro averages in Table 1 disagree with their six benchmark scores | [PDF](papers/R260211164.pdf) · [Code](checks/R260211164.py) |
 | II | [BrowseComp-$V^3$: A Visual, Vertical, and Verifiable Benchmark for Multimodal Browsing Agents](reports/R260212876.md)<br>2602.12876v2 | Four mean success rates in Table 2 do not reconcile with the question counts in Figure 2 | [PDF](papers/R260212876.pdf) · [Code](checks/R260212876.py) |
 | II | [FastCode: Fast and Cost-Efficient Code Understanding and Reasoning](reports/R260301012.md)<br>2603.01012v2 | LongCodeQA dollar costs approximately double as context doubles, despite a quadratic claim | [PDF](papers/R260301012.pdf) · [Code](checks/R260301012.py) |
 | II | [MagicSeg: Open-World Segmentation Pretraining via Counterfactural Diffusion-Based Auto-Generation](reports/R260319575.md)<br>2603.19575v1 | A higher foreground probability raises the Dice term in Equation (4) and lowers it in the released code | [PDF](papers/R260319575.pdf) · [Code](checks/R260319575.py) |
 | II | [RLVR Training of LLMs Does Not Improve Thinking Ability for General QA: Evaluation Method and a Simple Solution](reports/R260320799.md)<br>2603.20799v1 | The 19.29% gain belongs to the answer-stage swap but is labelled as a thinking-stage swap | [PDF](papers/R260320799.pdf) · [Code](checks/R260320799.py) |
+| II | [OP-GRPO: Efficient Off-Policy GRPO for Flow-Matching Models](reports/R260404142.md)<br>2604.04142v1 | The six equally weighted scores in Table 2 do not yield 0.567 | [PDF](papers/R260404142.pdf) · [Code](checks/R260404142.py) |
 | II | [StreamCacheVGGT: Streaming Visual Geometry Transformers with Robust Scoring and Hybrid Cache Compression](reports/R260415237.md)<br>2604.15237v2 | At 200K on ETH3D the method beats OVGGT at that budget, but several listed baselines have lower errors | [PDF](papers/R260415237.pdf) · [Code](checks/R260415237.py) |
+| II | [FocuSFT: Bilevel Optimization for Dilution-Aware Long-Context Fine-Tuning](reports/R260509932.md)<br>2605.09932v1 | Neither GPQA pass@1 value is attainable with one voted answer per question on 198 questions | [PDF](papers/R260509932.pdf) · [Code](checks/R260509932.py) |
+| II | [CAM-Bench: A Benchmark for Computational and Applied Mathematics in Lean](reports/R260517255.md)<br>2605.17255v1 | Kimi-k2.6’s 2.25% is incompatible with binary scoring over 778 files | [PDF](papers/R260517255.pdf) · [Code](checks/R260517255.py) |
 | II | [Claw-Anything: Benchmarking Always-On Personal Assistants with Broader Access to User's Digital World](reports/R260526086.md)<br>2605.26086v1 | The Claude Sonnet 4.5 subgroup rates cannot yield 28.0% in Table 2 | [PDF](papers/R260526086.pdf) · [Code](checks/R260526086.py) |
+| II | [TunerDiT: Training-free Progressive Steering of Diffusion Transformer for Consistent Multi-Event Video Generation](reports/R260531590.md)<br>2605.31590v1 | Table 1b has conflicting participant counts of 18 and 14, and the text mislabels a metric | [PDF](papers/R260531590.pdf) · [Code](checks/R260531590.py) |
 | II | [IMUG-Bench: Benchmarking Unified Multimodal Models on Interleaved Understanding and Generation](reports/R260609169.md)<br>2606.09169v1 | Five tasks in Table 5 list only one output modality despite the per-sample interleaving claim | [PDF](papers/R260609169.pdf) · [Code](checks/R260609169.py) |
 | II | [Internalizing Geometric Law: Learning from Solver Residuals for Precision-Critical Generation](reports/R260609278.md)<br>2606.09278v1 | The incenter example adds a 50,000 penalty at a valid initial solution | [PDF](papers/R260609278.pdf) · [Code](checks/R260609278.py) |
 | II | [OmniOPSD: Rationale-Privileged On-Policy Self-Distillation for Affective Computing](reports/R260615920.md)<br>2606.15920v3 | The OPPO mean in Table 1 disagrees with its nine component scores | [PDF](papers/R260615920.pdf) · [Code](checks/R260615920.py) |
@@ -56,6 +61,7 @@ III · Label, citation or typographical issue
 | II | [D-Loop: Looped Diffusion Drafting for Speculative Decoding](reports/R261006011.md)<br>2610.06011v1 | Table 5 shows acceptance gains on six and five datasets, one more than stated in each case | [PDF](papers/R261006011.pdf) · [Code](checks/R261006011.py) |
 | II | [Climbing the Design Ladder: Sequential Knowledge Distillation for Early-Stage Circuit Timing Prediction](reports/R261008457.md)<br>2610.08457v1 | One outlier can change the median of 178 absolute errors | [PDF](papers/R261008457.pdf) · [Code](checks/R261008457.py) |
 | II | [Kronecker Product Attention: Memory-Efficient KV Compression via Structured Factorization](reports/R261012657.md)<br>2610.12657v1 | A less balanced head split does not always increase compression in Eq. (10) | [PDF](papers/R261012657.pdf) · [Code](checks/R261012657.py) |
+| II | [Diffusion Precipitation Generation with Medium-range Weather Forecasting](reports/R261012976.md)<br>2610.12976v1 | GraphCast’s seven daily differences in Figure 9 average about 0.428, while the label reads 0.425 | [PDF](papers/R261012976.pdf) · [Code](checks/R261012976.py) |
 | II | [CrossPortrait: Cross-Species Portrait Animation via Adversarial Motion Alignment](reports/R261017532.md)<br>2610.17532v2 | Selected preference rates require at least 571 comparisons under the stated protocol, exceeding the reported 500 | [PDF](papers/R261017532.pdf) · [Code](checks/R261017532.py) |
 | II | [PrismaCoder: Pushing the Boundaries of Open Multimodal Code Intelligence through Decomposed Rubric Synthesis](reports/R261020538.md)<br>2610.20538v1 | Three baseline scores differ across tables, and the HTML discussion names two leaders | [PDF](papers/R261020538.pdf) · [Code](checks/R261020538.py) |
 | II | [Compaction-Aware Reinforcement Learning For Ascend Triton Kernel Generation](reports/R261023950.md)<br>2610.23950v1 | Table 3 lacks the named reward ablation and differs from the text on the Level 2 starting count | [PDF](papers/R261023950.pdf) · [Code](checks/R261023950.py) |
@@ -81,3 +87,5 @@ III · Label, citation or typographical issue
 | III | [UniAVC: Unified Audio-Video Creation via Progressive Training and Asymmetric Scheduling](reports/R261024791.md)<br>2610.24791v3 | The two ablation discussions classify audio quality (AQ) differently | [PDF](papers/R261024791.pdf) · [Code](checks/R261024791.py) |
 | III | [DramaVQA: Probing Detailed Understanding of Ultra-Long TV Dramas](reports/R261100769.md)<br>2611.00769v2 | The DramaVQA-XL face count in Table 4 has two decimal points | [PDF](papers/R261100769.pdf) · [Code](checks/R261100769.py) |
 | III | [AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs](reports/R261203065.md)<br>2612.03065v1 | Appendix F leaves an unresolved reference in the directions to run records | [PDF](papers/R261203065.pdf) · [Code](checks/R261203065.py) |
+| III | [Directed Multi-Relational GCNs for Premise Selection in Lean](reports/R261207376.md)<br>2612.07376v1 | Tree-based Search’s Test-B Recall@5 and F1@5 cannot both be correct | [PDF](papers/R261207376.pdf) · [Code](checks/R261207376.py) |
+| III | [Propose-and-Refine: Multi-Turn LLM Routing for Long-Horizon Tasks with Virtual-Rollout MCTS](reports/R261234174.md)<br>2612.34174v1 | Table 11 lacks the per-preference results for SeqRouter and DialRouter cited on page 8 | [PDF](papers/R261234174.pdf) · [Code](checks/R261234174.py) |
