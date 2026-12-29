@@ -8,15 +8,15 @@
 
 每篇按影响最大的确证问题计一次。核查未判断作者动机，也不能据此认定学术不端。
 
-本页共链接 23 份报告。10 份由稿件或题录标明会议，另有 13 份以作者公告为据。后一组与预印本目录共用报告。
+本页共链接 24 份报告。10 份由稿件或题录标明会议，另有 14 份以作者公告为据。后一组与预印本目录共用报告。
 
 下表已包含页面末尾由作者公告确认会议关联的稿件。
 
 | 版本说明 | I | II | III | 合计 |
 |---|---:|---:|---:|---:|
-| 作者标为录用或会议论文 | 0 | 12 | 6 | 18 |
+| 作者标为录用或会议论文 | 0 | 13 | 6 | 19 |
 | 作者仅标为投稿或在审 | 0 | 4 | 1 | 5 |
-| 全部 | 0 | 16 | 7 | 23 |
+| 全部 | 0 | 17 | 7 | 24 |
 
 I · 主要结论须修正或补充条件
 
@@ -63,3 +63,4 @@ III · 标注、引文或排印问题
 | III | [Action-Space Shaping for LLM Agents: Measuring and Mitigating Tool-Schema Bias](../arXiv-2026/reports/R260934971.md)<br>2609.34971v2 | 同一项消融结果在表 11 中为 0.08，正文写成 0.09 | [作者说明](https://cartus.github.io/publications/)<br>Zhijiang Guo 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R260934971.pdf) · [核验](../arXiv-2026/checks/R260934971.py) |
 | III | [Spatial Grafting: Grounding 3D Features for Flow-Matching Robot Policies](../arXiv-2026/reports/R260935249.md)<br>2609.35249v1 | 表 VIII 缺少正文承诺的 Spatial Forcing 逐任务成绩 | [作者说明](https://github.com/markli1hoshipu/markli1hoshipu/blob/2c9108d71ca40f640c05bc9048552998c381fdd5/README.md)<br>Zhiyuan Li 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R260935249.pdf) · [核验](../arXiv-2026/checks/R260935249.py) |
 | III | [UniAVC: Unified Audio-Video Creation via Progressive Training and Asymmetric Scheduling](../arXiv-2026/reports/R261024791.md)<br>2610.24791v3 | 两处消融分析对音频质量指标 AQ 的分类不一致 | [作者说明](https://github.com/HKUST-LongGroup/uniavc-model/blob/85cad75e449a3d1fd5837ce3a7a4d9d9b993ddc4/README.md#L22)<br>作者公告 · [PDF](../arXiv-2026/papers/R261024791.pdf) · [核验](../arXiv-2026/checks/R261024791.py) |
+| II | [OpenSIR: Open-Ended Self-Improving Reasoner](../arXiv-2025/reports/R251100602.md)<br>2511.00602v4 | 表 3 的三项有效率与文中每组 300 题的计数口径不相容 | [作者说明](https://kwanwaichung.github.io/)<br>Wai-Chung Kwan 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2025/papers/R251100602.pdf) · [核验](../arXiv-2025/checks/R251100602.py) |

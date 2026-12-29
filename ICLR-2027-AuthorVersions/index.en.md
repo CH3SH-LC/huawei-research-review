@@ -8,15 +8,15 @@ The status labels reflect the authors’ statements. The counts do not establish
 
 Each paper counts once at its highest verified tier. The findings establish neither intent nor misconduct.
 
-This index links to 23 distinct reports. The manuscript or its record identifies the conference for 10. Author announcements supply the link for 13 more, which share reports with the preprint directory.
+This index links to 24 distinct reports. The manuscript or its record identifies the conference for 10. Author announcements supply the link for 14 more, which share reports with the preprint directory.
 
 These totals include the manuscripts linked to author announcements at the end of this page.
 
 | Author status | I | II | III | Total |
 |---|---:|---:|---:|---:|
-| Authors report acceptance or conference publication | 0 | 12 | 6 | 18 |
+| Authors report acceptance or conference publication | 0 | 13 | 6 | 19 |
 | Authors report submission or review only | 0 | 4 | 1 | 5 |
-| All | 0 | 16 | 7 | 23 |
+| All | 0 | 17 | 7 | 24 |
 
 I · A main claim needs revision or qualification
 
@@ -44,7 +44,7 @@ III · Label, citation or typographical issue
 | II | [Probability-Signature Dynamics: Unpacking Modular Addition Learning Within Two-Layer Networks](reports/R261011833.md)<br>2610.11833v1 | Proposition 2 allows tied blow-up times, but the proof assigns all energy to one frequency | [PDF](papers/R261011833.pdf) · [Code](checks/R261011833.py) |
 | III | [Salvation Lies Within: Eliciting Inherent Style Transfer in Step-Distilled Diffusion Models](reports/R261005066.md)<br>2610.05066v4 | Two background citations point to retrosynthesis prediction and language model decoding | [PDF](papers/R261005066.pdf) · [Code](checks/R261005066.py) |
 
-## Additional acceptances reported by authors
+## Additional conference papers identified by authors
 
 The archived manuscript may predate the announcement. Each review applies only to the supplied version. Count the papers below once across the two indexes.
 
@@ -63,3 +63,4 @@ The archived manuscript may predate the announcement. Each review applies only t
 | III | [Action-Space Shaping for LLM Agents: Measuring and Mitigating Tool-Schema Bias](../arXiv-2026/reports/R260934971.md)<br>2609.34971v2 | The same ablation scores 0.08 in Table 11 and 0.09 in the text | [Author statement](https://cartus.github.io/publications/)<br>Zhijiang Guo · entry links to preprint · [PDF](../arXiv-2026/papers/R260934971.pdf) · [Code](../arXiv-2026/checks/R260934971.py) |
 | III | [Spatial Grafting: Grounding 3D Features for Flow-Matching Robot Policies](../arXiv-2026/reports/R260935249.md)<br>2609.35249v1 | Table VIII omits the promised per-task results for Spatial Forcing | [Author statement](https://github.com/markli1hoshipu/markli1hoshipu/blob/2c9108d71ca40f640c05bc9048552998c381fdd5/README.md)<br>Zhiyuan Li · entry links to preprint · [PDF](../arXiv-2026/papers/R260935249.pdf) · [Code](../arXiv-2026/checks/R260935249.py) |
 | III | [UniAVC: Unified Audio-Video Creation via Progressive Training and Asymmetric Scheduling](../arXiv-2026/reports/R261024791.md)<br>2610.24791v3 | The two ablation discussions classify audio quality (AQ) differently | [Author statement](https://github.com/HKUST-LongGroup/uniavc-model/blob/85cad75e449a3d1fd5837ce3a7a4d9d9b993ddc4/README.md#L22)<br>Author announcement · [PDF](../arXiv-2026/papers/R261024791.pdf) · [Code](../arXiv-2026/checks/R261024791.py) |
+| II | [OpenSIR: Open-Ended Self-Improving Reasoner](../arXiv-2025/reports/R251100602.md)<br>2511.00602v4 | The three validity rates in Table 3 are incompatible with counts over 300 problems per variant | [Author statement](https://kwanwaichung.github.io/)<br>Wai-Chung Kwan · entry links to preprint · [PDF](../arXiv-2025/papers/R251100602.pdf) · [Code](../arXiv-2025/checks/R251100602.py) |
