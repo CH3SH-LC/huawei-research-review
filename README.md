@@ -12,9 +12,9 @@ This section covers signed manuscripts that authors link to ICLR 2027 in a paper
 
 [2026 逐篇索引 / 2026 reviews](2026.md)　·　[双语清单 / Bilingual CSV](2026.csv)　·　[ICLR 首批复核范围 / Initial ICLR scope](#initial)
 
-2026 年会议与期刊索引目前收录 **528 篇**有可核实问题的论文。其中 **19 篇**的主要结论需要修正或补充条件，**438 篇**有局部实质问题，**71 篇**仅有标注、引文或排印问题。点开逐篇索引可查原文、核查过程和结论边界。
+2026 年会议与期刊索引目前收录 **531 篇**有可核实问题的论文。其中 **19 篇**的主要结论需要修正或补充条件，**440 篇**有局部实质问题，**72 篇**仅有标注、引文或排印问题。点开逐篇索引可查原文、核查过程和结论边界。
 
-The 2026 conference and journal index currently documents **528 papers** with verifiable issues. In **19**, a main claim needs revision or qualification. **438** have local substantive issues. **71** have only labeling, citation or typographical issues. The index links to each paper, its checks and the limits of the finding.
+The 2026 conference and journal index currently documents **531 papers** with verifiable issues. In **19**, a main claim needs revision or qualification. **440** have local substantive issues. **72** have only labeling, citation or typographical issues. The index links to each paper, its checks and the limits of the finding.
 
 每篇按影响最大的已核实事项计一次。仅凭会议作者登记、邮箱、经费或致谢不算华为署名。查核仍在进行，收录数不能估算整体问题率。这里不对动机或学术不端作认定。
 
@@ -54,6 +54,7 @@ Each paper counts once at its highest supported tier. Conference registration, e
 | NSDI 2026 | [逐篇索引](NSDI-2026/README.md) | [Index](NSDI-2026/index.en.md) | 0 | 4 | 1 | 5 |
 | OSDI 2026 | [逐篇索引](OSDI-2026/README.md) | [Index](OSDI-2026/index.en.md) | 0 | 1 | 1 | 2 |
 | FAST 2026 | [逐篇索引](FAST-2026/README.md) | [Index](FAST-2026/index.en.md) | 0 | 5 | 0 | 5 |
+| 开放获取期刊 / Open access journals | [逐篇索引](Open-Journals-2026/README.md) | [Index](Open-Journals-2026/index.en.md) | 0 | 2 | 1 | 3 |
 
 ### ICLR 2026 原 132 份报告复核 / Reassessment of the original 132 reports
 

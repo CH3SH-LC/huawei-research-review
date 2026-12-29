@@ -1,0 +1,131 @@
+[
+ {
+  "id": "SCKM",
+  "tier": 2,
+  "title": "SCKM: Symmetric Co-Skew Moment for User Selection in Federated Learning",
+  "authors": "Liangyan Li, Yangyi Liu, Yimo Ning, Stefano Rini, Jun Chen",
+  "issue": "Entropy 28(6), 630 (2026)",
+  "url": "https://doi.org/10.3390/e28060630",
+  "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13298477.1/PMC13298477.1.pdf",
+  "sha256": "572bfb41393b1915aa6f544b71e7cd7a7a79129fda80b5521f9946157fe660c8",
+  "pages": 19,
+  "clips": [
+   [
+    1,
+    28,
+    84,
+    568,
+    221
+   ],
+   [
+    6,
+    157,
+    469,
+    569,
+    683
+   ],
+   [
+    7,
+    32,
+    231,
+    568,
+    436
+   ],
+   [
+    8,
+    157,
+    428,
+    570,
+    761
+   ],
+   [
+    17,
+    157,
+    306,
+    572,
+    787
+   ],
+   [
+    18,
+    158,
+    64,
+    569,
+    357
+   ]
+  ],
+  "zh": "式 (16) 未归一化，式 (17) 与之不等价，表 3 的排名方向也与正文相反",
+  "en": "Equation (16) is unnormalized, (17) is not equivalent, and Table 3 reverses the ranking rule"
+ },
+ {
+  "id": "CatLLM",
+  "tier": 3,
+  "title": "Multi-Context Concatenation Across Requests for LLMs",
+  "authors": "Ziyi Cao, Jingbin Zhang, Shuai Wang, Shaobo Li, Bingquan Liu, Heng Xie",
+  "issue": "Axioms 15(5), 303 (2026)",
+  "url": "https://doi.org/10.3390/axioms15050303",
+  "source": "https://mdpi-res.com/d_attachment/axioms/axioms-15-00303/article_deploy/axioms-15-00303.pdf",
+  "sha256": "71e99fbc7cb2f7a85029fd426e59d1e030c311c64e51965739f8522b16715bee",
+  "pages": 15,
+  "clips": [
+   [
+    1,
+    29,
+    83,
+    566,
+    229
+   ],
+   [
+    10,
+    157,
+    474,
+    571,
+    722
+   ],
+   [
+    11,
+    157,
+    65,
+    568,
+    240
+   ],
+   [
+    11,
+    157,
+    462,
+    568,
+    686
+   ]
+  ],
+  "zh": "表 1 把 F1 最优归给 CatLLM，表 2 把一处下降标成上升",
+  "en": "Table 1 credits CatLLM with the best F1 and Table 2 marks a decline as a gain"
+ },
+ {
+  "id": "SpaFID",
+  "tier": 2,
+  "title": "SpaFID: Predictive Inverse Dynamics for 3D-Aware Robotic Manipulation with Spatial Foresight",
+  "authors": "Cui Miao, Zhisheng Lv, Jingyuan Sun, Yongfu Zha, Jie Peng, Xiaodong Wang",
+  "issue": "Machines 14(12), 1395 (2026)",
+  "url": "https://doi.org/10.3390/machines14121395",
+  "source": "https://mdpi-res.com/d_attachment/machines/machines-14-01395/article_deploy/machines-14-01395.pdf",
+  "sha256": "df840a4c3e35aba046de398a32d399a3943e2d367cae913d2257b59a8820b53e",
+  "pages": 22,
+  "clips": [
+   [
+    1,
+    28,
+    89,
+    569,
+    243
+   ],
+   [
+    18,
+    155,
+    63,
+    570,
+    522
+   ]
+  ],
+  "zh": "DP3 的成功率从 40% 降至 20%，正文将相对降幅写成 50 个百分点",
+  "en": "A drop from 40% to 20% for DP3 is described as 50 percentage points"
+ }
+]
