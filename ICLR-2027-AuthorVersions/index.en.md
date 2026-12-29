@@ -8,15 +8,15 @@ The status labels reflect the authors’ statements. The counts do not establish
 
 Each paper counts once at its highest verified tier. The findings establish neither intent nor misconduct.
 
-This index links to 27 distinct reports. The manuscript or its record identifies the conference for 11. Author announcements supply the link for 16 more, which share reports with the preprint directory.
+This index links to 28 distinct reports. The manuscript or its record identifies the conference for 11. Author announcements supply the link for 17 more, which share reports with the preprint directory.
 
 These totals include the manuscripts linked to author announcements at the end of this page.
 
 | Author status | I | II | III | Total |
 |---|---:|---:|---:|---:|
-| Authors report acceptance or conference publication | 0 | 17 | 5 | 22 |
+| Authors report acceptance or conference publication | 0 | 18 | 5 | 23 |
 | Authors report submission or review only | 0 | 4 | 1 | 5 |
-| All | 0 | 21 | 6 | 27 |
+| All | 0 | 22 | 6 | 28 |
 
 I · A main claim needs revision or qualification
 
@@ -63,6 +63,7 @@ The archived manuscript may predate the announcement. Each review applies only t
 | II | [PrismaCoder: Pushing the Boundaries of Open Multimodal Code Intelligence through Decomposed Rubric Synthesis](../arXiv-2026/reports/R261020538.md)<br>2610.20538v1 | Three baseline scores differ across tables, and the HTML discussion names two leaders | [Author statement](https://qiushisun.github.io/)<br>Qiushi Sun · entry links to preprint · [PDF](../arXiv-2026/papers/R261020538.pdf) · [Code](../arXiv-2026/checks/R261020538.py) |
 | II | [QRAE: Query-Relevant Attention Entropy for Context Compression in DeepSearch Agents](../arXiv-2026/reports/R261107976.md)<br>2611.07976v2 | Five baseline rates in Table 1 cannot be rounded from the stated single-run question counts | [Author statement](https://wangyaqing.github.io/publications/)<br>Yaqing Wang · matching title and full byline, no preprint version specified · [PDF](../arXiv-2026/papers/R261107976.pdf) · [Code](../arXiv-2026/checks/R261107976.py) |
 | II | [LegoReview: Scaling Code Review Data with Verification from Pull Request Histories](../arXiv-2026/reports/R261200862.md)<br>2612.00862v1 | Table 9 implies a high-priority share of 30.8%, compared with 32.4% in the text | [Author statement](https://elvin-yiming-du.github.io/)<br>Coauthor’s website, 22 December 2026 · [PDF](../arXiv-2026/papers/R261200862.pdf) · [Code](../arXiv-2026/checks/R261200862.py) |
+| II | [From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents](../arXiv-2026/reports/R261216865.md)<br>2612.16865v1 | Table 26 counts pairs in different units across two rows | [Author statement](https://github.com/fdabench/FDABench2/blob/c1f867503c7ed7d97129d2ea46a06a33848bd4f0/README.md#L22)<br>Author announcement · [PDF](../arXiv-2026/papers/R261216865.pdf) · [Code](../arXiv-2026/checks/R261216865.py) |
 | III | [Spatial Grafting: Grounding 3D Features for Flow-Matching Robot Policies](../arXiv-2026/reports/R260935249.md)<br>2609.35249v1 | Table VIII omits the promised per-task results for Spatial Forcing | [Author statement](https://github.com/markli1hoshipu/markli1hoshipu/blob/2c9108d71ca40f640c05bc9048552998c381fdd5/README.md)<br>Zhiyuan Li · entry links to preprint · [PDF](../arXiv-2026/papers/R260935249.pdf) · [Code](../arXiv-2026/checks/R260935249.py) |
 | III | [UniAVC: Unified Audio-Video Creation via Progressive Training and Asymmetric Scheduling](../arXiv-2026/reports/R261024791.md)<br>2610.24791v3 | The two ablation discussions classify audio quality (AQ) differently | [Author statement](https://github.com/HKUST-LongGroup/uniavc-model/blob/85cad75e449a3d1fd5837ce3a7a4d9d9b993ddc4/README.md#L22)<br>Author announcement · [PDF](../arXiv-2026/papers/R261024791.pdf) · [Code](../arXiv-2026/checks/R261024791.py) |
 | III | [ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents](../arXiv-2026/reports/R261203336.md)<br>2612.03336v1 | SWE-rebench and SWE-smith are dated 2026 in the references, but both proceedings entries give 2025 | [Author statement](https://chaofantao.top/)<br>Chaofan Tao · entry links to preprint · [PDF](../arXiv-2026/papers/R261203336.pdf) · [Code](../arXiv-2026/checks/R261203336.py) |
