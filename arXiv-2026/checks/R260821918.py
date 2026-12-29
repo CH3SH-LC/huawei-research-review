@@ -32,6 +32,20 @@ def check(pdf):
     assert gains[2]-D('.1') > gains[1]+D('.1') > D('15.5')
     print('WorkBench gains:',*gains[:3], 'pp. Gemini3 minus prose:',gains[2]-D('15.5'),'pp')
 
+    assert 'GAIA-text Kazemi et al. (2025)' in pages[5]
+    assert 'GAIA-text Mialon et al. (2023)' in pages[15]
+    assert re.search(r'Mehran Kazemi,.{1,250}Big-bench extra hard', pages[10])
+    assert re.search(r'Grégoire Mialon,.{1,180}Gaia: a benchmark for general ai assistants', pages[10])
+    body = []
+    for i in range(9,15):
+        plain, number = pages[i].rsplit(' ',1)
+        assert number == str(i+1)
+        body.append(plain)
+    _, left, right = ' '.join(body).split('References')
+    assert left.strip() == right.strip()
+    assert 'Agentverse:' in left and 'Gptswarm:' in left
+    print('GAIA-text citation differs. Repeated reference list:',len(left.strip()), 'characters each.')
+
 if __name__ == "__main__":
     paper = Path(__file__).resolve().parents[1] / "papers" / "R260821918.pdf"
     check(Path(sys.argv[1]) if len(sys.argv) > 1 else paper)

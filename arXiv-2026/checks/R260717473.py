@@ -27,6 +27,21 @@ def check(pdf):
     assert 'doi:10.1145/' in pages[-1]
     print(labels)
 
+    assert 'RAMP-FCN on TaobaoAd (left) and RAMP-PNN on CriteoPrivateAd (right)' in pages[8]
+    assert 'best-performing PP configurations on each dataset as discussed in Table 4' in pages[8]
+    rows = {}
+    for name in ('FCN','PNN','FINAL'):
+        m = re.search(r'PP-'+name+r' (0\.\d+) (\d+\.\d+) (0\.\d+) (\d+\.\d+)',pages[7])
+        rows[name] = tuple(map(D,m.groups()))
+    for idx,dataset,chosen,better in [(0,'TaobaoAd','FCN','PNN'),(2,'CriteoPrivateAd','PNN','FINAL')]:
+        loss,auc=rows[chosen][idx:idx+2]
+        alt,score=rows[better][idx:idx+2]
+        assert loss-alt > D('.0001') and score-auc > D('.01')
+        print(dataset,chosen,loss,auc,'beaten on both by',better,alt,score)
+    assert 'FINAL [36]' in pages[1] and 'FINAL [61]' in pages[6]
+    assert re.search(r'\[36\] Kelong Mao,.{1,160}FinalMLP:',pages[11])
+    assert re.search(r'\[61\] Jieming Zhu,.{1,200}FINAL: Factorized Interaction Layer',pages[11])
+
 if __name__ == "__main__":
     paper = Path(__file__).resolve().parents[1] / "papers" / "R260717473.pdf"
     check(Path(sys.argv[1]) if len(sys.argv) > 1 else paper)

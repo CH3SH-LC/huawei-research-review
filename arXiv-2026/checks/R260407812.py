@@ -21,3 +21,13 @@ for kept,r in pairs:
  assert f'{kept} ({r}% pruning ratio)' in p(7)
  assert M*r%100==0 and M*r//100!=kept==M*(100-r)//100
  print('Pruned %',r,'formula',M*r//100,'table',kept,'complement',M*(100-r)//100)
+
+assert 'DART[35]' in p(3) and 'requiring end-to-end training' in p(3)
+assert 'DART [36]' in p(11)
+refs=p(10).split('[35] ',1)[1].split('[37] ',1)[0].split('[36] ')
+assert len(refs)==2
+for item in refs:
+ assert 'arXiv:2502.11494' in item and 'Duplication matters more' in item
+print('Both references identify 2502.11494. Check the abstract and the project release manually:')
+print('https://aclanthology.org/2025.emnlp-main.505/')
+print('https://github.com/ZichenWen1/DART')
