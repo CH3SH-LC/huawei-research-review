@@ -103,3 +103,9 @@ Use the Markdown indexes on GitHub. For offline search, open `ICLR-2026/index.ht
 
 本库未对原论文、原文截图或第三方源码统一授权。使用这些材料时请查阅对应来源和许可。  
 No repository-wide license is granted for third-party papers, excerpts or source files. Consult the linked sources and applicable licenses.
+
+## 其他 2026 年预印本 / Other 2026 preprints
+
+[中文索引](arXiv-2026/README.md)　·　[English index](arXiv-2026/index.en.md)　·　[CSV](arXiv-2026/confirmed.csv)
+
+这些核查仅针对各自的存档版本，未计入会议和期刊篇数。 / These findings apply to the archived preprints and are excluded from conference and journal totals.
