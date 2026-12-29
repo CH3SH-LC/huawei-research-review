@@ -2,9 +2,9 @@
 
 [首页 / Home](README.md)　·　[CSV](2026-versions.csv)
 
-另有 31 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。
+另有 36 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。
 
-The 31 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately.
+The 36 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately.
 
 出版记录用于对照题名与出版信息。报告只涉及所附文件，未确认作者稿与出版稿逐字相同。 / Publication records identify the corresponding works. Each finding applies only to the attached file. Author manuscripts have not been established as identical to the published versions.
 
@@ -82,3 +82,15 @@ The 31 reviews below apply to the versions supplied. They are excluded from the 
 | 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
 |---|---|---|---|---|
 | II | [Antifragile perimeter control: Thriving on disruptions through reinforcement learning](Online-First-2026/reports/AntifragileRL.zh.md)<br>[中文](Online-First-2026/reports/AntifragileRL.zh.md) · [English](Online-First-2026/reports/AntifragileRL.en.md) | 供给扰动下的最终偏度在图 10 中为 0.54，结论却写成 0.46<br>Final skewness under supply disruption is 0.54 in Figure 10 and 0.46 in the conclusion | 2026 年在线，2027 年卷期 / Online 2026, issue 2027 | [PDF](Online-First-2026/papers/AntifragileRL.pdf) · [核验 / Code](Online-First-2026/checks/AntifragileRL.py) · [题录 / Record](https://doi.org/10.1016/j.ress.2026.113194) |
+
+## 机器学习论文作者稿 / Machine learning manuscripts
+
+[中文](ML-Manuscripts-2026/README.md) · [English](ML-Manuscripts-2026/index.en.md)
+
+| 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
+|---|---|---|---|---|
+| II | [Reconstruction of SINR Maps From Sparse Measurements Using Group Equivariant Non-Expansive Operators](ML-Manuscripts-2026/reports/SINR.zh.md)<br>[中文](ML-Manuscripts-2026/reports/SINR.zh.md) · [English](ML-Manuscripts-2026/reports/SINR.en.md) | 高斯函数直接相加，可靠性既可能超过 1，也不一定是二值<br>The Gaussian sum can exceed one and need not be binary | 期刊关联作者稿 / Journal-linked manuscript | [PDF](ML-Manuscripts-2026/papers/SINR.pdf) · [核验 / Code](ML-Manuscripts-2026/checks/SINR.py) · [题录 / Record](https://doi.org/10.1109/tmlcn.2026.3716686) |
+| II | [Refining Ground Truth Poses in Autonomous Driving Datasets via Neural Rendering](ML-Manuscripts-2026/reports/MOISST.zh.md)<br>[中文](ML-Manuscripts-2026/reports/MOISST.zh.md) · [English](ML-Manuscripts-2026/reports/MOISST.en.md) | PandaSet 上两张表的完整方法数值不同，三项比较的领先方随之改变<br>Two PandaSet tables give different full-method scores and reverse all three comparisons | 期刊关联作者稿 / Journal-linked manuscript | [PDF](ML-Manuscripts-2026/papers/MOISST.pdf) · [核验 / Code](ML-Manuscripts-2026/checks/MOISST.py) · [题录 / Record](https://doi.org/10.1109/lra.2026.3732898) |
+| II | [Leveraging User Perception for 6G Edge-Cloud Orchestration of Networked Extended Reality](ML-Manuscripts-2026/reports/XR.zh.md)<br>[中文](ML-Manuscripts-2026/reports/XR.zh.md) · [English](ML-Manuscripts-2026/reports/XR.en.md) | 同步感知任务中，表 2 的支持向量机单独领先<br>Table 2 gives the support vector machine a sole lead on synchronization | 期刊关联作者稿 / Journal-linked manuscript | [PDF](ML-Manuscripts-2026/papers/XR.pdf) · [核验 / Code](ML-Manuscripts-2026/checks/XR.py) · [题录 / Record](https://doi.org/10.1109/mcom.003.2400594) |
+| III | [TongGuOCR: a layout-aware and token-augmented OCR framework for Chinese historical documents](ML-Manuscripts-2026/reports/TongGuOCR.zh.md)<br>[中文](ML-Manuscripts-2026/reports/TongGuOCR.zh.md) · [English](ML-Manuscripts-2026/reports/TongGuOCR.en.md) | 图 4 标注 Gemini 3.1 Pro，正文却用这张图评价 GPT-5.5<br>Figure 4 labels Gemini 3.1 Pro while the text discusses GPT-5.5 | 期刊关联作者稿 / Journal-linked manuscript | [PDF](ML-Manuscripts-2026/papers/TongGuOCR.pdf) · [核验 / Code](ML-Manuscripts-2026/checks/TongGuOCR.py) · [题录 / Record](https://doi.org/10.1038/s40494-026-03097-z) |
+| II | [ROS-LLM: A Framework for Embodied AI](ML-Manuscripts-2026/reports/ROS-LLM.zh.md)<br>[中文](ML-Manuscripts-2026/reports/ROS-LLM.zh.md) · [English](ML-Manuscripts-2026/reports/ROS-LLM.en.md) | 式（5）选择较小的回报，算法 1 却保留回报较大的候选<br>Equation (5) minimizes return while Algorithm 1 retains the larger return | 期刊关联作者稿 / Journal-linked manuscript | [PDF](ML-Manuscripts-2026/papers/ROS-LLM.pdf) · [核验 / Code](ML-Manuscripts-2026/checks/ROS-LLM.py) · [题录 / Record](https://doi.org/10.1038/s42256-026-01186-z) |

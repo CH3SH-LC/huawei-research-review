@@ -1,0 +1,217 @@
+[
+ {
+  "id": "SINR",
+  "tier": 2,
+  "title": "Reconstruction of SINR Maps From Sparse Measurements Using Group Equivariant Non-Expansive Operators",
+  "authors": "Lorenzo Mario Amorosa, Francesco Conti, Nicola Quercioli, Flavio Zabini, Tayebeh Lotfi Mahyari, Yiqun Ge, Patrizio Frosini",
+  "issue": "IEEE TMLCN 4 (2026) · HAL preprint",
+  "url": "https://doi.org/10.1109/tmlcn.2026.3716686",
+  "source": "https://hal.science/hal-05456540/document",
+  "sha256": "8bf05c0655b4dbe966053ec1937aa05d0e8d2abc63c2776b59f005fc59d6c5d9",
+  "pages": 16,
+  "clips": [
+   [
+    2,
+    44,
+    76,
+    558,
+    222
+   ],
+   [
+    7,
+    40,
+    135,
+    312,
+    478
+   ],
+   [
+    8,
+    39,
+    175,
+    319,
+    264
+   ]
+  ],
+  "zh": "高斯函数直接相加，可靠性既可能超过 1，也不一定是二值",
+  "en": "The Gaussian sum can exceed one and need not be binary"
+ },
+ {
+  "id": "MOISST",
+  "tier": 2,
+  "title": "Refining Ground Truth Poses in Autonomous Driving Datasets via Neural Rendering",
+  "authors": "Quentin Herau, Nathan Piasco, Moussab Bennehar, Luis Roldao, Dzmitry Tsishkou, Bingbing Liu, Cyrille Migniot, Pascal Vasseur, Cedric Demonceaux",
+  "issue": "IEEE RA-L 11(11), 2026 · HAL accepted preprint",
+  "url": "https://doi.org/10.1109/lra.2026.3732898",
+  "source": "https://u-picardie.hal.science/hal-05749195/document",
+  "sha256": "d018847cc42b760c7e59c3301802c76f2cf15db50f5de40e67b629651b2551c4",
+  "pages": 9,
+  "clips": [
+   [
+    2,
+    39,
+    565,
+    305,
+    689
+   ],
+   [
+    5,
+    305,
+    267,
+    568,
+    354
+   ],
+   [
+    6,
+    42,
+    552,
+    306,
+    701
+   ],
+   [
+    7,
+    43,
+    54,
+    568,
+    246
+   ],
+   [
+    8,
+    43,
+    46,
+    568,
+    268
+   ]
+  ],
+  "zh": "PandaSet 上两张表的完整方法数值不同，三项比较的领先方随之改变",
+  "en": "Two PandaSet tables give different full-method scores and reverse all three comparisons"
+ },
+ {
+  "id": "XR",
+  "tier": 2,
+  "title": "Leveraging User Perception for 6G Edge-Cloud Orchestration of Networked Extended Reality",
+  "authors": "José Santos, Sam Van Damme, Javad Sameri, Susanna Schwarzmann, Qing Wei, Riccardo Trivisonno, Filip De Turck, Maria Torres Vega",
+  "issue": "IEEE Communications Magazine 64(2), 2026 · accepted copy",
+  "url": "https://doi.org/10.1109/mcom.003.2400594",
+  "source": "https://biblio.ugent.be/publication/01JXM9T30WJ8B4HJQM2YKFSE8K/file/01JXM9VH9KCQKY0GQ1R9VPSAHY.pdf",
+  "sha256": "8e40e8a2adf7deb1be14583eddc46dfce7b8cfa0c4f87f8cb44182446a8c125c",
+  "pages": 7,
+  "clips": [
+   [
+    1,
+    34,
+    684,
+    560,
+    747
+   ],
+   [
+    6,
+    31,
+    23,
+    242,
+    121
+   ],
+   [
+    6,
+    243,
+    212,
+    560,
+    452
+   ]
+  ],
+  "zh": "同步感知任务中，表 2 的支持向量机单独领先",
+  "en": "Table 2 gives the support vector machine a sole lead on synchronization"
+ },
+ {
+  "id": "TongGuOCR",
+  "tier": 3,
+  "title": "TongGuOCR: a layout-aware and token-augmented OCR framework for Chinese historical documents",
+  "authors": "Zhongheng Zhou, Yi Sun, Huiguo He, Yuyi Zhang, Peirong Zhang, Yulin Fang, Dezhi Peng, Minghui Liao, Lianwen Jin",
+  "issue": "Research Square v1 · 2026-08-07 · journal DOI",
+  "url": "https://doi.org/10.1038/s40494-026-03097-z",
+  "source": "https://www.researchsquare.com/article/rs-10564956/latest.pdf",
+  "sha256": "c7ba284146c26cbcc8b7f14b1d9f91806487bc53f13fb75a2c1b4e3ec38ea6d7",
+  "pages": 25,
+  "clips": [
+   [
+    1,
+    20,
+    322,
+    538,
+    527
+   ],
+   [
+    1,
+    19,
+    624,
+    558,
+    705
+   ],
+   [
+    15,
+    304,
+    538,
+    555,
+    698
+   ],
+   [
+    16,
+    49,
+    61,
+    563,
+    651
+   ]
+  ],
+  "zh": "图 4 标注 Gemini 3.1 Pro，正文却用这张图评价 GPT-5.5",
+  "en": "Figure 4 labels Gemini 3.1 Pro while the text discusses GPT-5.5"
+ },
+ {
+  "id": "ROS-LLM",
+  "tier": 2,
+  "title": "ROS-LLM: A Framework for Embodied AI",
+  "authors": "Christopher E. Mower, Yuhui Wan, Hongzhan Yu, Antoine Grosnit, Jonas Gonzalez-Billandon, Matthieu Zimmer, Puze Liu, Daniel Palenicek, Davide Tateo, Jan Peters, Kaixian Qu, Mike Zhang, Guowei Lan, Andrei Cramariuc, Cesar Cadena, Marco Hutter, Guangjian Tian, Yuzhen Zhuang, Kun Shao, Xingyue Zhuang, Jianye Hao, Jun Wang, Haitham Bou-Ammar",
+  "issue": "Nature Machine Intelligence 8(3), 2026 · Research Square v1 (2025)",
+  "url": "https://doi.org/10.1038/s42256-026-01186-z",
+  "source": "https://www.researchsquare.com/article/rs-6046846/latest.pdf",
+  "sha256": "eab834c307898df7fa2cbf07413cb41b0fbe035613790f1de31bbb4cebcf4e73",
+  "pages": 40,
+  "clips": [
+   [
+    3,
+    76,
+    124,
+    541,
+    372
+   ],
+   [
+    2,
+    21,
+    329,
+    564,
+    516
+   ],
+   [
+    19,
+    92,
+    430,
+    513,
+    534
+   ],
+   [
+    28,
+    95,
+    190,
+    513,
+    472
+   ],
+   [
+    29,
+    91,
+    66,
+    523,
+    257
+   ]
+  ],
+  "zh": "式（5）选择较小的回报，算法 1 却保留回报较大的候选",
+  "en": "Equation (5) minimizes return while Algorithm 1 retains the larger return"
+ }
+]
