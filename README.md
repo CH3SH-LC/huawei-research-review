@@ -2,9 +2,9 @@
 
 [全部逐篇索引 / All reviews](2026.md)　·　[双语清单 / Bilingual CSV](2026.csv)　·　[ICLR 首批复核范围 / Initial ICLR scope](#initial)
 
-本库目前收录 **345 篇**有可核实问题的论文。其中 **12 篇**的主要结论需要修正或补充条件，**302 篇**有局部实质问题，**31 篇**仅有标注、引文或排印问题。点开逐篇索引可查原文、核查过程和结论边界。
+本库目前收录 **349 篇**有可核实问题的论文。其中 **12 篇**的主要结论需要修正或补充条件，**306 篇**有局部实质问题，**31 篇**仅有标注、引文或排印问题。点开逐篇索引可查原文、核查过程和结论边界。
 
-This collection currently documents **345 papers** with verifiable issues. In **12**, a main claim needs revision or qualification. **302** have local substantive issues. **31** have only labeling, citation or typographical issues. The index links to each paper, its checks and the limits of the finding.
+This collection currently documents **349 papers** with verifiable issues. In **12**, a main claim needs revision or qualification. **306** have local substantive issues. **31** have only labeling, citation or typographical issues. The index links to each paper, its checks and the limits of the finding.
 
 每篇按影响最大的已核实事项计一次。仅凭会议作者登记、邮箱、经费或致谢不算华为署名。查核仍在进行，收录数不能估算整体问题率。这里不对动机或学术不端作认定。
 
@@ -20,6 +20,7 @@ Each paper counts once at its highest supported tier. Conference registration, e
 | CVPR Findings 2026 | [逐篇索引](CVPRF-2026/README.md) | [Index](CVPRF-2026/index.en.md) | 1 | 0 | 0 | 1 |
 | ACL 2026 | [逐篇索引](ACL-2026/README.md) | [Index](ACL-2026/index.en.md) | 2 | 59 | 1 | 62 |
 | EMNLP 2026 | [逐篇索引](EMNLP-2026/README.md) | [Index](EMNLP-2026/index.en.md) | 0 | 60 | 4 | 64 |
+| EACL 2026 | [逐篇索引](EACL-2026/README.md) | [Index](EACL-2026/index.en.md) | 0 | 4 | 0 | 4 |
 
 [ICML 两份反例讨论 / Two ICML conjectures](ICML-2026/discussions.csv)单列为学术讨论。作者已注明命题未经证明。这两份讨论未计入上表。 / The authors explicitly label these statements as conjectures. The two discussions are excluded from all issue counts.
 
