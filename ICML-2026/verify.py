@@ -56,12 +56,9 @@ def verify(ids):
         assert discussion==(item['tier'] is None)==(n in {'370','371'})
         discussions+=int(discussion)
         print('\n'+n,'Discussion' if discussion else 'Tier '+str(item['tier']),item['finding_en'])
-        if item['local_pdf']:
-            pdf_checks(item)
-            print('PDF and page text checked:',item['evidence_pages'])
-        else:
-            assert n=='u65' and not item['text_sha256']
-            print('Bibliographic exception. Read the caption locator in the report.')
+        assert item['local_pdf']=='papers/'+n+'.pdf'
+        pdf_checks(item)
+        print('PDF and page text checked:',item['evidence_pages'])
         calc=getattr(checks,'case_'+n,None)
         assert bool(calc)==item['has_calculation'],n
         if calc:

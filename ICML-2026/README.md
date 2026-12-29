@@ -2,11 +2,11 @@
 
 [English index](index.en.md) · [离线检索](index.html) · [仓库首页](../README.md) · [核验说明](VERIFY.md) · [问题清单](confirmed.csv) · [学术讨论](discussions.csv) · [题录与来源](sources.csv)
 
-2026-12-29 复核，**70 篇确认有问题，另列 2 篇学术讨论**。均以 [PMLR 第 306 卷](https://proceedings.mlr.press/v306/)收录的主会定稿为准。点击问题标题查看双语报告、首页署名、证据页与结论边界。收录 71 份完整 PDF，共 1,742 页。u65 仅核图注，提供题录和文字定位。
+2026-12-29 复核，**71 篇确认有问题，另列 2 篇学术讨论**。均以 [PMLR 第 306 卷](https://proceedings.mlr.press/v306/)收录的主会定稿为准。点击问题标题查看双语报告、首页署名、证据页与结论边界。收录 73 份完整 PDF，共 1,772 页。u65 仅核第 6 页表 1 题注末句。
 
 一级中，223、489、995 给出对定理或引理的反例，379 指出下界证明缺少条件。370、371 回应作者明确提出但未证明的假说或猜想，独立列作学术讨论，不定级、不计入问题论文。理论论证中的问题不能直接否定实验表现。本复核不推断动机或学术不端。
 
-[一级 4](#tier1) · [二级 57](#tier2) · [三级 9](#tier3) · [学术讨论 2](#discussion) · [纳入与分级](#criteria)
+[一级 4](#tier1) · [二级 58](#tier2) · [三级 9](#tier3) · [学术讨论 2](#discussion) · [纳入与分级](#criteria)
 
 <a id="tier1"></a>
 
@@ -82,6 +82,7 @@
 | 1063 | **[式（11）去掉了条件概率，等式两端不再相等](reports/1063.md#zh)**<br>Abductive Reasoning with Probabilistic Commonsense | [PDF](papers/1063.pdf) |
 | 1065 | **[递归模型图 10 对准确率高低的描述与曲线相反](reports/1065.md#zh)**<br>One Step Forward and K Steps Back: Better Reasoning with Denoising Recursion Models | [PDF](papers/1065.pdf) |
 | u53 | **[表 3 的偏好票数超出了每人每段投一票的上限](reports/u53.md#zh)**<br>LiteVSR: Lightweight Adaptation of Frozen Diffusion Transformers for Video Super-Resolution | [PDF](papers/u53.pdf) |
+| liu26eh | **[CondiQuant 式（1）连续两次乘量化比例，无法还原区间端点](reports/liu26eh.md#zh)**<br>Condition Number Based Low-Bit Quantization for Image Super-Resolution | [PDF](papers/liu26eh.pdf) |
 
 <a id="tier3"></a>
 
@@ -95,7 +96,7 @@
 | 380 | **[MHaluBench 原论文的会议在参考文献中写成了 ICLR](reports/380.md#zh)**<br>MM-Snowball: Evaluating and Mitigating Hallucination Snowballing in Multimodal Multi-Turn Dialogue | [PDF](papers/380.pdf) |
 | 1181 | **[TaRO 的两个失败案例在图 7，正文指向图 6(b)](reports/1181.md#zh)**<br>Temporal-Aware Reasoning Optimization for Video Temporal Grounding | [PDF](papers/1181.pdf) |
 | u12 | **[角度区间漏掉右端点，AI2D 的相邻分组有重叠](reports/u12.md#zh)**<br>Circle-RoPE: Cone-like Decoupled Rotary Positional Embedding for Vision-Language Models | [PDF](papers/u12.pdf) |
-| u65 | **[表 1 图注对同一宽度同时写 8 和 4](reports/u65.md#zh)**<br>Speculative Safety Honeypot: Toward Proactive Defense Against Multi-turn Agent Attacks | [PMLR](https://proceedings.mlr.press/v306/wang26hg.html) |
+| u65 | **[表 1 图注对同一宽度同时写 8 和 4](reports/u65.md#zh)**<br>Speculative Safety Honeypot: Toward Proactive Defense Against Multi-turn Agent Attacks | [PDF](papers/u65.pdf) |
 | u109 | **[图 5 图注把策略熵和回答长度的位置写反](reports/u109.md#zh)**<br>GXPO: Group Cross-Lingual Relative Policy Optimization for Code Generation | [PDF](papers/u109.pdf) |
 | u111 | **[RULER 的同一预算降幅写成 18.3% 和 18.7%](reports/u111.md#zh)**<br>TileSparse: Arithmetic-Intensity-Aware Sparse Attention for Compute-Bound LLM Decoding | [PDF](papers/u111.pdf) |
 

@@ -20,6 +20,7 @@ def fetch(url):
 def check_snippets(n,name,data):
     # Compare strings without importing or evaluating downloaded source.
     tests={
+      'liu26eh-basicsr_archs_quant_arch.py.txt':['input = (input - lb)/s','input = input * s + lb'],
       '151-README.md.txt':['283,648','1,050,112'],
       '477-train_remain_length_reg_auto_layer.py.txt':['Ridge(alpha=float(aa)'],
       '158-README.md.txt':['--nproc_per_node=8 train.py config/headnorm.py'],

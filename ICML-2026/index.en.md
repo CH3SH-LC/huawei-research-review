@@ -2,11 +2,11 @@
 
 [中文索引](README.md) · [Offline search](index.html) · [Repository](../README.md) · [Verification](VERIFY.md) · [Findings](confirmed.csv) · [Discussions](discussions.csv) · [Sources](sources.csv)
 
-Reviewed 2026-12-29. **70 papers with findings** and **2 separate academic discussions** refer to the final papers in [PMLR volume 306](https://proceedings.mlr.press/v306/). Open a finding to see the bilingual report, author–affiliation match, cited pages, evidence and limits. This directory contains 71 complete PDFs totaling 1,742 pages. The caption-only record u65 links to the bibliographic entry.
+Reviewed 2026-12-29. **71 papers with findings** and **2 separate academic discussions** refer to the final papers in [PMLR volume 306](https://proceedings.mlr.press/v306/). Open a finding to see the bilingual report, author–affiliation match, cited pages, evidence and limits. This directory contains 73 complete PDFs totaling 1,772 pages. For u65 the finding covers only the last sentence of the Table 1 caption on p. 6.
 
 Tier 1 covers counterexamples to theorems or lemmas (223, 489, 995) and a gap in a lower-bound argument (379). Reports 370 and 371 respond to hypotheses explicitly left open by the authors. Neither counts as a finding or receives a tier. An error in a proof or a conjecture does not determine the outcome of an experiment. No inference of misconduct is made.
 
-[Tier 1 · 4](#tier1) · [Tier 2 · 57](#tier2) · [Tier 3 · 9](#tier3) · [Academic discussions · 2](#discussion) · [Criteria](#criteria)
+[Tier 1 · 4](#tier1) · [Tier 2 · 58](#tier2) · [Tier 3 · 9](#tier3) · [Academic discussions · 2](#discussion) · [Criteria](#criteria)
 
 <a id="tier1"></a>
 
@@ -82,6 +82,7 @@ Tier 1 covers counterexamples to theorems or lemmas (223, 489, 995) and a gap in
 | 1063 | **[Equation (11) drops the conditional probabilities](reports/1063.md#en)**<br>Abductive Reasoning with Probabilistic Commonsense | [PDF](papers/1063.pdf) |
 | 1065 | **[Figure 10 reverses the accuracy comparison between the recursion model and Transformer](reports/1065.md#en)**<br>One Step Forward and K Steps Back: Better Reasoning with Denoising Recursion Models | [PDF](papers/1065.pdf) |
 | u53 | **[Table 3 cannot come from one preference vote per person per clip](reports/u53.md#en)**<br>LiteVSR: Lightweight Adaptation of Frozen Diffusion Transformers for Video Super-Resolution | [PDF](papers/u53.pdf) |
+| liu26eh | **[CondiQuant Eq. (1) applies the same multiplier twice and fails to recover an endpoint](reports/liu26eh.md#en)**<br>Condition Number Based Low-Bit Quantization for Image Super-Resolution | [PDF](papers/liu26eh.pdf) |
 
 <a id="tier3"></a>
 
@@ -95,7 +96,7 @@ Tier 1 covers counterexamples to theorems or lemmas (223, 489, 995) and a gap in
 | 380 | **[The bibliography assigns the MHaluBench paper to ICLR](reports/380.md#en)**<br>MM-Snowball: Evaluating and Mitigating Hallucination Snowballing in Multimodal Multi-Turn Dialogue | [PDF](papers/380.pdf) |
 | 1181 | **[TaRO’s two failure examples appear in Figure 7 rather than Figure 6(b)](reports/1181.md#en)**<br>Temporal-Aware Reasoning Optimization for Video Temporal Grounding | [PDF](papers/1181.pdf) |
 | u12 | **[The angle range omits its maximum, and two AI2D resolution bins overlap](reports/u12.md#en)**<br>Circle-RoPE: Cone-like Decoupled Rotary Positional Embedding for Vision-Language Models | [PDF](papers/u12.pdf) |
-| u65 | **[Table 1 gives two values for one width](reports/u65.md#en)**<br>Speculative Safety Honeypot: Toward Proactive Defense Against Multi-turn Agent Attacks | [PMLR](https://proceedings.mlr.press/v306/wang26hg.html) |
+| u65 | **[Table 1 gives two values for one width](reports/u65.md#en)**<br>Speculative Safety Honeypot: Toward Proactive Defense Against Multi-turn Agent Attacks | [PDF](papers/u65.pdf) |
 | u109 | **[Figure 5 swaps entropy and response length in its caption](reports/u109.md#en)**<br>GXPO: Group Cross-Lingual Relative Policy Optimization for Code Generation | [PDF](papers/u109.pdf) |
 | u111 | **[Two RULER budget reductions appear for the same accuracy target](reports/u111.md#en)**<br>TileSparse: Arithmetic-Intensity-Aware Sparse Attention for Compute-Bound LLM Decoding | [PDF](papers/u111.pdf) |
 

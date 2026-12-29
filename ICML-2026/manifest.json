@@ -1951,6 +1951,40 @@
     }
   },
   {
+    "id": "liu26eh",
+    "kind": "finding",
+    "tier": 2,
+    "slug": "liu26eh",
+    "title": "Condition Number Based Low-Bit Quantization for Image Super-Resolution",
+    "authors": "Kai Liu, Dehui Wang, Zhiteng Li, Zheng Chen, Yong Guo, Linghe Kong",
+    "author_marker": "Yong Guo 2",
+    "affiliation_marker": "2 Huawei",
+    "volume": 306,
+    "volume_pages": "78724-78737",
+    "pages": 14,
+    "evidence_pages": [
+      2,
+      3,
+      4
+    ],
+    "finding_zh": "CondiQuant 式（1）连续两次乘量化比例，无法还原区间端点",
+    "finding_en": "CondiQuant Eq. (1) applies the same multiplier twice and fails to recover an endpoint",
+    "report": "reports/liu26eh.md",
+    "local_pdf": "papers/liu26eh.pdf",
+    "sha256": "0635d786f44ffb97cf2c869fbf16e16b0382f6d71d41a08e1e97dc6e00ab0b57",
+    "landing": "https://proceedings.mlr.press/v306/liu26eh.html",
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26eh/liu26eh.pdf",
+    "review": "https://openreview.net/forum?id=nIGsv6u4yU",
+    "meeting": "https://icml.cc/virtual/2026/poster/61744",
+    "has_calculation": true,
+    "text_sha256": {
+      "1": "7c7b985e7d8c5005b4e6a43409119a4a9cc898bc5931597dc04ecd91dc0f4cbc",
+      "2": "a3200f526d3fadac52be95de1d9e4abd2bd60fef7fcc5d8f94da44860a8fa136",
+      "3": "a440bc6f8ff79f5320cce3a8bb6cb174c8040e33c2af48adc9ac454d4b1d0ca6",
+      "4": "d2e657c503dc89724896485856ddb5bd698ab4c86fd50c3963a83305891fd862"
+    }
+  },
+  {
     "id": "330",
     "kind": "finding",
     "tier": 3,
@@ -2161,14 +2195,17 @@
     "finding_zh": "表 1 图注对同一宽度同时写 8 和 4",
     "finding_en": "Table 1 gives two values for one width",
     "report": "reports/u65.md",
-    "local_pdf": "",
+    "local_pdf": "papers/u65.pdf",
     "sha256": "559a394c8008814da4200b1533defaa4a6771cbe9b8629e02e20697ba8307ea1",
     "landing": "https://proceedings.mlr.press/v306/wang26hg.html",
-    "pdf_url": "",
-    "review": "",
-    "meeting": "",
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26hg/wang26hg.pdf",
+    "review": "https://openreview.net/forum?id=F7KJeI4oql",
+    "meeting": "https://icml.cc/virtual/2026/poster/65283",
     "has_calculation": false,
-    "text_sha256": {}
+    "text_sha256": {
+      "1": "219f854ee9877c4483dbdf66edf84f37f8c98b37100a6893df9070fd1f8daa5c",
+      "6": "a7ff700f7280f39bdf88309f7c392082624e70de26a6296906d985976692d4fc"
+    }
   },
   {
     "id": "u109",

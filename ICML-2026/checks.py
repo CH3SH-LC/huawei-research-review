@@ -505,6 +505,22 @@ def case_u53():
     assert a==b==91 and a+b>12*15
 
 
+def case_liu26eh():
+    N,l,u,x=2,F(0),F(1),F(1)
+    s=F(2**N-1)/(u-l)
+    xr=round(s*(min(max(x,l),u)-l))
+    paper=s*xr+l
+    step=(u-l)/(2**N-1)
+    source=round((x-l)/step)*step+l
+    print("printed, source, inverse",paper,source,xr/s+l)
+    assert paper==9>u and source==xr/s+l==u
+    I=((1,0),(0,1))
+    W=((1,0),(0,0))
+    def mm(A,B):
+        return tuple(tuple(sum(a*b for a,b in zip(row,col)) for col in zip(*B)) for row in A)
+    assert mm(I,W)==W and mm(I,I)!=W
+
+
 def case_369():
     assert avg(nums("82.9 94.0 93.1"))==90
     print(F("91.5")-90,F("91.5")-F("90.1"))
