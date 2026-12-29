@@ -1,5 +1,166 @@
 [
  {
+  "id": "R261228679",
+  "uid": "ARXIV2612.28679",
+  "venue": "arXiv",
+  "title": "The Non-Player Character Bank",
+  "authors": "Xiao Zhang; Qianru Meng; Huiyuan Lai",
+  "doi": "10.48550/arXiv.2612.28679",
+  "record": "https://arxiv.org/abs/2612.28679v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2612.28679v1",
+  "source": "https://arxiv.org/pdf/2612.28679v1",
+  "obtained": "2026-12-29T11:34:15Z",
+  "sha256": "8d71555d99744558fdc1ac2f0c93e0d3825485827c9e9df4bc9639b3967f0fd8",
+  "pages": 62,
+  "size": 2276005,
+  "tier": 2,
+  "review": "reports/R261228679.md",
+  "paper": "papers/R261228679.pdf",
+  "check": "checks/R261228679.py",
+  "clips": [
+   {
+    "file": "evidence/R261228679/01-p1.png",
+    "page": 1,
+    "box": [
+     96.0,
+     65.0,
+     516.0,
+     169.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261228679/02-p50.png",
+    "page": 50,
+    "box": [
+     96.0,
+     67.0,
+     516.0,
+     220.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261228679/03-p6.png",
+    "page": 6,
+    "box": [
+     96.0,
+     66.0,
+     516.0,
+     286.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261228679/04-p18.png",
+    "page": 18,
+    "box": [
+     96.0,
+     67.0,
+     516.0,
+     437.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261228679/05-p5.png",
+    "page": 5,
+    "box": [
+     96.0,
+     634.0,
+     516.0,
+     719.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261228679/06-p48.png",
+    "page": 48,
+    "box": [
+     96.0,
+     158.0,
+     516.0,
+     384.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261228679/07-p49.png",
+    "page": 49,
+    "box": [
+     96.0,
+     603.0,
+     516.0,
+     717.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "作者网站的论文版本说明 / Project release note",
+    "https://npcbank.org/papers.html"
+   ],
+   [
+    "作者网站 PDF / Project PDF",
+    "https://npcbank.org/assets/papers/the-non-player-character-bank.pdf"
+   ]
+  ],
+  "zh": {
+   "heading": "表 32 的状态跟随案例数比图 3 分项合计少 34",
+   "aff": "第 1 页 Qianru Meng 的上标 3、4 分别对应莱顿大学和华为。",
+   "where": "第 50 页表 32 上半部分的 Cases 列。对照第 6 页图 3、第 18 页表 3、第 5 页的版本总数，以及第 48 页表 28。",
+   "finding": "按表 3 的分类，图 3 共有五个领域、十五项能力属于状态跟随组。它们合计 14,710 例，表 32 却写为 14,676。稳定组和稳健性组分别为 2,849 和 3,096，两处一致。表 32 三组相加为 20,621，比 v1.0.0 公布的 20,655 例少 34。",
+   "method": "从图 3 读取 21 个计数。状态跟随组的五个领域分别有 2,687、2,808、2,964、3,415 和 2,836 例。再从图左侧独立加总七个游戏，仍为 20,655。表 32 下半部分讲的是按合同大小重新加权，未列出上半部分剔除 34 例的规则。表 28 中，参与该组比较的 14 个系统各自可评分样本数介于 20,575 与 20,620 之间，也不能把 20,621 当作这些系统共有的可评分数。",
+   "effect": "按公开的案例分类无法重建表 32 的分母。若采用全库分组，状态跟随应为 14,710 例。若另取子集，则须交代筛选条件。现有材料不足以判断该差异是否改变联合通过率或组间差距。",
+   "limits": "仅核 arXiv 2612.28679v1 与作者网站的 62 页版本。两个 PDF 字节不同，图 3 和表 32 的相关数字相同。作者网站说明论文结果采用 v1.0.0，未拿后续扩充的数据代替。此处不能推断实验实际遗漏了 34 例。"
+  },
+  "en": {
+   "heading": "The state-following count in Table 32 falls 34 cases short of the total in Figure 3",
+   "aff": "On page 1, superscripts 3 and 4 link Qianru Meng to Leiden University and Huawei.",
+   "where": "The Cases column in the upper block of Table 32 on page 50. Compare Figure 3 on page 6, Table 3 on page 18, the release total on page 5 and Table 28 on page 48.",
+   "finding": "Under the grouping in Table 3, fifteen capabilities across five domains belong to the state-following group. Their counts in Figure 3 sum to 14,710. Table 32 lists 14,676. Stable and robustness agree at 2,849 and 3,096 cases. The three counts in Table 32 sum to 20,621, which is 34 short of the 20,655 cases in release 1.0.0.",
+   "method": "Read all 21 counts from Figure 3. The five state-following domains contribute 2,687, 2,808, 2,964, 3,415 and 2,836 cases. Summing the seven games independently also gives 20,655. The lower block of Table 32 describes reweighting by contract size and gives no exclusion rule for 34 cases in the upper block. In Table 28 the 14 systems in this comparison each have 20,575 to 20,620 scorable cases. A common scorable set for them cannot contain 20,621 cases.",
+   "effect": "The published grouping does not reproduce the denominator. For the full bank the count would be 14,710. A subset would need an explicit selection rule. The effect on joint pass rates and between-group differences cannot be determined from the counts alone.",
+   "limits": "The scope is arXiv 2612.28679v1 and the 62-page author-hosted version. Their file hashes differ, but the relevant numbers in Figure 3 and Table 32 agree. The project site identifies release 1.0.0 as the basis of the paper. No later expansion was substituted. These checks do not establish that cases were lost in the experiment."
+  },
+  "version": "2612.28679v1",
+  "stage": "accepted",
+  "attestation_zh": "稿件首页",
+  "attestation_en": "first page",
+  "retrieval_url": "https://arxiv.org/pdf/2612.28679v1",
+  "arxiv_comment": "Accepted by ICLR 2027. This is not the final version",
+  "files": [
+   {
+    "file": "sources/R261228679/project.pdf",
+    "sha256": "9ed5f1cdcad2ec92e04f56bb3e51dde1f0c54c6ff0590201ac4eca709f6532ea",
+    "url": "https://npcbank.org/assets/papers/the-non-player-character-bank.pdf",
+    "retrieved": "2026-12-29T11:48:31Z"
+   }
+  ]
+ },
+ {
   "id": "R261235007",
   "uid": "H7D8339CFDE6D7E",
   "venue": "arXiv",
