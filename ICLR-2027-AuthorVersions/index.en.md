@@ -4,6 +4,17 @@
 
 This index includes public manuscripts that explicitly mention ICLR 2027 in the paper, version record or author announcement, list a Huawei affiliation in the PDF and have a verified issue. No anonymous submission is attributed to an author or institution on the basis of a title match.
 
+The review covers 49 signed manuscripts totalling 1,343 pages. It covers the text and appendices of 47 manuscripts and selected material in 2. There are 29 reports. The other 20 manuscripts have no confirmed issue within the scope checked and appear only in the coverage list.
+
+[Reviewed manuscripts and scope](reviewed.csv)
+
+| Author statement | Reviewed | Text and appendices | Limited scope | With findings | No confirmed finding |
+|---|---:|---:|---:|---:|---:|
+| Acceptance or conference publication reported | 42 | 40 | 2 | 24 | 18 |
+| Submission or review reported only | 7 | 7 | 0 | 5 | 2 |
+
+No model retraining or large-scale evaluations were run. When a number could not be reproduced, the report states the calculation rule and alternative explanations that could change the interpretation.
+
 The status labels reflect the authors’ statements. The counts do not establish official acceptance totals or the prevalence of errors at the conference or institution.
 
 Each paper counts once at its highest verified tier. The findings establish neither intent nor misconduct.
