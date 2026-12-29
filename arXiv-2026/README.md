@@ -10,8 +10,8 @@
 
 | 版本说明 | I | II | III | 合计 |
 |---|---:|---:|---:|---:|
-| 其他署名预印本 | 1 | 96 | 30 | 127 |
-| 全部 | 1 | 96 | 30 | 127 |
+| 其他署名预印本 | 1 | 98 | 31 | 130 |
+| 全部 | 1 | 98 | 31 | 130 |
 
 I · 主要结论须修正或补充条件
 
@@ -95,6 +95,7 @@ III · 标注、引文或排印问题
 | II | [Does This Action Still Explain the Task? Reverse Scoring for Diffusion Language Model Agents](reports/R260938536.md)<br>2609.38536v1 | 反向策略与原条件分布何时一致，文中的两项判断都有反例 | [PDF](papers/R260938536.pdf) · [核验](checks/R260938536.py) |
 | II | [Disentangling Self-Distillation: Measuring and Modeling Acquisition and Retention](reports/R260939494.md)<br>2609.39494v2 | 表 3a 的五档更新率没有涵盖图 2a 结论所用的最高档 | [PDF](papers/R260939494.pdf) · [核验](checks/R260939494.py) |
 | II | [The Weakest Link: Distilling LLM Reasoning with Worst-Case Constrained Reinforcement Learning](reports/R261000332.md)<br>2610.00332v1 | 式 (5) 的惩罚晚一步，附录 D 的负阈值也无法筛出图 2 所需的轨迹 | [PDF](papers/R261000332.pdf) · [核验](checks/R261000332.py) |
+| II | [Outcome-Guided On-Policy Self-Distillation](reports/R261005070.md)<br>2610.05070v1 | 按文中每题 12 次、每套 30 题的口径，两个 OG-OPSD 分数无法由单轮计数得到 | [PDF](papers/R261005070.pdf) · [核验](checks/R261005070.py) |
 | II | [D-Loop: Looped Diffusion Drafting for Speculative Decoding](reports/R261006011.md)<br>2610.06011v1 | 表 5 的接受长度在六项和五项上提高，正文分别少数一项 | [PDF](papers/R261006011.pdf) · [核验](checks/R261006011.py) |
 | II | [Climbing the Design Ladder: Sequential Knowledge Distillation for Early-Stage Circuit Timing Prediction](reports/R261008457.md)<br>2610.08457v1 | 一次异常就能改变 178 个绝对误差的中位数 | [PDF](papers/R261008457.pdf) · [核验](checks/R261008457.py) |
 | II | [Memory Type Varies: Empowering LLM Agents for Long-Term Memory with Diverse Strategies](reports/R261011573.md)<br>2610.11573v1 | 表 7 中 MemoType 在 27 项比较中领先 25 项，MPNet 配合 LoCoMo 时两项低于 A-Mem | [PDF](papers/R261011573.pdf) · [核验](checks/R261011573.py) |
@@ -104,6 +105,7 @@ III · 标注、引文或排印问题
 | II | [CrossPortrait: Cross-Species Portrait Animation via Adversarial Motion Alignment](reports/R261017532.md)<br>2610.17532v2 | 按文中计票规则，部分偏好结果已至少需要 571 次比较，超过所报 500 次 | [PDF](papers/R261017532.pdf) · [核验](checks/R261017532.py) |
 | II | [ProAS: A Progress-Aware Advantage Shaping Framework for Multi-Turn Agentic Reinforcement Learning](reports/R261018683.md)<br>2610.18683v2 | WebShop 成功率的领先幅度由 13.1 缩至 3.6 个百分点 | [PDF](papers/R261018683.pdf) · [核验](checks/R261018683.py) |
 | II | [PrismaCoder: Pushing the Boundaries of Open Multimodal Code Intelligence through Decomposed Rubric Synthesis](reports/R261020538.md)<br>2610.20538v1 | 三项基线分数在主表与附录中不同，HTML 最低错误率也被同时归给两个模型 | [PDF](papers/R261020538.pdf) · [核验](checks/R261020538.py) |
+| II | [FocusOPD: Structure-Guided On-Policy Distillation for Diffusion Models](reports/R261021250.md)<br>2610.21250v1 | 同样选 12 层，非连续方案在表 4 中五项更高、一项持平 | [PDF](papers/R261021250.pdf) · [核验](checks/R261021250.py) |
 | II | [Compaction-Aware Reinforcement Learning For Ascend Triton Kernel Generation](reports/R261023950.md)<br>2610.23950v1 | 表 3 未列出表题所称的奖励消融，Level 2 的起点也与正文不同 | [PDF](papers/R261023950.pdf) · [核验](checks/R261023950.py) |
 | II | [ReDT: Resolution-Decoupled Visual Geometry Transformer](reports/R261025517.md)<br>2610.25517v1 | 7-Scenes 的稀疏与密集采样冠军写反 | [PDF](papers/R261025517.pdf) · [核验](checks/R261025517.py) |
 | II | [From Outcomes to Steps: Reliable Success-Aware Critic Learning for Long-Horizon Language Agents](reports/R261027623.md)<br>2610.27623v1 | 表 3 的两项 pass@4 平均为 62.71，正文和表格均报 62.47 | [PDF](papers/R261027623.pdf) · [核验](checks/R261027623.py) |
@@ -148,5 +150,6 @@ III · 标注、引文或排印问题
 | III | [DramaVQA: Probing Detailed Understanding of Ultra-Long TV Dramas](reports/R261100769.md)<br>2611.00769v2 | 表 4 的 DramaVQA-XL 人脸框数写有两个小数点 | [PDF](papers/R261100769.pdf) · [核验](checks/R261100769.py) |
 | III | [VidUEU-Agent: A Data-Curation Agent for Multimodal Understanding, Editing, and Unified Tasks](reports/R261104418.md)<br>2611.04418v1 | 第 7 页的 compared 在行中被拆开，附录列出的 Average 也未见于表 2 | [PDF](papers/R261104418.pdf) · [核验](checks/R261104418.py) |
 | III | [AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs](reports/R261203065.md)<br>2612.03065v1 | 附录 F 介绍运行记录时留下未解析的附录编号 | [PDF](papers/R261203065.pdf) · [核验](checks/R261203065.py) |
+| III | [ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents](reports/R261203336.md)<br>2612.03336v1 | SWE-rebench 与 SWE-smith 的论文集年份均为 2025，参考文献写成了 2026 | [PDF](papers/R261203336.pdf) · [核验](checks/R261203336.py) |
 | III | [Directed Multi-Relational GCNs for Premise Selection in Lean](reports/R261207376.md)<br>2612.07376v1 | Tree-based Search 在 Test-B 上的 Recall@5 和 F1@5 不能同时成立 | [PDF](papers/R261207376.pdf) · [核验](checks/R261207376.py) |
 | III | [Propose-and-Refine: Multi-Turn LLM Routing for Long-Horizon Tasks with Virtual-Rollout MCTS](reports/R261234174.md)<br>2612.34174v1 | 第 8 页指向的表 11 缺少 SeqRouter 和 DialRouter 的分偏好结果 | [PDF](papers/R261234174.pdf) · [核验](checks/R261234174.py) |

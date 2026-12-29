@@ -10,8 +10,8 @@ Each paper counts once at its highest verified tier. The findings establish neit
 
 | Author status | I | II | III | Total |
 |---|---:|---:|---:|---:|
-| Other signed preprints | 1 | 96 | 30 | 127 |
-| All | 1 | 96 | 30 | 127 |
+| Other signed preprints | 1 | 98 | 31 | 130 |
+| All | 1 | 98 | 31 | 130 |
 
 I · A main claim needs revision or qualification
 
@@ -95,6 +95,7 @@ III · Label, citation or typographical issue
 | II | [Does This Action Still Explain the Task? Reverse Scoring for Diffusion Language Model Agents](reports/R260938536.md)<br>2609.38536v1 | Two counterexamples to conditions for recovering the original action policy | [PDF](papers/R260938536.pdf) · [Code](checks/R260938536.py) |
 | II | [Disentangling Self-Distillation: Measuring and Modeling Acquisition and Retention](reports/R260939494.md)<br>2609.39494v2 | The five rates in Table 3a omit the upper endpoint used in the discussion of Figure 2a | [PDF](papers/R260939494.pdf) · [Code](checks/R260939494.py) |
 | II | [The Weakest Link: Distilling LLM Reasoning with Worst-Case Constrained Reinforcement Learning](reports/R261000332.md)<br>2610.00332v1 | Equation (5) delays the penalty and Appendix D’s negative thresholds admit no trajectories for Figure 2 | [PDF](papers/R261000332.pdf) · [Code](checks/R261000332.py) |
+| II | [Outcome-Guided On-Policy Self-Distillation](reports/R261005070.md)<br>2610.05070v1 | Two OG-OPSD scores cannot come from one evaluation of 30 problems with 12 responses each | [PDF](papers/R261005070.pdf) · [Code](checks/R261005070.py) |
 | II | [D-Loop: Looped Diffusion Drafting for Speculative Decoding](reports/R261006011.md)<br>2610.06011v1 | Table 5 shows acceptance gains on six and five datasets, one more than stated in each case | [PDF](papers/R261006011.pdf) · [Code](checks/R261006011.py) |
 | II | [Climbing the Design Ladder: Sequential Knowledge Distillation for Early-Stage Circuit Timing Prediction](reports/R261008457.md)<br>2610.08457v1 | One outlier can change the median of 178 absolute errors | [PDF](papers/R261008457.pdf) · [Code](checks/R261008457.py) |
 | II | [Memory Type Varies: Empowering LLM Agents for Long-Term Memory with Diverse Strategies](reports/R261011573.md)<br>2610.11573v1 | MemoType leads 25 of 27 comparisons in Table 7, trailing A-Mem twice on LoCoMo with MPNet | [PDF](papers/R261011573.pdf) · [Code](checks/R261011573.py) |
@@ -104,6 +105,7 @@ III · Label, citation or typographical issue
 | II | [CrossPortrait: Cross-Species Portrait Animation via Adversarial Motion Alignment](reports/R261017532.md)<br>2610.17532v2 | Selected preference rates require at least 571 comparisons under the stated protocol, exceeding the reported 500 | [PDF](papers/R261017532.pdf) · [Code](checks/R261017532.py) |
 | II | [ProAS: A Progress-Aware Advantage Shaping Framework for Multi-Turn Agentic Reinforcement Learning](reports/R261018683.md)<br>2610.18683v2 | The WebShop success-rate lead shrinks from 13.1 to 3.6 percentage points | [PDF](papers/R261018683.pdf) · [Code](checks/R261018683.py) |
 | II | [PrismaCoder: Pushing the Boundaries of Open Multimodal Code Intelligence through Decomposed Rubric Synthesis](reports/R261020538.md)<br>2610.20538v1 | Three baseline scores differ across tables, and the HTML discussion names two leaders | [PDF](papers/R261020538.pdf) · [Code](checks/R261020538.py) |
+| II | [FocusOPD: Structure-Guided On-Policy Distillation for Diffusion Models](reports/R261021250.md)<br>2610.21250v1 | At equal depth budgets, noncontiguous selection scores higher on five metrics and ties on one | [PDF](papers/R261021250.pdf) · [Code](checks/R261021250.py) |
 | II | [Compaction-Aware Reinforcement Learning For Ascend Triton Kernel Generation](reports/R261023950.md)<br>2610.23950v1 | Table 3 lacks the named reward ablation and differs from the text on the Level 2 starting count | [PDF](papers/R261023950.pdf) · [Code](checks/R261023950.py) |
 | II | [ReDT: Resolution-Decoupled Visual Geometry Transformer](reports/R261025517.md)<br>2610.25517v1 | The text reverses the sparse and dense 7-Scenes winners | [PDF](papers/R261025517.pdf) · [Code](checks/R261025517.py) |
 | II | [From Outcomes to Steps: Reliable Success-Aware Critic Learning for Long-Horizon Language Agents](reports/R261027623.md)<br>2610.27623v1 | Table 3’s two pass@4 scores average 62.71. Both the text and the table report 62.47. | [PDF](papers/R261027623.pdf) · [Code](checks/R261027623.py) |
@@ -148,5 +150,6 @@ III · Label, citation or typographical issue
 | III | [DramaVQA: Probing Detailed Understanding of Ultra-Long TV Dramas](reports/R261100769.md)<br>2611.00769v2 | The DramaVQA-XL face count in Table 4 has two decimal points | [PDF](papers/R261100769.pdf) · [Code](checks/R261100769.py) |
 | III | [VidUEU-Agent: A Data-Curation Agent for Multimodal Understanding, Editing, and Unified Tasks](reports/R261104418.md)<br>2611.04418v1 | A split word on page 7 and an Average label absent from Table 2 | [PDF](papers/R261104418.pdf) · [Code](checks/R261104418.py) |
 | III | [AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs](reports/R261203065.md)<br>2612.03065v1 | Appendix F leaves an unresolved reference in the directions to run records | [PDF](papers/R261203065.pdf) · [Code](checks/R261203065.py) |
+| III | [ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents](reports/R261203336.md)<br>2612.03336v1 | SWE-rebench and SWE-smith are dated 2026 in the references, but both proceedings entries give 2025 | [PDF](papers/R261203336.pdf) · [Code](checks/R261203336.py) |
 | III | [Directed Multi-Relational GCNs for Premise Selection in Lean](reports/R261207376.md)<br>2612.07376v1 | Tree-based Search’s Test-B Recall@5 and F1@5 cannot both be correct | [PDF](papers/R261207376.pdf) · [Code](checks/R261207376.py) |
 | III | [Propose-and-Refine: Multi-Turn LLM Routing for Long-Horizon Tasks with Virtual-Rollout MCTS](reports/R261234174.md)<br>2612.34174v1 | Table 11 lacks the per-preference results for SeqRouter and DialRouter cited on page 8 | [PDF](papers/R261234174.pdf) · [Code](checks/R261234174.py) |
