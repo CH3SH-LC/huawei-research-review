@@ -2057,6 +2057,100 @@
     }
   },
   {
+    "id": "qiu26j",
+    "kind": "finding",
+    "tier": 2,
+    "slug": "qiu26j",
+    "title": "HyPER: Bridging Exploration and Exploitation for Scalable LLM Reasoning with Hypothesis Path Expansion and Reduction",
+    "authors": "Shengxuan Qiu, Haochen Huang, Shuzhang Zhong, Pengfei Zuo, Meng Li",
+    "author_marker": "Pengfei Zuo 3",
+    "affiliation_marker": "3 Huawei",
+    "volume": 306,
+    "volume_pages": "102096-102118",
+    "pages": 23,
+    "evidence_pages": [
+      19,
+      20
+    ],
+    "finding_zh": "命题 F.1 略去各答案的路径条数，线性化后赢家可逆转",
+    "finding_en": "Proposition F.1 drops the support count and can reverse the winning answer",
+    "report": "reports/qiu26j.md",
+    "local_pdf": "papers/qiu26j.pdf",
+    "sha256": "c1736787df0622a204a51c878587fc5da8789960cdc9f04711ff7ecbd259e3d1",
+    "landing": "https://proceedings.mlr.press/v306/qiu26j.html",
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/qiu26j/qiu26j.pdf",
+    "review": "https://openreview.net/forum?id=G29kBVeIZt",
+    "meeting": "https://icml.cc/virtual/2026/poster/65181",
+    "has_calculation": true,
+    "text_sha256": {
+      "1": "946b0381ff4278db68e402e101737103d343de755225382ceea9995e05f93515",
+      "19": "f2ecf4024eab99a1a4fce06d403f7aa0ff7a2be5f9a532b83f5ea69f1871572c",
+      "20": "28ea773e2c30b570536dd93a43d4962742c6913be26030286adc5b89958dabac"
+    }
+  },
+  {
+    "id": "wang26jn",
+    "kind": "finding",
+    "tier": 2,
+    "slug": "wang26jn",
+    "title": "DR-MMSearchAgent: Deepening Reasoning in Multimodal Search Agents",
+    "authors": "Shengqin Wang, Wentao Yan, Huichi Zhou, Yihang Chen, Kun Shao, Zhizhong Zhang, Yuan Xie",
+    "author_marker": "Huichi Zhou 2 3",
+    "affiliation_marker": "3 Huawei Noah’s Ark Lab",
+    "volume": 306,
+    "volume_pages": "131610-131626",
+    "pages": 17,
+    "evidence_pages": [
+      14
+    ],
+    "finding_zh": "附录列出的八张 H200 与 1600 GB 总显存不符",
+    "finding_en": "Eight H200 GPUs do not match the stated 1,600 GB of VRAM",
+    "report": "reports/wang26jn.md",
+    "local_pdf": "papers/wang26jn.pdf",
+    "sha256": "a62d8ce51544eb36e491a1c3af0b10aacf9f9e71de628ad7c179195f12b64a37",
+    "landing": "https://proceedings.mlr.press/v306/wang26jn.html",
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26jn/wang26jn.pdf",
+    "review": "https://openreview.net/forum?id=2j3QyhUw5N",
+    "meeting": "https://icml.cc/virtual/2026/poster/66547",
+    "has_calculation": true,
+    "text_sha256": {
+      "1": "30a16488bc6f0f2d443c8dd71b37f2145744858e97829cfecae01cfa838e89a1",
+      "14": "fb2d637bfddbe32103b4fb35c9c259b42eea007c98b26dfac10fdbd42ed137b8"
+    }
+  },
+  {
+    "id": "wu26g",
+    "kind": "finding",
+    "tier": 2,
+    "slug": "wu26g",
+    "title": "LSGQuant: Layer-Sensitivity Guided Quantization for One-Step Diffusion Real-World Video Super-Resolution",
+    "authors": "Tianxing Wu, Zheng Chen, Cirou Xu, Bowen Chai, Yong Guo, Yutong Liu, Linghe Kong, Yulun Zhang",
+    "author_marker": "Yong Guo 2",
+    "affiliation_marker": "2 Huawei",
+    "volume": 306,
+    "volume_pages": "135691-135701",
+    "pages": 11,
+    "evidence_pages": [
+      2,
+      7
+    ],
+    "finding_zh": "表 2 与同页正文的两项参数降幅均相差 0.15 个百分点",
+    "finding_en": "Two parameter reductions differ by 0.15 percentage points between Table 2 and the text",
+    "report": "reports/wu26g.md",
+    "local_pdf": "papers/wu26g.pdf",
+    "sha256": "85aceb4c88fb0b1d42d08d675178881677a782236334b19aa8335f3cae7bc45e",
+    "landing": "https://proceedings.mlr.press/v306/wu26g.html",
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wu26g/wu26g.pdf",
+    "review": "https://openreview.net/forum?id=gpgxDbpXmw",
+    "meeting": "https://icml.cc/virtual/2026/poster/62413",
+    "has_calculation": true,
+    "text_sha256": {
+      "1": "fe4d55cc7cdf9bb929365e49566009ae591cab10f688a8ad886943e60f695d38",
+      "2": "7e0199a78eaf82e550de8a5baf05b1c0aad7be42d14b526eab0014d4b054f8aa",
+      "7": "298177ea837ea4a8e4dad7041214c934d3e58a08084d1a4690d21a13826dcaa6"
+    }
+  },
+  {
     "id": "zhang26hm",
     "kind": "finding",
     "tier": 2,
@@ -2371,6 +2465,35 @@
       "1": "5635ac606cd970c4097250404e0097574a8e04db3beda9182a593e154aff3a05",
       "2": "3e999a124bf69a6ed435c33e660a104eecb55cdf327d55959f27cf6f5efe1ad1",
       "8": "0adf9e0244e8cfb0d3a93b03a1d73d94939abf9d6c194219e83385b4d525a758"
+    }
+  },
+  {
+    "id": "xing26b",
+    "kind": "finding",
+    "tier": 3,
+    "slug": "xing26b",
+    "title": "Temporal-Emerged Prompting for Segment Anything in Multiframe Infrared Small Target Detection",
+    "authors": "Yinghui Xing, Donghao Chu, Shizhou Zhang, Di Xu",
+    "author_marker": "Di Xu 2",
+    "affiliation_marker": "2 Huawei Technologies Ltd",
+    "volume": 306,
+    "volume_pages": "140031-140045",
+    "pages": 15,
+    "evidence_pages": [
+      1
+    ],
+    "finding_zh": "首页单位 1 将 University 的 i 和 v 对调",
+    "finding_en": "The first affiliation transposes i and v in University",
+    "report": "reports/xing26b.md",
+    "local_pdf": "papers/xing26b.pdf",
+    "sha256": "4a03d56cc4cd92c21475cd8360bfa9fa89e0ccd447e3cdfd895b02ea057693fe",
+    "landing": "https://proceedings.mlr.press/v306/xing26b.html",
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/xing26b/xing26b.pdf",
+    "review": "https://openreview.net/forum?id=RJTNidW1cz",
+    "meeting": "https://icml.cc/virtual/2026/poster/64059",
+    "has_calculation": true,
+    "text_sha256": {
+      "1": "13f02e61eca38a8bb5cabcca5eefa883a2a4c2af7f6f9753e74225129505f742"
     }
   },
   {

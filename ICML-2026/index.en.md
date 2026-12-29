@@ -2,11 +2,11 @@
 
 [中文索引](README.md) · [Offline search](index.html) · [Repository](../README.md) · [Verification](VERIFY.md) · [Findings](confirmed.csv) · [Discussions](discussions.csv) · [Sources](sources.csv)
 
-Reviewed 2026-12-29. **74 papers with findings** and **2 separate academic discussions** refer to the final papers in [PMLR volume 306](https://proceedings.mlr.press/v306/). Open a finding to see the bilingual report, author–affiliation match, cited pages, evidence and limits. This directory contains 76 complete PDFs totaling 1,827 pages. For u65 the finding covers only the last sentence of the Table 1 caption on p. 6.
+Reviewed 2026-12-29. **78 papers with findings** and **2 separate academic discussions** refer to the final papers in [PMLR volume 306](https://proceedings.mlr.press/v306/). Open a finding to see the bilingual report, author–affiliation match, cited pages, evidence and limits. This directory contains 80 complete PDFs totaling 1,893 pages. For u65 the finding covers only the last sentence of the Table 1 caption on p. 6.
 
 Tier 1 covers counterexamples to theorems or lemmas (223, 489, 995) and a gap in a lower-bound argument (379). Reports 370 and 371 respond to hypotheses explicitly left open by the authors. Neither counts as a finding or receives a tier. An error in a proof or a conjecture does not determine the outcome of an experiment. No inference of misconduct is made.
 
-[Tier 1 · 4](#tier1) · [Tier 2 · 61](#tier2) · [Tier 3 · 9](#tier3) · [Academic discussions · 2](#discussion) · [Criteria](#criteria)
+[Tier 1 · 4](#tier1) · [Tier 2 · 64](#tier2) · [Tier 3 · 10](#tier3) · [Academic discussions · 2](#discussion) · [Criteria](#criteria)
 
 <a id="tier1"></a>
 
@@ -85,6 +85,9 @@ Tier 1 covers counterexamples to theorems or lemmas (223, 489, 995) and a gap in
 | liu26eh | **[CondiQuant Eq. (1) applies the same multiplier twice and fails to recover an endpoint](reports/liu26eh.md#en)**<br>Condition Number Based Low-Bit Quantization for Image Super-Resolution | [PDF](papers/liu26eh.pdf) |
 | lu26aj | **[Lemma B.3 applies a memorization result to a network without biases](reports/lu26aj.md#en)**<br>Contextual Rollout Bandits for Reinforcement Learning with Verifiable Rewards | [PDF](papers/lu26aj.pdf) |
 | lv26k | **[Five baseline mAP entries in Table 5 disagree with the means of their 20 class APs](reports/lv26k.md#en)**<br>Knowing the Unknown: Interpretable Open-World Object Detection via Concept Decomposition Model | [PDF](papers/lv26k.pdf) |
+| qiu26j | **[Proposition F.1 drops the support count and can reverse the winning answer](reports/qiu26j.md#en)**<br>HyPER: Bridging Exploration and Exploitation for Scalable LLM Reasoning with Hypothesis Path Expansion and Reduction | [PDF](papers/qiu26j.pdf) |
+| wang26jn | **[Eight H200 GPUs do not match the stated 1,600 GB of VRAM](reports/wang26jn.md#en)**<br>DR-MMSearchAgent: Deepening Reasoning in Multimodal Search Agents | [PDF](papers/wang26jn.pdf) |
+| wu26g | **[Two parameter reductions differ by 0.15 percentage points between Table 2 and the text](reports/wu26g.md#en)**<br>LSGQuant: Layer-Sensitivity Guided Quantization for One-Step Diffusion Real-World Video Super-Resolution | [PDF](papers/wu26g.pdf) |
 | zhang26hm | **[VaSMP can exceed the parameter-weighted budget during integer allocation](reports/zhang26hm.md#en)**<br>Q-DiT4SR: Exploration of Detail-Preserving Diffusion Transformer Quantization for Real-World Image Super-Resolution | [PDF](papers/zhang26hm.pdf) |
 
 <a id="tier3"></a>
@@ -102,6 +105,7 @@ Tier 1 covers counterexamples to theorems or lemmas (223, 489, 995) and a gap in
 | u65 | **[Table 1 gives two values for one width](reports/u65.md#en)**<br>Speculative Safety Honeypot: Toward Proactive Defense Against Multi-turn Agent Attacks | [PDF](papers/u65.pdf) |
 | u109 | **[Figure 5 swaps entropy and response length in its caption](reports/u109.md#en)**<br>GXPO: Group Cross-Lingual Relative Policy Optimization for Code Generation | [PDF](papers/u109.pdf) |
 | u111 | **[Two RULER budget reductions appear for the same accuracy target](reports/u111.md#en)**<br>TileSparse: Arithmetic-Intensity-Aware Sparse Attention for Compute-Bound LLM Decoding | [PDF](papers/u111.pdf) |
+| xing26b | **[The first affiliation transposes i and v in University](reports/xing26b.md#en)**<br>Temporal-Emerged Prompting for Segment Anything in Multiframe Infrared Small Target Detection | [PDF](papers/xing26b.pdf) |
 
 <a id="discussion"></a>
 

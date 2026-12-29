@@ -2,11 +2,11 @@
 
 [English index](index.en.md) · [离线检索](index.html) · [仓库首页](../README.md) · [核验说明](VERIFY.md) · [问题清单](confirmed.csv) · [学术讨论](discussions.csv) · [题录与来源](sources.csv)
 
-2026-12-29 复核，**74 篇确认有问题，另列 2 篇学术讨论**。均以 [PMLR 第 306 卷](https://proceedings.mlr.press/v306/)收录的主会定稿为准。点击问题标题查看双语报告、首页署名、证据页与结论边界。收录 76 份完整 PDF，共 1,827 页。u65 仅核第 6 页表 1 题注末句。
+2026-12-29 复核，**78 篇确认有问题，另列 2 篇学术讨论**。均以 [PMLR 第 306 卷](https://proceedings.mlr.press/v306/)收录的主会定稿为准。点击问题标题查看双语报告、首页署名、证据页与结论边界。收录 80 份完整 PDF，共 1,893 页。u65 仅核第 6 页表 1 题注末句。
 
 一级中，223、489、995 给出对定理或引理的反例，379 指出下界证明缺少条件。370、371 回应作者明确提出但未证明的假说或猜想，独立列作学术讨论，不定级、不计入问题论文。理论论证中的问题不能直接否定实验表现。本复核不推断动机或学术不端。
 
-[一级 4](#tier1) · [二级 61](#tier2) · [三级 9](#tier3) · [学术讨论 2](#discussion) · [纳入与分级](#criteria)
+[一级 4](#tier1) · [二级 64](#tier2) · [三级 10](#tier3) · [学术讨论 2](#discussion) · [纳入与分级](#criteria)
 
 <a id="tier1"></a>
 
@@ -85,6 +85,9 @@
 | liu26eh | **[CondiQuant 式（1）连续两次乘量化比例，无法还原区间端点](reports/liu26eh.md#zh)**<br>Condition Number Based Low-Bit Quantization for Image Super-Resolution | [PDF](papers/liu26eh.pdf) |
 | lu26aj | **[引理 B.3 将带偏置网络的插值结论用于无偏置网络](reports/lu26aj.md#zh)**<br>Contextual Rollout Bandits for Reinforcement Learning with Verifiable Rewards | [PDF](papers/lu26aj.pdf) |
 | lv26k | **[表 5 中五项基线 mAP 与同一行 20 类 AP 的均值不符](reports/lv26k.md#zh)**<br>Knowing the Unknown: Interpretable Open-World Object Detection via Concept Decomposition Model | [PDF](papers/lv26k.pdf) |
+| qiu26j | **[命题 F.1 略去各答案的路径条数，线性化后赢家可逆转](reports/qiu26j.md#zh)**<br>HyPER: Bridging Exploration and Exploitation for Scalable LLM Reasoning with Hypothesis Path Expansion and Reduction | [PDF](papers/qiu26j.pdf) |
+| wang26jn | **[附录列出的八张 H200 与 1600 GB 总显存不符](reports/wang26jn.md#zh)**<br>DR-MMSearchAgent: Deepening Reasoning in Multimodal Search Agents | [PDF](papers/wang26jn.pdf) |
+| wu26g | **[表 2 与同页正文的两项参数降幅均相差 0.15 个百分点](reports/wu26g.md#zh)**<br>LSGQuant: Layer-Sensitivity Guided Quantization for One-Step Diffusion Real-World Video Super-Resolution | [PDF](papers/wu26g.pdf) |
 | zhang26hm | **[VaSMP 的整数分配可能越过参数加权的位宽预算](reports/zhang26hm.md#zh)**<br>Q-DiT4SR: Exploration of Detail-Preserving Diffusion Transformer Quantization for Real-World Image Super-Resolution | [PDF](papers/zhang26hm.pdf) |
 
 <a id="tier3"></a>
@@ -102,6 +105,7 @@
 | u65 | **[表 1 图注对同一宽度同时写 8 和 4](reports/u65.md#zh)**<br>Speculative Safety Honeypot: Toward Proactive Defense Against Multi-turn Agent Attacks | [PDF](papers/u65.pdf) |
 | u109 | **[图 5 图注把策略熵和回答长度的位置写反](reports/u109.md#zh)**<br>GXPO: Group Cross-Lingual Relative Policy Optimization for Code Generation | [PDF](papers/u109.pdf) |
 | u111 | **[RULER 的同一预算降幅写成 18.3% 和 18.7%](reports/u111.md#zh)**<br>TileSparse: Arithmetic-Intensity-Aware Sparse Attention for Compute-Bound LLM Decoding | [PDF](papers/u111.pdf) |
+| xing26b | **[首页单位 1 将 University 的 i 和 v 对调](reports/xing26b.md#zh)**<br>Temporal-Emerged Prompting for Segment Anything in Multiframe Infrared Small Target Detection | [PDF](papers/xing26b.pdf) |
 
 <a id="discussion"></a>
 

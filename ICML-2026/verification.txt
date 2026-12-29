@@ -303,6 +303,21 @@ PDF and page text checked: [12, 13]
 19+1 CROWD 74.23 74.2 0.03
 19+1 IPOW 74.53 74.5 0.03
 
+qiu26j Tier 2 Proposition F.1 drops the support count and can reverse the winning answer
+PDF and page text checked: [19, 20]
+0.1 [0.04, 0.06] [2.0404026800535116, 1.0618365465453596]
+0.01 [0.004, 0.006] [2.0040040026680006, 1.006018036054065]
+0.0001 [4e-05, 6e-05] [2.0000400004000025, 1.000060001800036]
+
+wang26jn Tier 2 Eight H200 GPUs do not match the stated 1,600 GB of VRAM
+PDF and page text checked: [14]
+GB 1128 gap 472 even if GiB 1211.180777472
+
+wu26g Tier 2 Two parameter reductions differ by 0.15 percentage points between Table 2 and the text
+PDF and page text checked: [2, 7]
+592 58.23052520267888 58.330398027474466 gap (pp) 0.15
+419 70.42650687345788 70.51778795350475 gap (pp) 0.15
+
 zhang26hm Tier 2 VaSMP can exceed the parameter-weighted budget during integer allocation
 PDF and page text checked: [4, 5]
 budget, integer cost per N, mean 12 13 13/3
@@ -343,6 +358,10 @@ u111 Tier 3 Two RULER budget reductions appear for the same accuracy target
 PDF and page text checked: [2, 8]
 RULER 99% bars (x, height), reduction %: [(122.94396209716797, 45.909820556640625), (129.8095245361328, 37.50506591796875)] 18.30709538126515
 
+xing26b Tier 3 The first affiliation transposes i and v in University
+PDF and page text checked: [1]
+Unviersity University
+
 370 Discussion Counterexamples to two global optimality hypotheses for FSQ
 PDF and page text checked: [3, 5, 6, 16]
 1 9677/7500
@@ -352,5 +371,5 @@ loss upper, gain lower, net lower in B 101/400 318157211327528133/10240000000000
 PDF and page text checked: [5, 6, 7, 21]
 0.015835029465213236
 
-Findings: 74 Discussions: 2 Calculation blocks across both: 68
+Findings: 78 Discussions: 2 Calculation blocks across both: 72
 Use the reports to check assumptions, transcriptions, proofs and inferences.

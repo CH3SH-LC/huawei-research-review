@@ -554,6 +554,38 @@ def case_lv26k():
     assert sum(r[-1] for r in rows)==5
 
 
+def case_qiu26j():
+    for e in [F(1,10),F(1,100),F(1,10000)]:
+        v=[e*x/50 for x in (10,10,30)]
+        assert max(map(abs,v))<=e
+        lin=[sum(v[:2]),v[2]]
+        mass=[sum(math.exp(t) for t in v[:2]),math.exp(v[2])]
+        print(float(e), list(map(float,lin)),mass)
+        assert lin[0]<lin[1] and mass[0]>mass[1]
+
+
+def case_wang26jn():
+    total=8*141
+    assert total==1128 and 1600-total==472 and 1600/8==200
+    assert total*2**30/10**9 < 1212
+    print('GB',total,'gap',1600-total,'even if GiB',total*2**30/10**9)
+
+
+def case_wu26g():
+    h=F(1,2)
+    r=F(1,200)
+    for x,t,p in [(592,F('58.23'),F('58.08')),(419,F('70.49'),F('70.34'))]:
+        lo=100*(1-(x+h)/(1419-h))
+        hi=100*(1-(x-h)/(1419+h))
+        print(x,float(lo),float(hi),'gap (pp)',float(t-p))
+        assert t-p==F('0.15') and p+r<lo and t+r>=lo and t-r<=hi
+        original=F('1418.6')
+        example=((F('592.48') if x==592 else F('418.64')))
+        assert abs(example-x)<h and abs(100*(1-example/original)-t)<r
+    for x,t in [(16274,F('59.43')),(11264,F('71.92'))]:
+        assert abs(100*(1-F(x,40110))-t)<r
+
+
 def case_zhang26hm():
     weights=(1,2)
     logs=(-10,-7)
@@ -590,6 +622,14 @@ def case_u111():
     reduction=100*(1-bars[1][1]/bars[0][1])
     print('RULER 99% bars (x, height), reduction %:',bars,reduction)
     assert round(reduction,1)==18.3
+
+
+def case_xing26b():
+    printed="Un-"[:-1]+"viersity"
+    assert printed=="Unviersity"
+    corrected=printed[:2]+printed[3]+printed[2]+printed[4:]
+    assert corrected=="University"
+    print(printed,corrected)
 
 
 def case_370():
