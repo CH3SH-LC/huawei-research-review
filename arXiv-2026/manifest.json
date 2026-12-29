@@ -1015,6 +1015,48 @@
      2.2,
      2.2
     ]
+   },
+   {
+    "file": "evidence/R260116991/04-p2.png",
+    "page": 2,
+    "box": [
+     310.0,
+     321.0,
+     566.0,
+     462.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260116991/05-p3.png",
+    "page": 3,
+    "box": [
+     47.0,
+     396.0,
+     305.0,
+     703.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260116991/06-p11.png",
+    "page": 11,
+    "box": [
+     47.0,
+     305.0,
+     306.0,
+     489.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
    }
   ],
   "references": [
@@ -1041,11 +1083,233 @@
    "effect": "The comparison needs a benchmark qualification or an explicit aggregation rule. The GSM8K gain does not imply an MMLU gain for that backbone.",
    "limits": "This compares scores only. Model compression is a separate benefit. The Llama2-7B tie at printed precision need not be exact."
   },
+  "additional": [
+   {
+    "tier": 2,
+    "zh": {
+     "heading": "定理 2 对方法 2 和 3 的均方误差排序有反例",
+     "where": "第 2 页定理 1 的分位数定义和第 3 页定理 2 的式（1）至（3）。另见第 11 页证明的 Comparison 段。",
+     "finding": "定理 2 断言对每个允许的剪枝比例 p 都有 E₁≤E₃≤E₂。依定理假设，令两个独立正态量的标准差 σ=τ=1。取 tₚ=2，得到 p=2Φ(2)−1≈0.954500，落在规定区间 [0,1) 内。",
+     "method": "Φ 和 φ 分别是标准正态分布的分布函数与密度函数。代入 Q=Φ(2)−1/2−2φ(2)≈0.369268，三式依次给出 E₁=2Q≈0.738536、E₂=p/2+Q≈0.846518、E₃=4Q≈1.477072。",
+     "effect": "此时 E₃ 比 E₂ 大约 0.630554，方向与定理相反。第 11 页将 E₂−E₃ 化为正值。按上述参数直接相减却是 p/2−3Q，结果为负。",
+     "limits": "仅否定 E₃≤E₂ 的全称判断。方法 1 在这个例子里仍然误差最小。该反例不涉及实验成绩。"
+    },
+    "en": {
+     "heading": "A counterexample to the error ordering of methods 2 and 3 in Theorem 2",
+     "where": "The quantile in Theorem 1 on page 2 and equations (1)–(3) in Theorem 2 on page 3. See also the Comparison paragraph on page 11.",
+     "finding": "Theorem 2 asserts E₁≤E₃≤E₂ for every admissible pruning fraction p. Take the two independent normal variables in the theorem with standard deviations σ=τ=1. Setting tₚ=2 gives p=2Φ(2)−1≈0.954500, inside the stated interval [0,1).",
+     "method": "Using the standard normal cumulative distribution Φ and density φ gives Q=Φ(2)−1/2−2φ(2)≈0.369268. The three formulas give E₁=2Q≈0.738536, E₂=p/2+Q≈0.846518 and E₃=4Q≈1.477072.",
+     "effect": "Here E₃ exceeds E₂ by about 0.630554, reversing the inequality. The proof on page 11 simplifies E₂−E₃ to a positive quantity. Direct subtraction with these parameters yields p/2−3Q, which is negative.",
+     "limits": "This refutes only the universal claim E₃≤E₂. Method 1 still has the smallest error in this example. The counterexample does not concern measured performance."
+    }
+   }
+  ],
   "version": "2601.16991v3",
   "stage": "preprint",
   "attestation_zh": "公开署名稿",
   "attestation_en": "author manuscript",
   "retrieval_url": "https://export.arxiv.org/pdf/2601.16991"
+ },
+ {
+  "id": "R260118595",
+  "uid": "H5AEF0657CE190E",
+  "venue": "arXiv",
+  "title": "A Balanced Neuro-Symbolic Approach for Commonsense Abductive Logic",
+  "authors": "Joseph Cotnareanu; Didier Chetelat; Yingxue Zhang; Mark Coates",
+  "doi": "10.48550/arxiv.2601.18595",
+  "record": "https://arxiv.org/abs/2601.18595v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2601.18595v1",
+  "source": "https://export.arxiv.org/pdf/2601.18595",
+  "obtained": "2026-12-26T20:08:57+00:00",
+  "sha256": "12175241424abdedafacd39acdd77d690314b4c533da1e0ed771113f38ee7a6e",
+  "pages": 26,
+  "size": 3292696,
+  "tier": 2,
+  "review": "reports/R260118595.md",
+  "paper": "papers/R260118595.pdf",
+  "check": "checks/R260118595.py",
+  "clips": [
+   {
+    "file": "evidence/R260118595/01-p1.png",
+    "page": 1,
+    "box": [
+     97.0,
+     19.0,
+     517.0,
+     195.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260118595/02-p8.png",
+    "page": 8,
+    "box": [
+     99.0,
+     276.0,
+     515.0,
+     650.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260118595/03-p10.png",
+    "page": 10,
+    "box": [
+     100.0,
+     95.0,
+     266.0,
+     322.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260118595/04-p17.png",
+    "page": 17,
+    "box": [
+     102.0,
+     85.0,
+     509.0,
+     423.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260118595/05-p5.png",
+    "page": 5,
+    "box": [
+     98.0,
+     210.0,
+     516.0,
+     326.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260118595/06-p15.png",
+    "page": 15,
+    "box": [
+     98.0,
+     79.0,
+     514.0,
+     381.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260118595/07-p16.png",
+    "page": 16,
+    "box": [
+     98.0,
+     135.0,
+     515.0,
+     458.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260118595/08-p17.png",
+    "page": 17,
+    "box": [
+     98.0,
+     556.0,
+     515.0,
+     744.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260118595/09-p18.png",
+    "page": 18,
+    "box": [
+     98.0,
+     78.0,
+     515.0,
+     145.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2601.18595v1",
+    "https://arxiv.org/pdf/2601.18595v1"
+   ],
+   [
+    "ICLR 2026 · 274bd110494d3e45dfa5f29e6f73e4518d75ae7b2440a045987863fa7200e0fd",
+    "https://proceedings.iclr.cc/paper_files/paper/2026/file/1b44b878bb782e6954cd888628510e90-Paper-Conference.pdf"
+   ]
+  ],
+  "zh": {
+   "heading": "每道题的思维链生成次数可以超出文中给出的上限",
+   "aff": "第 1 页 Didier Chetelat 和 Yingxue Zhang 的上标 2 对应 Huawei Noah’s Ark Lab。",
+   "where": "第 5 页 §4.1 的成本上界、第 15 页表 3 和图 7、第 16 页算法 1 以及第 17–18 页附录 F.1。",
+   "finding": "按文中的 k=5、初始阈值 γ=1、衰减量 α=0.1，上界公式给出每题思维链生成次数小于 5×(1−0.5)/0.1=25。图 7 的 CLUTRR 单题成本直方图在 30 次及以上仍有非零柱。",
+   "method": "正文认为 γ 降到 0.5 时二选一的多数票必然通过。算法 1 比较的却是置信度。附录 F.1 只加总支持多数答案的样本置信度，再除以 5。若 5 票中 3 票支持多数答案，每票置信度 0.8，则该答案占票数 60%，计算出的置信度却只有 3×0.8/5=0.48，不能通过 0.5 的阈值。",
+   "effect": "二元投票无法保证在该阈值终止。因而不能用这个上界为每道题预留调用预算。",
+   "limits": "其他停止条件可使部分问题提前结束。表 3 的 18.4 次是平均数，允许部分单题成本高于 25 次。此处不质疑平均成本或准确率。"
+  },
+  "en": {
+   "heading": "The number of chain-of-thought calls per problem can exceed the stated bound",
+   "aff": "Page 1 marks Didier Chetelat and Yingxue Zhang with 2 for Huawei Noah’s Ark Lab.",
+   "where": "Section 4.1 on page 5, Table 3 and Figure 7 on page 15, Algorithm 1 on page 16 and Appendix F.1 on pages 17–18.",
+   "finding": "With k=5, initial threshold γ=1 and decay α=0.1, the formula requires fewer than 5×(1−0.5)/0.1=25 chain-of-thought calls per problem. The histogram of individual CLUTRR costs in Figure 7 has positive bars at 30 calls and above.",
+   "method": "The argument assumes a binary majority must pass at γ=0.5. Algorithm 1 tests confidence. Appendix F.1 sums the confidences of votes supporting the majority answer and divides by five. If three of five votes support that answer with confidence 0.8 each, its vote share is 60% but the tested confidence is 3×0.8/5=0.48, below 0.5.",
+   "effect": "A binary vote does not guarantee termination at this threshold. The stated upper bound cannot be relied on for a per-problem budget.",
+   "limits": "Other stopping conditions can end a run early. The 18.4 calls in Table 3 are an average, compatible with some costs above 25. This check does not challenge average cost or accuracy."
+  },
+  "additional": [
+   {
+    "tier": 3,
+    "zh": {
+     "heading": "表 1 和表 2 有五处区间端点排布相反，表 5 写错了方法名",
+     "where": "第 8 页表 1 的 ESNLI 和 CosmosQA，第 10 页表 2 的 No Both 行，第 17 页表 5。",
+     "finding": "表 1 的 108 组小字中有 104 组把较大端点放在上面。例外是 ESNLI 的 COT 三格及 CosmosQA 的 LLM-Tres 第一格。表 2 也只有 No Both 一行把 75.2 放在 77.2 上方。表 5 将表 4 中的 ARGOS 拼成了 AROGS。",
+     "method": "按页面从上到下读两个端点。表 1 的例外依次为 95.8/96.4、86.9/88.4、98.9/99.4 和 72.1/74.0。表 2 的另外四行均把较大端点放在上方。对照表 4 和表 5 中的 FOLIO 8B 完整模型行，两处都是 81%。",
+     "effect": "如果按固定位置读取上界和下界，五格会颠倒。读数时可按数值大小区分区间端点。方法名的拼法也需要统一。",
+     "limits": "两端点仍然可读。这里不判断区间估计是否正确，也不据此质疑显著性检验。正式版相应页的数值和方法名拼写一致。 所核作者稿首页标明 ICLR 2026。另附同题正式版链接，两份 PDF 的 SHA256 不同。"
+    },
+    "en": {
+     "heading": "Five interval pairs switch order in Tables 1 and 2, and Table 5 transposes letters in ARGOS",
+     "where": "Page 8, Table 1, ESNLI and CosmosQA, page 10, Table 2, No Both, and page 17, Table 5.",
+     "finding": "In 104 of 108 pairs in Table 1 the larger endpoint appears on top. The exceptions are the three COT cells for ESNLI and the first LLM-Tres cell for CosmosQA. Only No Both in Table 2 places 75.2 over 77.2. Table 5 spells ARGOS from Table 4 as AROGS.",
+     "method": "Reading top to bottom, the four exceptions in Table 1 are 95.8/96.4, 86.9/88.4, 98.9/99.4 and 72.1/74.0. In Table 2 the other four rows place the larger number on top. Both full-model FOLIO 8B entries on page 17 give 81%.",
+     "effect": "Interpreting upper and lower limits by their positions would reverse five pairs. Readers can recover the bounds by ordering the values. The method label also needs correction.",
+     "limits": "The endpoints remain readable. This check does not assess interval estimation or the significance tests. The corresponding proceedings pages give the same values and method spelling. The author manuscript identifies ICLR 2026 on page 1. The linked proceedings PDF has a different SHA256."
+    }
+   }
+  ],
+  "version": "2601.18595v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2601.18595"
  },
  {
   "id": "R260120326",
@@ -2345,6 +2609,34 @@
      2.2,
      2.2
     ]
+   },
+   {
+    "file": "evidence/R260315620/06-p5.png",
+    "page": 5,
+    "box": [
+     127.0,
+     566.0,
+     490.0,
+     679.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260315620/07-p28.png",
+    "page": 28,
+    "box": [
+     126.0,
+     104.0,
+     490.0,
+     172.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
    }
   ],
   "references": [
@@ -2371,11 +2663,163 @@
    "effect": "Under an arithmetic task average, Tables 16 and 3 should agree with Table 20 here. PUMA remains higher at 34.97.",
    "limits": "This checks displayed components and summaries. Different weights in the two tables would require an explanation. Neither the success rate nor the authors’ own result is revised."
   },
+  "additional": [
+   {
+    "tier": 2,
+    "zh": {
+     "heading": "一级轨迹的速率有两种不同的抽样规则",
+     "where": "第 5 页 §2.3 的 Level 1 与第 28 页附录 D.3 的 Level 1。",
+     "finding": "正文把恒速运动的速度写为 v∼U(vmin,vmax)。附录先取正态变量 N(0.8α,α/3) 的绝对值，再将速率限制到 [0.01,α] 米每秒。",
+     "method": "两处都在规定一条轨迹开始时如何选取速率。若 α 大于 0.01，附录会把所有超过 α 的抽样值压到 α，因此取到上限的概率为正。非退化连续均匀分布取到同一个点的概率为零。",
+     "effect": "即使使用相同上下限，读者依照两种说明生成的初始速率分布也不同。",
+     "limits": "附录确有均匀抽样，但抽取的是方向角。两处都可以产生恒速运动。这里仅核对速率抽样，无法据此确定实际轨迹或实验结果。"
+    },
+    "en": {
+     "heading": "Two different speed distributions are specified for Level 1",
+     "where": "Level 1 in Section 2.3 on page 5 and Appendix D.3 on page 28.",
+     "finding": "The text gives v∼U(vmin,vmax) for constant velocity. The appendix draws the absolute value of a normal variable N(0.8α,α/3) and clips the speed to [0.01,α] metres per second.",
+     "method": "Both passages specify how the speed is chosen at the start of a trajectory. For α above 0.01, clipping maps every draw above α to α. This gives positive probability to the upper endpoint. A continuous uniform distribution over a nondegenerate interval assigns zero probability to that point.",
+     "effect": "Following the two descriptions produces different initial speed distributions even with identical endpoints.",
+     "limits": "The appendix samples the direction angle uniformly. Both rules can produce constant motion. This check concerns speed sampling and does not determine the realized trajectories or experiment results."
+    }
+   }
+  ],
   "version": "2603.15620v3",
   "stage": "preprint",
   "attestation_zh": "公开署名稿",
   "attestation_en": "author manuscript",
   "retrieval_url": "https://export.arxiv.org/pdf/2603.15620"
+ },
+ {
+  "id": "R260317823",
+  "uid": "H034BFA3ACD594A",
+  "venue": "arXiv",
+  "title": "Discovering Decoupled Function Modules in Large Language Models",
+  "authors": "Yanke Yu; Jin Li; Ying Sun; Ping Li; Zhefeng Wang; Yi Zheng",
+  "doi": "10.48550/arxiv.2603.17823",
+  "record": "https://arxiv.org/abs/2603.17823v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2603.17823v1",
+  "source": "https://export.arxiv.org/pdf/2603.17823",
+  "obtained": "2026-12-26T20:00:44+00:00",
+  "sha256": "961f07147d49a98a1dda9f29432fbc60ef38e6ac9463cbb846fc674943793b26",
+  "pages": 12,
+  "size": 3354535,
+  "tier": 2,
+  "review": "reports/R260317823.md",
+  "paper": "papers/R260317823.pdf",
+  "check": "checks/R260317823.py",
+  "clips": [
+   {
+    "file": "evidence/R260317823/01-p1.png",
+    "page": 1,
+    "box": [
+     42.0,
+     65.0,
+     572.0,
+     193.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260317823/02-p3.png",
+    "page": 3,
+    "box": [
+     309.0,
+     464.0,
+     572.0,
+     537.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260317823/03-p10.png",
+    "page": 10,
+    "box": [
+     306.0,
+     256.0,
+     575.0,
+     410.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260317823/04-p12.png",
+    "page": 12,
+    "box": [
+     305.0,
+     198.0,
+     574.0,
+     429.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2603.17823v1",
+    "https://arxiv.org/abs/2603.17823v1"
+   ],
+   [
+    "AAAI 2026",
+    "https://doi.org/10.1609/aaai.v40i41.40749"
+   ]
+  ],
+  "zh": {
+   "heading": "式 (7) 的分子减去标准差，不能一般地得到零均值",
+   "aff": "第 1 页署名 ²Huawei Technologies Ltd. 对应 Ping Li、Zhefeng Wang 和 Yi Zheng。首页题名使用 Function Modules。",
+   "where": "第 3 页正文与第 10 页附录 A.2 式 (7)。",
+   "finding": "正文和附录都说明按每个神经元在全部样本上的 z 分数进行标准化。附录分别定义均值 μ 和标准差 σ，式 (7) 却写成 (Aᵢⱼ − σ)/σ。",
+   "method": "取同一神经元的两个样本值 2、4。均值为 3，总体标准差为 1。按式 (7) 得 1、3，均值为 2。按 z 分数定义减去均值则得 −1、1，均值为 0。一般地，只要 σ > 0，印刷式所得均值就是 μ/σ − 1。选用样本标准差也不能使其恒为零。",
+   "effect": "两式相差与神经元有关的常数。照印刷式复算，跨神经元的激活值比较可能改变。",
+   "limits": "只核对 arXiv 2603.17823v1 的公式。未检查实验实现，不能由此判定实测结果变化。AAAI 正式版的九页正文未收录该附录公式。"
+  },
+  "en": {
+   "heading": "Equation (7) subtracts the standard deviation and need not center the data",
+   "aff": "Page 1 associates Ping Li, Zhefeng Wang and Yi Zheng with ²Huawei Technologies Ltd. The PDF title uses Function Modules.",
+   "where": "Page 3 and Appendix A.2, equation (7), page 10.",
+   "finding": "Both passages specify a z-score over all samples for each neuron. The appendix defines the mean μ and standard deviation σ separately. Equation (7) prints (Aᵢⱼ − σ)/σ.",
+   "method": "For values 2 and 4 the mean is 3 and the population standard deviation is 1. The printed expression gives 1 and 3 with mean 2. Subtracting the mean gives −1 and 1 with mean 0. For any positive σ, the printed output has mean μ/σ − 1. Switching to a sample standard deviation does not make this identically zero.",
+   "effect": "The two expressions differ by a neuron-specific offset, which can change comparisons across neurons.",
+   "limits": "The finding concerns arXiv 2603.17823v1. The implementation and experimental results were not checked. The nine-page AAAI version does not include this appendix equation."
+  },
+  "additional": [
+   {
+    "tier": 3,
+    "zh": {
+     "heading": "附录 D 连续两段重复",
+     "where": "第 12 页右栏。",
+     "finding": "以 Second, functions demanding complex reasoning 开头的两段连续出现，重复报告相同的层号与解释。",
+     "method": "从每段首词比对至 architecture，合并换行并忽略 Role-Playing 后的一个逗号，两段相同。",
+     "effect": "同一段解释被印了两次。",
+     "limits": "仅为排版重复，不能据此认定实验数据重复。"
+    },
+    "en": {
+     "heading": "A paragraph repeats in Appendix D",
+     "where": "Page 12, right column.",
+     "finding": "Two consecutive paragraphs starting with Second, functions demanding complex reasoning give the same layer numbers and interpretation.",
+     "method": "Compare through the word architecture. After joining lines and ignoring one comma after Role-Playing the passages match.",
+     "effect": "The same explanation appears twice.",
+     "limits": "This concerns repeated typesetting only. It does not imply duplication of experimental data."
+    }
+   }
+  ],
+  "version": "2603.17823v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2603.17823"
  },
  {
   "id": "R260319575",
@@ -11796,6 +12240,48 @@
      2.2,
      2.2
     ]
+   },
+   {
+    "file": "evidence/R261041822/06-p11.png",
+    "page": 11,
+    "box": [
+     94.0,
+     239.0,
+     523.0,
+     511.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261041822/07-p18.png",
+    "page": 18,
+    "box": [
+     90.0,
+     403.0,
+     524.0,
+     558.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261041822/08-p19.png",
+    "page": 19,
+    "box": [
+     92.0,
+     296.0,
+     526.0,
+     369.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
    }
   ],
   "references": [
@@ -11822,6 +12308,46 @@
    "effect": "The direction reverses for this pair if the claim applies to each model and quantization scheme. TVQ+BasicVQ still scores 69.5 on five tasks, above QuIP#, but changes the scheme in this comparison.",
    "limits": "Section 4.2 separately reports gains averaged over models. Other rows do lack HS scores. If “consistently” describes a general trend, this exception does not refute that trend or the gains on Llama3-70B. This check concerns the stated scope and printed scores in v1."
   },
+  "additional": [
+   {
+    "tier": 2,
+    "zh": {
+     "heading": "表 2 的总耗时超出正文所述范围",
+     "where": "第 11 页表 2 及下段。",
+     "finding": "正文称本流程的总用量在 100 至 400 GPU 小时内。表中 TVQ+QTIP 两阶段分别列为 390 和 50，合计 440。",
+     "method": "按表 2 的 2 位 Llama2-70B 口径相加，440 超出上限 40，即 10%。表注区分了 GPU 小时和并行运行时的实际经过时间。",
+     "effect": "若用正文的 400 作为预算上限，不能覆盖该行。",
+     "limits": "若只给出一位有效数字，440 可概述为约 400。此处只指出把范围当作上限时的差异，不推断实测耗时或比较结论有误。"
+    },
+    "en": {
+     "heading": "The Table 2 total exceeds the stated cost range",
+     "where": "Page 11, Table 2 and the paragraph below.",
+     "finding": "The paragraph places the pipeline within 100–400 total GPU-hours. TVQ+QTIP has stages of 390 and 50 in the table, totaling 440.",
+     "method": "For 2-bit Llama2-70B the sum exceeds 400 by 40 GPU-hours or 10%. The caption distinguishes GPU-hours from parallel wall time.",
+     "effect": "A budget capped at the stated 400 would not cover this row.",
+     "limits": "At one significant digit 440 can be summarized as about 400. The discrepancy applies when the range is used as a bound. No measured time or comparative conclusion is disputed."
+    }
+   },
+   {
+    "tier": 3,
+    "zh": {
+     "heading": "五倍加速对应的准确率多写了一位 9",
+     "where": "第 18 页表 6 与第 19 页附录 D。",
+     "finding": "附录引用表 6，写五倍加速对应 99.99% 搜索准确率。表中唯一 ×5.0 的行列 99.9%。",
+     "method": "定位 N=256、K=16 的一行。99.99% 与 99.9% 相差 0.09 个百分点。前者按常规四舍五入到小数一位为 100.0%。",
+     "effect": "表 6 无法直接支持正文所引的精度。",
+     "limits": "若另有截断或未报告的高精度数值，需要另行说明。未重测加速或准确率。"
+    },
+    "en": {
+     "heading": "The fivefold speedup is paired with an extra nine in the text",
+     "where": "Page 18, Table 6, and Appendix D on page 19.",
+     "finding": "Appendix D cites Table 6 for a fivefold speedup at 99.99% search accuracy. Its only ×5.0 row shows 99.9%.",
+     "method": "Find N=256 and K=16. The gap is 0.09 percentage points. Rounding 99.99% to one decimal gives 100.0%.",
+     "effect": "Table 6 does not directly support the precision attributed to it.",
+     "limits": "Truncation or more precise unpublished figures would require clarification. Neither speed nor accuracy was retested."
+    }
+   }
+  ],
   "version": "2610.41822v1",
   "stage": "preprint",
   "attestation_zh": "公开署名稿",
@@ -12885,6 +13411,172 @@
   "retrieval_url": "https://export.arxiv.org/pdf/2612.00862"
  },
  {
+  "id": "R261216865",
+  "uid": "H9E02CED9BD1D1A",
+  "venue": "arXiv",
+  "title": "From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents",
+  "authors": "Ziting Wang; Mengying Xu; Zheng Wang; Yunyang Liu; Zuhao Yang; Yanyu Chen; Rui Lin; Xinghan Ren; Yichu Chen; Chengyi Zhang; Zhongyi Liu; Zili Wang; Keming Wu; Chuanjie Gong; Xiaoying Tan; Luning Wang; Cong Wang; Ran Bai; Zhenghai Zhang; Wei Liu; Yang Ren; Xun Xue; Gao Cong",
+  "doi": "10.48550/arxiv.2612.16865",
+  "record": "https://arxiv.org/abs/2612.16865v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2612.16865v1",
+  "source": "https://export.arxiv.org/pdf/2612.16865",
+  "obtained": "2026-12-26T19:16:14+00:00",
+  "sha256": "bae04d2a5020807acae0e82f37448950a966fda327d747fe89647e307170df3c",
+  "pages": 37,
+  "size": 1427985,
+  "tier": 2,
+  "review": "reports/R261216865.md",
+  "paper": "papers/R261216865.pdf",
+  "check": "checks/R261216865.py",
+  "clips": [
+   {
+    "file": "evidence/R261216865/01-p1.png",
+    "page": 1,
+    "box": [
+     61.0,
+     46.0,
+     552.0,
+     221.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261216865/02-p4.png",
+    "page": 4,
+    "box": [
+     61.0,
+     446.0,
+     552.0,
+     589.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261216865/03-p17.png",
+    "page": 17,
+    "box": [
+     60.0,
+     404.0,
+     552.0,
+     520.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261216865/04-p22.png",
+    "page": 22,
+    "box": [
+     60.0,
+     55.0,
+     552.0,
+     284.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261216865/05-p23.png",
+    "page": 23,
+    "box": [
+     61.0,
+     233.0,
+     552.0,
+     410.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261216865/06-p24.png",
+    "page": 24,
+    "box": [
+     61.0,
+     484.0,
+     552.0,
+     707.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261216865/07-p25.png",
+    "page": 25,
+    "box": [
+     61.0,
+     53.0,
+     552.0,
+     145.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261216865/08-p28.png",
+    "page": 28,
+    "box": [
+     61.0,
+     233.0,
+     552.0,
+     370.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv PDF",
+    "https://arxiv.org/pdf/2612.16865v1"
+   ],
+   [
+    "arXiv · version record",
+    "https://arxiv.org/abs/2612.16865v1"
+   ]
+  ],
+  "zh": {
+   "heading": "表 26 两行配对数采用不同的计数单位",
+   "aff": "第 1 页将 Yunyang Liu、Rui Lin 等作者的上标 2 对应到 Huawei 2012 Labs DataGallery Team。",
+   "where": "第 4 页评价指标，第 17 页表 12，第 22 页表 20，第 23 页表 23，第 24 页统计方法，第 25 页表 26 末两行及第 28 页 D.8。",
+   "finding": "表 26 把复用链第三次与首次的比较列为 111 对，把变更后更新记忆与旧经验的比较列为 38 对。两项都用三个种子。第 24 页说明，三种子设置先对每道题取种子平均，再配对比较。按这一规则，前者有 37 条链，后者有 38 道题。若逐种子数原始配对，则分别为 111 和 114。表 26 同一列的两个数字分属这两种口径。",
+   "method": "按第 4 页全通过才算答对的规则，枚举表 23 各种子准确率在两位小数舍入下唯一对应的答对数。复用链每种子 37 条，首次答对 13、15、15，第三次 19、18、16，净增 10/111 ≈ 0.0901。变更后每种子 38 题，旧经验 B0 答对 20、22、23，结构化记忆 B2 答对 28、25、26，净增 14/114 ≈ 0.1228。表 12 的 111 也能对应到逐种子运行次数。",
+   "effect": "两项增益都能复算。由于每题种子数相同，先对种子平均不改变这两项均值。读者若把 111 和 38 当作同一层次的配对数，会误判两项比较各自覆盖了多少不同的链或题。",
+   "limits": "仅核实所报配对数的单位不统一。表格可能一行列原始运行配对，另一行列聚合后的配对。仅凭汇总数无法判断实际重采样单位，也无法据此否定置信区间、显著性检验或总体结论。"
+  },
+  "en": {
+   "heading": "Table 26 counts pairs in different units across two rows",
+   "aff": "Page 1 links Yunyang Liu, Rui Lin and other authors marked 2 to Huawei 2012 Labs DataGallery Team.",
+   "where": "Evaluation metrics on p. 4, Tables 12, 20 and 23 on pp. 17, 22 and 23, statistical procedure on p. 24, last two rows of Table 26 on p. 25 and D.8 on p. 28.",
+   "finding": "Table 26 lists 111 pairs for the third versus first query in a reuse chain and 38 pairs for updated versus old experience after a change. Both comparisons use three seeds. Page 24 says query accuracy is first averaged across seeds in such settings. This gives 37 chains and 38 queries. Counting raw pairs within each seed instead gives 111 and 114. The two counts in the same column of Table 26 follow different conventions.",
+   "method": "Using the all-checks pass rule on p. 4, enumerate integer success counts consistent with each two-decimal accuracy in Table 23. Among 37 chains per seed, the first query has 13, 15 and 15 successes and the third has 19, 18 and 16. The gain is 10/111 ≈ 0.0901. Among 38 post-change queries per seed, old experience B0 has 20, 22 and 23 successes and structured memory B2 has 28, 25 and 26. The gain is 14/114 ≈ 0.1228. The 111 in Table 12 is also consistent with counting runs across seeds.",
+   "effect": "Both gains reproduce. Each query has the same number of seeds, so averaging over seeds first preserves both means. Reading 111 and 38 in the same units would misstate the relative numbers of distinct chains and queries covered.",
+   "limits": "This finding concerns the reporting unit. One row may list raw run pairs and the other aggregated pairs. The summaries do not establish the actual resampling unit or show that the confidence intervals, significance tests or overall conclusions are wrong."
+  },
+  "version": "2612.16865v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2612.16865"
+ },
+ {
   "id": "R261224868",
   "uid": "ARXIV2612.24868",
   "venue": "arXiv",
@@ -13306,116 +13998,6 @@
   "attestation_zh": "公开署名稿",
   "attestation_en": "author manuscript",
   "retrieval_url": "https://export.arxiv.org/pdf/2601.07389"
- },
- {
-  "id": "R260118595",
-  "uid": "H5AEF0657CE190E",
-  "venue": "arXiv",
-  "title": "A Balanced Neuro-Symbolic Approach for Commonsense Abductive Logic",
-  "authors": "Joseph Cotnareanu; Didier Chetelat; Yingxue Zhang; Mark Coates",
-  "doi": "10.48550/arxiv.2601.18595",
-  "record": "https://arxiv.org/abs/2601.18595v1",
-  "publisher_pdf": "https://arxiv.org/pdf/2601.18595v1",
-  "source": "https://export.arxiv.org/pdf/2601.18595",
-  "obtained": "2026-12-26T20:08:57+00:00",
-  "sha256": "12175241424abdedafacd39acdd77d690314b4c533da1e0ed771113f38ee7a6e",
-  "pages": 26,
-  "size": 3292696,
-  "tier": 3,
-  "review": "reports/R260118595.md",
-  "paper": "papers/R260118595.pdf",
-  "check": "checks/R260118595.py",
-  "clips": [
-   {
-    "file": "evidence/R260118595/01-p1.png",
-    "page": 1,
-    "box": [
-     97.0,
-     19.0,
-     517.0,
-     195.0
-    ],
-    "scale": [
-     2.2,
-     2.2
-    ]
-   },
-   {
-    "file": "evidence/R260118595/02-p8.png",
-    "page": 8,
-    "box": [
-     99.0,
-     276.0,
-     515.0,
-     650.0
-    ],
-    "scale": [
-     2.2,
-     2.2
-    ]
-   },
-   {
-    "file": "evidence/R260118595/03-p10.png",
-    "page": 10,
-    "box": [
-     100.0,
-     95.0,
-     266.0,
-     322.0
-    ],
-    "scale": [
-     2.2,
-     2.2
-    ]
-   },
-   {
-    "file": "evidence/R260118595/04-p17.png",
-    "page": 17,
-    "box": [
-     102.0,
-     85.0,
-     509.0,
-     423.0
-    ],
-    "scale": [
-     2.2,
-     2.2
-    ]
-   }
-  ],
-  "references": [
-   [
-    "arXiv 2601.18595v1",
-    "https://arxiv.org/pdf/2601.18595v1"
-   ],
-   [
-    "ICLR 2026 · 274bd110494d3e45dfa5f29e6f73e4518d75ae7b2440a045987863fa7200e0fd",
-    "https://proceedings.iclr.cc/paper_files/paper/2026/file/1b44b878bb782e6954cd888628510e90-Paper-Conference.pdf"
-   ]
-  ],
-  "zh": {
-   "heading": "表 1 和表 2 有五处区间端点排布相反，表 5 写错了方法名",
-   "aff": "第 1 页 Didier Chetelat 和 Yingxue Zhang 的上标 2 对应 Huawei Noah’s Ark Lab。",
-   "where": "第 8 页表 1 的 ESNLI 和 CosmosQA，第 10 页表 2 的 No Both 行，第 17 页表 5。",
-   "finding": "表 1 的 108 组小字中有 104 组把较大端点放在上面。例外是 ESNLI 的 COT 三格及 CosmosQA 的 LLM-Tres 第一格。表 2 也只有 No Both 一行把 75.2 放在 77.2 上方。表 5 将表 4 中的 ARGOS 拼成了 AROGS。",
-   "method": "按页面从上到下读两个端点。表 1 的例外依次为 95.8/96.4、86.9/88.4、98.9/99.4 和 72.1/74.0。表 2 的另外四行均把较大端点放在上方。对照表 4 和表 5 中的 FOLIO 8B 完整模型行，两处都是 81%。",
-   "effect": "如果按固定位置读取上界和下界，五格会颠倒。读数时可按数值大小区分区间端点。方法名的拼法也需要统一。",
-   "limits": "两端点仍然可读。这里不判断区间估计是否正确，也不据此质疑显著性检验。正式版相应页的数值和方法名拼写一致。 所核作者稿首页标明 ICLR 2026。另附同题正式版链接，两份 PDF 的 SHA256 不同。"
-  },
-  "en": {
-   "heading": "Five interval pairs switch order in Tables 1 and 2, and Table 5 transposes letters in ARGOS",
-   "aff": "Page 1 marks Didier Chetelat and Yingxue Zhang with 2 for Huawei Noah’s Ark Lab.",
-   "where": "Page 8, Table 1, ESNLI and CosmosQA, page 10, Table 2, No Both, and page 17, Table 5.",
-   "finding": "In 104 of 108 pairs in Table 1 the larger endpoint appears on top. The exceptions are the three COT cells for ESNLI and the first LLM-Tres cell for CosmosQA. Only No Both in Table 2 places 75.2 over 77.2. Table 5 spells ARGOS from Table 4 as AROGS.",
-   "method": "Reading top to bottom, the four exceptions in Table 1 are 95.8/96.4, 86.9/88.4, 98.9/99.4 and 72.1/74.0. In Table 2 the other four rows place the larger number on top. Both full-model FOLIO 8B entries on page 17 give 81%.",
-   "effect": "Interpreting upper and lower limits by their positions would reverse five pairs. Readers can recover the bounds by ordering the values. The method label also needs correction.",
-   "limits": "The endpoints remain readable. This check does not assess interval estimation or the significance tests. The corresponding proceedings pages give the same values and method spelling. The author manuscript identifies ICLR 2026 on page 1. The linked proceedings PDF has a different SHA256."
-  },
-  "version": "2601.18595v1",
-  "stage": "preprint",
-  "attestation_zh": "公开署名稿",
-  "attestation_en": "author manuscript",
-  "retrieval_url": "https://export.arxiv.org/pdf/2601.18595"
  },
  {
   "id": "R260121968",
@@ -15920,6 +16502,102 @@
   "attestation_zh": "公开署名稿",
   "attestation_en": "author manuscript",
   "retrieval_url": "https://export.arxiv.org/pdf/2611.00769"
+ },
+ {
+  "id": "R261104140",
+  "uid": "H149B12BDE9C11B",
+  "venue": "arXiv",
+  "title": "IDs That Mean Something: A Hands-On Tutorial on Semantic IDs for Recommender Systems",
+  "authors": "Roger Zhe Li; Aghiles Salah; Mete Sertkan; Changhong Jin; Yingjie Niu; Ruihai Dong; Barry Smyth",
+  "doi": "10.48550/arxiv.2611.04140",
+  "record": "https://arxiv.org/abs/2611.04140v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2611.04140v1",
+  "source": "https://export.arxiv.org/pdf/2611.04140",
+  "obtained": "2026-12-26T19:22:00+00:00",
+  "sha256": "d0c4652c03cc3b2a73274b16f35a6e6177b672e45aff68dbdbe843e99bff66dc",
+  "pages": 5,
+  "size": 410681,
+  "tier": 3,
+  "review": "reports/R261104140.md",
+  "paper": "papers/R261104140.pdf",
+  "check": "checks/R261104140.py",
+  "clips": [
+   {
+    "file": "evidence/R261104140/01-p1.png",
+    "page": 1,
+    "box": [
+     39.0,
+     63.0,
+     570.0,
+     276.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261104140/02-p3.png",
+    "page": 3,
+    "box": [
+     308.0,
+     77.0,
+     575.0,
+     209.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261104140/03-p4.png",
+    "page": 4,
+    "box": [
+     306.0,
+     538.0,
+     574.0,
+     583.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2611.04140v1",
+    "https://arxiv.org/abs/2611.04140v1"
+   ],
+   [
+    "SIGIR 2024 · Tutorials",
+    "https://sigir-2024.github.io/attend_Tutorials.html"
+   ]
+  ],
+  "zh": {
+   "heading": "表 1 的 SIGIR 2024 教程引文指向另一篇综述",
+   "aff": "第 1 页将 Roger Zhe Li、Aghiles Salah、Mete Sertkan 和 Yingjie Niu 列于 Huawei Ireland Research Center。",
+   "where": "第 3 页表 1 的 SIGIR ’24 行，第 4 页文献 [12]。",
+   "finding": "表 1 在 LLMs for Recommendation: Past, Present, and Future 后标注 [12]。文末 [12] 却是 Jianghao Lin 等人 2025 年发表于 ACM Transactions on Information Systems 的综述。",
+   "method": "按表中题名核对 SIGIR 2024 官网教程目录。对应条目将 LLMs 展开为 Large Language Models，第一作者为 Keqin Bao。文献 [12] 题名为 How Can Recommender Systems Benefit from Large Language Models: A Survey，题名、作者和载体均不同。",
+   "effect": "读者按 [12] 查不到表中列出的教程。",
+   "limits": "只核引文对应关系。离线脚本定位 PDF 中的题名和文献，会议目录需通过来源链接另行核查。"
+  },
+  "en": {
+   "heading": "Table 1 points to a different survey for a SIGIR 2024 tutorial",
+   "aff": "Page 1 lists Roger Zhe Li, Aghiles Salah, Mete Sertkan and Yingjie Niu at Huawei Ireland Research Center.",
+   "where": "Table 1, SIGIR ’24 row on page 3, and reference [12] on page 4.",
+   "finding": "The entry LLMs for Recommendation: Past, Present, and Future cites [12]. Reference [12] is a 2025 ACM Transactions on Information Systems survey by Jianghao Lin and colleagues.",
+   "method": "The official SIGIR 2024 tutorial list spells out Large Language Models and names Keqin Bao first. The title of [12] is How Can Recommender Systems Benefit from Large Language Models: A Survey. The title, authors and venue differ.",
+   "effect": "Following [12] does not locate the listed tutorial.",
+   "limits": "This is a citation check. The offline script locates the PDF entries. Verify the conference listing separately via the source link."
+  },
+  "version": "2611.04140v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2611.04140"
  },
  {
   "id": "R261104418",

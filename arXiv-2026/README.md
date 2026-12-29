@@ -10,8 +10,8 @@
 
 | 版本说明 | I | II | III | 合计 |
 |---|---:|---:|---:|---:|
-| 其他署名预印本 | 2 | 101 | 32 | 135 |
-| 全部 | 2 | 101 | 32 | 135 |
+| 其他署名预印本 | 2 | 104 | 32 | 138 |
+| 全部 | 2 | 104 | 32 | 138 |
 
 I · 主要结论须修正或补充条件
 
@@ -30,6 +30,7 @@ III · 标注、引文或排印问题
 | II | [HAPS: Hierarchical LLM Routing with Joint Architecture and Parameter Search](reports/R260105903.md)<br>2601.05903v2 | 按 500 道二元题和三个种子，HAPS 的 47.40 ± 0.90 不能同时成立 | [PDF](papers/R260105903.pdf) · [核验](checks/R260105903.py) |
 | II | [How Does Personalized Memory Shape LLM Behavior? Benchmarking Rational Preference Utilization in Personalized Assistants](reports/R260116621.md)<br>2601.16621v1 | 表 11 的 GPT-4.1 加 RP-Reasoner 总体微准确率低于两个分组 | [PDF](papers/R260116621.pdf) · [核验](checks/R260116621.py) |
 | II | [Sparsity-Aware Low-Rank Representation for Efficient Fine-Tuning of Large Language Models](reports/R260116991.md)<br>2601.16991v3 | 表 2 中 SALR 在一项 MMLU 比较落后，另一项打平 | [PDF](papers/R260116991.pdf) · [核验](checks/R260116991.py) |
+| II | [A Balanced Neuro-Symbolic Approach for Commonsense Abductive Logic](reports/R260118595.md)<br>2601.18595v1 | 每道题的思维链生成次数可以超出文中给出的上限 | [PDF](papers/R260118595.pdf) · [核验](checks/R260118595.py) |
 | II | [Beyond Speedup -- Utilizing KV Cache for Sampling and Reasoning](reports/R260120326.md)<br>2601.20326v1 | 快慢思考切换器的输入有两种不等价的汇总方式 | [PDF](papers/R260120326.pdf) · [核验](checks/R260120326.py) |
 | II | [ARTIS: Agentic Risk-Aware Test-Time Scaling via Iterative Simulation](reports/R260201709.md)<br>2602.01709v3 | ARTIS 的两项明细未覆盖表 5 总数，新增生成量中自评占比不足一半 | [PDF](papers/R260201709.pdf) · [核验](checks/R260201709.py) |
 | II | [CLI-Gym: Scalable CLI Task Generation via Agentic Environment Inversion](reports/R260210999.md)<br>2602.10999v1 | 表 9 的 29 个仓库合计 1,616 个任务，比表题少 39 个 | [PDF](papers/R260210999.pdf) · [核验](checks/R260210999.py) |
@@ -41,6 +42,7 @@ III · 标注、引文或排印问题
 | II | [UIS-Digger: Towards Comprehensive Research Agent Systems for Real-world Unindexed Information Seeking](reports/R260308117.md)<br>2603.08117v3 | 图 4 记录了训练前的 crawl 调用，正文却称从未调用 | [PDF](papers/R260308117.pdf) · [核验](checks/R260308117.py) |
 | II | [Scene Generation at Absolute Scale: Utilizing Semantic and Geometric Guidance From Text for Accurate and Interpretable 3D Indoor Scene Generation](reports/R260313910.md)<br>2603.13910v2 | 算法 1 返回时尚未评估表 4 的最后一轮相机尺度 | [PDF](papers/R260313910.pdf) · [核验](checks/R260313910.py) |
 | II | [Towards Generalizable Robotic Manipulation in Dynamic Environments](reports/R260315620.md)<br>2603.15620v3 | 相同的 35 个任务分数给出了两个不同的 π0.5 均值 | [PDF](papers/R260315620.pdf) · [核验](checks/R260315620.py) |
+| II | [Discovering Decoupled Function Modules in Large Language Models](reports/R260317823.md)<br>2603.17823v1 | 式 (7) 的分子减去标准差，不能一般地得到零均值 | [PDF](papers/R260317823.pdf) · [核验](checks/R260317823.py) |
 | II | [MagicSeg: Open-World Segmentation Pretraining via Counterfactural Diffusion-Based Auto-Generation](reports/R260319575.md)<br>2603.19575v1 | 提高前景预测概率时，式（4）的 Dice 项增大，公开实现却减小 | [PDF](papers/R260319575.pdf) · [核验](checks/R260319575.py) |
 | II | [RLVR Training of LLMs Does Not Improve Thinking Ability for General QA: Evaluation Method and a Simple Solution](reports/R260320799.md)<br>2603.20799v1 | 19.29% 的增益对应更换回答阶段，正文却标为更换思考阶段 | [PDF](papers/R260320799.pdf) · [核验](checks/R260320799.py) |
 | II | [CoRA: Boosting Time Series Foundation Models for Multivariate Forecasting through Correlation-aware Adapter](reports/R260321828.md)<br>2603.21828v1 | 按表头核对，Moment 与 Timer 的 40 个 MSE 均值全部交叉对应 | [PDF](papers/R260321828.pdf) · [核验](checks/R260321828.py) |
@@ -125,10 +127,10 @@ III · 标注、引文或排印问题
 | II | [Navigating the Boolean Hypercube: Sharpness-Aware Minimization Directly in Discrete Loss Landscapes](reports/R261136343.md)<br>2611.36343v1 | 四次试验的平均熵舍入后达到上限，表 5 所列标准差 5 比特无法成立 | [PDF](papers/R261136343.pdf) · [核验](checks/R261136343.py) |
 | II | [Need-Aware Multi-Objective Reinforcement Learning for Emotionally Intelligent LLM Agents](reports/R261140462.md)<br>2611.40462v1 | 图 6 中与 Avg 相关性最高的是 NJud.，正文写成了 Ove. | [PDF](papers/R261140462.pdf) · [核验](checks/R261140462.py) |
 | II | [LegoReview: Scaling Code Review Data with Verification from Pull Request Histories](reports/R261200862.md)<br>2612.00862v1 | 表 9 的高优先级记录占 30.8%，正文写作 32.4% | [PDF](papers/R261200862.pdf) · [核验](checks/R261200862.py) |
+| II | [From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents](reports/R261216865.md)<br>2612.16865v1 | 表 26 两行配对数采用不同的计数单位 | [PDF](papers/R261216865.pdf) · [核验](checks/R261216865.py) |
 | II | [RePair: Mining Multi-Directional Regional Preferences from Imperfect Pairs](reports/R261224868.md)<br>2612.24868v2 | 表 5 中偏好强度加权一行的五项均分约为 0.532，表列 0.536 | [PDF](papers/R261224868.pdf) · [核验](checks/R261224868.py) |
 | III | [EDCO: Dynamic Curriculum Orchestration for Domain-specific Large Language Model Fine-tuning](reports/R260103725.md)<br>2601.03725v1 | 38.70% 的适用范围写成了两个领域 | [PDF](papers/R260103725.pdf) · [核验](checks/R260103725.py) |
 | III | [The Post-Training Dilemma: Why We Should Rethink the Sequential SFT-RL Paradigm](reports/R260107389.md)<br>2601.07389v3 | 表 1 的六行只有五种步数组合，附录另报了 7B 模型结果 | [PDF](papers/R260107389.pdf) · [核验](checks/R260107389.py) |
-| III | [A Balanced Neuro-Symbolic Approach for Commonsense Abductive Logic](reports/R260118595.md)<br>2601.18595v1 | 表 1 和表 2 有五处区间端点排布相反，表 5 写错了方法名 | [PDF](papers/R260118595.pdf) · [核验](checks/R260118595.py) |
 | III | [OVD: On-policy Verbal Distillation](reports/R260121968.md)<br>2601.21968v2 | 附录 D 对表 12 粗体数值的说明误指表 1 | [PDF](papers/R260121968.pdf) · [核验](checks/R260121968.py) |
 | III | [Empowering Time Series Analysis with Large-Scale Multimodal Pretraining](reports/R260205646.md)<br>2602.05646v2 | 表 15 的两项基线平均绝对误差与四个时距的等权均值不符 | [PDF](papers/R260205646.pdf) · [核验](checks/R260205646.py) |
 | III | [FeatureBench: Benchmarking Agentic Coding for Complex Feature Development](reports/R260210975.md)<br>2602.10975v1 | 表 11 的标题多列了一个比较对象 SWE-Bench | [PDF](papers/R260210975.pdf) · [核验](checks/R260210975.py) |
@@ -153,6 +155,7 @@ III · 标注、引文或排印问题
 | III | [Adaptive Look, Flexible Thought: Learning How and How Long to Think in Multimodal Reasoning](reports/R261015810.md)<br>2610.15810v1 | 表 1 两列的粗体和下划线没有按分数排名 | [PDF](papers/R261015810.pdf) · [核验](checks/R261015810.py) |
 | III | [UniAVC: Unified Audio-Video Creation via Progressive Training and Asymmetric Scheduling](reports/R261024791.md)<br>2610.24791v3 | 两处消融分析对音频质量指标 AQ 的分类不一致 | [PDF](papers/R261024791.pdf) · [核验](checks/R261024791.py) |
 | III | [DramaVQA: Probing Detailed Understanding of Ultra-Long TV Dramas](reports/R261100769.md)<br>2611.00769v2 | 表 4 的 DramaVQA-XL 人脸框数写有两个小数点 | [PDF](papers/R261100769.pdf) · [核验](checks/R261100769.py) |
+| III | [IDs That Mean Something: A Hands-On Tutorial on Semantic IDs for Recommender Systems](reports/R261104140.md)<br>2611.04140v1 | 表 1 的 SIGIR 2024 教程引文指向另一篇综述 | [PDF](papers/R261104140.pdf) · [核验](checks/R261104140.py) |
 | III | [VidUEU-Agent: A Data-Curation Agent for Multimodal Understanding, Editing, and Unified Tasks](reports/R261104418.md)<br>2611.04418v1 | 第 7 页的 compared 在行中被拆开，附录列出的 Average 也未见于表 2 | [PDF](papers/R261104418.pdf) · [核验](checks/R261104418.py) |
 | III | [AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs](reports/R261203065.md)<br>2612.03065v1 | 附录 F 介绍运行记录时留下未解析的附录编号 | [PDF](papers/R261203065.pdf) · [核验](checks/R261203065.py) |
 | III | [ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents](reports/R261203336.md)<br>2612.03336v1 | SWE-rebench 与 SWE-smith 的论文集年份均为 2025，参考文献写成了 2026 | [PDF](papers/R261203336.pdf) · [核验](checks/R261203336.py) |

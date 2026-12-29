@@ -33,6 +33,12 @@ def check(pdf):
         print(model, v, 'excluding / including HS', *means)
     assert D('70.55')-D('70.20')-2*D('0.05') == D('0.25')
 
+    assert 'TVQ+QTIP 390 50 440' in pages[10] and 'within 100-400 total GPU-hours' in pages[10]
+    assert 390+50==440>400
+    assert '99.9 % 256 16 ×5.0' in pages[17]
+    assert '99.99% of accuracy is five times faster' in pages[18]
+    print('Table 2 vs text:',390+50,400,'Table 6 vs text:',99.9,99.99)
+
 if __name__ == "__main__":
     paper = Path(__file__).resolve().parents[1] / "papers" / "R261041822.pdf"
     check(Path(sys.argv[1]) if len(sys.argv) > 1 else paper)
