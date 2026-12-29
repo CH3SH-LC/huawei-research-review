@@ -12,9 +12,9 @@ This section covers signed manuscripts that authors link to ICLR 2027 in a paper
 
 [2026 逐篇索引 / 2026 reviews](2026.md)　·　[双语清单 / Bilingual CSV](2026.csv)　·　[ICLR 首批复核范围 / Initial ICLR scope](#initial)
 
-2026 年会议与期刊索引目前收录 **531 篇**有可核实问题的论文。其中 **19 篇**的主要结论需要修正或补充条件，**440 篇**有局部实质问题，**72 篇**仅有标注、引文或排印问题。点开逐篇索引可查原文、核查过程和结论边界。
+2026 年会议与期刊索引目前收录 **531 篇**有可核实问题的论文。其中 **19 篇**的主要结论需要修正或补充条件，**441 篇**有局部实质问题，**71 篇**仅有标注、引文或排印问题。点开逐篇索引可查原文、核查过程和结论边界。
 
-The 2026 conference and journal index currently documents **531 papers** with verifiable issues. In **19**, a main claim needs revision or qualification. **440** have local substantive issues. **72** have only labeling, citation or typographical issues. The index links to each paper, its checks and the limits of the finding.
+The 2026 conference and journal index currently documents **531 papers** with verifiable issues. In **19**, a main claim needs revision or qualification. **441** have local substantive issues. **71** have only labeling, citation or typographical issues. The index links to each paper, its checks and the limits of the finding.
 
 每篇按影响最大的已核实事项计一次。仅凭会议作者登记、邮箱、经费或致谢不算华为署名。查核仍在进行，收录数不能估算整体问题率。这里不对动机或学术不端作认定。
 
@@ -23,7 +23,7 @@ Each paper counts once at its highest supported tier. Conference registration, e
 | 期刊或会议 / Venue | 中文 | English | I | II | III | 合计 / Total |
 |---|---|---|---:|---:|---:|---:|
 | ICLR 2026 · 首批 / Initial set | [逐篇索引](ICLR-2026/README.md) | [Index](ICLR-2026/index.en.md) | 4 | 81 | 5 | 90 |
-| ICLR 2026 · 补查 / Supplement | [逐篇索引](ICLR-2026-Supplement/README.md) | [Index](ICLR-2026-Supplement/index.en.md) | 2 | 14 | 12 | 28 |
+| ICLR 2026 · 补查 / Supplement | [逐篇索引](ICLR-2026-Supplement/README.md) | [Index](ICLR-2026-Supplement/index.en.md) | 2 | 15 | 11 | 28 |
 | AAAI 2026 | [逐篇索引](AAAI-2026/README.md) | [Index](AAAI-2026/index.en.md) | 1 | 43 | 9 | 53 |
 | CVPR 2026 | [逐篇索引](CVPR-2026/README.md) | [Index](CVPR-2026/index.en.md) | 0 | 33 | 11 | 44 |
 | ICML 2026 | [逐篇索引](ICML-2026/README.md) | [Index](ICML-2026/index.en.md) | 4 | 64 | 10 | 78 |
@@ -58,15 +58,15 @@ Each paper counts once at its highest supported tier. Conference registration, e
 
 ### ICLR 2026 原 132 份报告复核 / Reassessment of the original 132 reports
 
-会议原件中有 28 篇没有华为作者单位，已排除。在余下 104 篇中，104 篇有可核实问题。若只计影响主要结论、方法或局部结果的前两级，共 **90 篇**。其余三级包括引文、拼写及符号不一致。统计单位是论文，同篇有多处问题只计一次。
+会议原件中有 28 篇没有华为作者单位，已排除。在余下 104 篇中，104 篇有可核实问题。若只计影响主要结论、方法或局部结果的前两级，共 **91 篇**。其余三级包括引文、拼写及符号不一致。统计单位是论文，同篇有多处问题只计一次。
 
-We excluded 28 papers without a Huawei affiliation in the proceedings. Of the remaining 104, 104 have a verified issue. **90 papers** fall in the first two tiers, which concern a main conclusion, method or specific result. Tier III includes citation, spelling and notation errors. Each paper is counted once.
+We excluded 28 papers without a Huawei affiliation in the proceedings. Of the remaining 104, 104 have a verified issue. **91 papers** fall in the first two tiers, which concern a main conclusion, method or specific result. Tier III includes citation, spelling and notation errors. Each paper is counted once.
 
 | 范围 / Cohort | I | II | III | 合计 / Total |
 |---|---:|---:|---:|---:|
-| 原 132 篇 / Initial 132 | 5 | 85 | 14 | 104 |
+| 原 132 篇 / Initial 132 | 5 | 86 | 13 | 104 |
 | 另 14 篇 / Remaining 14 | 1 | 8 | 3 | 12 |
-| 原 146 篇合计 / Initial 146 combined | 6 | 93 | 17 | 116 |
+| 原 146 篇合计 / Initial 146 combined | 6 | 94 | 16 | 116 |
 | 后续另查 / Additional proceedings papers | 0 | 2 | 0 | 2 |
 
 首轮 132 篇中的[首批 90 篇](ICLR-2026/README.md)和[另有新证据的 14 篇](ICLR-2026-Supplement/README.md)均可逐篇查阅。后者此前的疑点仍未成立。首轮全部 146 篇中有 117 篇列明华为，1 篇未确认问题。该名单曾按线索预选，不能用来推算整届会议或机构的问题率。一级包括按论文原有前提须补充条件的主张，并不意味着整篇论文失效。
