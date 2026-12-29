@@ -1,0 +1,6 @@
+CVPR 2023 · 录用论文名录 / Accepted Papers
+https://cvpr.thecvf.com/Conferences/2023/AcceptedPapers
+HTML SHA-256 e20e0d3cb4193ec1eacfbae374d7bed6b17894567ec5f3e8e1643cf9e0147381
+原目录行号 / Source lines 70432, 70443
+Score Jacobian Chaining: Lifting Pretrained 2D Diffusion Models for 3D Generation
+Haochen Wang ⋅ Xiaodan Du ⋅ Jiahao Li ⋅ Raymond A. Yeh ⋅ Greg Shakhnarovich

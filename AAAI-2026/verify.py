@@ -1,6 +1,7 @@
 """核对文件和逐篇复算。Verify file integrity and repeat the paper-level checks."""
 from pathlib import Path
 import argparse
+from contextlib import ExitStack
 import hashlib
 import json
 import os
@@ -63,11 +64,20 @@ def main():
         code = ROOT / 'checks' / (k + '.py')
         if digest(pdf) != x['sha256'] or not code.is_file() or not report.is_file():
             raise RuntimeError(k)
-        with fitz.open(pdf) as d:
+        with ExitStack() as stack:
+            d = stack.enter_context(fitz.open(pdf))
+            extra = x.get('supplement')
+            if extra:
+                sfile = ROOT / extra['file']
+                if ROOT not in sfile.resolve().parents or digest(sfile) != extra['sha256']:
+                    raise ValueError(k)
+                supplement = stack.enter_context(fitz.open(sfile))
+                if len(supplement) != extra['pages']:
+                    raise ValueError(k)
             if len(d) != x['pages'] or not x['clips']:
                 raise ValueError(k)
             for shot in x['clips']:
-                pg = d[shot['page'] - 1]
+                pg = (supplement if shot.get('supplement') else d)[shot['page'] - 1]
                 image = ROOT / shot['file']
                 if ROOT not in image.resolve().parents or not image.is_file():
                     raise RuntimeError(str(image))
