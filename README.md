@@ -12,9 +12,9 @@ This section covers signed manuscripts that authors link to ICLR 2027 in a paper
 
 [2026 逐篇索引 / 2026 reviews](2026.md)　·　[双语清单 / Bilingual CSV](2026.csv)　·　[ICLR 首批复核范围 / Initial ICLR scope](#initial)
 
-2026 年会议与期刊索引目前收录 **436 篇**有可核实问题的论文。其中 **16 篇**的主要结论需要修正或补充条件，**374 篇**有局部实质问题，**46 篇**仅有标注、引文或排印问题。点开逐篇索引可查原文、核查过程和结论边界。
+2026 年会议与期刊索引目前收录 **447 篇**有可核实问题的论文。其中 **17 篇**的主要结论需要修正或补充条件，**381 篇**有局部实质问题，**49 篇**仅有标注、引文或排印问题。点开逐篇索引可查原文、核查过程和结论边界。
 
-The 2026 conference and journal index currently documents **436 papers** with verifiable issues. In **16**, a main claim needs revision or qualification. **374** have local substantive issues. **46** have only labeling, citation or typographical issues. The index links to each paper, its checks and the limits of the finding.
+The 2026 conference and journal index currently documents **447 papers** with verifiable issues. In **17**, a main claim needs revision or qualification. **381** have local substantive issues. **49** have only labeling, citation or typographical issues. The index links to each paper, its checks and the limits of the finding.
 
 每篇按影响最大的已核实事项计一次。仅凭会议作者登记、邮箱、经费或致谢不算华为署名。查核仍在进行，收录数不能估算整体问题率。这里不对动机或学术不端作认定。
 
@@ -45,7 +45,7 @@ Each paper counts once at its highest supported tier. Conference registration, e
 | PVLDB 2026 | [逐篇索引](VLDB-2026/README.md) | [Index](VLDB-2026/index.en.md) | 1 | 5 | 2 | 8 |
 | 电子设计自动化期刊 / EDA journals | [逐篇索引](EDA-Journals-2026/README.md) | [Index](EDA-Journals-2026/index.en.md) | 0 | 4 | 0 | 4 |
 | 通信期刊 / Communications journals | [逐篇索引](Communications-Journals-2026/README.md) | [Index](Communications-Journals-2026/index.en.md) | 0 | 2 | 1 | 3 |
-| ECCV 2026 | [逐篇索引](ECCV-2026/README.md) | [Index](ECCV-2026/index.en.md) | 0 | 18 | 3 | 21 |
+| ECCV 2026 | [逐篇索引](ECCV-2026/README.md) | [Index](ECCV-2026/index.en.md) | 1 | 25 | 6 | 32 |
 
 **ICLR 2026 首轮名单的 146 篇。** 原先提出问题的 132 篇中，90 篇有可核实问题。另查最初未出问题报告的 14 篇，12 篇有可核实问题。合计 29 篇无华为作者单位，117 篇有华为署名。其中 15 篇未确认问题，其余 102 篇里，5 篇涉及主要论断或核心方法（含一项有条件的判断），89 篇为局部实质问题，8 篇只涉及标注或排印。该名单在复核前已按线索筛选。后续从会议全量名单中新找到的论文另计。
 

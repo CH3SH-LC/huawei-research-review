@@ -2,15 +2,21 @@
 
 [English index](index.en.md)　·　[仓库首页](../README.md)　·　[核验说明](VERIFY.md)　·　[双语数据](confirmed.csv)　·　[来源和哈希](sources.csv)
 
-此批共收录 **21 篇**。每篇须在论文作者单位中明确列出华为，且能从所附证据核实至少一处具体问题。每篇按影响最大的已核实问题计一次。
+此批共收录 **32 篇**。每篇须在论文作者单位中明确列出华为，且能从所附证据核实至少一处具体问题。每篇按影响最大的已核实问题计一次。
 
 核查只涉及文中具体陈述，不能据此认定动机或学术不端。筛查仍在进行，不能用收录篇数估算整个会议或机构的问题率。
 
 | 层级 | 篇数 |
 |---|---:|
-| I · 主要结论须修正或补充条件 | 0 |
-| II · 局部实质问题 | 18 |
-| III · 标注、引文或排印问题 | 3 |
+| I · 主要结论须修正或补充条件 | 1 |
+| II · 局部实质问题 | 25 |
+| III · 标注、引文或排印问题 | 6 |
+
+## I · 主要结论须修正或补充条件
+
+| 编号 | 论文与单篇报告 | 核实的问题 | 材料 |
+|---|---|---|---|
+| E062 | [Gradient sparsity regularization for training unlearning-compatible models](reports/E062.md) | 按论文定义重算，8 组比较方向反转，表 1 不再支持全部基线均改善 | [PDF](papers/E062.pdf) · [核验](checks/E062.py) |
 
 ## II · 局部实质问题
 
@@ -34,6 +40,13 @@
 | E055 | [DreamCAD: Scaling Multi-modal CAD Generation using Differentiable Parametric Surfaces](reports/E055.md) | 表 2 两项倒角距离的降幅与结果段落不符 | [PDF](papers/E055.pdf) · [核验](checks/E055.py) |
 | E057 | [SA-ResGS: Self-Augmented Residual 3D Gaussian Splatting for Next Best View Selection](reports/E057.md) | 同一项 AUSE 结果在正文和图 7 中对应两种选视方式 | [PDF](papers/E057.pdf) · [核验](checks/E057.py) |
 | E059 | [PASTEL: Panoramic Alignment for Monocular 4D Scene Reconstruction](reports/E059.md) | 表 1 中 PASTEL 的全图 SSIM 低于 USPLAT4D | [PDF](papers/E059.pdf) · [核验](checks/E059.py) |
+| E065 | [LatSearch: Latent Reward-Guided Search for Faster Inference-Time Scaling in Video Diffusion](reports/E065.md) | 表 4 中的 0.42 分对应偏好损失，正文却将其归给搜索策略 | [PDF](papers/E065.pdf) · [核验](checks/E065.py) |
+| E068 | [Color Pass-Through via Camera-Display Coupling](reports/E068.md) | 颜色校正矩阵的标注维数与式 (2)、(9)、(11) 的矩阵乘法不相容 | [PDF](papers/E068.pdf) · [核验](checks/E068.py) |
+| E071 | [AnE: Pushing the Reasoning Frontier of Multimodal LLMs via Anchor Evolution](reports/E071.md) | 引言列举的 MathVision 成绩在表 1 排第二 | [PDF](papers/E071.pdf) · [核验](checks/E071.py) |
+| E073 | [Illuminating Unified Multimodal Model for Free-form Interleaved Text-Image Generation](reports/E073.md) | 表 1 把 CoMM-Minigpt-5 的均分列入第一项，八项分数随之错位 | [PDF](papers/E073.pdf) · [核验](checks/E073.py) |
+| E075 | [EchoVLA: Robotic Vision-Language-Action Model with Synergistic Declarative Memory for Mobile Manipulation](reports/E075.md) | 按每项 20 次试验，表 5 的 0.03 无法由成功次数算出 | [PDF](papers/E075.pdf) · [核验](checks/E075.py) |
+| E078 | [SRUM: Fine-Grained Self-Rewarding for Unified Multimodal Models](reports/E078.md) | 3D Spatial 未超过表中最高分，摘要中的总体增幅跨越两种推理模式 | [PDF](papers/E078.pdf) · [核验](checks/E078.py) |
+| E081 | [LESV: Language Embedded Sparse Voxel Fusion for Open-Vocabulary 3D Scene Understanding](reports/E081.md) | ramen 场景的两项 mIoU 与表 2 不符，19 类任务的领先幅度也须注明对手 | [PDF](papers/E081.pdf) · [核验](checks/E081.py) |
 
 ## III · 标注、引文或排印问题
 
@@ -42,3 +55,6 @@
 | E004 | [Control-DINO: Feature Space Conditioning for Controllable Image-to-Video Diffusion](reports/E004.md) | 讨论段指向表 3，但表中没有分指导强度的结果 | [PDF](papers/E004.pdf) · [核验](checks/E004.py) |
 | E043 | [X-Stream: Exploring MLLMs as Multiplexers for Multi-Stream Understanding](reports/E043.md) | 多流能力、流数量和音频分析中的图表编号错位 | [PDF](papers/E043.pdf) · [核验](checks/E043.py) |
 | E053 | [TriMotion: Modality-Agnostic Camera Control for Video Generation](reports/E053.md) | 表 1 的视频转视频分组把 CamCloneMaster 指向另一篇论文 | [PDF](papers/E053.pdf) · [核验](checks/E053.py) |
+| E066 | [CORE-V: Chain-Of-thought REasoning for Image Editing with Visual Interaction](reports/E066.md) | Depth Pro 的引文编号仍是问号 | [PDF](papers/E066.pdf) · [核验](checks/E066.py) |
+| E074 | [InstanceControl: Controllable Complex Image Generation without Instance Labeling](reports/E074.md) | 两张对比表把 CreatiLayout 指向了 CreatiDesign | [PDF](papers/E074.pdf) · [核验](checks/E074.py) |
+| E080 | [SEM-ROVER: Semantic Voxel-Guided Diffusion for Large-Scale Driving Scene Generation](reports/E080.md) | GEN3C、Waymo 和 PandaSet 的引文信息与出版记录不符 | [PDF](papers/E080.pdf) · [核验](checks/E080.py) |

@@ -1,5 +1,166 @@
 [
  {
+  "id": "E062",
+  "uid": "HFB63F53DE2DC2D",
+  "venue": "ECCV",
+  "title": "Gradient sparsity regularization for training unlearning-compatible models",
+  "authors": "Sobhan Hemati; Soufiane Lamghari; Masoud Asgharian; Xu Li; Hongliang Li",
+  "doi": "10.1007/978-3-032-37211-6_3",
+  "record": "https://doi.org/10.1007/978-3-032-37211-6_3",
+  "publisher_pdf": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6256.pdf",
+  "source": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6256.pdf",
+  "obtained": "2026-12-26T15:21:12+00:00",
+  "sha256": "a760c304ad8fce960cda08f9c48893b8c39f18ec94783933a4d449ea6ae585d4",
+  "pages": 17,
+  "size": 3049259,
+  "tier": 1,
+  "review": "reports/E062.md",
+  "paper": "papers/E062.pdf",
+  "check": "checks/E062.py",
+  "clips": [
+   {
+    "file": "evidence/E062/01-p1.png",
+    "page": 1,
+    "box": [
+     118.0,
+     107.0,
+     498.0,
+     245.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E062/02-p3.png",
+    "page": 3,
+    "box": [
+     118.0,
+     556.0,
+     498.0,
+     637.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E062/03-p9.png",
+    "page": 9,
+    "box": [
+     118.0,
+     106.0,
+     498.0,
+     292.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E062/04-p9.png",
+    "page": 9,
+    "box": [
+     118.0,
+     294.0,
+     498.0,
+     466.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E062/05-p9.png",
+    "page": 9,
+    "box": [
+     118.0,
+     488.0,
+     498.0,
+     593.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E062/06-p10.png",
+    "page": 10,
+    "box": [
+     118.0,
+     106.0,
+     498.0,
+     298.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E062/07-p10.png",
+    "page": 10,
+    "box": [
+     118.0,
+     299.0,
+     498.0,
+     491.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E062/08-p11.png",
+    "page": 11,
+    "box": [
+     118.0,
+     103.0,
+     498.0,
+     193.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ECCV 2026 PDF",
+    "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6256.pdf"
+   ],
+   [
+    "Springer DOI",
+    "https://doi.org/10.1007/978-3-032-37211-6_3"
+   ]
+  ],
+  "zh": {
+   "heading": "按论文定义重算，8 组比较方向反转，表 1 不再支持全部基线均改善",
+   "aff": "第 1 页 Sobhan Hemati、Soufiane Lamghari、Masoud Asgharian、Xu Li、Hongliang Li 的上标 1 均对应 Huawei Noah’s Ark Lab, Montreal。",
+   "where": "第 3 页 Avg. Gap 定义，第 9 页表 1、表 2 及表后结果段，第 10 页表 3、表 4，第 11 页表 5。",
+   "finding": "论文将 Avg. Gap 定义为四项指标分别与对应 Retrain 值之差的绝对值的平均，越低越好。第 9 页称表 1 各基线均改善。随机遗忘 FT 一行从标准训练的 3.57 降至 GS 的 3.37，但按表中分数计算却从 3.5725 升至 9.4475。",
+   "method": "该行 GS 分数为 88.5、86.8、20.07、83.81，同组 GS 参照为 100.0、94.51、11.82、94.14。绝对差为 11.50、7.71、8.25、10.33，括号中却列 5.1、1.64、2.53、4.19，后者平均为 3.365。逐格按显示末位的一半留舍入余量，两数差的误差上界相加，再取四项的平均。标准训练与 GS 的复算区间分别为 3.5725±0.0325、9.4475±0.04375。",
+   "effect": "表 1 至表 5 共 42 对、84 个均值。若按明细分数计算，表 1 有 6 个、表 2 有 7 个、表 4 有 3 个均值与复算区间不相交，合计 16 个。其中表 1 有 1 对、表 2 有 7 对在考虑舍入后仍从改善变为变差。因此，至少表 1 关于全部基线的结论取决于采用哪一组数字。",
+   "limits": "一级判断以同表明细和 Retrain 为准。若应当改的是明细，括号和汇总可能反映原始结果。也未取得逐次运行记录。即使先算每次绝对差再平均，均值也不能低于同权平均分之差的绝对值，16 项中仍有 15 项低于该下界。不能据此断言所有基线或论文的整体趋势反转。本项只核对公开表格的加减和汇总。"
+  },
+  "en": {
+   "heading": "Applying the stated definition reverses eight comparisons and breaks the all-baselines claim in Table 1",
+   "aff": "Superscript 1 on page 1 links Sobhan Hemati, Soufiane Lamghari, Masoud Asgharian, Xu Li and Hongliang Li to Huawei Noah’s Ark Lab, Montreal.",
+   "where": "Definition of Avg. Gap on page 3, Tables 1 and 2 and the results paragraph on page 9, Tables 3 and 4 on page 10, and Table 5 on page 11.",
+   "finding": "Avg. Gap is the mean of four absolute differences from the corresponding Retrain entries. Lower is better. Page 9 reports improvements for all baselines in Table 1. For FT under random forgetting, the printed gap falls from 3.57 under standard training to 3.37 with GS. The component scores instead give an increase from 3.5725 to 9.4475.",
+   "method": "The GS scores are 88.5, 86.8, 20.07 and 83.81 against 100.0, 94.51, 11.82 and 94.14. Their absolute gaps are 11.50, 7.71, 8.25 and 10.33. The parentheses instead give 5.1, 1.64, 2.53 and 4.19, averaging 3.365. Allow half a unit in each last displayed digit, add the two error bounds per difference and average over four metrics. The standard and GS results are 3.5725±0.0325 and 9.4475±0.04375.",
+   "effect": "Tables 1–5 give 42 pairs and 84 averages. Six averages in Table 1, seven in Table 2 and three in Table 4 fall outside the corresponding ranges even after rounding, 16 in total. One pair in Table 1 and seven in Table 2 switch from better to worse with disjoint ranges. The all-baselines statement for Table 1 therefore depends on which figures are used.",
+   "limits": "The tier assumes the component and Retrain scores are correct. If those entries need correction, the parenthetical values and summaries could reflect the original results. Run-level logs were unavailable. Even averaging absolute gaps across runs cannot give less than the absolute gap of equally weighted means. Fifteen of the sixteen fall below that bound. The check covers table arithmetic only and does not imply that the overall trend reverses."
+  }
+ },
+ {
   "id": "E002",
   "uid": "H05EB4123BD447F",
   "venue": "ECCV",
@@ -1928,6 +2089,869 @@
   }
  },
  {
+  "id": "E065",
+  "uid": "HFC3F2C8CE002CA",
+  "venue": "ECCV",
+  "title": "LatSearch: Latent Reward-Guided Search for Faster Inference-Time Scaling in Video Diffusion",
+  "authors": "Zengqun Zhao; Ziquan Liu; Yu Cao; Shaogang Gong; Zhensong Zhang; Jifei Song; Jiankang Deng; Ioannis Patras",
+  "doi": "10.1007/978-3-032-37167-6_10",
+  "record": "https://doi.org/10.1007/978-3-032-37167-6_10",
+  "publisher_pdf": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2048.pdf",
+  "source": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2048.pdf",
+  "obtained": "2026-12-26T15:26:49+00:00",
+  "sha256": "34648f8d9f189468186479a9c9fd9e596ba048e829d36da64a1eefbd27cc1c36",
+  "pages": 19,
+  "size": 4189773,
+  "tier": 2,
+  "review": "reports/E065.md",
+  "paper": "papers/E065.pdf",
+  "check": "checks/E065.py",
+  "clips": [
+   {
+    "file": "evidence/E065/01-p1.png",
+    "page": 1,
+    "box": [
+     118.0,
+     106.0,
+     501.0,
+     231.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E065/02-p12.png",
+    "page": 12,
+    "box": [
+     118.0,
+     321.0,
+     500.0,
+     416.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E065/03-p13.png",
+    "page": 13,
+    "box": [
+     118.0,
+     371.0,
+     500.0,
+     452.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E065/04-p14.png",
+    "page": 14,
+    "box": [
+     118.0,
+     409.0,
+     500.0,
+     482.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E065/05-p11.png",
+    "page": 11,
+    "box": [
+     118.0,
+     249.0,
+     500.0,
+     316.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E065/06-p11.png",
+    "page": 11,
+    "box": [
+     118.0,
+     503.0,
+     500.0,
+     609.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ECCV 2026 PDF",
+    "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2048.pdf"
+   ],
+   [
+    "Springer DOI",
+    "https://doi.org/10.1007/978-3-032-37167-6_10"
+   ]
+  ],
+  "zh": {
+   "heading": "表 4 中的 0.42 分对应偏好损失，正文却将其归给搜索策略",
+   "aff": "第 1 页 Zhensong Zhang 和 Jifei Song 的上标 3 对应 Huawei R&D UK。",
+   "where": "第 12 页表 4 的 PL、RGRP 和 Average 列，第 13、14 页相关讨论。另见第 11 页表 2 和关于搜索预算的分析。",
+   "finding": "正文称 RGRP 相对束搜索提高 0.42%，又称不使用 RGRP 时偏好损失提高 1.07%。表 4 中，保留偏好损失并启用 RGRP，均分由 52.35 升至 53.84。保留 RGRP 并启用偏好损失，才是由 53.42 升至 53.84。",
+   "method": "前一差值为 1.49 分，约 2.85%，后一差值为 0.42 分，约 0.79%。不含 RGRP 的两行差 52.35−51.90=0.45 分，约 0.87%。1.07 分来自 53.42−52.35，两项设置同时改变。",
+   "effect": "所列数字不能按原文归因给单个组件。另据表 2，搜索预算从 4 增至 6 时，Human Fidelity 从 83.63 降到 82.59，方向与正文点名的提升相反。",
+   "limits": "51.90 行单列为 Baseline，不能保证它和束搜索只差偏好损失。若排除此行，表中便缺少单独验证无 RGRP 时偏好损失收益的对照。完整配置均分和提高搜索预算后的平均趋势不受影响。"
+  },
+  "en": {
+   "heading": "The 0.42-point difference in Table 4 tracks preference loss, although the text credits the search strategy",
+   "aff": "On page 1, superscript 3 links Zhensong Zhang and Jifei Song to Huawei R&D UK.",
+   "where": "PL, RGRP and Average in Table 4 on page 12 and the discussion on pages 13–14. See also Table 2 and the search-budget analysis on page 11.",
+   "finding": "The text credits RGRP with a 0.42% gain over beam search and preference loss without RGRP with a 1.07% gain. Holding preference loss fixed and enabling RGRP raises the average from 52.35 to 53.84. Holding RGRP fixed and adding preference loss changes 53.42 to 53.84.",
+   "method": "The first gain is 1.49 points, about 2.85%. The second is 0.42 points, about 0.79%. The two rows without RGRP differ by 52.35−51.90=0.45 points, about 0.87%. The 1.07-point gap comes from 53.42−52.35, where both switches change.",
+   "effect": "The reported differences do not isolate the components named in the text. Separately, Table 2 shows Human Fidelity falling from 83.63 to 82.59 when the search budget rises from 4 to 6, contrary to the specific gain claimed.",
+   "limits": "The 51.90 row is labeled Baseline and could differ from beam search in more than preference loss. Excluding it leaves no matched pair to verify the preference-loss gain without RGRP. The full configuration’s score and overall trend with budget remain intact."
+  }
+ },
+ {
+  "id": "E068",
+  "uid": "H057B3C8FAE3D96",
+  "venue": "ECCV",
+  "title": "Color Pass-Through via Camera-Display Coupling",
+  "authors": "Ruikang Li; Molin Li; Jiarui Wu; Zhe Wei; Pengpeng Liu; Tianfan Xue",
+  "doi": "10.1007/978-3-032-37235-2_4",
+  "record": "https://doi.org/10.1007/978-3-032-37235-2_4",
+  "publisher_pdf": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7432.pdf",
+  "source": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7432.pdf",
+  "obtained": "2026-12-26T15:24:39+00:00",
+  "sha256": "e079f82dcf6cc050e03a9429fc553896d66c4fe968ac2e0b7f44d1499f5022d5",
+  "pages": 19,
+  "size": 6196120,
+  "tier": 2,
+  "review": "reports/E068.md",
+  "paper": "papers/E068.pdf",
+  "check": "checks/E068.py",
+  "clips": [
+   {
+    "file": "evidence/E068/01-p1.png",
+    "page": 1,
+    "box": [
+     118.0,
+     106.0,
+     499.0,
+     226.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E068/02-p5.png",
+    "page": 5,
+    "box": [
+     118.0,
+     470.0,
+     499.0,
+     551.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E068/03-p6.png",
+    "page": 6,
+    "box": [
+     118.0,
+     417.0,
+     499.0,
+     564.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E068/04-p10.png",
+    "page": 10,
+    "box": [
+     118.0,
+     521.0,
+     499.0,
+     675.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E068/05-p11.png",
+    "page": 11,
+    "box": [
+     118.0,
+     306.0,
+     499.0,
+     395.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E068/06-p11.png",
+    "page": 11,
+    "box": [
+     118.0,
+     573.0,
+     499.0,
+     675.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E068/07-p12.png",
+    "page": 12,
+    "box": [
+     118.0,
+     607.0,
+     499.0,
+     669.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ECCV 2026 PDF",
+    "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7432.pdf"
+   ],
+   [
+    "Springer DOI",
+    "https://doi.org/10.1007/978-3-032-37235-2_4"
+   ]
+  ],
+  "zh": {
+   "heading": "颜色校正矩阵的标注维数与式 (2)、(9)、(11) 的矩阵乘法不相容",
+   "aff": "第 1 页 Zhe Wei 和 Pengpeng Liu 的上标 3 对应 Central Media Technology Institute, Huawei。",
+   "where": "第 5 页相机和显示器定义，第 6 页式 (2) 及下文，第 10 页式 (9)，第 11 页校准系数定义及式 (11)，第 12 页光谱通道数。",
+   "finding": "式 (2) 下文将 MC† 和校正矩阵 F_M 都标为 3×L。相机灵敏度 C 与观察者灵敏度 M 均为 3×L，因此 C† 是 L×3，MC† 是 3×3。左乘 3×3 的 (MD)† 后仍是 3×3。",
+   "method": "第 12 页给出 L=31。再看式 (9) 与 (11)，校准系数 φ 为 3×1，aᵢe 为 1×31，两者相乘得到 3×31。式 (11) 中的相机颜色 Csᵢ 却是 3×1，按普通矩阵运算不能直接减去该乘积。",
+   "effect": "照印刷维数无法得到式 (11) 所需的三通道校正结果。复现前需要说明如何把光谱分量映射为三个颜色分量，以及 φ 是否已包含这个映射。",
+   "limits": "只检验论文所列维数和普通矩阵运算。若另有未写明的收缩运算或记号省略，需补充定义。未判断实际实现或实验得分。"
+  },
+  "en": {
+   "heading": "The dimensions of the color correction conflict with matrix products in Eqs. (2), (9) and (11)",
+   "aff": "On page 1, superscript 3 links Zhe Wei and Pengpeng Liu to Central Media Technology Institute, Huawei.",
+   "where": "Camera and display definitions on page 5, Eq. (2) and subsequent text on page 6, Eq. (9) on page 10, the calibration coefficient and Eq. (11) on page 11, and the channel count on page 12.",
+   "finding": "The text below Eq. (2) labels both MC† and the correction F_M as 3×L. Camera sensitivity C and observer sensitivity M are both 3×L. Thus C† is L×3 and MC† is 3×3. Left multiplication by the 3×3 matrix (MD)† preserves that shape.",
+   "method": "Page 12 gives L=31. In Eqs. (9) and (11), φ is 3×1 and aᵢe is 1×31, so their product is 3×31. The camera color Csᵢ in Eq. (11) is 3×1. Ordinary matrix subtraction requires matching dimensions.",
+   "effect": "The printed dimensions do not produce the required three-channel correction. Reproduction needs the mapping from the spectral component to three color components and clarification of whether φ already includes that mapping.",
+   "limits": "This checks the declared shapes under ordinary matrix operations. An implicit contraction or abbreviated notation would require clarification. No implementation or empirical score was assessed."
+  }
+ },
+ {
+  "id": "E071",
+  "uid": "HBA92A161830462",
+  "venue": "ECCV",
+  "title": "AnE: Pushing the Reasoning Frontier of Multimodal LLMs via Anchor Evolution",
+  "authors": "Zehao Wang; Yihan Zeng; Zidong Gong; Yuanfan Guo; Feng Zhu; Hongzhi Zhang; Wei Zhang; Wangmeng Zuo",
+  "doi": "10.1007/978-3-032-37383-0_24",
+  "record": "https://doi.org/10.1007/978-3-032-37383-0_24",
+  "publisher_pdf": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4787.pdf",
+  "source": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4787.pdf",
+  "obtained": "2026-12-26T15:31:30+00:00",
+  "sha256": "40da5168e56558556dee680113ba126154e603c49151a1399ea2f33c3a9f0755",
+  "pages": 19,
+  "size": 4280942,
+  "tier": 2,
+  "review": "reports/E071.md",
+  "paper": "papers/E071.pdf",
+  "check": "checks/E071.py",
+  "clips": [
+   {
+    "file": "evidence/E071/01-p1.png",
+    "page": 1,
+    "box": [
+     118.0,
+     107.0,
+     500.0,
+     281.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E071/02-p3.png",
+    "page": 3,
+    "box": [
+     118.0,
+     440.0,
+     500.0,
+     522.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E071/03-p10.png",
+    "page": 10,
+    "box": [
+     118.0,
+     108.0,
+     500.0,
+     351.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ECCV 2026 PDF",
+    "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4787.pdf"
+   ],
+   [
+    "Springer DOI",
+    "https://doi.org/10.1007/978-3-032-37383-0_24"
+   ]
+  ],
+  "zh": {
+   "heading": "引言列举的 MathVision 成绩在表 1 排第二",
+   "aff": "第 1 页 Yihan Zeng 和 Wei Zhang 的上标 2 对应 Noah’s Ark Lab, Huawei。",
+   "where": "第 3 页引言最后一段及第 10 页表 1 的 MathVision、EMMA 和 Avg 列。",
+   "finding": "引言将 MathVision 和 EMMA 列为达到最先进水平的例子。按表 1 自身的排名规则，MathVision 最高是 Revisual-R1 的 48.8%，AnE 第三轮的 43.9% 带有第二名下划线。",
+   "method": "在 MathVision 列逐行比较有值的单元格，两者相差 4.9 个百分点。表注说明粗体代表最高，下划线代表第二。",
+   "effect": "若用最先进指表中最高分，MathVision 不支持这一说法。AnE 在 EMMA 的 34.6% 和总体均值 61.9% 仍居首。",
+   "limits": "只核对该表的分数和排名，不评价其他方法的可比性或统计显著性。若作者仅想表达具有竞争力，表中第二名与这种更窄的表述相容。"
+  },
+  "en": {
+   "heading": "The MathVision result highlighted in the introduction ranks second in Table 1",
+   "aff": "On page 1, superscript 2 links Yihan Zeng and Wei Zhang to Noah’s Ark Lab, Huawei.",
+   "where": "Introduction on page 3 and the MathVision, EMMA and Avg columns of Table 1 on page 10.",
+   "finding": "The introduction names MathVision and EMMA as examples of state-of-the-art performance. By the table’s own ranking convention, Revisual-R1 leads MathVision at 48.8%. AnE in round three has an underlined 43.9%, marking second place.",
+   "method": "Compare reported scores within the MathVision column. The difference is 4.9 percentage points. The caption assigns boldface to the best score and an underline to the runner-up.",
+   "effect": "If state of the art means the highest reported score, MathVision does not support that claim. AnE still leads on EMMA at 34.6% and overall at 61.9%.",
+   "limits": "This checks only the reported rankings. It does not establish comparability or significance. A weaker statement of competitiveness would be consistent with second place."
+  }
+ },
+ {
+  "id": "E073",
+  "uid": "H95E77650FDA59F",
+  "venue": "ECCV",
+  "title": "Illuminating Unified Multimodal Model for Free-form Interleaved Text-Image Generation",
+  "authors": "Chonghuinan Wang; Zhikai Chen; Chunwei Wang; Yecong Wan; Junwei Yang; Zhixin Wang; Wei Zhang; Jiaqi Xu; Renjing Pei; Xiaohe Wu; Fan Li; Wangmeng Zuo",
+  "doi": "10.1007/978-3-032-37032-7_29",
+  "record": "https://doi.org/10.1007/978-3-032-37032-7_29",
+  "publisher_pdf": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7335.pdf",
+  "source": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7335.pdf",
+  "obtained": "2026-12-26T15:34:27+00:00",
+  "sha256": "be4faf2c86115bf1a4144356cb49e72ba1419ef15a8a177cb7f9344e1091c571",
+  "pages": 19,
+  "size": 2287428,
+  "tier": 2,
+  "review": "reports/E073.md",
+  "paper": "papers/E073.pdf",
+  "check": "checks/E073.py",
+  "clips": [
+   {
+    "file": "evidence/E073/01-p1.png",
+    "page": 1,
+    "box": [
+     118.0,
+     106.0,
+     500.0,
+     284.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E073/02-p11.png",
+    "page": 11,
+    "box": [
+     118.0,
+     395.0,
+     499.0,
+     491.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E073/03-p12.png",
+    "page": 12,
+    "box": [
+     118.0,
+     469.0,
+     499.0,
+     538.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E073/04-p16.png",
+    "page": 16,
+    "box": [
+     118.0,
+     278.0,
+     499.0,
+     321.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ECCV 2026 PDF",
+    "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7335.pdf"
+   ],
+   [
+    "Springer DOI",
+    "https://doi.org/10.1007/978-3-032-37032-7_29"
+   ],
+   [
+    "Chen et al., ICLR 2025, Table 5 (Holistic), p. 8",
+    "https://proceedings.iclr.cc/paper_files/paper/2025/file/b9e0ceee9751ae8b5c6603c029e4ca42-Paper-Conference.pdf#page=8"
+   ],
+   [
+    "对照论文原件 / Related paper, PDF p. 8",
+    "../related/E073-ICLR2025.pdf#page=8"
+   ]
+  ],
+  "zh": {
+   "heading": "表 1 把 CoMM-Minigpt-5 的均分列入第一项，八项分数随之错位",
+   "aff": "第 1 页单位 2 为深圳 Huawei Noah’s Ark Lab。",
+   "where": "第 11 页表 1、第 12 页 ISG-Bench 结果、第 16 页文献 [5]。对照 Chen 等人的 ICLR 2025 会议版第 8 页表 5，取 Holistic 部分。",
+   "finding": "表 1 的顺序是风格迁移到 VQA 共八项，最后列 AVG。CoMM-Minigpt-5 一行的首尾都是 2.96，八项均值却为 2.76125。基准论文把均分放在最前，其 2.961 后面才是八个分项。",
+   "method": "将基准行的前八个数按四舍五入保留两位，恰为表 1 所列八项。按任务名对齐应取 2.602、3.085、2.237、3.090、2.523、2.720、2.874、4.557，均值为 2.961。两位小数的舍入最多解释 0.01 的均值差。",
+   "effect": "VQA 栏的 2.87 对应基准的视觉故事生成，基准 VQA 为 4.557。按原始任务名比较，该基线的 VQA 高于 Minigpt-5 的 4.292，而表中两者次序相反。基线总分 2.96 及 ILLUME-X 的 6.26 不受此调整影响。",
+   "limits": "对照的是同一基准的会议版，文献 [5] 列的是预印本。无法据此认定数值转录过程。即使不采用基准行，八项等权也无法得到表内均分。"
+  },
+  "en": {
+   "heading": "Table 1 puts the CoMM-Minigpt-5 average under Style Transfer and shifts the task scores",
+   "aff": "Affiliation 2 on page 1 is Huawei Noah’s Ark Lab, Shenzhen.",
+   "where": "Page 11, Table 1, page 12, ISG-Bench results, and page 16, reference [5]. Compare the Holistic section of Table 5 on page 8 of Chen et al., ICLR 2025.",
+   "finding": "Table 1 lists eight tasks from Style Transfer through VQA, followed by AVG. The CoMM-Minigpt-5 row starts and ends at 2.96, yet the eight tasks average 2.76125. The benchmark paper puts the average of 2.961 first.",
+   "method": "Round the first eight benchmark numbers half up to two decimals. They match the eight task cells exactly. Matching by task gives 2.602, 3.085, 2.237, 3.090, 2.523, 2.720, 2.874 and 4.557, averaging 2.961. Two-decimal rounding can account for at most 0.01 between the displayed mean and the mean of the displayed scores.",
+   "effect": "The reported VQA value of 2.87 corresponds to Visual Storytelling. The benchmark VQA score of 4.557 exceeds Minigpt-5’s 4.292, reversing the order in Table 1. The baseline average of 2.96 and ILLUME-X’s 6.26 are unaffected.",
+   "limits": "The comparison uses the conference edition of the benchmark. Reference [5] cites a preprint. The evidence does not establish how the numbers were entered. The equal-weight discrepancy holds independently of the external source."
+  },
+  "related": [
+   {
+    "file": "related/E073-ICLR2025.pdf",
+    "source": "https://proceedings.iclr.cc/paper_files/paper/2025/file/b9e0ceee9751ae8b5c6603c029e4ca42-Paper-Conference.pdf",
+    "pages": 64,
+    "sha256": "757d0d3c366d6a7012131b7f6f0d50b2b732bb6579f8925da5c8c6f26e20f119"
+   }
+  ]
+ },
+ {
+  "id": "E075",
+  "uid": "H396D54FB58FEDC",
+  "venue": "ECCV",
+  "title": "EchoVLA: Robotic Vision-Language-Action Model with Synergistic Declarative Memory for Mobile Manipulation",
+  "authors": "Min Lin; Xiwen Liang; Bingqian Lin; Jingzhi Liu; Zijian Jiao; Kehan Li; Ziang Yan; Yu Sun; Weijia Liufu; Yuhan Ma; Jiarui Hu; Yuecheng Liu; Shen Zhao; Yuzheng Zhuang; Xiaodan Liang",
+  "doi": "10.1007/978-3-032-37225-3_28",
+  "record": "https://doi.org/10.1007/978-3-032-37225-3_28",
+  "publisher_pdf": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/13820.pdf",
+  "source": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/13820.pdf",
+  "obtained": "2026-12-26T15:32:49+00:00",
+  "sha256": "94c6d68c4356fbca9c1a572f1f5f8589311a3138812ae6986620ebb88b9b7e8c",
+  "pages": 19,
+  "size": 2313832,
+  "tier": 2,
+  "review": "reports/E075.md",
+  "paper": "papers/E075.pdf",
+  "check": "checks/E075.py",
+  "clips": [
+   {
+    "file": "evidence/E075/01-p1.png",
+    "page": 1,
+    "box": [
+     118.0,
+     107.0,
+     497.0,
+     286.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E075/02-p14.png",
+    "page": 14,
+    "box": [
+     118.0,
+     368.0,
+     498.0,
+     582.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E075/03-p15.png",
+    "page": 15,
+    "box": [
+     118.0,
+     108.0,
+     498.0,
+     256.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E075/04-p5.png",
+    "page": 5,
+    "box": [
+     118.0,
+     448.0,
+     498.0,
+     509.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ECCV 2026 PDF",
+    "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/13820.pdf"
+   ],
+   [
+    "Springer DOI",
+    "https://doi.org/10.1007/978-3-032-37225-3_28"
+   ]
+  ],
+  "zh": {
+   "heading": "按每项 20 次试验，表 5 的 0.03 无法由成功次数算出",
+   "aff": "第 1 页单位 3 为 Huawei Noah’s Ark Lab, China。",
+   "where": "第 14 页实机实验设置和鲁棒性分析、第 15 页表 5 的 EnP 和 RK 两列。另见第 5 页章节引用。",
+   "finding": "论文称每项做 20 次独立试验。Diffusion Policy 在 EnP 的成功率写为 0.03。另在 RK，正文把基线表现概括为 10%，表内仅 Diffusion Policy 为 10%，π0.5 为 40%。第 5 页状态表示的章节指针仍为 Sec. ??。",
+   "method": "若成功按单次成败计，逐一枚举 0 到 20 次成功。比率依次为 0、0.05、0.10 等，没有一个四舍五入至两位为 0.03。再分别用 EchoVLA 的 RK 成功率 0.50 减去两项基线。",
+   "effect": "EnP 的基线结果无法按已写明的试验数还原。RK 上领先 π0.5 的幅度为 10 个百分点，领先 Diffusion Policy 为 40 个百分点。EchoVLA 在 RK 和表内均分仍领先。",
+   "limits": "额外批次平均、部分得分或不同分母都可能产生 0.03，实机段未说明有这些处理。第 12 页的多随机种子设置用于模拟实验。这里不推定真实次数或应填数值。"
+  },
+  "en": {
+   "heading": "The 0.03 success rate in Table 5 cannot come from 20 binary trials",
+   "aff": "Affiliation 3 on page 1 is Huawei Noah’s Ark Lab, China.",
+   "where": "Page 14, real-robot setup and robustness analysis, and page 15, Table 5, EnP and RK columns. See also the section pointer on page 5.",
+   "finding": "The paper specifies 20 independent trials per task. Diffusion Policy scores 0.03 on EnP. For RK the discussion describes the baselines at 10%. Only Diffusion Policy has 10% there. The π0.5 row gives 40%. Page 5 also leaves the state representation pointer as Sec. ??.",
+   "method": "For binary outcomes enumerate zero through 20 successes. The rates are 0, 0.05, 0.10 and so on. None rounds to 0.03 at two decimals. Subtract each RK baseline from EchoVLA’s 0.50 separately.",
+   "effect": "The stated trial count cannot reproduce the EnP baseline. On RK the lead is 10 percentage points over π0.5 and 40 over Diffusion Policy. EchoVLA still leads on RK and in the reported average.",
+   "limits": "Additional batches, partial credit or another denominator could yield 0.03. The real-robot section specifies none of these. The multiple seeds on page 12 concern simulation. No actual trial count or replacement score is inferred."
+  }
+ },
+ {
+  "id": "E078",
+  "uid": "H9960216E31F7E7",
+  "venue": "ECCV",
+  "title": "SRUM: Fine-Grained Self-Rewarding for Unified Multimodal Models",
+  "authors": "Weiyang Jin; Yuwei Niu; Jiaqi Liao; Chengqi Duan; Aoxue Li; Shenghua Gao; Xihui Liu",
+  "doi": "10.1007/978-3-032-37520-9_37",
+  "record": "https://doi.org/10.1007/978-3-032-37520-9_37",
+  "publisher_pdf": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4870.pdf",
+  "source": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4870.pdf",
+  "obtained": "2026-12-26T15:38:48+00:00",
+  "sha256": "662004e58c6b1ae9f6e72885db1987267d928e3a6229e35a514b850366725f89",
+  "pages": 18,
+  "size": 20644096,
+  "tier": 2,
+  "review": "reports/E078.md",
+  "paper": "papers/E078.pdf",
+  "check": "checks/E078.py",
+  "clips": [
+   {
+    "file": "evidence/E078/01-p1.png",
+    "page": 1,
+    "box": [
+     118.0,
+     108.0,
+     496.0,
+     260.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E078/02-p1.png",
+    "page": 1,
+    "box": [
+     118.0,
+     452.0,
+     496.0,
+     505.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E078/03-p2.png",
+    "page": 2,
+    "box": [
+     118.0,
+     497.0,
+     496.0,
+     577.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E078/04-p8.png",
+    "page": 8,
+    "box": [
+     118.0,
+     286.0,
+     496.0,
+     552.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E078/05-p8.png",
+    "page": 8,
+    "box": [
+     118.0,
+     568.0,
+     496.0,
+     673.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E078/06-p9.png",
+    "page": 9,
+    "box": [
+     118.0,
+     307.0,
+     496.0,
+     345.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ECCV 2026 PDF",
+    "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4870.pdf"
+   ],
+   [
+    "Springer DOI",
+    "https://doi.org/10.1007/978-3-032-37520-9_37"
+   ]
+  ],
+  "zh": {
+   "heading": "3D Spatial 未超过表中最高分，摘要中的总体增幅跨越两种推理模式",
+   "aff": "第 1 页 Aoxue Li 的上标 4 对应 Noah’s Ark Lab, Huawei。",
+   "where": "第 8 页表 1 和跨至第 9 页的结果段。另见第 1 页摘要、第 2 页引言。",
+   "finding": "正文把 3D Spatial 的 88.60 列为新最高分。同一张表的统一多模态模型分组中，Show-O2 为 88.61，且表中将其加粗为最高值。摘要和引言所列总分起点 82.18 属于标准模式的 Bagel，终点 88.37 属于带思维链的 Bagel 加 SRUM。",
+   "method": "3D Spatial 按印刷值相差 −0.01。总分按模式配对，标准模式为 82.18 到 86.55，增加 4.37 分。思维链模式为 84.46 到 88.37，增加 3.91 分。摘要两个端点相差 6.19 分，其中 2.28 分来自切换基线模式。",
+   "effect": "表 1 不支持刷新 3D Spatial 最高分的说法。总分 88.37 仍是表中最高值，且两种模式下均有提升。单独比较 SRUM 的变化应使用同模式的差值。",
+   "limits": "单项差异仅一个末位，不据此判断实际性能有显著差距。摘要端点可以描述从标准基线到最终配置的变化。第 8 页已明确给出同模式的 3.91 分，跨模式表述仅作为解释范围。"
+  },
+  "en": {
+   "heading": "The 3D Spatial score trails the table leader, and the abstract’s overall comparison spans two modes",
+   "aff": "On page 1, superscript 4 links Aoxue Li to Noah’s Ark Lab, Huawei.",
+   "where": "Table 1 on page 8 and the results paragraph continuing onto page 9. See also the abstract on page 1 and introduction on page 2.",
+   "finding": "The text calls 88.60 a new state of the art on 3D Spatial. The same unified multimodal model block shows 88.61 for Show-O2, marked in bold as the highest score. The overall comparison in the abstract and introduction starts at 82.18 for standard Bagel and ends at 88.37 for Bagel with chain of thought and SRUM.",
+   "method": "The printed 3D Spatial gap is −0.01. Standard inference goes from 82.18 to 86.55, up 4.37 points. Chain-of-thought inference goes from 84.46 to 88.37, up 3.91. Of the 6.19-point endpoint difference in the abstract, 2.28 points separate the two baselines.",
+   "effect": "Table 1 does not support a new high on 3D Spatial. The overall score of 88.37 remains the highest in the table. Both modes improve. Use the matched differences to isolate the comparison with SRUM.",
+   "limits": "The component gap is one unit of displayed precision and establishes no significant difference. The abstract’s endpoints can describe a change from standard inference to the final configuration. Page 8 explicitly gives the matched 3.91-point gain. The mode distinction clarifies the scope of that comparison."
+  }
+ },
+ {
+  "id": "E081",
+  "uid": "H7EB873591755A3",
+  "venue": "ECCV",
+  "title": "LESV: Language Embedded Sparse Voxel Fusion for Open-Vocabulary 3D Scene Understanding",
+  "authors": "Fusang Wang; Nathan Piasco; Moussab Bennehar; Luis Roldão; Dzmitry Tsishkou; Fabien Moutarde",
+  "doi": "10.1007/978-3-032-37083-9_13",
+  "record": "https://doi.org/10.1007/978-3-032-37083-9_13",
+  "publisher_pdf": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9541.pdf",
+  "source": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9541.pdf",
+  "obtained": "2026-12-26T15:27:52+00:00",
+  "sha256": "3da1d583d1eb3794731f7c3265424b99e8dd1654c1f0331c97b0405c91b0e374",
+  "pages": 18,
+  "size": 28753810,
+  "tier": 2,
+  "review": "reports/E081.md",
+  "paper": "papers/E081.pdf",
+  "check": "checks/E081.py",
+  "clips": [
+   {
+    "file": "evidence/E081/01-p1.png",
+    "page": 1,
+    "box": [
+     118.0,
+     107.0,
+     499.0,
+     233.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E081/02-p11.png",
+    "page": 11,
+    "box": [
+     118.0,
+     110.0,
+     499.0,
+     252.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E081/03-p11.png",
+    "page": 11,
+    "box": [
+     118.0,
+     534.0,
+     499.0,
+     649.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E081/04-p12.png",
+    "page": 12,
+    "box": [
+     118.0,
+     505.0,
+     499.0,
+     659.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E081/05-p13.png",
+    "page": 13,
+    "box": [
+     118.0,
+     109.0,
+     499.0,
+     182.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E081/06-p15.png",
+    "page": 15,
+    "box": [
+     118.0,
+     360.0,
+     499.0,
+     411.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ECCV 2026 PDF",
+    "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9541.pdf"
+   ],
+   [
+    "Springer DOI",
+    "https://doi.org/10.1007/978-3-032-37083-9_13"
+   ]
+  ],
+  "zh": {
+   "heading": "ramen 场景的两项 mIoU 与表 2 不符，19 类任务的领先幅度也须注明对手",
+   "aff": "第 1 页单位 1 为 Noah’s Ark, Huawei Paris Research Center, France。",
+   "where": "第 11 页表 2 和下方 2D 检索分析，第 12 页表 3、第 13 页首段及第 15 页结论。",
+   "finding": "正文在讨论表 2 时写 ramen 场景 LESV 为 63.84%，LangSplat-v2 为 51.87%。表内是 63.40% 和 51.80%。另在 ScanNet 19 类任务中，结论称相对领先基线高出 21.56 个百分点。这一差值对应 Dr. Splat，表 3 最高的基线是 LaGa。",
+   "method": "将两处的分数分别相减，63.84 − 51.87 = 11.97，63.40 − 51.80 = 11.60。表 3 的 53.22 减去 31.66 得 21.56，减去 32.50 得 20.72。",
+   "effect": "按表 2 计算，正文多报了 0.37 个百分点的差距。按表 3 最高基线计算，差距比结论小 0.84 个百分点。两处排名均未改变。",
+   "limits": "第 13 页明确写出 Dr. Splat，与它比较的减法正确。若“领先”仅泛指有代表性的强基线，结论仍可按该对手理解。确定冲突在第 11 页同一场景的数值，无法据此判断哪组来自原始测量。"
+  },
+  "en": {
+   "heading": "The ramen mIoU pair differs from Table 2, and the 19-class margin depends on the comparator",
+   "aff": "Affiliation 1 on page 1 is Noah’s Ark, Huawei Paris Research Center, France.",
+   "where": "Page 11, Table 2 and 2D retrieval discussion, Table 3 on page 12, first paragraph on page 13 and conclusion on page 15.",
+   "finding": "Discussing Table 2, the text gives LESV and LangSplat-v2 scores of 63.84% and 51.87% for ramen. The table shows 63.40% and 51.80%. For 19-class ScanNet, the conclusion reports a 21.56-point lead over the leading baseline. That margin uses Dr. Splat. LaGa has the highest baseline score in Table 3.",
+   "method": "Subtract the ramen scores in each location. The text gives 63.84 − 51.87 = 11.97 points and the table gives 63.40 − 51.80 = 11.60. In Table 3, 53.22 minus 31.66 gives 21.56, while 53.22 minus 32.50 gives 20.72.",
+   "effect": "The ramen margin is 0.37 points larger in the text. Against the highest baseline in Table 3, the margin is 0.84 points smaller than in the conclusion. Neither ranking changes.",
+   "limits": "Page 13 explicitly names Dr. Splat and that subtraction is correct. The wording can fit if leading refers to a prominent comparator. The definite conflict concerns the same-scene scores on page 11. The underlying measurements are unknown."
+  }
+ },
+ {
   "id": "E004",
   "uid": "H0C18122FAFF243",
   "venue": "ECCV",
@@ -2254,6 +3278,361 @@
    "method": "Check the titles in the bibliography. Entry [15] is ReCamMaster by Bai et al. Entry [24] is CamCloneMaster by Luo et al.",
    "effect": "Following the V2V citation takes readers to another method. The name in the row corresponds to [24].",
    "limits": "This check covers the citation. It cannot determine whether the scores came from the wrong source."
+  }
+ },
+ {
+  "id": "E066",
+  "uid": "H47A1B554E5BB81",
+  "venue": "ECCV",
+  "title": "CORE-V: Chain-Of-thought REasoning for Image Editing with Visual Interaction",
+  "authors": "Tianyang Yan; Peisen Zhao; Guanghao Zheng; Mingxing Xu; Zhibo Zhang; Wenrui Dai; Junni Zou; Hongkai Xiong; Xiaopeng Zhang; Qi Tian",
+  "doi": "10.1007/978-3-032-36839-3_29",
+  "record": "https://doi.org/10.1007/978-3-032-36839-3_29",
+  "publisher_pdf": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/273.pdf",
+  "source": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/273.pdf",
+  "obtained": "2026-12-26T15:45:14+00:00",
+  "sha256": "b77512b49913f5f95433068b547d014c469aaba784dd7941c388788ee601c0a9",
+  "pages": 18,
+  "size": 46903858,
+  "tier": 3,
+  "review": "reports/E066.md",
+  "paper": "papers/E066.pdf",
+  "check": "checks/E066.py",
+  "clips": [
+   {
+    "file": "evidence/E066/01-p1.png",
+    "page": 1,
+    "box": [
+     118.0,
+     108.0,
+     499.0,
+     268.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E066/02-p6.png",
+    "page": 6,
+    "box": [
+     118.0,
+     541.0,
+     499.0,
+     617.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ECCV 2026 PDF",
+    "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/273.pdf"
+   ],
+   [
+    "Springer DOI",
+    "https://doi.org/10.1007/978-3-032-36839-3_29"
+   ]
+  ],
+  "zh": {
+   "heading": "Depth Pro 的引文编号仍是问号",
+   "aff": "第 1 页 Peisen Zhao、Mingxing Xu、Zhibo Zhang、Xiaopeng Zhang、Qi Tian 的上标 2 对应 Huawei Inc., China。",
+   "where": "第 6 页列举 SAM2、Depth Pro 和 PiDiNet 的段落。",
+   "finding": "三个模型名后的引用依次为 [30]、[?] 和 [35]。Depth Pro 后没有可用的参考文献编号。",
+   "method": "按模型名称定位原页，核对方括号内字符及相邻两个编号。",
+   "effect": "读者无法沿此处引文编号查到对应书目。",
+   "limits": "仅记录本版未解析的引用，不推断实际使用的版本。"
+  },
+  "en": {
+   "heading": "A question mark remains in the Depth Pro citation",
+   "aff": "On page 1, superscript 2 links Peisen Zhao, Mingxing Xu, Zhibo Zhang, Xiaopeng Zhang and Qi Tian to Huawei Inc., China.",
+   "where": "Page 6, paragraph listing SAM2, Depth Pro and PiDiNet.",
+   "finding": "The three names are followed by [30], [?] and [35]. Depth Pro has no usable reference number at this location.",
+   "method": "Locate Depth Pro on the page and compare the bracketed character with the numbers next to its neighbors.",
+   "effect": "Readers cannot follow this citation number to a bibliography entry.",
+   "limits": "This concerns the unresolved citation in this PDF. It does not identify which model version was used."
+  }
+ },
+ {
+  "id": "E074",
+  "uid": "H01012C2E517BFB",
+  "venue": "ECCV",
+  "title": "InstanceControl: Controllable Complex Image Generation without Instance Labeling",
+  "authors": "Xiaoyu Liu; Huan Wang; Fan Li; Zhixing Wang; Jiaqi Xu; Ming Liu; Wangmeng Zuo",
+  "doi": "10.1007/978-3-032-37242-0_9",
+  "record": "https://doi.org/10.1007/978-3-032-37242-0_9",
+  "publisher_pdf": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/8872.pdf",
+  "source": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/8872.pdf",
+  "obtained": "2026-12-26T15:26:39+00:00",
+  "sha256": "9a3db2aa61c410d08f996d98397f701fd7860e0adec38427239039918742d404",
+  "pages": 20,
+  "size": 7851397,
+  "tier": 3,
+  "review": "reports/E074.md",
+  "paper": "papers/E074.pdf",
+  "check": "checks/E074.py",
+  "clips": [
+   {
+    "file": "evidence/E074/01-p1.png",
+    "page": 1,
+    "box": [
+     118.0,
+     108.0,
+     499.0,
+     261.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E074/02-p4.png",
+    "page": 4,
+    "box": [
+     118.0,
+     403.0,
+     499.0,
+     456.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E074/03-p9.png",
+    "page": 9,
+    "box": [
+     118.0,
+     435.0,
+     499.0,
+     481.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E074/04-p10.png",
+    "page": 10,
+    "box": [
+     118.0,
+     111.0,
+     499.0,
+     207.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E074/05-p12.png",
+    "page": 12,
+    "box": [
+     118.0,
+     398.0,
+     499.0,
+     481.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E074/06-p19.png",
+    "page": 19,
+    "box": [
+     118.0,
+     448.0,
+     499.0,
+     547.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ECCV 2026 PDF",
+    "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/8872.pdf"
+   ],
+   [
+    "Springer DOI",
+    "https://doi.org/10.1007/978-3-032-37242-0_9"
+   ]
+  ],
+  "zh": {
+   "heading": "两张对比表把 CreatiLayout 指向了 CreatiDesign",
+   "aff": "第 1 页单位 2 为深圳 HUAWEI Noah’s Ark Lab。",
+   "where": "第 4、9、11 页正文，第 10 页表 1、第 12 页表 2，第 19 页文献 [64]、[65]。",
+   "finding": "第 4 页介绍 CreatiLayout 时引 [64]。到实验部分，同一名称旁写成 [65]，包括 MIG-Eval 和 COCO-POS 的两行对照数据。",
+   "method": "按编号查文末题名。[64] 为 CreatiLayout，介绍以布局生成图像。[65] 为 CreatiDesign，讨论多条件图形设计。两项第一作者相同，题名和作者名单有别。",
+   "effect": "沿表格的编号查找，会读到另一项工作。按名称检索可在相邻的 [64] 找到对应论文。",
+   "limits": "只确认名称与编号不符，无法据此判断实际运行了哪个系统，也不修订表格分数。"
+  },
+  "en": {
+   "heading": "Two comparison tables refer readers to CreatiDesign for CreatiLayout",
+   "aff": "Affiliation 2 on page 1 is HUAWEI Noah’s Ark Lab, Shenzhen.",
+   "where": "Pages 4, 9 and 11, Table 1 on page 10, Table 2 on page 12 and entries [64] and [65] on page 19.",
+   "finding": "Page 4 describes CreatiLayout under [64]. The experiments attach [65] to that name, including the MIG-Eval and COCO-POS baseline rows.",
+   "method": "Look up both entries by number. [64] names CreatiLayout for layout-to-image generation. [65] names CreatiDesign for multi-conditional graphic design. They have the same first author but distinct titles and author lists.",
+   "effect": "Following the table citations leads to a different work. Readers can find the named baseline in the adjacent entry [64].",
+   "limits": "The mismatch concerns the citation. It does not identify which system ran or imply changes to the scores."
+  }
+ },
+ {
+  "id": "E080",
+  "uid": "H5972C69B5C5945",
+  "venue": "ECCV",
+  "title": "SEM-ROVER: Semantic Voxel-Guided Diffusion for Large-Scale Driving Scene Generation",
+  "authors": "Hiba Dahmani; Nathan Piasco; Moussab Bennehar; Luis Roldão; Dzmitry Tsishkou; Laurent Caraffa; Jean-Philippe Tarel; Roland Brémond",
+  "doi": "10.1007/978-3-032-37189-8_29",
+  "record": "https://doi.org/10.1007/978-3-032-37189-8_29",
+  "publisher_pdf": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9513.pdf",
+  "source": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9513.pdf",
+  "obtained": "2026-12-26T15:34:49+00:00",
+  "sha256": "9552246d752f768e8dc9db06f49462ac7c99c5346e26927a04cf14d8efe1567c",
+  "pages": 17,
+  "size": 22797995,
+  "tier": 3,
+  "review": "reports/E080.md",
+  "paper": "papers/E080.pdf",
+  "check": "checks/E080.py",
+  "clips": [
+   {
+    "file": "evidence/E080/01-p1.png",
+    "page": 1,
+    "box": [
+     118.0,
+     108.0,
+     500.0,
+     248.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E080/02-p3.png",
+    "page": 3,
+    "box": [
+     118.0,
+     465.0,
+     498.0,
+     526.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E080/03-p9.png",
+    "page": 9,
+    "box": [
+     118.0,
+     449.0,
+     498.0,
+     509.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E080/04-p16.png",
+    "page": 16,
+    "box": [
+     118.0,
+     529.0,
+     498.0,
+     573.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E080/05-p17.png",
+    "page": 17,
+    "box": [
+     118.0,
+     431.0,
+     498.0,
+     490.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E080/06-p17.png",
+    "page": 17,
+    "box": [
+     118.0,
+     551.0,
+     498.0,
+     593.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ECCV 2026 PDF",
+    "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9513.pdf"
+   ],
+   [
+    "Springer DOI",
+    "https://doi.org/10.1007/978-3-032-37189-8_29"
+   ],
+   [
+    "Ren et al., CVPR 2025, GEN3C",
+    "https://openaccess.thecvf.com/content/CVPR2025/papers/Ren_GEN3C_3D-Informed_World-Consistent_Video_Generation_with_Precise_Camera_Control_CVPR_2025_paper.pdf"
+   ],
+   [
+    "Sun et al., CVPR 2020, Waymo Open Dataset",
+    "https://openaccess.thecvf.com/content_CVPR_2020/papers/Sun_Scalability_in_Perception_for_Autonomous_Driving_Waymo_Open_Dataset_CVPR_2020_paper.pdf"
+   ],
+   [
+    "PandaSet, IEEE ITSC 2021",
+    "https://doi.org/10.1109/ITSC48978.2021.9565009"
+   ]
+  ],
+  "zh": {
+   "heading": "GEN3C、Waymo 和 PandaSet 的引文信息与出版记录不符",
+   "aff": "第 1 页单位 1 为 Noah’s Ark, Huawei Paris Research Center, France。",
+   "where": "第 3 页 GEN3C [13]、第 9 页数据集 [25] 和 [29]、第 16 至 17 页文献。对照下列 CVF 两篇论文的首页和 IEEE 出版记录。",
+   "finding": "[13] 把采用三维缓存的 GEN3C 列为 Liu 等人的 NeurIPS 2024 论文。CVF 的对应论文第一作者为 Xuanchi Ren，发表于 CVPR 2025，题名也不同。[25] 的 Waymo 作者名单在 Vasudevan 后列 Wang, W. 和 Anguelov。[29] 把 PandaSet 列为 Xiao, J.、Owens 和 Torralba 的 ICCV 2021 论文。",
+   "method": "先按系统名与三维缓存描述比对 Ren 等人的 GEN3C。再按完整数据集题名查出版记录。Waymo 论文首页 Vasudevan 后接 Wei Han、Jiquan Ngiam 等人，完整名单没有 Wang, W.。PandaSet 的 DOI 指向 ITSC 2021，第一作者为 Pengchuan Xiao。",
+   "effect": "按所列作者和会议检索可能错过原文。[25] 的问题只在署名，题名与会议可正常定位。",
+   "limits": "仅检查文献指向。不推断其他同名工作的存在与否，也不判定使用了哪一版代码、数据或基线。"
+  },
+  "en": {
+   "heading": "GEN3C, Waymo and PandaSet citations differ from publication records",
+   "aff": "Affiliation 1 on page 1 is Noah’s Ark, Huawei Paris Research Center, France.",
+   "where": "GEN3C [13] on page 3, datasets [25] and [29] on page 9, and references on pages 16–17. Compare the first pages of the two CVF papers and the IEEE record linked below.",
+   "finding": "[13] attributes the 3D-cache GEN3C system to Liu et al. at NeurIPS 2024. The matching CVF paper has Xuanchi Ren as first author, a different title and a CVPR 2025 venue. [25] lists Wang, W. and Anguelov after Vasudevan. [29] attributes PandaSet to Xiao, J., Owens and Torralba at ICCV 2021.",
+   "method": "Match GEN3C by system name and 3D cache description. Match the dataset papers by full title. The Waymo byline continues with Wei Han, Jiquan Ngiam and others after Vasudevan and contains no Wang, W. The PandaSet DOI resolves to ITSC 2021 with Pengchuan Xiao as first author.",
+   "effect": "Searching by the given authors and venues can miss the publications. For [25] the title and venue remain usable. The mismatch is in the byline.",
+   "limits": "This checks citation targets only. It neither rules out namesakes nor identifies the implementations or dataset versions used in the experiments."
   }
  }
 ]
