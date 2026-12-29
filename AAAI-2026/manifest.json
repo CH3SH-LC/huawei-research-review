@@ -800,6 +800,34 @@
      2.2,
      2.2
     ]
+   },
+   {
+    "file": "evidence/A018/04-p2.png",
+    "page": 2,
+    "box": [
+     310.0,
+     321.0,
+     566.0,
+     462.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A018/05-p3.png",
+    "page": 3,
+    "box": [
+     47.0,
+     396.0,
+     305.0,
+     703.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
    }
   ],
   "references": [
@@ -809,6 +837,10 @@
    ],
    [
     "出版方原件地址 / Publisher PDF address",
+    "https://ojs.aaai.org/index.php/AAAI/article/download/40062/44023"
+   ],
+   [
+    "Archived PDF · GenAI4ELab",
     "https://ojs.aaai.org/index.php/AAAI/article/download/40062/44023"
    ]
   ],
@@ -829,7 +861,28 @@
    "method": "Subtract SparseLoRA from SALR for MMLU and GSM8K in model order. The pairs are (0, 19.1), (−0.8, 7.5) and (0.5, 1.1). Rounding to tenths cannot reverse the −0.8 difference.",
    "effect": "Four of six comparisons favour SALR. The caption also assigns 50% sparsity to all methods except Pretrained and LoRA, yet all three SparseLoRA sparsity cells are marked N/A.",
    "limits": "The overall mean still favours SALR. The caption discrepancy cannot establish the actual sparsity. Point estimates alone do not refute broad comparability with LoRA."
-  }
+  },
+  "additional": [
+   {
+    "tier": 2,
+    "zh": {
+     "heading": "定理 2 对方法 2 和 3 的均方误差排序有反例",
+     "where": "第 2 页定理 1 的分位数定义和第 3 页定理 2 的式（1）至（3）。",
+     "finding": "定理 2 断言对每个允许的剪枝比例 p 都有 E₁≤E₃≤E₂。依定理假设，令两个独立正态量的标准差 σ=τ=1。取 tₚ=2，得到 p=2Φ(2)−1≈0.954500，落在规定区间 [0,1) 内。",
+     "method": "Φ 和 φ 分别是标准正态分布的分布函数与密度函数。代入 Q=Φ(2)−1/2−2φ(2)≈0.369268，三式依次给出 E₁=2Q≈0.738536、E₂=p/2+Q≈0.846518、E₃=4Q≈1.477072。",
+     "effect": "此时 E₃ 比 E₂ 大约 0.630554，方向与定理相反。",
+     "limits": "仅否定 E₃≤E₂ 的全称判断。方法 1 在这个例子里仍然误差最小。该反例不涉及实验成绩。"
+    },
+    "en": {
+     "heading": "A counterexample to the error ordering of methods 2 and 3 in Theorem 2",
+     "where": "The quantile in Theorem 1 on page 2 and equations (1)–(3) in Theorem 2 on page 3.",
+     "finding": "Theorem 2 asserts E₁≤E₃≤E₂ for every admissible pruning fraction p. Take the two independent normal variables in the theorem with standard deviations σ=τ=1. Setting tₚ=2 gives p=2Φ(2)−1≈0.954500, inside the stated interval [0,1).",
+     "method": "Using the standard normal cumulative distribution Φ and density φ gives Q=Φ(2)−1/2−2φ(2)≈0.369268. The three formulas give E₁=2Q≈0.738536, E₂=p/2+Q≈0.846518 and E₃=4Q≈1.477072.",
+     "effect": "Here E₃ exceeds E₂ by about 0.630554, reversing the inequality.",
+     "limits": "This refutes only the universal claim E₃≤E₂. Method 1 still has the smallest error in this example. The counterexample does not concern measured performance."
+    }
+   }
+  ]
  },
  {
   "id": "A019",
