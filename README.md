@@ -8,6 +8,8 @@
 
 This section covers signed manuscripts that authors link to ICLR 2027 in a paper, publication record or announcement. It separates author-reported acceptance from submission. The counts below exclude both groups.
 
+[ICLR 2027 逐项核查](ICLR-2027-AuthorVersions/findings.zh.md)　·　[Findings in English](ICLR-2027-AuthorVersions/findings.en.md)　·　[CSV](ICLR-2027-AuthorVersions/findings.csv)　·　[离线复核 / Offline checks](ICLR-2027-AuthorVersions/verify_findings.py)
+
 [按 PDF 查看全部核验记录 / Find reviews by PDF](catalog.md)　·　[跨年总表 / Catalogue](catalog.csv)　·　[ICLR 2027 已查稿件 / Reviewed manuscripts](ICLR-2027-AuthorVersions/reviewed.csv)
 
 ## 2026 年会议与期刊 / 2026 conferences and journals
@@ -148,6 +150,14 @@ No repository-wide license is granted for third-party papers, excerpts or source
 [中文索引](arXiv-2025/README.md)　·　[English index](arXiv-2025/index.en.md)　·　[CSV](arXiv-2025/confirmed.csv)
 
 首发年份取自 arXiv 编号，每份报告标注实际核验的版本。 / The year follows the arXiv identifier. Each review specifies the version checked.
+
+## 仅链接原稿的技术报告 / Technical report with a linked original
+
+**ElasticDiT** · [中文](arXiv-2026-links/R260515684/README.md) · [English](arXiv-2026-links/R260515684/README.en.md) · [核算 / Check](arXiv-2026-links/R260515684/check.py) · [PDF](https://arxiv.org/pdf/2605.15684v1#page=9)
+
+表 1 的四项等权均值为 31.7525，表列 31.57。原稿标有限制分发，此处保留公开链接。这一项单列，未计入存档文件和会议统计。
+
+The four Table 1 entries average 31.7525, compared with 31.57 in the table. The manuscript carries a distribution notice. The public link is provided here, outside the archive and conference totals.
 
 ## 另存版本、在线优先、企业刊物与工作组汇报 / Manuscripts, online-first articles, corporate publications and working-group reports
 
