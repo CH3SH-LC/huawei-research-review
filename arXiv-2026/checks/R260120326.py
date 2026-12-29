@@ -20,3 +20,37 @@ joint=sum(map(sum,values))/4
 separate=tuple(map(sum,values))
 assert joint==4 and separate==(4,12)
 print('Joint mean',joint,'per-head sum',separate)
+
+# 补充核查 / Additional checks for the same PDF.
+# Public author manuscript https://arxiv.org/pdf/2601.20326v1
+from pathlib import Path
+import hashlib,sys,fitz,re
+if not __debug__:raise RuntimeError('Run without -O')
+pdf=Path(sys.argv[1]) if len(sys.argv)>1 else Path(__file__).resolve().parents[1]/'papers'/'R260120326.pdf'
+assert hashlib.sha256(pdf.read_bytes()).hexdigest()=='572b339c151733538265a524b6c0e3b0d999c404120c2dc826bbb8d90256de8a'
+
+with fitz.open(pdf) as doc:
+ def p(n):return ' '.join(doc[n-1].get_text().split())
+ pages={i+1:p(i+1) for i in range(len(doc))}
+def p(n):return pages[n]
+
+assert 'Huawei' in p(1)
+u,v,n=5,6,8
+
+assert 's0, s1, . . . , sL' in p(5)
+assert 'magnitude of their average' in p(u)
+assert '1 L −1 L−1 X l=0 zl' in p(u)
+assert 'flatten' in p(6) and 'RH·d' in p(6) and 'RH×d' in p(6)
+assert 'value vectors at every layer' in p(v)
+assert 'KV-CoE Value vectors from KV cache' in p(15)
+H,d=2,3
+assert 2*H*d!=H*d
+z=[1+0j]*3
+assert abs(sum(z)/(len(z)-1))==1.5 and abs(sum(z)/len(z))==1
+assert 'Fast-thinking answer is correct and short' in p(n) and '≥128 tokens' in p(n)
+assert 'Both fast and slow thinking are correct' in p(16) and 'Both are correct but require longer generation' in p(16)
+assert 'Only slow thinking is correct' in p(16) and 'Neither is correct' in p(16)
+fast_ok,slow_ok,length=True,False,100
+assert fast_ok and length<128
+assert not any([fast_ok and slow_ok,not fast_ok and slow_ok,not fast_ok and not slow_ok])
+print('Entries',2*H*d,H*d,'Eq. 5',1.5,1,'Label example',fast_ok,slow_ok,length)

@@ -246,6 +246,208 @@
   "retrieval_url": "https://export.arxiv.org/pdf/2601.21351"
  },
  {
+  "id": "R260927572",
+  "uid": "ARXIV2609.27572",
+  "venue": "arXiv",
+  "title": "DCRL: Decoupling and Coupling Reinforcement Learning via Policy-Reward Manifold Alignment",
+  "authors": "Henan Sun; Zehua Li; Haitao Hu; Qifan Zhang; Jianfeng Zhang; Nuo Chen; Jia Li",
+  "doi": "10.48550/arXiv.2609.27572",
+  "record": "https://arxiv.org/abs/2609.27572v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2609.27572v1",
+  "source": "https://arxiv.org/pdf/2609.27572v1",
+  "obtained": "2026-12-29T14:02:11Z",
+  "sha256": "0b75012c1327f40c72e2039985ac49057ef37e5a1c3630ae2d2deb38a8f21746",
+  "pages": 20,
+  "size": 2226436,
+  "tier": 1,
+  "review": "reports/R260927572.md",
+  "paper": "papers/R260927572.pdf",
+  "check": "checks/R260927572.py",
+  "clips": [
+   {
+    "file": "evidence/R260927572/01-p1.png",
+    "page": 1,
+    "box": [
+     102.0,
+     71.0,
+     511.0,
+     233.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260927572/02-p5.png",
+    "page": 5,
+    "box": [
+     102.0,
+     146.0,
+     515.0,
+     525.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260927572/03-p6.png",
+    "page": 6,
+    "box": [
+     101.0,
+     368.0,
+     515.0,
+     735.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260927572/04-p15.png",
+    "page": 15,
+    "box": [
+     102.0,
+     375.0,
+     516.0,
+     706.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260927572/05-p16.png",
+    "page": 16,
+    "box": [
+     102.0,
+     77.0,
+     516.0,
+     230.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260927572/06-p7.png",
+    "page": 7,
+    "box": [
+     103.0,
+     277.0,
+     516.0,
+     362.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260927572/07-p8.png",
+    "page": 8,
+    "box": [
+     101.0,
+     79.0,
+     516.0,
+     228.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260927572/08-p12.png",
+    "page": 12,
+    "box": [
+     102.0,
+     164.0,
+     514.0,
+     254.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2609.27572v1",
+    "https://arxiv.org/abs/2609.27572v1"
+   ]
+  ],
+  "zh": {
+   "heading": "定理 3.3 从提示变化推到策略与奖励分布之差，缺少一个等式",
+   "aff": "第 1 页 Jianfeng Zhang 的上标 3 对应 Huawei Noah’s Ark Lab。",
+   "where": "arXiv 2609.27572v1 第 5 页算法 1，第 6 页假设 3.1、定理 3.2–3.3，第 15–16 页式 (28)–(35)。",
+   "finding": "式 (8) 控制两个提示状态下的奖励分布之差。式 (34) 将第二个分布换成策略分布。要作此替换，需要旧提示下的奖励分布与策略分布一致。式 (30) 从参数同步推断这一点，但共用参数时，不同输入仍可产生不同分布。算法 1 的奖励计算额外使用评分提示。算法第 12 行先更新提示，第 18 行再同步参数，附录式 (29)–(31) 描述的次序也与之相反。",
+   "method": "只检验写出的推理是否充分。设同一条件模型在策略输入下给出 p = (3/4, 1/4)，在带评分提示的输入下始终给出 q = (1/4, 3/4)，与可变提示部分 C 无关。令每个提示变换把任意输入分布映到 q。则任意两提示下的奖励分布间 KL 为 0，式 (8) 对 L = 0.01 成立。令提示保持不变，式 (10) 对 δ = 2 成立。式 (34) 的右端是 0，左端却是 KL(q‖p) = (ln 3)/2。式 (28) 的双向和为 ln 3，也大于使用这两个常数所得的 2Lδ = 0.04。",
+   "effect": "第 3.3 节把全程有界作为奖励模型可持续跟踪策略的理论依据。仅凭所列提示平滑性、步长约束和参数同步，推不出该形式的数值界。一级仅限这一核心理论保证。",
+   "limits": "如果额外规定每次比较时旧提示作用下的奖励分布等于策略分布，式 (8) 才可以按证明所需方式使用。示例检验的是推导，不声称论文的实际模型具有示例分布，也不排除其他常数或额外条件下另有界，更不据此否定实测成绩。"
+  },
+  "en": {
+   "heading": "Theorem 3.3 needs an extra equality to turn a prompt bound into a policy–reward bound",
+   "aff": "On page 1, superscript 3 links Jianfeng Zhang to Huawei Noah’s Ark Lab.",
+   "where": "arXiv 2609.27572v1, Algorithm 1 on page 5, Assumption 3.1 and Theorems 3.2–3.3 on page 6, and Eqs. (28)–(35) on pages 15–16.",
+   "finding": "Equation (8) compares reward distributions under two prompts. Equation (34) substitutes the policy distribution for the second one. This step needs the old-prompt reward distribution to equal the policy distribution. Equation (30) infers that equality from matching parameters, although the same parameters can produce different distributions on different inputs. Algorithm 1 gives the reward model an additional rubric. It also updates prompts at line 12 before synchronizing weights at line 18, reversing the order in Eqs. (29)–(31).",
+   "method": "To test the implication, take one conditional model with p = (3/4, 1/4) on policy inputs and q = (1/4, 3/4) on rubric inputs, independent of the variable prompt C. Let every prompt transformation map any input distribution to q. The KL between reward distributions for any two prompts is zero, satisfying Eq. (8) with L = 0.01. An unchanged prompt satisfies Eq. (10) with δ = 2. The right side of Eq. (34) is zero, yet its left side is KL(q‖p) = (ln 3)/2. The symmetric sum in Eq. (28) is ln 3, exceeding 2Lδ = 0.04 for those constants.",
+   "effect": "Section 3.3 uses a uniform bound to support the claim that the reward model can track the policy throughout training. The stated prompt smoothness and step bound plus parameter synchronization do not establish that numerical bound. Tier 1 concerns this theoretical guarantee only.",
+   "limits": "An extra condition equating the old-prompt reward distribution with the policy distribution at each comparison would permit the substitution. The example tests the proof. It does not describe the actual trained models, rule out bounds with other constants or assumptions, or invalidate the empirical scores."
+  },
+  "additional": [
+   {
+    "tier": 2,
+    "zh": {
+     "heading": "GSM8K 的训练和测试题数与逐库 9∶1 划分不符",
+     "where": "第 7 页评测设置及第 8 页表 1。",
+     "finding": "正文明确将 GSM8K 列入六个源基准，称每个按 9∶1 划分。表 1 写 7,473 条训练、1,319 条测试。",
+     "method": "两者共 8,792 条。按 9∶1 分，测试集应在 879 或 880 条左右。1,319 条占 15.00%，明显超出整题取整误差。",
+     "effect": "仅按正文划分无法复现表中的 GSM8K 集合大小。",
+     "limits": "不能判定究竟使用哪套划分，也不推断训练与测试存在重叠。"
+    },
+    "en": {
+     "heading": "The GSM8K counts do not match the stated 9:1 split",
+     "where": "Evaluation setup on page 7 and Table 1 on page 8.",
+     "finding": "The text names GSM8K among six source benchmarks and specifies a 9:1 split for each. Table 1 lists 7,473 training and 1,319 test items.",
+     "method": "Of 8,792 items, a 9:1 split puts about 879 or 880 in testing. The printed count represents 15.00%, beyond integer rounding.",
+     "effect": "Applying the stated rule does not reproduce the GSM8K sizes.",
+     "limits": "This does not identify the actual split or imply overlap between training and test items."
+    }
+   },
+   {
+    "tier": 3,
+    "zh": {
+     "heading": "同一篇 DeepSeekMath 被列为两条参考文献",
+     "where": "第 12 页 Shao 等的 2024a、2024b 两项。",
+     "finding": "两条的作者、题名及 arXiv 编号均相同。",
+     "method": "逐字比较两条从 Zhihong Shao 到 2402.03300 的内容，仅年份后缀不同。",
+     "effect": "年份后缀会让同一来源显得像两项工作。",
+     "limits": "仅据此确认重复著录。"
+    },
+    "en": {
+     "heading": "Two bibliography entries for the same DeepSeekMath paper",
+     "where": "Page 12, Shao et al. 2024a and 2024b.",
+     "finding": "The author list, title and arXiv identifier are identical.",
+     "method": "Compare both entries from Zhihong Shao through 2402.03300. Only the year suffix differs.",
+     "effect": "The suffixes make one source look like two works.",
+     "limits": "The finding is limited to duplicate citation records."
+    }
+   }
+  ],
+  "version": "2609.27572v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://arxiv.org/pdf/2609.27572v1"
+ },
+ {
   "id": "R260101426",
   "uid": "ARXIV2601.01426",
   "venue": "arXiv",
@@ -919,6 +1121,90 @@
      2.2,
      2.2
     ]
+   },
+   {
+    "file": "evidence/R260120326/05-p5.png",
+    "page": 5,
+    "box": [
+     98.0,
+     307.0,
+     515.0,
+     616.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260120326/06-p6.png",
+    "page": 6,
+    "box": [
+     98.0,
+     73.0,
+     515.0,
+     166.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260120326/07-p6.png",
+    "page": 6,
+    "box": [
+     98.0,
+     642.0,
+     515.0,
+     739.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260120326/08-p8.png",
+    "page": 8,
+    "box": [
+     98.0,
+     535.0,
+     515.0,
+     736.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260120326/09-p15.png",
+    "page": 15,
+    "box": [
+     98.0,
+     112.0,
+     515.0,
+     219.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260120326/10-p16.png",
+    "page": 16,
+    "box": [
+     98.0,
+     140.0,
+     515.0,
+     328.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
    }
   ],
   "references": [
@@ -949,6 +1235,27 @@
    "effect": "The two descriptions yield inputs of different shapes and magnitudes for the difficulty predictor. Reproducing the stated setup calls for the convention in §6.3 and Table 6.",
    "limits": "The methodology may be a summary, but it does not identify a change in pooling. This check does not establish which rule produced the reported scores. Both descriptions also appear on pages 8 and 9 of the proceedings version. The author manuscript identifies ICLR 2026 on page 1. The linked proceedings PDF has a different SHA256."
   },
+  "additional": [
+   {
+    "tier": 2,
+    "zh": {
+     "heading": "式（6）的向量维度、式（5）的平均值和难度标签定义存在出入",
+     "where": "第 5 页式（1）至（3）、第 5 页式（4）（5）、第 6 页式（6）、第 6 页实验说明、第 8 页难度分级与第 15、16 页表 6 和表 9。",
+     "finding": "式（6）将形状均为 H × d 的键 K 和值 V 一起展平，输出却只标了 H × d 个元素。实验说明和表 6 的 KV-CoE 行只取 V，恰好得到这个长度。另一个问题出在式（5）。作者说求复数平均值的模，但从 0 到 L−1 共 L 项，分母却是 L−1。",
+     "method": "展平只改变形状。若按式（6）同时保留 K、V，单层共 2Hd 个元素，跨层求平均仍是 2Hd。若只取 V，则应相应改写公式。再看式（5），式（2）的序列从 s₀ 到 s_L，共 L+1 项，相邻变化量有 L 个。例如 L=3，三个复数都为 1，按式（5）得到 1.5，均值的模为 1。式（4）也使用相同分母。",
+     "effect": "训练标签也有两种读法。正文以快速回答正确且长度小于或至少为 128 个词元，分别赋 0 或 25。表 9 对这两档都要求快速和慢速回答正确。若快速回答正确且只有 100 个词元，慢速回答错误，正文会赋 0，表 9 的四档却都不覆盖。",
+     "limits": "式（5）的比例因子固定时未必改变同层数样本的排序。标签例子只说明规则覆盖不同，原文未给出这种回答组合的实际数量。仅凭稿件不能判断代码采用哪种表示、哪些样本受影响或报告的分数有误。"
+    },
+    "en": {
+     "heading": "Equation (6) gives the wrong size for a joint flattening, equation (5) miscounts the terms, and the label definitions differ",
+     "where": "Equations (1)–(3) on page 5, (4)–(5) on page 5 and (6) on page 6. See also the experiment description on page 6, the label definitions on page 8, and Tables 6 and 9 on pages 15–16.",
+     "finding": "Equation (6) flattens keys K and values V, each of shape H × d, but gives the output only Hd elements. The experiment description and the KV-CoE row of Table 6 use values alone, consistent with Hd. Equation (5) describes the magnitude of a complex average but divides L terms indexed from 0 through L−1 by L−1.",
+     "method": "Flattening preserves the element count. Keeping both K and V gives 2Hd entries per layer and averaging across layers leaves 2Hd. Keeping only V would require changing the formula. In equation (2), the L+1 vectors from s₀ through s_L yield L adjacent changes. With L=3 and three terms equal to 1, equation (5) gives 1.5 and the magnitude of the mean is 1. Equation (4) uses the same divisor.",
+     "effect": "The training labels also differ. The text assigns 0 or 25 to a correct fast answer depending on whether it has fewer than 128 tokens or at least 128. Table 9 requires both answers to be correct in these categories. A correct 100-token fast answer paired with an incorrect slow answer gets 0 under the text and fits none of the four rows in Table 9.",
+     "limits": "For fixed depth, the scale factor in equation (5) need not affect rankings. The label example shows a difference in rule coverage. The number of such examples in the actual data is unknown. The manuscript alone cannot establish the implementation or any change to reported scores."
+    }
+   }
+  ],
   "version": "2601.20326v1",
   "stage": "preprint",
   "attestation_zh": "公开署名稿",
@@ -1632,6 +1939,34 @@
      2.2,
      2.2
     ]
+   },
+   {
+    "file": "evidence/R260306136/05-p13.png",
+    "page": 13,
+    "box": [
+     125.0,
+     251.0,
+     490.0,
+     383.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260306136/06-p13.png",
+    "page": 13,
+    "box": [
+     125.0,
+     548.0,
+     490.0,
+     673.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
    }
   ],
   "references": [
@@ -1658,6 +1993,27 @@
    "effect": "The scores and averages do not support a consistent weighting rule. Using the simple mean leaves YOSO below RMD. Separately, the text and table name a baseline SDXL-Lighting, while the cited paper [13] calls it SDXL-Lightning.",
    "limits": "If methods used different sample mixes for aggregation, the report would need to specify that. The table alone cannot identify which entry is wrong. The four rows in the weighting check are PixArt-α YOSO-512, Base Model-1024, DMD2 and RMD, in that order."
   },
+  "additional": [
+   {
+    "tier": 2,
+    "zh": {
+     "heading": "第 4.4 节把表 4 中阈值变化的方向写反了",
+     "where": "第 13 页表 4 的 PixArt-α 三个双分辨率配置，以及下方第 4.4 节首段。",
+     "finding": "正文称降低 logSNR₁ 会让更多计算转向低分辨率，获得更高加速比。表 4 中阈值从 0.00 降至 −2.50、再降至 −6.00 时，512 像素的步数从 3 减至 2、再减至 1，加速比也从 2.54 倍降至 1.68 倍和 1.25 倍。",
+     "method": "按表头 N₅₁₂ + N₁₀₂₄ 读取。三组共四步，随阈值降低，分配依次为 3 + 1、2 + 2、1 + 3。第一行 0 + 4 没有阈值，不参与排序。加速比按同一表中的 Speedup 列核对。",
+     "effect": "按正文方向选择阈值，会在这三组设置中选到低分辨率步数更少、加速比更低的一端。",
+     "limits": "这一处只涉及变化方向。表中 2 + 2 配置在 HPS 与 CLIP 两列仍为最高，不据此否定默认选择。"
+    },
+    "en": {
+     "heading": "Section 4.4 reverses the direction of the threshold change in Table 4",
+     "where": "Page 13, the three two-resolution PixArt-α settings in Table 4 and the opening paragraph of Section 4.4.",
+     "finding": "The text says that decreasing logSNR₁ shifts work to the lower resolution and increases speedup. As the threshold falls from 0.00 to −2.50 to −6.00, the table shows 3, 2 and 1 steps at 512 pixels. Speedup also falls from 2.54× to 1.68× to 1.25×.",
+     "method": "The first column is N₅₁₂ + N₁₀₂₄. All three schedules use four steps, allocated as 3 + 1, 2 + 2 and 1 + 3 in descending threshold order. Exclude the 0 + 4 baseline because it has no threshold. Read each speedup from the same row.",
+     "effect": "Among these settings, following the stated direction would lead readers toward fewer low-resolution steps and a lower speedup.",
+     "limits": "This concerns the direction of change. The 2 + 2 configuration still has the highest HPS and CLIP scores in the table, so this finding does not invalidate the default choice."
+    }
+   }
+  ],
   "version": "2603.06136v2",
   "stage": "preprint",
   "attestation_zh": "公开署名稿",
@@ -1724,6 +2080,48 @@
      2.2,
      2.2
     ]
+   },
+   {
+    "file": "evidence/R260308117/04-p17.png",
+    "page": 17,
+    "box": [
+     99.0,
+     677.0,
+     518.0,
+     739.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260308117/05-p19.png",
+    "page": 19,
+    "box": [
+     99.0,
+     690.0,
+     518.0,
+     739.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260308117/06-p20.png",
+    "page": 20,
+    "box": [
+     97.0,
+     72.0,
+     515.0,
+     489.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
    }
   ],
   "references": [
@@ -1754,6 +2152,27 @@
    "effect": "A claim of no calls before training fits the correct cases alone. The two panels together rule out that claim across cases. Call counts do not establish successful use.",
    "limits": "For incorrect cases the later stages give 4.8 and 13.0, supporting an increase. This observation does not challenge UIS-QA accuracy. The relevant page 10 text and right-hand image also match in the proceedings version. The author manuscript identifies ICLR 2026 on page 1. The linked proceedings PDF has a different SHA256."
   },
+  "additional": [
+   {
+    "tier": 2,
+    "zh": {
+     "heading": "附录 E 将王者荣耀赛事问题与国家博物馆的参考答案页面配在同一案例中",
+     "where": "第 17 页附录 E 开头、第 19 页末“Failure to Interact with Webpage Elements”和第 20 页整张案例表。",
+     "finding": "题目要求找出 2025 年 KPL 春季赛中出场数、禁用率、场均击杀数最高的英雄及对应数据。表中的标准网站却是中国国家博物馆。三条搜索词都在查博物馆卫生间，标准目标页的说明也只涉及参观服务、展厅和公共设施地图。",
+     "method": "从第 19 页末的案例说明往后读。作者称代理找对了网站，却未到达显示展厅地图的页面。第 20 页只有一张案例表，其中只有一个 Question 字段，直到 Gold Specific Webpage Information 行结束才转入附录 F。即使代理搜错内容，也解释不了作者指定的标准网站和展厅地图为何与赛题无关。",
+     "effect": "读者无法用这张表验证作者对失败原因的归类。",
+     "limits": "可能只是排版时配错了问题。现有证据不足以判断实际评测输入、原始标注或汇总分数是否有误。"
+    },
+    "en": {
+     "heading": "Appendix E pairs an esports question with a National Museum of China reference page",
+     "where": "The opening of Appendix E on page 17, “Failure to Interact with Webpage Elements” at the end of page 19, and the case table on page 20.",
+     "finding": "The question asks which Honor of Kings heroes led in appearances, ban rate and average kills per game in the 2025 KPL Spring Season. The designated website is the National Museum of China. All three searches concern museum restrooms. The description of the gold page concerns visitor services and a map of exhibition halls and facilities.",
+     "method": "Page 19 says the agent reached the correct website but failed to find the hall map. The single table on page 20 has one Question field and ends with Gold Specific Webpage Information before Appendix F. A mistaken query by the agent could explain an irrelevant search result. It would not explain why the designated website and target map also concern a different task.",
+     "effect": "The printed example cannot substantiate the stated cause of failure for this question.",
+     "limits": "A question may have been pasted into the wrong table. The example does not establish an error in evaluation inputs, underlying annotations or aggregate scores."
+    }
+   }
+  ],
   "version": "2603.08117v3",
   "stage": "preprint",
   "attestation_zh": "公开署名稿",
@@ -2223,6 +2642,227 @@
   "attestation_zh": "公开署名稿",
   "attestation_en": "author manuscript",
   "retrieval_url": "https://export.arxiv.org/pdf/2603.20799"
+ },
+ {
+  "id": "R260321828",
+  "uid": "H256834B5FDA78B",
+  "venue": "arXiv",
+  "title": "CoRA: Boosting Time Series Foundation Models for Multivariate Forecasting through Correlation-aware Adapter",
+  "authors": "Hanyin Cheng; Xingjian Wu; Yang Shu; Zhongwen Rao; Lujia Pan; Bin Yang; Chenjuan Guo",
+  "doi": "10.48550/arxiv.2603.21828",
+  "record": "https://arxiv.org/abs/2603.21828v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2603.21828v1",
+  "source": "https://export.arxiv.org/pdf/2603.21828",
+  "obtained": "2026-12-26T20:00:23+00:00",
+  "sha256": "373388fe7e3891c7e1d7a514ed989565b17cdc879f23e9bc37e8165ca4cef51f",
+  "pages": 26,
+  "size": 2659142,
+  "tier": 2,
+  "review": "reports/R260321828.md",
+  "paper": "papers/R260321828.pdf",
+  "check": "checks/R260321828.py",
+  "clips": [
+   {
+    "file": "evidence/R260321828/01-p1.png",
+    "page": 1,
+    "box": [
+     91.0,
+     67.0,
+     525.0,
+     232.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260321828/02-p9.png",
+    "page": 9,
+    "box": [
+     86.0,
+     71.0,
+     526.0,
+     256.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260321828/03-p23.png",
+    "page": 23,
+    "box": [
+     87.0,
+     72.0,
+     526.0,
+     592.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260321828/04-p8.png",
+    "page": 8,
+    "box": [
+     97.0,
+     170.0,
+     520.0,
+     297.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260321828/05-p19.png",
+    "page": 19,
+    "box": [
+     97.0,
+     244.0,
+     520.0,
+     420.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260321828/06-p8.png",
+    "page": 8,
+    "box": [
+     96.0,
+     393.0,
+     520.0,
+     468.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260321828/07-p20.png",
+    "page": 20,
+    "box": [
+     94.0,
+     157.0,
+     524.0,
+     386.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260321828/08-p20.png",
+    "page": 20,
+    "box": [
+     95.0,
+     531.0,
+     525.0,
+     602.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2603.21828v1",
+    "https://arxiv.org/abs/2603.21828v1"
+   ]
+  ],
+  "zh": {
+   "heading": "按表头核对，Moment 与 Timer 的 40 个 MSE 均值全部交叉对应",
+   "aff": "第 1 页 Zhongwen Rao、Lujia Pan 的上标 2 对应 Huawei Noah’s Ark Lab。",
+   "where": "arXiv 2603.21828v1 第 9 页表 1 和第 23 页附录 E 表 7。表 1 题注明确指向附录 E 的完整结果。",
+   "finding": "表 1 先列 Moment，再列 Timer。表 7 先列 Timer，再列 Moment。若按各自的列名匹配，十个数据集、两个模型、关闭和启用插件两种状态的 40 项均不匹配。按相反模型名对照，40 项均与四个预测长度的算术均值相容。",
+   "method": "例如 ETTh1 不加插件时，表 7 的 Timer 四项 MSE 是 0.395、0.458、0.496、0.851，平均 0.550。Moment 是 0.409、0.428、0.457、0.483，平均 0.44425。表 1 将 0.550 列在 Moment，将 0.444 列在 Timer。逐组只取 MSE，保持插件状态不变。同名比较的最小差为 0.00225，超过分项与均值各保留三位小数合计可解释的 0.001。交叉比较的最大差为 0.00050。",
+   "effect": "两张表给出不同的模型归属。仅据此稿，无法确定哪个模型对应具体误差或改进幅度。ETTh1 未加插件时，哪个模型误差更小取决于所读表格。",
+   "limits": "发现只适用于这个作者版本。表 1 明确用四种长度取均值并指向附录完整数据，未把独立消融实验当作同一次评测。没有据此替作者交换表头，也未将此差异外推至另行出版的会议版。"
+  },
+  "en": {
+   "heading": "All 40 MSE means for Moment and Timer match the other model’s columns",
+   "aff": "On page 1, superscript 2 links Zhongwen Rao and Lujia Pan to Huawei Noah’s Ark Lab.",
+   "where": "arXiv 2603.21828v1, Table 1 on page 9 and Table 7 in Appendix E on page 23. The Table 1 caption directs readers to Appendix E for the full results.",
+   "finding": "Table 1 puts Moment before Timer and Table 7 puts Timer before Moment. Matching by model name fails for all 40 comparisons across ten datasets, two models and two plugin states. Matching by the opposite model name reconciles all 40 means across the four forecasting horizons.",
+   "method": "For ETTh1 without the plugin, Table 7 gives Timer MSE values of 0.395, 0.458, 0.496 and 0.851, averaging 0.550. Moment has 0.409, 0.428, 0.457 and 0.483, averaging 0.44425. Table 1 assigns 0.550 to Moment and 0.444 to Timer. Keeping the plugin state fixed and using MSE only, the smallest same-name gap is 0.00225. Rounding the components and mean to three decimals can account for at most 0.001. The largest cross-name gap is 0.00050.",
+   "effect": "The two tables attribute the results to different models. For ETTh1 without the plugin, the lower-error model depends on which table is read. Specific error levels and gains cannot be attributed unambiguously from this version.",
+   "limits": "This comparison is limited to the author version. Table 1 specifies a four-horizon mean and points to the full results in the appendix. No independent ablation is being treated as a repeat of that evaluation. We do not prescribe a header correction or extend this discrepancy to the separately published conference version."
+  },
+  "additional": [
+   {
+    "tier": 2,
+    "zh": {
+     "heading": "定理 2 的等式右端可能为负",
+     "where": "第 8 页式 (16) 和第 19 页式 (28)–(30)。",
+     "finding": "从式 (28) 到式 (29)，左侧误差加了绝对值，右侧保留带符号的泰勒余项。",
+     "method": "取光滑函数 F(q) = 1/2 − q²，展开点为 0，K = 1，q = 1/2。一次展开值为 1/2，真值为 1/4，绝对误差是 1/4。二阶导数恒为 −2，右端为 −2 × (1/2)² / 2 = −1/4，改变中间点也无效。",
+     "effect": "印出的余项不能直接等同于绝对误差。",
+     "limits": "只核对等式的符号。对右端也取绝对值可消除这个例子的矛盾，不能由此否认多项式的逼近能力。"
+    },
+    "en": {
+     "heading": "The right side of Theorem 2 can be negative",
+     "where": "Equation (16) on page 8 and Eqs. (28)–(30) on page 19.",
+     "finding": "From Eq. (28) to Eq. (29), the error on the left acquires an absolute value while the Taylor remainder on the right stays signed.",
+     "method": "Take the smooth function F(q) = 1/2 − q², expanded at zero with K = 1 and q = 1/2. Its linear expansion gives 1/2 and the true value is 1/4. The absolute error is 1/4. The second derivative is −2 everywhere, making the remainder −2 × (1/2)² / 2 = −1/4 for every intermediate point.",
+     "effect": "The signed remainder cannot in general equal the absolute error as printed.",
+     "limits": "Taking an absolute value on the right too resolves this example. This sign check does not dispute polynomial approximation in general."
+    }
+   },
+   {
+    "tier": 2,
+    "zh": {
+     "heading": "Electricity 的时间范围前后不符",
+     "where": "第 20 页附录 D.1 和表 4。",
+     "finding": "正文称 321 名用户的每小时用电数据从 2016 年 7 月到 2019 年 7 月。表 4 同一数据集的 321 个序列却标为 2012 年到 2014 年。",
+     "method": "按 Electricity、321 和 1 小时的采样间隔定位。两个年份区间没有交集。",
+     "effect": "据此无法确定应使用哪段时间的数据进行复核。",
+     "limits": "只确认本文的两处时间说明不一致，不判断实验实际使用哪一段数据。"
+    },
+    "en": {
+     "heading": "The Electricity date ranges do not overlap",
+     "where": "Appendix D.1 and Table 4 on page 20.",
+     "finding": "The text describes hourly consumption for 321 customers from July 2016 through July 2019. Table 4 lists 2012 through 2014 for the same 321 Electricity series.",
+     "method": "Match the dataset, 321 series and hourly frequency. The two periods are disjoint.",
+     "effect": "The descriptions do not identify a unique time span for replication.",
+     "limits": "This compares the two descriptions only. It cannot determine which period was actually used."
+    }
+   },
+   {
+    "tier": 3,
+    "zh": {
+     "heading": "第 6.1 节和附录列出的六个基线并非同一组",
+     "where": "第 8 页第 6.1 节、第 9 页表 1 和第 20 页附录 D.2。",
+     "finding": "第 6.1 节的两组三模型名单包括 AutoTimes 和 Chronos。表 1 与附录 D.2 在对应组中列出的是 CALF 和 TTM。",
+     "method": "按 LLM-based 和 pre-trained 分组，核对正文、表头和附录的六个名称。",
+     "effect": "两项名称不能在两份清单间直接对应。",
+     "limits": "只核对已列名称，不据此推断未列模型是否参加过其他实验。"
+    },
+    "en": {
+     "heading": "Section 6.1 and the appendix give different six-model lists",
+     "where": "Section 6.1 on page 8, Table 1 on page 9 and Appendix D.2 on page 20.",
+     "finding": "Section 6.1 names AutoTimes and Chronos among the two groups of three. Table 1 and Appendix D.2 list CALF and TTM instead in the corresponding groups.",
+     "method": "Compare the six names within the LLM-based and pre-trained groups across the text, header and appendix.",
+     "effect": "Two names cannot be matched across these lists.",
+     "limits": "This checks the lists only. It does not determine whether any unlisted model was evaluated elsewhere."
+    }
+   }
+  ],
+  "version": "2603.21828v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2603.21828"
  },
  {
   "id": "R260401025",
@@ -8011,6 +8651,193 @@
   "retrieval_url": "https://export.arxiv.org/pdf/2609.34842"
  },
  {
+  "id": "R260934971",
+  "uid": "H6D2A0A92C051BF",
+  "venue": "arXiv",
+  "title": "Action-Space Shaping for LLM Agents: Measuring and Mitigating Tool-Schema Bias",
+  "authors": "Yinhong Liu; Zhili Tan; Zilin Wang; Zhijiang Guo",
+  "doi": "10.48550/arxiv.2609.34971",
+  "record": "https://arxiv.org/abs/2609.34971v2",
+  "publisher_pdf": "https://arxiv.org/pdf/2609.34971v2",
+  "source": "https://export.arxiv.org/pdf/2609.34971",
+  "obtained": "2026-12-26T19:32:06+00:00",
+  "sha256": "0ca990c3b1d62c75872710504a9e6f20404078a43e425cad0113a97d94267a2f",
+  "pages": 30,
+  "size": 688049,
+  "tier": 2,
+  "review": "reports/R260934971.md",
+  "paper": "papers/R260934971.pdf",
+  "check": "checks/R260934971.py",
+  "clips": [
+   {
+    "file": "evidence/R260934971/01-p1.png",
+    "page": 1,
+    "box": [
+     96.0,
+     54.0,
+     516.0,
+     182.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260934971/02-p27.png",
+    "page": 27,
+    "box": [
+     90.0,
+     567.0,
+     532.0,
+     740.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260934971/03-p28.png",
+    "page": 28,
+    "box": [
+     78.0,
+     81.0,
+     537.0,
+     410.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260934971/04-p28.png",
+    "page": 28,
+    "box": [
+     84.0,
+     430.0,
+     531.0,
+     578.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260934971/05-p4.png",
+    "page": 4,
+    "box": [
+     98.0,
+     73.0,
+     515.0,
+     225.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260934971/06-p7.png",
+    "page": 7,
+    "box": [
+     98.0,
+     452.0,
+     515.0,
+     578.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260934971/07-p24.png",
+    "page": 24,
+    "box": [
+     98.0,
+     76.0,
+     515.0,
+     355.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260934971/08-p24.png",
+    "page": 24,
+    "box": [
+     98.0,
+     397.0,
+     515.0,
+     570.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv PDF",
+    "https://arxiv.org/pdf/2609.34971v2"
+   ],
+   [
+    "arXiv · version record",
+    "https://arxiv.org/abs/2609.34971v2"
+   ]
+  ],
+  "zh": {
+   "heading": "正文称单工具表示变体与原始得分相差不超过 0.10，表 8 中有两处相差 0.23",
+   "aff": "第 1 页 Zhili Tan 的上标 3 对应 Huawei。版本为 arXiv 2609.34971v2。",
+   "where": "第 4 页表 1 分类，第 7 页真实基准对比段落，第 24 页表 8 及表下说明。",
+   "finding": "第 7 页在讨论 Qwen3.5-27B 的真实基准结果时，称仅改变单个工具表示的变体与原始得分之差不超过 0.10。第 4 页表 1 与第 24 页表 8 都把删除描述列入该组。Qwen3.5-27B 删除描述后，BFCL 下降 0.23，AutomationBench 下降 0.11。表 8 下方还明确提到 BFCL 是例外。",
+   "method": "表 8 的首行是原始分数，其余格已经是相对变化。Qwen3.5-27B 的 BFCL 原始分数为 0.73，删除描述一格为 −0.23，对应得分约 0.50。即使只按这一个模型核对，降幅也已超过 0.10。若把概括读作两个模型共用，Qwen3-4B 的 Namespaced names 在 BFCL 同样为 −0.23。",
+   "effect": "单工具表示变体中也有超过 0.10 的差值。两处 0.23 即使各留出 0.005 的舍入余量，仍超过所述范围。",
+   "limits": "这里只核对第 7 页的范围。第 24 页已说明一项例外，不能说论文完全未披露。上述数值来自真实基准，未与合成任务混算，也不否定其他变体的变化较小。"
+  },
+  "en": {
+   "heading": "Page 7 puts single-tool changes within 0.10 of native, but Table 8 includes two drops of 0.23",
+   "aff": "Page 1 links Zhili Tan to affiliation 3, Huawei. This check covers arXiv 2609.34971v2.",
+   "where": "The taxonomy in Table 1 on page 4, the real-benchmark comparison on page 7, and Table 8 and its discussion on page 24.",
+   "finding": "While discussing Qwen3.5-27B on real benchmarks, page 7 places variants changing only an individual tool’s representation within 0.10 of native. Both Tables 1 and 8 classify stripping descriptions in that group. Qwen3.5-27B drops by 0.23 on BFCL and 0.11 on AutomationBench when descriptions are removed. The text below Table 8 explicitly calls out the BFCL exception.",
+   "method": "Table 8 gives native scores in its first row and changes from native elsewhere. The native BFCL score for Qwen3.5-27B is 0.73. The entry of −0.23 for stripping descriptions implies a score around 0.50. This model alone exceeds the stated range. If the statement covers both models, Namespaced names for Qwen3-4B also gives −0.23 on BFCL.",
+   "effect": "Some single-tool representation changes exceed 0.10. Allowing 0.005 for rounding still leaves each 0.23 drop outside that range.",
+   "limits": "This checks the range stated on page 7. Page 24 acknowledges one exception. The comparison uses real benchmarks only and leaves the smaller effects of other variants intact."
+  },
+  "additional": [
+   {
+    "tier": 3,
+    "zh": {
+     "heading": "同一项消融结果在表 11 中为 0.08，正文写成 0.09",
+     "where": "第 27 页附录 G.3 开头，第 28 页表 11 的 RL、KL = 0.01 组及表后首段。",
+     "finding": "仅用 transaction 数据训练，取消拒绝机制后，表 11 的 Schema disc. 列给出 0.08。紧接表格的文字描述执行无效调用而不予拒绝时，给出的成功率为 0.09。",
+     "method": "表注明确说明 no rejections 就是执行解码后的调用。按同列对照，有解释的拒绝和无解释的拒绝均为 0.49，与正文一致。无拒绝一行只有一个种子，最后一格与正文相差 0.01。",
+     "effect": "按表格，相对 0.49 下降 41 个百分点。按正文，下降 40 个百分点。下降方向一致。",
+     "limits": "本项只涉及附录中的数字记载。第 27 页已区分表 11 的早期六变体混合设置与表 3 的七变体设置，本核对不跨表合并。没有原始记录，无法判定哪一处应改。"
+    },
+    "en": {
+     "heading": "The same ablation scores 0.08 in Table 11 and 0.09 in the text",
+     "where": "Opening of Appendix G.3 on p. 27, Table 11 under RL with KL = 0.01 on p. 28, and the paragraph immediately below.",
+     "finding": "For transaction-only training without rejections, Table 11 gives 0.08 in the Schema disc. column. The accompanying discussion gives 0.09 when invalid calls are executed instead of rejected.",
+     "method": "The caption defines no rejections as executing the decoded calls. In the same column, explained rejections and bare refusals each give 0.49, matching the text. The no-rejection row has one seed and its final entry differs from the text by 0.01.",
+     "effect": "Relative to 0.49, the drop is 41 percentage points using the table or 40 using the prose. Both show a decline.",
+     "limits": "This is a numerical discrepancy in the appendix. Page 27 distinguishes the earlier six-variant mixture in Table 11 from the seven-variant mixture in Table 3. This comparison stays within the ablation discussion. The underlying records would be needed to decide which value to correct."
+    }
+   }
+  ],
+  "version": "2609.34971v2",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2609.34971"
+ },
+ {
   "id": "R260935790",
   "uid": "H15706AE00F31F4",
   "venue": "arXiv",
@@ -9078,6 +9905,133 @@
   "attestation_zh": "公开署名稿",
   "attestation_en": "author manuscript",
   "retrieval_url": "https://export.arxiv.org/pdf/2610.06011"
+ },
+ {
+  "id": "R261007894",
+  "uid": "ARXIV2610.07894",
+  "venue": "arXiv",
+  "title": "Rethinking Faithfulness in LLMs: A Pairwise Context-Sensitive Perspective",
+  "authors": "Zizhuo Zhang; Xiong Peng; Jingwei Sun; Rong Yao; Borui Jiang; Bo Han",
+  "doi": "10.48550/arXiv.2610.07894",
+  "record": "https://arxiv.org/abs/2610.07894v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2610.07894v1",
+  "source": "https://arxiv.org/pdf/2610.07894v1",
+  "obtained": "2026-12-29T14:07:30Z",
+  "sha256": "0c91d94ce0fe7c0e7ee58a4039edb5b772ef0bc8e9daa25025dda6b62b96fc30",
+  "pages": 22,
+  "size": 1475514,
+  "tier": 2,
+  "review": "reports/R261007894.md",
+  "paper": "papers/R261007894.pdf",
+  "check": "checks/R261007894.py",
+  "clips": [
+   {
+    "file": "evidence/R261007894/01-p1.png",
+    "page": 1,
+    "box": [
+     94.0,
+     64.0,
+     516.0,
+     205.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261007894/02-p3.png",
+    "page": 3,
+    "box": [
+     80.0,
+     292.0,
+     534.0,
+     609.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261007894/03-p7.png",
+    "page": 7,
+    "box": [
+     95.0,
+     553.0,
+     522.0,
+     611.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261007894/04-p17.png",
+    "page": 17,
+    "box": [
+     95.0,
+     565.0,
+     524.0,
+     646.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2610.07894v1",
+    "https://arxiv.org/abs/2610.07894v1"
+   ]
+  ],
+  "zh": {
+   "heading": "表 1 中过度回答率较高的模型有 34 个，正文写成 35 个",
+   "aff": "第 1 页 Rong Yao、Borui Jiang 的上标 2 对应 Huawei Noah’s Ark Lab。",
+   "where": "arXiv 2610.07894v1 第 3 页表 1 的 Avg. 两列和第 7 页第 3.4 节。",
+   "finding": "正文依据表 1 称 39 个模型中有 35 个的过度回答率 OverAns 明显高于过度拒答率 OverAbs。实际有 34 个，另 5 个方向相反，没有平局。",
+   "method": "依次比较 Avg. 下两列。反例按 OverAns / OverAbs 列为 Llama-3.2-3B-Instruct 22.74 / 32.00，Qwen3-8B (NoThink) 18.44 / 26.62，Phi-3-mini-128k-instruct 22.04 / 23.62，Olmo-3-7B-Instruct 12.23 / 48.38，Olmo-3.1-32B-Instruct 16.91 / 18.05。其余 34 个模型的正差最小为 8.69 个百分点，因此只看正差或要求超过 5 个百分点，计数都是 34。",
+   "effect": "数量多报一个。多数模型的过度回答率更高这一概括仍成立。",
+   "limits": "仅核对表中 39 行，不合并同一模型的不同思考模式。若按第 16 页表 7 四个子集的题数 1,000、762、791、791 加权，五个反例的方向仍相同。"
+  },
+  "en": {
+   "heading": "Table 1 shows more over-answering in 34 models, while the text says 35",
+   "aff": "On page 1, superscript 2 links Rong Yao and Borui Jiang to Huawei Noah’s Ark Lab.",
+   "where": "arXiv 2610.07894v1, Table 1 on page 3, the two Avg. columns, and Section 3.4 on page 7.",
+   "finding": "The text cites Table 1 for the claim that 35 of 39 models have substantially higher OverAns than OverAbs. The table shows 34 higher, five lower and no ties.",
+   "method": "Read Avg. OverAns / OverAbs for the five exceptions. Llama-3.2-3B-Instruct has 22.74 / 32.00, Qwen3-8B (NoThink) 18.44 / 26.62, Phi-3-mini-128k-instruct 22.04 / 23.62, Olmo-3-7B-Instruct 12.23 / 48.38 and Olmo-3.1-32B-Instruct 16.91 / 18.05. The smallest positive gap among the other 34 is 8.69 percentage points, so both a positive gap and a gap above five points give 34.",
+   "effect": "The text overcounts by one. The majority still show higher over-answering.",
+   "limits": "The count follows the 39 rows and keeps thinking modes separate. Weighting by the four subset sizes of 1,000, 762, 791 and 791 in Table 7 on page 16 preserves the direction for all five exceptions."
+  },
+  "additional": [
+   {
+    "tier": 3,
+    "zh": {
+     "heading": "附录中的 Llama 版本列表重复 3.1，漏列 3.2",
+     "where": "第 17 页附录 A.6 和第 3 页表 1。",
+     "finding": "附录写 Llama-3.1/3.1/3.3-Instruct。表 1 将 1B 和 3B 两行明确标为 Llama-3.2。",
+     "method": "对照表 1 前五行和附录同一模型族的规模列表。",
+     "effect": "按附录版本号无法逐项对齐表头。",
+     "limits": "只核对版本标签，不确定实际加载的模型。"
+    },
+    "en": {
+     "heading": "The appendix repeats Llama 3.1 and omits 3.2",
+     "where": "Appendix A.6 on page 17 and Table 1 on page 3.",
+     "finding": "The appendix lists Llama-3.1/3.1/3.3-Instruct. Table 1 labels the 1B and 3B entries as Llama-3.2.",
+     "method": "Compare the first five rows with the family and size list in the appendix.",
+     "effect": "The versions do not line up across the two lists.",
+     "limits": "This checks labels only. It cannot establish which model files were loaded."
+    }
+   }
+  ],
+  "version": "2610.07894v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://arxiv.org/pdf/2610.07894v1"
  },
  {
   "id": "R261008457",
@@ -12124,6 +13078,48 @@
      2.2,
      2.2
     ]
+   },
+   {
+    "file": "evidence/R260103725/05-p3.png",
+    "page": 3,
+    "box": [
+     100.0,
+     89.0,
+     516.0,
+     252.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260103725/06-p4.png",
+    "page": 4,
+    "box": [
+     99.0,
+     424.0,
+     516.0,
+     565.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260103725/07-p16.png",
+    "page": 16,
+    "box": [
+     99.0,
+     376.0,
+     516.0,
+     473.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
    }
   ],
   "references": [
@@ -12150,6 +13146,27 @@
    "effect": "EDCO ranks first in each of these domains. The value 38.70% describes Wireless alone and is the smaller of the two results.",
    "limits": "The issue is the scope of the number. The preceding text already gives the Datacom result, and the rankings in the two panels stand."
   },
+  "additional": [
+   {
+    "tier": 3,
+    "zh": {
+     "heading": "快速回答提示词在正文限制推理步数，在附录限制句数",
+     "where": "第 3 页图 1 的 Quick-answer prompt、第 4 页 §3.2.1 和第 16 页附录 B.2 第一个提示词。",
+     "finding": "正文用引号给出所用的快速回答提示词，明确写“within three reasoning steps”。图 1 也按推理步骤计数。附录 B.2 列出实验所用提示词，同一项改成“no more than three sentences”，另要求尽量缩短推理。",
+     "method": "将两段分别读作回答约束。一句话可以写出四步运算，一步运算也能分四句话解释。所以“尽量缩短”不能将三句上限等同于三步上限。",
+     "effect": "读者照正文与附录会得到不同的输入指令，复现时需要确认实验实际使用的版本。",
+     "limits": "两种要求可以同时满足。这里确认的是两处声称使用的指令原文和计量单位不同。无法据此判断实验使用了哪一条，或是否影响结果。"
+    },
+    "en": {
+     "heading": "The quick-answer prompt limits reasoning steps in the text and sentences in the appendix",
+     "where": "Figure 1 on page 3, Section 3.2.1 on page 4 and the first prompt in Appendix B.2 on page 16.",
+     "finding": "The method quotes the quick-answer prompt it uses as requiring an answer “within three reasoning steps”. Figure 1 also counts steps. Appendix B.2 lists the experimental prompts and requires “no more than three sentences”, with a separate request to minimize reasoning.",
+     "method": "A single sentence can contain four calculations, and explaining one calculation can take four sentences. A request for brevity does not equate these limits.",
+     "effect": "Readers following the method and the appendix would use different input instructions. Replication requires identifying which wording was used.",
+     "limits": "An answer can satisfy both constraints. The discrepancy concerns the wording and units presented as the prompt. It does not establish which instruction was actually used or any effect on the results."
+    }
+   }
+  ],
   "version": "2601.03725v1",
   "stage": "preprint",
   "attestation_zh": "公开署名稿",
@@ -12644,6 +13661,34 @@
      2.2,
      2.2
     ]
+   },
+   {
+    "file": "evidence/R260210975/03-p3.png",
+    "page": 3,
+    "box": [
+     98.0,
+     77.0,
+     515.0,
+     245.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260210975/04-p12.png",
+    "page": 12,
+    "box": [
+     98.0,
+     76.0,
+     515.0,
+     116.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
    }
   ],
   "references": [
@@ -12654,6 +13699,14 @@
    [
     "ICLR 2026 · db07fc1221edd13dda39f46d40506a361ef40a8d9cb9a9ed66a28960898f4407",
     "https://proceedings.iclr.cc/paper_files/paper/2026/file/25203d1cc8c58381eab578f4fcf9c4f8-Paper-Conference.pdf"
+   ],
+   [
+    "Seo et al. · Paper2Code Benchmark",
+    "https://github.com/going-doer/Paper2Code/blob/main/data/paper2code/README.md"
+   ],
+   [
+    "Seo et al. · PaperCoder",
+    "https://github.com/going-doer/Paper2Code"
    ]
   ],
   "zh": {
@@ -12674,6 +13727,27 @@
    "effect": "Readers cannot find the three promised SWE-Bench entries in Table 11. The caption could drop SWE-Bench or the table could supply the missing row.",
    "limits": "This is a caption check. It does not infer any missing values. The proceedings version has the same caption and row labels on this page. The author manuscript identifies ICLR 2026 on page 1. The linked proceedings PDF has a different SHA256."
   },
+  "additional": [
+   {
+    "tier": 3,
+    "zh": {
+     "heading": "表 1 将 Paper2Code 基准写成 Paper2Coder",
+     "where": "第 3 页表 1 中 Seo 等（2025）一行和第 12 页 Minju Seo 等的参考文献。",
+     "finding": "表 1 列出名为 Paper2Coder、含 90 个实例的基准。被引作者将该基准命名为 Paper2Code，将生成代码的系统命名为 PaperCoder。表中的写法与这两个专名都不同。",
+     "method": "从第 12 页文献题名和编号 2504.17192 找到 Seo 等的项目。数据说明明确列出 Paper2Code Benchmark，所选 90 篇论文来自三个会议，每会 30 篇。项目首页另将系统称为 PaperCoder。",
+     "effect": "按比较列的含义和实例数，这里应当使用基准名 Paper2Code，以便读者准确查找对应数据集。",
+     "limits": "表中的 90 与原作者说明一致。仅指出基准名称误写，未发现这一行的数量有误。"
+    },
+    "en": {
+     "heading": "Table 1 labels the Paper2Code benchmark as Paper2Coder",
+     "where": "Page 3, Table 1, the row citing Seo et al. (2025), and the Minju Seo et al. reference on page 12.",
+     "finding": "Table 1 lists a 90-instance benchmark called Paper2Coder. The cited authors call their benchmark Paper2Code and their code generation system PaperCoder. Neither name matches the table label.",
+     "method": "Follow the title and identifier 2504.17192 on page 12 to the project by Seo et al. The dataset description names the Paper2Code Benchmark and specifies 30 papers from each of three conferences, 90 in all. The main project page separately identifies the system as PaperCoder.",
+     "effect": "The benchmark column and instance count identify Paper2Code as the name to use for readers looking up the data.",
+     "limits": "The count of 90 agrees with the cited authors. This correction concerns only the benchmark name."
+    }
+   }
+  ],
   "version": "2602.10975v1",
   "stage": "preprint",
   "attestation_zh": "公开署名稿",
@@ -12997,6 +14071,84 @@
   "retrieval_url": "https://export.arxiv.org/pdf/2603.18599"
  },
  {
+  "id": "R260328162",
+  "uid": "H3D1EA2589F1835",
+  "venue": "arXiv",
+  "title": "ColorFLUX: A Structure-Color Decoupling Framework for Old Photo Colorization",
+  "authors": "Bingchen Li; Zhixin Wang; Fan Li; Jiaqi Xu; Jiaming Guo; Renjing Pei; Xin Li; Zhibo Chen",
+  "doi": "10.48550/arxiv.2603.28162",
+  "record": "https://arxiv.org/abs/2603.28162v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2603.28162v1",
+  "source": "https://export.arxiv.org/pdf/2603.28162",
+  "obtained": "2026-12-26T19:59:06+00:00",
+  "sha256": "b35187c60d91a3ea2cb9f625606683663c67a8febf07fb0b596de8a77571ed70",
+  "pages": 21,
+  "size": 32476611,
+  "tier": 3,
+  "review": "reports/R260328162.md",
+  "paper": "papers/R260328162.pdf",
+  "check": "checks/R260328162.py",
+  "clips": [
+   {
+    "file": "evidence/R260328162/01-p1.png",
+    "page": 1,
+    "box": [
+     56.0,
+     85.0,
+     553.0,
+     216.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260328162/02-p7.png",
+    "page": 7,
+    "box": [
+     42.0,
+     235.0,
+     309.0,
+     362.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2603.28162v1",
+    "https://arxiv.org/abs/2603.28162v1"
+   ]
+  ],
+  "zh": {
+   "heading": "合成数据集的比较名单列了四项，导语写三项",
+   "aff": "第 1 页 Zhixin Wang、Fan Li、Jiaqi Xu、Jiaming Guo 和 Renjing Pei 的上标 2 对应 Huawei Noah’s Ark Lab。",
+   "where": "arXiv 2603.28162v1 第 7 页左栏第 5.2 节首句。",
+   "finding": "合成数据集的介绍用 three 引出名单，冒号后依次列出 DeOldify、DDColor、CtrlColor 和 FLUX-Kontext 四个方法。",
+   "method": "按这一句的并列项和引文编号 2、19、27、24 计数。下一句针对真实数据额外加入的 Doubao 不在这四项中。",
+   "effect": "只读导语容易少算一项比较对象。",
+   "limits": "前三项可归为专用着色方法，第四项被标为编辑模型。若只想数前三项，仍应把第四项从 three 引出的并列枚举中分开。这是名单表述问题，与分数无关。"
+  },
+  "en": {
+   "heading": "The synthetic-data list introduces three comparisons and enumerates four",
+   "aff": "On page 1, superscript 2 links Zhixin Wang, Fan Li, Jiaqi Xu, Jiaming Guo and Renjing Pei to Huawei Noah’s Ark Lab.",
+   "where": "arXiv 2603.28162v1, page 7, left column, opening sentence of Section 5.2.",
+   "finding": "The sentence uses “three” to introduce the synthetic-data comparisons, then lists DeOldify, DDColor, CtrlColor and FLUX-Kontext.",
+   "method": "Count the four coordinated entries with reference numbers 2, 19, 27 and 24. Doubao, added for real data in the next sentence, is excluded from this count.",
+   "effect": "The introductory count alone would omit one comparison.",
+   "limits": "The first three can be grouped as dedicated colorizers and the fourth is labeled an editing model. If the count covers only the first three, the editing model needs to be separated from that enumeration. This wording issue has no bearing on scores."
+  },
+  "version": "2603.28162v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2603.28162"
+ },
+ {
   "id": "R260420225",
   "uid": "HF0AE2B1C29BA5E",
   "venue": "arXiv",
@@ -13073,6 +14225,84 @@
   "attestation_zh": "公开署名稿",
   "attestation_en": "author manuscript",
   "retrieval_url": "https://export.arxiv.org/pdf/2604.20225"
+ },
+ {
+  "id": "R260519033",
+  "uid": "H0DAF18F0C90A83",
+  "venue": "arXiv",
+  "title": "RLFTSim: Realistic and Controllable Multi-Agent Traffic Simulation via Reinforcement Learning Fine-Tuning",
+  "authors": "Ehsan Ahmadi; Hunter Schofield; Behzad Khamidehi; Fazel Arasteh; Jinjun Shan; Lili Mou; Dongfeng Bai; Kasra Rezaee",
+  "doi": "10.48550/arxiv.2605.19033",
+  "record": "https://arxiv.org/abs/2605.19033v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2605.19033v1",
+  "source": "https://export.arxiv.org/pdf/2605.19033",
+  "obtained": "2026-12-26T19:50:00+00:00",
+  "sha256": "01c3bec9bae93fe7511d3c8c47a9110b84740206e99f1dcc40c550e9a8e333bc",
+  "pages": 22,
+  "size": 2294843,
+  "tier": 3,
+  "review": "reports/R260519033.md",
+  "paper": "papers/R260519033.pdf",
+  "check": "checks/R260519033.py",
+  "clips": [
+   {
+    "file": "evidence/R260519033/01-p1.png",
+    "page": 1,
+    "box": [
+     73.0,
+     90.0,
+     539.0,
+     235.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260519033/02-p9.png",
+    "page": 9,
+    "box": [
+     42.0,
+     538.0,
+     306.0,
+     647.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2605.19033v1",
+    "https://arxiv.org/abs/2605.19033v1"
+   ]
+  ],
+  "zh": {
+   "heading": "两条不同编号的参考文献列出同一篇 ECCV 论文",
+   "aff": "第 1 页 Ehsan Ahmadi、Hunter Schofield 和 Behzad Khamidehi 等作者的上标 2 对应 Huawei Technologies Canada。",
+   "where": "arXiv 2605.19033v1 第 9 页左栏参考文献第 11 和第 12 条。",
+   "finding": "两条均列 Yihan Hu 等人的同一篇运动规划论文，题名、九名作者的顺序、会议及年份一致。",
+   "method": "比较两条从第一作者到 ECCV, 2024 的内容，忽略末尾的文内引用页码。前一条回指第 2、6 页，后一条回指第 2 页。",
+   "effect": "两个编号实际指向同一文献，不能按编号数把它们算作两项独立工作。",
+   "limits": "仅确认重复著录，不判断正文对被引研究的评价。"
+  },
+  "en": {
+   "heading": "Two bibliography numbers identify the same ECCV paper",
+   "aff": "On page 1, superscript 2 links Ehsan Ahmadi, Hunter Schofield, Behzad Khamidehi and others to Huawei Technologies Canada.",
+   "where": "arXiv 2605.19033v1, page 9, left column, references 11 and 12.",
+   "finding": "Both entries list the same motion-planning paper by Yihan Hu and colleagues, with the same title, nine authors in the same order, conference and year.",
+   "method": "Compare each entry from the first author through ECCV, 2024, excluding the trailing back-references. One points to pages 2 and 6 and the other to page 2.",
+   "effect": "The two numbers identify a single work, so counting by number would count this source twice.",
+   "limits": "This checks duplicate entries only and makes no judgment about the discussion of the cited paper."
+  },
+  "version": "2605.19033v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2605.19033"
  },
  {
   "id": "R260523888",
@@ -14054,112 +15284,6 @@
   "attestation_zh": "公开署名稿",
   "attestation_en": "author manuscript",
   "retrieval_url": "https://export.arxiv.org/pdf/2609.32579"
- },
- {
-  "id": "R260934971",
-  "uid": "H6D2A0A92C051BF",
-  "venue": "arXiv",
-  "title": "Action-Space Shaping for LLM Agents: Measuring and Mitigating Tool-Schema Bias",
-  "authors": "Yinhong Liu; Zhili Tan; Zilin Wang; Zhijiang Guo",
-  "doi": "10.48550/arxiv.2609.34971",
-  "record": "https://arxiv.org/abs/2609.34971v2",
-  "publisher_pdf": "https://arxiv.org/pdf/2609.34971v2",
-  "source": "https://export.arxiv.org/pdf/2609.34971",
-  "obtained": "2026-12-26T19:32:06+00:00",
-  "sha256": "0ca990c3b1d62c75872710504a9e6f20404078a43e425cad0113a97d94267a2f",
-  "pages": 30,
-  "size": 688049,
-  "tier": 3,
-  "review": "reports/R260934971.md",
-  "paper": "papers/R260934971.pdf",
-  "check": "checks/R260934971.py",
-  "clips": [
-   {
-    "file": "evidence/R260934971/01-p1.png",
-    "page": 1,
-    "box": [
-     88.0,
-     73.0,
-     530.0,
-     162.0
-    ],
-    "scale": [
-     2.2,
-     2.2
-    ]
-   },
-   {
-    "file": "evidence/R260934971/02-p27.png",
-    "page": 27,
-    "box": [
-     90.0,
-     567.0,
-     532.0,
-     740.0
-    ],
-    "scale": [
-     2.2,
-     2.2
-    ]
-   },
-   {
-    "file": "evidence/R260934971/03-p28.png",
-    "page": 28,
-    "box": [
-     78.0,
-     81.0,
-     537.0,
-     410.0
-    ],
-    "scale": [
-     2.2,
-     2.2
-    ]
-   },
-   {
-    "file": "evidence/R260934971/04-p28.png",
-    "page": 28,
-    "box": [
-     84.0,
-     430.0,
-     531.0,
-     578.0
-    ],
-    "scale": [
-     2.2,
-     2.2
-    ]
-   }
-  ],
-  "references": [
-   [
-    "arXiv 2609.34971v2",
-    "https://arxiv.org/pdf/2609.34971v2"
-   ]
-  ],
-  "zh": {
-   "heading": "同一项消融结果在表 11 中为 0.08，正文写成 0.09",
-   "aff": "第 1 页 Zhili Tan 的上标 3 对应 Huawei。",
-   "where": "第 27 页附录 G.3 开头，第 28 页表 11 的 RL、KL = 0.01 组及表后首段。",
-   "finding": "仅用 transaction 数据训练，取消拒绝机制后，表 11 的 Schema disc. 列给出 0.08。紧接表格的文字描述执行无效调用而不予拒绝时，给出的成功率为 0.09。",
-   "method": "表注明确说明 no rejections 就是执行解码后的调用。按同列对照，有解释的拒绝和无解释的拒绝均为 0.49，与正文一致。无拒绝一行只有一个种子，最后一格与正文相差 0.01。",
-   "effect": "按表格，相对 0.49 下降 41 个百分点。按正文，下降 40 个百分点。下降方向一致。",
-   "limits": "本项只涉及附录中的数字记载。第 27 页已区分表 11 的早期六变体混合设置与表 3 的七变体设置，本核对不跨表合并。没有原始记录，无法判定哪一处应改。"
-  },
-  "en": {
-   "heading": "The same ablation scores 0.08 in Table 11 and 0.09 in the text",
-   "aff": "On p. 1, superscript 3 links Zhili Tan to Huawei.",
-   "where": "Opening of Appendix G.3 on p. 27, Table 11 under RL with KL = 0.01 on p. 28, and the paragraph immediately below.",
-   "finding": "For transaction-only training without rejections, Table 11 gives 0.08 in the Schema disc. column. The accompanying discussion gives 0.09 when invalid calls are executed instead of rejected.",
-   "method": "The caption defines no rejections as executing the decoded calls. In the same column, explained rejections and bare refusals each give 0.49, matching the text. The no-rejection row has one seed and its final entry differs from the text by 0.01.",
-   "effect": "Relative to 0.49, the drop is 41 percentage points using the table or 40 using the prose. Both show a decline.",
-   "limits": "This is a numerical discrepancy in the appendix. Page 27 distinguishes the earlier six-variant mixture in Table 11 from the seven-variant mixture in Table 3. This comparison stays within the ablation discussion. The underlying records would be needed to decide which value to correct."
-  },
-  "version": "2609.34971v2",
-  "stage": "preprint",
-  "attestation_zh": "公开署名稿",
-  "attestation_en": "author manuscript",
-  "retrieval_url": "https://export.arxiv.org/pdf/2609.34971"
  },
  {
   "id": "R260935249",
