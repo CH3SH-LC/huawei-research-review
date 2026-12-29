@@ -1,10 +1,20 @@
-# 2026 年华为署名论文复核 / 2026 review of Huawei-affiliated papers
+# 华为署名论文核查 / Reviews of Huawei-affiliated papers
 
-[全部逐篇索引 / All reviews](2026.md)　·　[双语清单 / Bilingual CSV](2026.csv)　·　[ICLR 首批复核范围 / Initial ICLR scope](#initial)
+## ICLR 2027 · 公开署名稿 / Public author manuscripts
 
-本库目前收录 **389 篇**有可核实问题的论文。其中 **13 篇**的主要结论需要修正或补充条件，**339 篇**有局部实质问题，**37 篇**仅有标注、引文或排印问题。点开逐篇索引可查原文、核查过程和结论边界。
+[双语逐篇索引 / Bilingual index](2027.md)　·　[中文](ICLR-2027-AuthorVersions/README.md)　·　[English](ICLR-2027-AuthorVersions/index.en.md)　·　[CSV](2027.csv)
 
-This collection currently documents **389 papers** with verifiable issues. In **13**, a main claim needs revision or qualification. **339** have local substantive issues. **37** have only labeling, citation or typographical issues. The index links to each paper, its checks and the limits of the finding.
+限于作者明确提及 ICLR 2027 的版本。录用自述与投稿自述分列，均未计入下方 2026 年会议与期刊统计。
+
+This section covers versions that explicitly mention ICLR 2027. It separates author-reported acceptance from submission. The counts below exclude both groups.
+
+## 2026 年会议与期刊 / 2026 conferences and journals
+
+[2026 逐篇索引 / 2026 reviews](2026.md)　·　[双语清单 / Bilingual CSV](2026.csv)　·　[ICLR 首批复核范围 / Initial ICLR scope](#initial)
+
+2026 年会议与期刊索引目前收录 **389 篇**有可核实问题的论文。其中 **13 篇**的主要结论需要修正或补充条件，**339 篇**有局部实质问题，**37 篇**仅有标注、引文或排印问题。点开逐篇索引可查原文、核查过程和结论边界。
+
+The 2026 conference and journal index currently documents **389 papers** with verifiable issues. In **13**, a main claim needs revision or qualification. **339** have local substantive issues. **37** have only labeling, citation or typographical issues. The index links to each paper, its checks and the limits of the finding.
 
 每篇按影响最大的已核实事项计一次。仅凭会议作者登记、邮箱、经费或致谢不算华为署名。查核仍在进行，收录数不能估算整体问题率。这里不对动机或学术不端作认定。
 
