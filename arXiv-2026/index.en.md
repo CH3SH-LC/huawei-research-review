@@ -10,8 +10,8 @@ Each paper counts once at its highest verified tier. The findings establish neit
 
 | Author status | I | II | III | Total |
 |---|---:|---:|---:|---:|
-| Other signed preprints | 4 | 168 | 43 | 215 |
-| All | 4 | 168 | 43 | 215 |
+| Other signed preprints | 4 | 170 | 45 | 219 |
+| All | 4 | 170 | 45 | 219 |
 
 I · A main claim needs revision or qualification
 
@@ -131,7 +131,9 @@ III · Label, citation or typographical issue
 | II | [UserToolBench: A User-Profile-Hidden Benchmark for Personalized Decision Making in Tool-Use LLMs](reports/R260810042.md)<br>2608.10042v1 | Sequence or dependency errors lead in five rows of Table 12. Wrong-tool errors lead in two. | [PDF](papers/R260810042.pdf) · [Code](checks/R260810042.py) |
 | II | [KV-Pipe: On the Relation Between KV Sharing and Pipeline Parallel Efficiency in LLMs](reports/R260815943.md)<br>2608.15943v2 | Iteration-time reductions use inconsistent denominators across three settings | [PDF](papers/R260815943.pdf) · [Code](checks/R260815943.py) |
 | II | [OptiMAS: Automatically Optimize Multi-Agent System](reports/R260821918.md)<br>2608.21918v1 | The text understates the WorkBench gain for Gemini3 by 5.7 points | [PDF](papers/R260821918.pdf) · [Code](checks/R260821918.py) |
+| II | [Adaptive Item-based Collaborative Structures via Noise Rescheduling in Diffusion for Generative Recommendation](reports/R260823400.md)<br>2608.23400v1 | The MovieLens counts do not yield the reported mean interactions per user | [PDF](papers/R260823400.pdf) · [Code](checks/R260823400.py) |
 | II | [SHIFT-LLM: Distribution Shift Correction in Depth-Pruned LLMs](reports/R260825068.md)<br>2608.25068v1 | Two seven-task averages disagree with Tables 4 and 12, affecting the stated fine-tuning gain | [PDF](papers/R260825068.pdf) · [Code](checks/R260825068.py) |
+| II | [CG4AI: A Column Generation Framework for Training AI Models Under Constraints](reports/R260826375.md)<br>2608.26375v1 | Ten rows of Table A2 have more active columns than total columns generated | [PDF](papers/R260826375.pdf) · [Code](checks/R260826375.py) |
 | II | [RideSkill: A Hierarchical Algorithm for Generalized Ride Sharing with LLM-Driven Automatic Evolution](reports/R260902250.md)<br>2609.02250v2 | The ride-time increase net of additional detour is 0.29 minutes for the long-trip objective | [PDF](papers/R260902250.pdf) · [Code](checks/R260902250.py) |
 | II | [EnvCraft: Synthesizing Executable Environments in Agentic RL for Claw-like Agent](reports/R260905576.md)<br>2609.05576v1 | The main text specifies three evaluation runs per benchmark and the appendix specifies eight per model | [PDF](papers/R260905576.pdf) · [Code](checks/R260905576.py) |
 | II | [MV-STRIDE: Enabling MLLMs to Master Multi-View Spatial Reasoning via Hierarchical Capability Modeling](reports/R260907258.md)<br>2609.07258v1 | The Stage 2 warmup ratios differ by a factor of two | [PDF](papers/R260907258.pdf) · [Code](checks/R260907258.py) |
@@ -218,6 +220,8 @@ III · Label, citation or typographical issue
 | III | [ADAPT: Attention Dynamics Alignment with Preference Tuning for Faithful MLLMs](reports/R260631054.md)<br>2606.31054v1 | Five appendix references lack a destination in v1, and Figure 5 points to a later stage | [PDF](papers/R260631054.pdf) · [Code](checks/R260631054.py) |
 | III | [EmbodimentSemantic: A Spatial Scene-Graph Dataset and Benchmark for Vision-Language Models on Embodied Manipulation Trajectories](reports/R260700020.md)<br>2607.00020v1 | Tables 2 and 7 use the same task IDs for different scenes | [PDF](papers/R260700020.pdf) · [Code](checks/R260700020.py) |
 | III | [DynActiveGS: Active Gaussian Splatting for Dynamic Scene Reconstruction](reports/R260801178.md)<br>2608.01178v2 | The reference to the supplementary algorithm ends in two question marks | [PDF](papers/R260801178.pdf) · [Code](checks/R260801178.py) |
+| III | [Hyper-ES: Effective Evolution Strategies for LLM Reasoning via Descent Direction Merging](reports/R260805541.md)<br>2608.05541v1 | Table 14 mislabels the licenses of two Qwen2.5 models | [PDF](papers/R260805541.pdf) · [Code](checks/R260805541.py) |
+| III | [Magnitude-Direction Decoupling for Fast Video Generation with Flow Matching Models](reports/R260817695.md)<br>2608.17695v1 | Tables 3–7 reverse the SSIM and PSNR headers | [PDF](papers/R260817695.pdf) · [Code](checks/R260817695.py) |
 | III | [Marigold V2: Revisiting Diffusion Transformers for Monocular Depth Estimation](reports/R260908084.md)<br>2609.08084v1 | Four rows in Table 1 cannot be traced to the PPD paper named in its caption | [PDF](papers/R260908084.pdf) · [Code](checks/R260908084.py) |
 | III | [PRQuant: Permutation Residual Quantization for Low-Overhead Inference](reports/R260922106.md)<br>2609.22106v2 | Equation (1) uses X before the up and gate projections, but the text defines it as the down-projection input | [PDF](papers/R260922106.pdf) · [Code](checks/R260922106.py) |
 | III | [DimPO: Dimensionality Reduction for Attention using Preference Optimization](reports/R260932579.md)<br>2609.32579v1 | Table 4 gives 38% in its caption and 40% in the row label | [PDF](papers/R260932579.pdf) · [Code](checks/R260932579.py) |

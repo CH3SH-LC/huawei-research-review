@@ -18,3 +18,10 @@ for label,gap in [('Baseline',13453),('UB-Pool',13140)]:
  assert total-sum(parts)==gap
  if label=='Baseline':base=parts[-1]
  else:assert round((1-parts[-1]/base)*100,1)==93.8
+
+
+a=p(12).split('[34] ')[1].split('[35]')[0].strip()
+b=p(12).split('[35] ')[1].split('[36]')[0].strip()
+assert a==b and '10.1145/3722212.3724460' in a
+print('Duplicate references 34 and 35:',a)
+

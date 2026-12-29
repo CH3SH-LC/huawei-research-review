@@ -14430,6 +14430,84 @@
   "retrieval_url": "https://export.arxiv.org/pdf/2608.21918"
  },
  {
+  "id": "R260823400",
+  "uid": "H20B86A906BA6E3",
+  "venue": "arXiv",
+  "title": "Adaptive Item-based Collaborative Structures via Noise Rescheduling in Diffusion for Generative Recommendation",
+  "authors": "Jiaqi Wang; Tianying Liu; Heng Chang; Jihong Guan; Wengen Li; Shuigeng Zhou",
+  "doi": "10.48550/arxiv.2608.23400",
+  "record": "https://arxiv.org/abs/2608.23400v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2608.23400v1",
+  "source": "https://export.arxiv.org/pdf/2608.23400",
+  "obtained": "2026-12-26T19:36:18+00:00",
+  "sha256": "7323f18fe0237ed26fca40c5fa5ab33bb9a2eb1ee55c2f823db6269638ecad96",
+  "pages": 23,
+  "size": 1076807,
+  "tier": 2,
+  "review": "reports/R260823400.md",
+  "paper": "papers/R260823400.pdf",
+  "check": "checks/R260823400.py",
+  "clips": [
+   {
+    "file": "evidence/R260823400/01-p1.png",
+    "page": 1,
+    "box": [
+     48.0,
+     53.0,
+     563.0,
+     209.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260823400/02-p11.png",
+    "page": 11,
+    "box": [
+     66.0,
+     290.0,
+     550.0,
+     409.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2608.23400v1",
+    "https://arxiv.org/pdf/2608.23400v1"
+   ]
+  ],
+  "zh": {
+   "heading": "MovieLens 的用户数和交互总数算不出所列平均值",
+   "aff": "第 1 页 Tianying Liu 和 Heng Chang 列 Huawei Technologies Co., Ltd., China。",
+   "where": "第 11 页表 1 的说明和 MovieLens 行。",
+   "finding": "表注明确将 Avg.Len 定义为每位用户的平均交互次数。MovieLens 行列出 6,040 位用户、1,001,456 次交互和平均 165.57 次。前两项相除约为 165.804，保留两位小数应为 165.80。",
+   "method": "对五行分别用交互数除以用户数。其余四行得到 8.10、8.91、8.60、74.12，与表相符。MovieLens 按所列用户数、物品数和交互数算出的稀疏度为 95.730%，也与表相符。",
+   "effect": "该行的三个统计量无法同时满足表注。",
+   "limits": "无法据此指定需改动哪一格，也不能确定训练使用了哪一组计数。未据此改算推荐指标。"
+  },
+  "en": {
+   "heading": "The MovieLens counts do not yield the reported mean interactions per user",
+   "aff": "Tianying Liu and Heng Chang list Huawei Technologies Co., Ltd., China on page 1.",
+   "where": "See the caption and MovieLens row of Table 1 on page 11.",
+   "finding": "The caption defines Avg.Len as average interactions per user. The row reports 6,040 users, 1,001,456 interactions and a mean of 165.57. Dividing gives about 165.804, or 165.80 to two decimals.",
+   "method": "Divide interactions by users in all five rows. The other four yield 8.10, 8.91, 8.60 and 74.12 as printed. The listed MovieLens user, item and interaction counts also reproduce its sparsity of 95.730%.",
+   "effect": "All three MovieLens statistics cannot simultaneously satisfy the caption.",
+   "limits": "This check cannot determine which cell needs revision or which counts were used in training. No recommendation metrics are recalculated."
+  },
+  "version": "2608.23400v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2608.23400"
+ },
+ {
   "id": "R260825068",
   "uid": "H77D5A7DFF8F267",
   "venue": "arXiv",
@@ -14548,6 +14626,147 @@
   "attestation_zh": "公开署名稿",
   "attestation_en": "author manuscript",
   "retrieval_url": "https://export.arxiv.org/pdf/2608.25068"
+ },
+ {
+  "id": "R260826375",
+  "uid": "HD5CCF5C3356064",
+  "venue": "arXiv",
+  "title": "CG4AI: A Column Generation Framework for Training AI Models Under Constraints",
+  "authors": "Youcef Magnouche; Abderrahmane Driouch; Sébastien Martin; Pierre Bauguion",
+  "doi": "10.48550/arxiv.2608.26375",
+  "record": "https://arxiv.org/abs/2608.26375v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2608.26375v1",
+  "source": "https://export.arxiv.org/pdf/2608.26375",
+  "obtained": "2026-12-26T19:36:01+00:00",
+  "sha256": "7de94a669355ef3f8058ecaeac9d79aa51329b00b8bff4fad5ae02d65ca4f562",
+  "pages": 29,
+  "size": 2541612,
+  "tier": 2,
+  "review": "reports/R260826375.md",
+  "paper": "papers/R260826375.pdf",
+  "check": "checks/R260826375.py",
+  "clips": [
+   {
+    "file": "evidence/R260826375/01-p1.png",
+    "page": 1,
+    "box": [
+     77.0,
+     117.0,
+     536.0,
+     317.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260826375/02-p28.png",
+    "page": 28,
+    "box": [
+     35.0,
+     107.0,
+     561.0,
+     630.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260826375/03-p29.png",
+    "page": 29,
+    "box": [
+     11.0,
+     75.0,
+     570.0,
+     354.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260826375/04-p17.png",
+    "page": 17,
+    "box": [
+     87.0,
+     565.0,
+     511.0,
+     663.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260826375/05-p18.png",
+    "page": 18,
+    "box": [
+     82.0,
+     83.0,
+     518.0,
+     307.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2608.26375v1",
+    "https://arxiv.org/pdf/2608.26375v1"
+   ]
+  ],
+  "zh": {
+   "heading": "表 A2 有十行的活跃列数超过生成总数",
+   "aff": "第 1 页 Youcef Magnouche、Abderrahmane Driouch、Sébastien Martin、Pierre Bauguion 共署 Huawei Technologies Ltd., France Research Center。",
+   "where": "第 28 页表 A1 定义各列。表 A2 跨第 28–29 页，结论在第 29 页表后末段。",
+   "finding": "作者说最终活跃模型数始终少于生成的列总数。按表 A1，#cols 是生成总数，#mod 是最终组合中系数非零的列数。表 A2 的 41 行中有 10 行后者更大，另有 2 行相等。例如 polska 的 5 项需求、3 条候选路径一行列出 115 列，却有 282 列活跃。",
+   "method": "逐行比较 #mod 与 #cols，同一实例的不同需求和路径配置分别计数。再核 ta1 的 10 项需求、3 条路径一行，活跃列为 175，生成列为 65。",
+   "effect": "按印出的定义，无法从这些计数推出最终组合始终只取所生成列的一部分。",
+   "limits": "如果 #cols 另指初始化后新添的列，需要另列初始列数并修改表 A1 的定义。现有表格无法确定需要改的是数值还是定义。"
+  },
+  "en": {
+   "heading": "Ten rows of Table A2 have more active columns than total columns generated",
+   "aff": "Youcef Magnouche, Abderrahmane Driouch, Sébastien Martin and Pierre Bauguion share the Huawei Technologies Ltd., France Research Center affiliation on page 1.",
+   "where": "Table A1 defines the columns on page 28. Table A2 spans pages 28–29. See the final paragraph on page 29.",
+   "finding": "The authors say the final active count is consistently smaller than the total generated. Table A1 defines #cols as all generated columns and #mod as the columns with nonzero coefficients in the final ensemble. In 10 of 41 rows #mod is larger, and in two it is equal. For polska with five demands and three candidate paths, 282 columns are active out of 115 generated.",
+   "method": "Compare #mod with #cols in each row, counting demand and path settings separately. For ta1 with ten demands and three paths, 175 columns are active and 65 generated.",
+   "effect": "These counts cannot substantiate the claim that the final ensemble always uses a strict subset of the columns generated.",
+   "limits": "If #cols only counts additions after initialization, Table A1 would need a revised definition and the initial count. The table alone cannot identify whether the definitions or values need revision."
+  },
+  "additional": [
+   {
+    "tier": 2,
+    "zh": {
+     "heading": "需求超过容量不能使所列最小化问题无界",
+     "where": "第 17–18 页式 (14)–(17)，第 28 页表 A1 的 opt_mlu 和第 29 页 geant 注释。",
+     "finding": "表后说 geant 的 15 项需求配置因需求超过容量而使线性规划无界。式 (14) 最小化最大链路利用率 MLU。只要容量为正，式 (16) 已把 MLU 限定在各链路非负负载与容量的比值以上。",
+     "method": "用一条容量为 1 的链路和一项流量为 400 的需求检验。唯一的路径承载全部负载，约束给出 MLU 至少为 400，取 400 即可达到最小值。一般情形同样有下界 0。",
+     "effect": "利用率可以超过 1，这并不使目标趋向负无穷。表内的有限值 400 也不能据此解释为无界。",
+     "limits": "示例只解释模型中的界，未重建 geant 实例。若另有利用率上限，过载可能导致不可行。未推断实际求解器状态。"
+    },
+    "en": {
+     "heading": "Excess demand cannot make the stated minimization unbounded",
+     "where": "Equations (14)–(17) on pages 17–18, opt_mlu in Table A1 on page 28 and the geant note on page 29.",
+     "finding": "The note attributes unboundedness in the 15-demand geant case to demand exceeding capacity. Equation (14) minimizes maximum link utilization. For positive capacities, (16) bounds MLU below by every nonnegative link load divided by its capacity.",
+     "method": "Consider one link of capacity 1 and one demand of 400 on its only path. The constraint requires MLU of at least 400 and the minimum is attained at 400. The general objective likewise has lower bound zero.",
+     "effect": "Utilization above one does not send the minimized objective to negative infinity. The finite entry 400 does not establish unboundedness.",
+     "limits": "This example illustrates the bound without reconstructing geant. A separate utilization cap could cause infeasibility. No solver status is inferred."
+    }
+   }
+  ],
+  "version": "2608.26375v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2608.26375"
  },
  {
   "id": "R260902250",
@@ -22383,6 +22602,20 @@
      2.2,
      2.2
     ]
+   },
+   {
+    "file": "evidence/R261235121/04-p12.png",
+    "page": 12,
+    "box": [
+     311.0,
+     495.0,
+     566.0,
+     588.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
    }
   ],
   "references": [
@@ -22409,6 +22642,27 @@
    "effect": "The reported counts leave a gap in both arms. Checking the counters could reveal an omitted source or a difference in the phases counted.",
    "limits": "The gaps do not identify a faulty cell. The fetch counts alone, 231,471 and 14,281, still yield a reduction of about 93.8%. The calculation excludes the separate tracing run."
   },
+  "additional": [
+   {
+    "tier": 3,
+    "zh": {
+     "heading": "参考文献第 34 和 35 条重复",
+     "where": "第 12 页右栏第 34–35 条。",
+     "finding": "同一篇关于 CXL 的论文列了两次，均给出 DOI 10.1145/3722212.3724460。",
+     "method": "去掉两个方括号编号，合并排版空白，逐字比较两个条目的作者、年份、题名、出处与 DOI。",
+     "effect": "这两个序号只对应一项来源。",
+     "limits": "未据此判断正文想引用哪篇其他论文。"
+    },
+    "en": {
+     "heading": "References 34 and 35 duplicate one another",
+     "where": "Page 12, right column, entries 34 and 35.",
+     "finding": "The same CXL paper appears twice with DOI 10.1145/3722212.3724460.",
+     "method": "Remove the entry numbers, normalize whitespace and compare authors, year, title, venue and DOI character by character.",
+     "effect": "The two numbers identify only one source.",
+     "limits": "No alternative intended citation is inferred."
+    }
+   }
+  ],
   "version": "2612.35121v1",
   "stage": "preprint",
   "attestation_zh": "公开署名稿",
@@ -25004,6 +25258,259 @@
   "attestation_zh": "公开署名稿",
   "attestation_en": "author manuscript",
   "retrieval_url": "https://export.arxiv.org/pdf/2608.01178"
+ },
+ {
+  "id": "R260805541",
+  "uid": "H4F3970EF2D70F7",
+  "venue": "arXiv",
+  "title": "Hyper-ES: Effective Evolution Strategies for LLM Reasoning via Descent Direction Merging",
+  "authors": "Yu Gu; Zhi Zheng; Yunpeng Ba; Xialiang Tong; Mingxuan Yuan; Zhenkun Wang",
+  "doi": "10.48550/arxiv.2608.05541",
+  "record": "https://arxiv.org/abs/2608.05541v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2608.05541v1",
+  "source": "https://export.arxiv.org/pdf/2608.05541",
+  "obtained": "2026-12-26T19:38:09+00:00",
+  "sha256": "02c146b3fea344a4ca2e68302722963fc8be131b22768161fc872ff9f1a98632",
+  "pages": 19,
+  "size": 8209409,
+  "tier": 3,
+  "review": "reports/R260805541.md",
+  "paper": "papers/R260805541.pdf",
+  "check": "checks/R260805541.py",
+  "clips": [
+   {
+    "file": "evidence/R260805541/01-p1.png",
+    "page": 1,
+    "box": [
+     46.0,
+     34.0,
+     553.0,
+     201.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260805541/02-p19.png",
+    "page": 19,
+    "box": [
+     59.0,
+     323.0,
+     539.0,
+     414.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2608.05541v1",
+    "https://arxiv.org/pdf/2608.05541v1"
+   ],
+   [
+    "Qwen2.5-0.5B-Instruct LICENSE (f0ef055)",
+    "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/blob/f0ef055f4ec271c837b6d52bc7a4a94de0789a57/LICENSE"
+   ],
+   [
+    "Qwen2.5-1.5B-Instruct LICENSE (2fd5061)",
+    "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/blob/2fd50615a2a9792d223eba8e0741aa90ef21a869/LICENSE"
+   ]
+  ],
+  "zh": {
+   "heading": "表 14 的两个 Qwen2.5 许可证名称与官方仓库不符",
+   "aff": "第 1 页 Xialiang Tong 和 Mingxuan Yuan 上标 4 对应 Noah’s Ark Lab, Huawei Technologies Ltd., China。",
+   "where": "第 19 页表 14 的前两行，以及两行所列官方模型仓库各自的 LICENSE 文件。",
+   "finding": "论文把 Qwen2.5-0.5B-Instruct 和 Qwen2.5-1.5B-Instruct 都标为 Qwen License。两个仓库在 2024 年 9 月 18 日提交的许可证文件均以 Apache License、Version 2.0 开头。",
+   "method": "按模型全名分别核对仓库版本 f0ef055 和 2fd5061。两份固定版本文件逐字相同，脚本分别核对文件哈希与开头的名称、版本。",
+   "effect": "查找原始条款时，表内名称指向了错误的许可证。",
+   "limits": "只核对这两个资源的文献标签，不判断实际使用方式或合规性。"
+  },
+  "en": {
+   "heading": "Table 14 mislabels the licenses of two Qwen2.5 models",
+   "aff": "Marker 4 beside Xialiang Tong and Mingxuan Yuan on page 1 denotes Noah’s Ark Lab, Huawei Technologies Ltd., China.",
+   "where": "The first two entries in Table 14 on page 19 and the LICENSE files in the two official model repositories linked there.",
+   "finding": "The table labels Qwen2.5-0.5B-Instruct and Qwen2.5-1.5B-Instruct as Qwen License. Both repositories have license files committed on 18 September 2024 headed Apache License, Version 2.0.",
+   "method": "Match the exact model names to revisions f0ef055 and 2fd5061 respectively. The two files are identical. The script verifies each file hash and the name and version in its header.",
+   "effect": "Readers looking up the original terms are given the wrong license name.",
+   "limits": "This check concerns only the two resource labels. It makes no assessment of usage or compliance."
+  },
+  "version": "2608.05541v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2608.05541",
+  "files": [
+   {
+    "file": "checks/N278/Qwen2.5-0.5B-Instruct-LICENSE.txt",
+    "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/raw/f0ef055f4ec271c837b6d52bc7a4a94de0789a57/LICENSE"
+   },
+   {
+    "file": "checks/N278/Qwen2.5-1.5B-Instruct-LICENSE.txt",
+    "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/raw/2fd50615a2a9792d223eba8e0741aa90ef21a869/LICENSE"
+   }
+  ]
+ },
+ {
+  "id": "R260817695",
+  "uid": "H14F835770DBDC1",
+  "venue": "arXiv",
+  "title": "Magnitude-Direction Decoupling for Fast Video Generation with Flow Matching Models",
+  "authors": "Haonan Xu; Feiyang Chen; Songkui Chen; Hongpeng Pan; Zhefeng Wang; Xinyu Duan; Baoxing Huai; Yang Yang",
+  "doi": "10.48550/arxiv.2608.17695",
+  "record": "https://arxiv.org/abs/2608.17695v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2608.17695v1",
+  "source": "https://export.arxiv.org/pdf/2608.17695",
+  "obtained": "2026-12-26T19:36:45+00:00",
+  "sha256": "2e68b45bd2d71b5bea4547916690d6dbc8717cb59630856e4cac22aae7dc84f8",
+  "pages": 17,
+  "size": 5110892,
+  "tier": 3,
+  "review": "reports/R260817695.md",
+  "paper": "papers/R260817695.pdf",
+  "check": "checks/R260817695.py",
+  "clips": [
+   {
+    "file": "evidence/R260817695/01-p1.png",
+    "page": 1,
+    "box": [
+     86.0,
+     88.0,
+     522.0,
+     248.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260817695/02-p11.png",
+    "page": 11,
+    "box": [
+     123.0,
+     106.0,
+     493.0,
+     364.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260817695/03-p12.png",
+    "page": 12,
+    "box": [
+     123.0,
+     106.0,
+     493.0,
+     341.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260817695/04-p13.png",
+    "page": 13,
+    "box": [
+     123.0,
+     107.0,
+     493.0,
+     354.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260817695/05-p13.png",
+    "page": 13,
+    "box": [
+     123.0,
+     433.0,
+     493.0,
+     643.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260817695/06-p14.png",
+    "page": 14,
+    "box": [
+     123.0,
+     109.0,
+     493.0,
+     312.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2608.17695v1",
+    "https://arxiv.org/pdf/2608.17695v1"
+   ]
+  ],
+  "zh": {
+   "heading": "表 3 至表 7 互换了 SSIM 和 PSNR 的列名",
+   "aff": "第 1 页 Haonan Xu、Feiyang Chen、Songkui Chen、Hongpeng Pan、Zhefeng Wang、Xinyu Duan、Baoxing Huai 上标 2 对应 Huawei, Shanghai & Hangzhou, China。",
+   "where": "第 11–14 页表 1–7。第 12 页可直接比较表 2 和表 3 的 MDD 结果。",
+   "finding": "表 1 和表 2 在 LPIPS 后依次列 PSNR 和 SSIM，数值分别为 22.72 和 0.748。表 3–7 的列名换为 SSIM、PSNR，数值量级仍按原顺序排列。五张表都把超过 1 的数列在 SSIM 下。",
+   "method": "表 1–4、6、7 重复出现三个数 0.178、22.72、0.748。表 5 另测 720p，末行在 SSIM 下列 18.48，PSNR 下列 0.655。第 14 页表 6 对应 UniPC 的 50 步，表 7 对应 20% 至 95% 区间。",
+   "effect": "按后五张表的列名读取，会把结构相似度和峰值信噪比的数值归错指标。",
+   "limits": "表 5 单独核对指标范围。没有重算视频指标。"
+  },
+  "en": {
+   "heading": "Tables 3–7 reverse the SSIM and PSNR headers",
+   "aff": "Marker 2 beside Haonan Xu, Feiyang Chen, Songkui Chen, Hongpeng Pan, Zhefeng Wang, Xinyu Duan and Baoxing Huai on page 1 denotes Huawei, Shanghai & Hangzhou, China.",
+   "where": "Tables 1–7 on pages 11–14. Tables 2 and 3 on page 12 allow a direct comparison of the MDD results.",
+   "finding": "Tables 1 and 2 list PSNR and SSIM after LPIPS, with values 22.72 and 0.748 respectively. Tables 3–7 switch the labels to SSIM and PSNR but keep the values in the same order. Each of those five tables puts values above one under SSIM.",
+   "method": "Tables 1–4, 6 and 7 repeat the sequence 0.178, 22.72, 0.748. Table 5 covers 720p separately and places 18.48 under SSIM and 0.655 under PSNR in the last row. On page 14 it occurs for 50 UniPC steps in Table 6 and the 20% to 95% interval in Table 7.",
+   "effect": "Following the later headers assigns the numbers to the wrong image quality metrics.",
+   "limits": "Table 5 was checked against the metric range separately. Video measurements were not recomputed."
+  },
+  "additional": [
+   {
+    "tier": 3,
+    "zh": {
+     "heading": "表 6 和表 7 的题注互换",
+     "where": "第 13 页对两张表的说明及第 14 页表 6、7。",
+     "finding": "表 6 的题注说比较替代区间，实际列的是 UniPC 和 DPM++ 两种求解器。表 7 的题注说比较求解器，实际列的是 0%–95% 与 20%–95% 两种替代区间。",
+     "method": "第 13 页正文把求解器比较指向表 6，把早期去噪步骤的替代实验指向表 7，均与各自表内行名相符。",
+     "effect": "只看题注会查错表。",
+     "limits": "按数据行和正文可恢复对应关系。"
+    },
+    "en": {
+     "heading": "The captions of Tables 6 and 7 are exchanged",
+     "where": "See page 13 and Tables 6 and 7 on page 14.",
+     "finding": "Table 6 is captioned as an interval comparison but lists UniPC and DPM++. Table 7 is captioned as a solver comparison but lists the intervals 0%–95% and 20%–95%.",
+     "method": "Page 13 points to Table 6 for solvers and Table 7 for early denoising substitutions, matching the respective rows.",
+     "effect": "Following the captions alone leads to the wrong table.",
+     "limits": "The rows and prose identify the intended comparisons."
+    }
+   }
+  ],
+  "version": "2608.17695v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2608.17695"
  },
  {
   "id": "R260908084",

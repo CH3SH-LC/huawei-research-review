@@ -10,8 +10,8 @@
 
 | 版本说明 | I | II | III | 合计 |
 |---|---:|---:|---:|---:|
-| 其他署名预印本 | 4 | 168 | 43 | 215 |
-| 全部 | 4 | 168 | 43 | 215 |
+| 其他署名预印本 | 4 | 170 | 45 | 219 |
+| 全部 | 4 | 170 | 45 | 219 |
 
 I · 主要结论须修正或补充条件
 
@@ -131,7 +131,9 @@ III · 标注、引文或排印问题
 | II | [UserToolBench: A User-Profile-Hidden Benchmark for Personalized Decision Making in Tool-Use LLMs](reports/R260810042.md)<br>2608.10042v1 | 表 12 的七个模型中，五个最常见的是顺序或依赖错误，两个最常见的是工具选错 | [PDF](papers/R260810042.pdf) · [核验](checks/R260810042.py) |
 | II | [KV-Pipe: On the Relation Between KV Sharing and Pipeline Parallel Efficiency in LLMs](reports/R260815943.md)<br>2608.15943v2 | 三组迭代耗时降幅使用了不一致的分母 | [PDF](papers/R260815943.pdf) · [核验](checks/R260815943.py) |
 | II | [OptiMAS: Automatically Optimize Multi-Agent System](reports/R260821918.md)<br>2608.21918v1 | WorkBench 上 Gemini3 的增益被少写了 5.7 个百分点 | [PDF](papers/R260821918.pdf) · [核验](checks/R260821918.py) |
+| II | [Adaptive Item-based Collaborative Structures via Noise Rescheduling in Diffusion for Generative Recommendation](reports/R260823400.md)<br>2608.23400v1 | MovieLens 的用户数和交互总数算不出所列平均值 | [PDF](papers/R260823400.pdf) · [核验](checks/R260823400.py) |
 | II | [SHIFT-LLM: Distribution Shift Correction in Depth-Pruned LLMs](reports/R260825068.md)<br>2608.25068v1 | 七项任务均值与表 4、表 12 不符，影响正文报告的微调增益 | [PDF](papers/R260825068.pdf) · [核验](checks/R260825068.py) |
+| II | [CG4AI: A Column Generation Framework for Training AI Models Under Constraints](reports/R260826375.md)<br>2608.26375v1 | 表 A2 有十行的活跃列数超过生成总数 | [PDF](papers/R260826375.pdf) · [核验](checks/R260826375.py) |
 | II | [RideSkill: A Hierarchical Algorithm for Generalized Ride Sharing with LLM-Driven Automatic Evolution](reports/R260902250.md)<br>2609.02250v2 | 长途目标下的乘车时间增量扣除绕行后还剩 0.29 分钟 | [PDF](papers/R260902250.pdf) · [核验](checks/R260902250.py) |
 | II | [EnvCraft: Synthesizing Executable Environments in Agentic RL for Claw-like Agent](reports/R260905576.md)<br>2609.05576v1 | 正文称每个基准独立评估 3 次，附录写每个模型 8 次 | [PDF](papers/R260905576.pdf) · [核验](checks/R260905576.py) |
 | II | [MV-STRIDE: Enabling MLLMs to Master Multi-View Spatial Reasoning via Hierarchical Capability Modeling](reports/R260907258.md)<br>2609.07258v1 | 第二阶段的预热比例在正文和附录相差一倍 | [PDF](papers/R260907258.pdf) · [核验](checks/R260907258.py) |
@@ -218,6 +220,8 @@ III · 标注、引文或排印问题
 | III | [ADAPT: Attention Dynamics Alignment with Preference Tuning for Faithful MLLMs](reports/R260631054.md)<br>2606.31054v1 | 五处附录引用在 v1 中找不到对应章节，图 5 还指向了另一处理阶段 | [PDF](papers/R260631054.pdf) · [核验](checks/R260631054.py) |
 | III | [EmbodimentSemantic: A Spatial Scene-Graph Dataset and Benchmark for Vision-Language Models on Embodied Manipulation Trajectories](reports/R260700020.md)<br>2607.00020v1 | 表 2 与表 7 给同一任务编号配了不同场景 | [PDF](papers/R260700020.pdf) · [核验](checks/R260700020.py) |
 | III | [DynActiveGS: Active Gaussian Splatting for Dynamic Scene Reconstruction](reports/R260801178.md)<br>2608.01178v2 | 第 5 页指向补充材料的算法号显示为两个问号 | [PDF](papers/R260801178.pdf) · [核验](checks/R260801178.py) |
+| III | [Hyper-ES: Effective Evolution Strategies for LLM Reasoning via Descent Direction Merging](reports/R260805541.md)<br>2608.05541v1 | 表 14 的两个 Qwen2.5 许可证名称与官方仓库不符 | [PDF](papers/R260805541.pdf) · [核验](checks/R260805541.py) |
+| III | [Magnitude-Direction Decoupling for Fast Video Generation with Flow Matching Models](reports/R260817695.md)<br>2608.17695v1 | 表 3 至表 7 互换了 SSIM 和 PSNR 的列名 | [PDF](papers/R260817695.pdf) · [核验](checks/R260817695.py) |
 | III | [Marigold V2: Revisiting Diffusion Transformers for Monocular Depth Estimation](reports/R260908084.md)<br>2609.08084v1 | 表 1 的四行结果在表注指定的 PPD 论文中找不到 | [PDF](papers/R260908084.pdf) · [核验](checks/R260908084.py) |
 | III | [PRQuant: Permutation Residual Quantization for Low-Overhead Inference](reports/R260922106.md)<br>2609.22106v2 | 式（1）把 X 用在上投影和门控投影之前，段首却将它定义为下投影输入 | [PDF](papers/R260922106.pdf) · [核验](checks/R260922106.py) |
 | III | [DimPO: Dimensionality Reduction for Attention using Preference Optimization](reports/R260932579.md)<br>2609.32579v1 | 表 4 的表题写 38%，行标写 40% | [PDF](papers/R260932579.pdf) · [核验](checks/R260932579.py) |
