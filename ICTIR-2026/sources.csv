@@ -1,0 +1,2 @@
+﻿ID,Tier,Title,Reviewed_file,Publication_DOI,DOI_on_page_1,Pages,SHA256,Affiliation,PDF_pages,Report
+S10,2,RAMP: Robust Ad Recommendation Under Limited Personalized-Feature Availability via Masking and Alignment Pathways,https://arxiv.org/pdf/2607.17473v1,https://doi.org/10.1145/3805713.3820399,True,12,08753577f8ec5b73065abedc586baba93e1bc4874c093afca54c48e3de568991,Roger Zhe Li · Huawei Ireland Research Center,"7,8",reports/S10.md
