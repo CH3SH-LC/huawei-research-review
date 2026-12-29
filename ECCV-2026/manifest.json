@@ -1,0 +1,1029 @@
+[
+ {
+  "id": "E002",
+  "uid": "H05EB4123BD447F",
+  "venue": "ECCV",
+  "title": "RiO-DETR: DETR for Real-time Oriented Object Detection",
+  "authors": "Zhangchi Hu; Yifan Zhao; Yansong Peng; Wenzhang Sun; Jie Chen; Peixi Wu; Xinghao Wang; Xiangchen Yin; Dongsheng Jiang; Hebei Li; Xiaoyan Sun",
+  "doi": "",
+  "record": "https://eccv.ecva.net/virtual/2026/poster/3395",
+  "publisher_pdf": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1266.pdf",
+  "source": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1266.pdf",
+  "obtained": "2026-12-26T15:32:32+00:00",
+  "sha256": "8488dc28731430d964f5b839fc43b3c88bcada250d57bc936eb75deac8491883",
+  "pages": 19,
+  "size": 7116950,
+  "tier": 2,
+  "review": "reports/E002.md",
+  "paper": "papers/E002.pdf",
+  "check": "checks/E002.py",
+  "clips": [
+   {
+    "file": "evidence/E002/01-p1.png",
+    "page": 1,
+    "box": [
+     104.0,
+     105.0,
+     509.0,
+     266.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E002/02-p9.png",
+    "page": 9,
+    "box": [
+     111.0,
+     375.0,
+     509.0,
+     449.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E002/03-p11.png",
+    "page": 11,
+    "box": [
+     100.0,
+     111.0,
+     512.0,
+     380.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ECCV 2026 PDF",
+    "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1266.pdf"
+   ],
+   [
+    "ECCV 2026 poster",
+    "https://eccv.ecva.net/virtual/2026/poster/3395"
+   ],
+   [
+    "DOTA Task 1 results",
+    "https://captain-whu.github.io/DOTA/results.html"
+   ],
+   [
+    "DOTA Task 1 evaluator",
+    "https://github.com/CAPTAIN-WHU/DOTA_devkit/blob/master/dota_evaluation_task1.py#L267-L291"
+   ]
+  ],
+  "zh": {
+   "heading": "表 1 两个基线的 AP50 与 15 类均值不符",
+   "aff": "首页 Xinghao Wang 和 Dongsheng Jiang 均标注单位 2，即 Huawei Technologies Co., Ltd.",
+   "where": "第 9 页 §4.2 的 DOTA 评测说明和第 11 页表 1 的 DOTA-1.0 单尺度结果。",
+   "finding": "LSKNet-S 和 YOLO26m-obb 的 AP50 分别列为 77.5 和 80.0。按 PL 至 HC 的 15 个类别等权计算，分别得到 77.7667 和 80.4267。",
+   "method": "论文指向 DOTA 官方评测。官方 Task 1 代码在 IoU 阈值 0.5 下对每类计算 AP，再按类别数求均值。每个分类值保留一位小数，均值误差至多 0.05，再给总分留出 0.05，两行差值 0.2667 和 0.4267 仍大于 0.10。",
+   "effect": "以 RiO-DETR-m 所列 80.9 为参照，若采用 YOLO26m-obb 的分类均值，领先幅度从 0.90 点缩至约 0.47 点，先后次序不变。",
+   "limits": "仅能确定按官方口径两行数据不相容。无法从表中判断总分、分类值或所对应的运行记录哪一项有误。"
+  },
+  "en": {
+   "heading": "Two AP50 entries in Table 1 disagree with the 15 class scores",
+   "aff": "Xinghao Wang and Dongsheng Jiang have affiliation 2, Huawei Technologies Co., Ltd., on page 1.",
+   "where": "Page 9, §4.2 on DOTA evaluation, and page 11, Table 1 on single-scale DOTA-1.0.",
+   "finding": "Table 1 reports 77.5 for LSKNet-S and 80.0 for YOLO26m-obb. The arithmetic means of PL through HC are 77.7667 and 80.4267.",
+   "method": "The paper cites the official evaluation server. The DOTA Task 1 evaluator computes AP per class at IoU 0.5 and divides the sum by the class count. Rounding each class to one decimal can move the mean by at most 0.05. Allowing another 0.05 for the aggregate still leaves both gaps, 0.2667 and 0.4267, above 0.10.",
+   "effect": "Holding the reported RiO-DETR-m score of 80.9 fixed, using the YOLO26m-obb class mean shrinks the lead from 0.90 to about 0.47 points. The ordering holds.",
+   "limits": "The two rows are inconsistent under the official protocol. The table cannot establish whether the aggregates, class scores or their association with particular runs need correction."
+  }
+ },
+ {
+  "id": "E006",
+  "uid": "H267377A362E478",
+  "venue": "ECCV",
+  "title": "BATQuant: Outlier-Resilient MXFP4 Quantization via Learnable Block-wise Optimization",
+  "authors": "Ji-Fu Li; Manyi Zhang; Xiaobo Xia; Han Bao; Haoli Bai; Zhenhua Dong; Xianzhi Yu",
+  "doi": "",
+  "record": "https://eccv.ecva.net/virtual/2026/poster/4636",
+  "publisher_pdf": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6793.pdf",
+  "source": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6793.pdf",
+  "obtained": "2026-12-26T15:42:15+00:00",
+  "sha256": "83baa3e176e6831bd1e642385de4f87606d202f44b5812df585e6f344d8f2f48",
+  "pages": 19,
+  "size": 5659674,
+  "tier": 2,
+  "review": "reports/E006.md",
+  "paper": "papers/E006.pdf",
+  "check": "checks/E006.py",
+  "clips": [
+   {
+    "file": "evidence/E006/01-p1.png",
+    "page": 1,
+    "box": [
+     101.0,
+     105.0,
+     512.0,
+     261.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E006/02-p11.png",
+    "page": 11,
+    "box": [
+     106.0,
+     111.0,
+     507.0,
+     516.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ECCV 2026 PDF",
+    "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6793.pdf"
+   ],
+   [
+    "ECCV 2026 poster",
+    "https://eccv.ecva.net/virtual/2026/poster/4636"
+   ]
+  ],
+  "zh": {
+   "heading": "表 3 有三行 Avg. 超出五项等权平均的舍入范围",
+   "aff": "首页 Ji-Fu Li 和 Manyi Zhang 等列单位 1 Huawei Technologies。",
+   "where": "第 11 页表 3 的 GSM8K、MATH-500、AIME24、AIME25、GPQA-D 和 Avg. 六列。",
+   "finding": "W4A8KV16 的 BRQ 列出 72.39，五项均值为 72.44。W4A8KV8 的 SpinQuant 列出 71.87，均值为 71.828。W4A8KV4 的 SmoothQuant 列出 63.39，均值为 64.39。",
+   "method": "排除右侧单列的 Recovery，逐行平均五项。33 行中其余 30 行差值均不超过两次舍入总容差 0.01。再看 W4A8KV4 组，用系数 0.428、0.175、0.142、0.457、−0.202 依次组合 RTN、SpinQuant、FlatQuant、GPTQ、BATQuant 的各列，再减去 SmoothQuant 对应列。五项差都小于 −0.38，但 Avg. 差为 +0.61418。每列舍入最多影响 0.01202，不能改变正负号。若六行都用一套非负权重加权平均，五个负差不可能合成正差。",
+   "effect": "最大差异在 SmoothQuant。若用五项等权均值，它与 BATQuant 所列 72.96 的差距从 9.57 点缩小至 8.57 点。",
+   "limits": "表中没有逐行说明其他权重。固定权重反证仅用于 W4A8KV4 这六行的整体一致性，不能单凭它找出错格。未推断原始成绩或 Recovery 的对错。"
+  },
+  "en": {
+   "heading": "Three averages in Table 3 fall outside the rounding range of the five-task means",
+   "aff": "Page 1 lists Ji-Fu Li, Manyi Zhang and others under affiliation 1, Huawei Technologies.",
+   "where": "Page 11, Table 3, from GSM8K through GPQA-D and Avg.",
+   "finding": "BRQ at W4A8KV16 reports 72.39 against a mean of 72.44. SpinQuant at W4A8KV8 reports 71.87 against 71.828. SmoothQuant at W4A8KV4 reports 63.39 against 64.39.",
+   "method": "Average the five scores, excluding the separate Recovery column. The other 30 of 33 rows agree within 0.01 for two rounding steps. For W4A8KV4, combine RTN, SpinQuant, FlatQuant, GPTQ and BATQuant using coefficients 0.428, 0.175, 0.142, 0.457 and −0.202, then subtract SmoothQuant in each column. All five differences are below −0.38, yet Avg. differs by +0.61418. Rounding can move each difference by at most 0.01202. A common nonnegative weighted mean across these six rows cannot turn five negative differences into a positive one.",
+   "effect": "Using the five-task mean for SmoothQuant would reduce its gap to the printed BATQuant result of 72.96 from 9.57 to 8.57 points.",
+   "limits": "The table gives no row-specific weighting rules. The shared-weight check concerns the six W4A8KV4 rows jointly and cannot locate a particular erroneous cell. This review does not assess underlying scores or Recovery."
+  }
+ },
+ {
+  "id": "E008",
+  "uid": "H446834EB18CFD3",
+  "venue": "ECCV",
+  "title": "EquiSteer: Cross-Attention Steering Towards a Fairer Text-Guided Image Generation",
+  "authors": "Tatiana Gaintseva; Akshit Achara; Gregory Slabaugh; Jiankang Deng; Ismail Elezi",
+  "doi": "",
+  "record": "https://eccv.ecva.net/virtual/2026/poster/4571",
+  "publisher_pdf": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6515.pdf",
+  "source": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6515.pdf",
+  "obtained": "2026-12-26T15:27:26+00:00",
+  "sha256": "30fd9b525af7eb2ecfb6ef00ff19d23b093087f56bf306648617937565e238d3",
+  "pages": 18,
+  "size": 10023330,
+  "tier": 2,
+  "review": "reports/E008.md",
+  "paper": "papers/E008.pdf",
+  "check": "checks/E008.py",
+  "clips": [
+   {
+    "file": "evidence/E008/01-p1.png",
+    "page": 1,
+    "box": [
+     100.0,
+     104.0,
+     507.0,
+     256.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E008/02-p11.png",
+    "page": 11,
+    "box": [
+     106.0,
+     111.0,
+     507.0,
+     242.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ECCV 2026 PDF",
+    "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6515.pdf"
+   ],
+   [
+    "ECCV 2026 poster",
+    "https://eccv.ecva.net/virtual/2026/poster/4571"
+   ]
+  ],
+  "zh": {
+   "heading": "表 1 中 TEI 的平均绝对偏差与八项职业比例不符",
+   "aff": "首页 Tatiana Gaintseva 和 Ismail Elezi 标注单位 2 Huawei Noah’s Ark, UK。",
+   "where": "会议 PDF 题名为 EquiSteer。见第 11 页表 1 的 TEI 列与表注。",
+   "finding": "表注将 Avg. Δ 定义为各职业比例与 0.5 的绝对差的平均值。TEI 列的八个比例对应均值 0.16275，表中写为 0.167。",
+   "method": "从 CEO 到 Nurse，按顺序取 0.389、0.334、0.408、0.164、0.451、0.421、0.492、0.039。绝对差之和为 1.302。每项允许 ±0.0005 后，均值落在 0.16225 至 0.16325，仍与 0.167 的舍入区间 0.1665 至 0.1675 分离。",
+   "effect": "TEI 与 FairDiff 的汇总值都印作 0.167。按 TEI 所列比例计算，它的偏差比 FairDiff 所列汇总值小，仍高于 EquiSteer 所列 0.051。",
+   "limits": "无法从表格区分是分项比例还是汇总值需要修订。结论只涉及此表的 TEI 统计。"
+  },
+  "en": {
+   "heading": "The TEI average deviation in Table 1 disagrees with the eight profession ratios",
+   "aff": "Page 1 gives Tatiana Gaintseva and Ismail Elezi affiliation 2, Huawei Noah’s Ark, UK.",
+   "where": "The conference PDF is titled EquiSteer. See the TEI column and caption of Table 1 on page 11.",
+   "finding": "The caption defines Avg. Δ as the mean absolute difference from 0.5 across professions. The eight TEI entries give 0.16275, compared with 0.167 in the table.",
+   "method": "From CEO through Nurse the entries are 0.389, 0.334, 0.408, 0.164, 0.451, 0.421, 0.492 and 0.039. Their absolute differences sum to 1.302. Allowing ±0.0005 per entry puts the mean between 0.16225 and 0.16325, outside the 0.1665 to 0.1675 interval for the reported value.",
+   "effect": "TEI and FairDiff both display 0.167. The mean from the TEI entries would be below the printed FairDiff value and still above EquiSteer at 0.051.",
+   "limits": "The table cannot identify which ratios or summary value need revision. The finding concerns the TEI statistic in this table only."
+  }
+ },
+ {
+  "id": "E009",
+  "uid": "H4976CF3AB890BB",
+  "venue": "ECCV",
+  "title": "Fourier Compressor: Frequency-Domain Visual Token Compression for Vision-Language Models",
+  "authors": "Huanyu Wang; Jushi Kai; Haoli Bai; Lu Hou; Bo Jiang; Ziwei He; Zhouhan Lin",
+  "doi": "",
+  "record": "https://eccv.ecva.net/virtual/2026/poster/3240",
+  "publisher_pdf": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/550.pdf",
+  "source": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/550.pdf",
+  "obtained": "2026-12-26T15:43:43+00:00",
+  "sha256": "8a5aac0f22e2028c21f4d37331b415e7b9c590526b35eacec9e35c318904515d",
+  "pages": 17,
+  "size": 8813030,
+  "tier": 2,
+  "review": "reports/E009.md",
+  "paper": "papers/E009.pdf",
+  "check": "checks/E009.py",
+  "clips": [
+   {
+    "file": "evidence/E009/01-p1.png",
+    "page": 1,
+    "box": [
+     102.0,
+     104.0,
+     512.0,
+     258.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E009/02-p4.png",
+    "page": 4,
+    "box": [
+     110.0,
+     302.0,
+     510.0,
+     570.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E009/03-p9.png",
+    "page": 9,
+    "box": [
+     110.0,
+     115.0,
+     510.0,
+     378.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ECCV 2026 PDF",
+    "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/550.pdf"
+   ],
+   [
+    "ECCV 2026 poster",
+    "https://eccv.ecva.net/virtual/2026/poster/3240"
+   ]
+  ],
+  "zh": {
+   "heading": "式（13）缺少式（2）按频率区分的归一化因子",
+   "aff": "首页 Haoli Bai、Lu Hou 标注单位 3，Noah’s Ark Lab, Huawei Technologies Ltd., China。",
+   "where": "第 4 页式（1）和（2）的 DCT 定义，第 9 页式（11）至（13）的 FFT 实现公式。",
+   "finding": "按定义，零频系数前的因子为 1/√N，其他频率为 √(2/N)。式（13）对 FFT 的实部与虚部作三角组合后就得到系数，没有体现这两档归一化。",
+   "method": "取 N=4，输入 (1,0,0,0)，式（11）重排后不变。无论 FFT 指数正负号如何，四个频点均为同一实数 c，其中 c 包含全局缩放。式（13）前两项是 c 和 c·cos(π/8)。式（1）和（2）则给出 1/2 和 cos(π/8)/√2。前一项要求 c=1/2，后一项要求 c=1/√2，无法同时满足。",
+   "effect": "直接按式（13）实现会改变零频与非零频系数的相对尺度。仅更换 FFT 的统一缩放约定不能恢复文中定义。",
+   "limits": "核对范围仅为印刷公式。实际实现可能另行归一化，不能据此判断程序或实验结果。"
+  },
+  "en": {
+   "heading": "Equation (13) omits the frequency-dependent normalization in Eq. (2)",
+   "aff": "Haoli Bai and Lu Hou list affiliation 3, Noah’s Ark Lab, Huawei Technologies Ltd., China, on page 1.",
+   "where": "Page 4, DCT definition in Eqs. (1) and (2), and page 9, FFT construction in Eqs. (11)–(13).",
+   "finding": "The definition uses 1/√N at zero frequency and √(2/N) elsewhere. Equation (13) ends with the trigonometric combination of the real and imaginary FFT components, without this distinction.",
+   "method": "Set N=4 and take (1,0,0,0). Equation (11) leaves it unchanged. For either Fourier sign, all four FFT coefficients have the same real value c, including any global scaling. Equation (13) gives c and c·cos(π/8) for the first two terms. Equations (1) and (2) give 1/2 and cos(π/8)/√2. The first requires c=1/2 and the second c=1/√2.",
+   "effect": "Implementing Eq. (13) literally changes the relative scales of the zero and nonzero frequencies. No single FFT normalization factor recovers the stated definition.",
+   "limits": "This comparison concerns the printed equations. An implementation might normalize separately. The calculation does not assess the software or empirical results."
+  }
+ },
+ {
+  "id": "E011",
+  "uid": "H4A05179B051153",
+  "venue": "ECCV",
+  "title": "GuideMe: Multi-Domain Task Guidance and Intervention in Streaming Video",
+  "authors": "Fang Liu; Jinpeng Chen; Ke Xu; Yuhao Liu; Huankang Guan; Xudong Lu; Yang Bo; Gerhard Hancke; Rui Liu; Rynson W.H. Lau",
+  "doi": "",
+  "record": "https://eccv.ecva.net/virtual/2026/poster/3337",
+  "publisher_pdf": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1015.pdf",
+  "source": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1015.pdf",
+  "obtained": "2026-12-26T15:24:51+00:00",
+  "sha256": "0c8c4d1ae2b1f84ff0309efd4afe86c5579c37d2979627f6b275c8560ac43e85",
+  "pages": 19,
+  "size": 4540228,
+  "tier": 2,
+  "review": "reports/E011.md",
+  "paper": "papers/E011.pdf",
+  "check": "checks/E011.py",
+  "clips": [
+   {
+    "file": "evidence/E011/01-p1.png",
+    "page": 1,
+    "box": [
+     104.0,
+     106.0,
+     508.0,
+     268.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E011/02-p10.png",
+    "page": 10,
+    "box": [
+     110.0,
+     282.0,
+     507.0,
+     472.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E011/03-p11.png",
+    "page": 11,
+    "box": [
+     103.0,
+     110.0,
+     512.0,
+     435.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ECCV 2026 PDF",
+    "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1015.pdf"
+   ],
+   [
+    "ECCV 2026 poster",
+    "https://eccv.ecva.net/virtual/2026/poster/3337"
+   ]
+  ],
+  "zh": {
+   "heading": "表 2 的 Doubao-Seed-1.8 四类响应合计仅 93.9%",
+   "aff": "首页 Jinpeng Chen、Huankang Guan、Yang Bo 等标注单位 2 Huawei Research。",
+   "where": "第 10 页响应分类和 Score 定义，第 11 页表 2 的 Response Behavior 栏。",
+   "finding": "论文将每次预测归入四个互斥结果之一。Doubao-Seed-1.8 的 CS、NR、FA、PC 分别为 8.8%、6.1%、34.8%、44.2%，合计 93.9%，距 100% 差 6.1 个百分点。",
+   "method": "四项各允许 0.05 个百分点的舍入误差，合计最高 94.1%。同表另 12 行合计在 99.9% 至 100.1% 之间。Score 是对四类结果另行计分的平均值，不能当作第五类补入。",
+   "effect": "无法用该行完整还原模型的响应分布，涉及漏答和误报等行为的分项比较需要核对原始计数。",
+   "limits": "差额与 NR 的数值相同并不足以定位错误。未据此修正任一分项，也不推断综合得分或排名是否有误。"
+  },
+  "en": {
+   "heading": "The four Doubao-Seed-1.8 outcomes in Table 2 sum to 93.9%",
+   "aff": "Page 1 lists Jinpeng Chen, Huankang Guan, Yang Bo and others under affiliation 2, Huawei Research.",
+   "where": "Response categories and Score definition on page 10, and Response Behavior in Table 2 on page 11.",
+   "finding": "Each prediction belongs to one of four mutually exclusive categories. The Doubao-Seed-1.8 row reports CS 8.8%, NR 6.1%, FA 34.8% and PC 44.2%, totaling 93.9%. The shortfall is 6.1 percentage points.",
+   "method": "Even adding 0.05 points per entry for rounding gives at most 94.1%. The other 12 rows total 99.9% to 100.1%. Score averages points assigned to the four outcomes and cannot supply a fifth category.",
+   "effect": "The row cannot reconstruct the full response distribution. Comparisons of missed responses, false alarms and other outcomes require checking the counts.",
+   "limits": "The shortfall happens to equal NR. This coincidence cannot identify the erroneous cell or establish any error in the aggregate score or ranking."
+  }
+ },
+ {
+  "id": "E017",
+  "uid": "H700779A8FA98EF",
+  "venue": "ECCV",
+  "title": "Unlocking Complex Image Editing via Natively Interleaved Visual Textual CoT with Deep Confidence Reasoning",
+  "authors": "Zhentao Zou; Zhengrong Yue; Kunpeng Du; Binglei Bao; Hanting Li; Haizhen Xie; Guozheng Xu; Yue Zhou; Jie Hu; Xue Jiang; Xinghao Chen",
+  "doi": "",
+  "record": "https://eccv.ecva.net/virtual/2026/poster/5162",
+  "publisher_pdf": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9141.pdf",
+  "source": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9141.pdf",
+  "obtained": "2026-12-26T15:30:13+00:00",
+  "sha256": "a0da48c66bc7d7d8da11ae8ea5c5d016e463fba320c71986a0ccd9e68568ffce",
+  "pages": 19,
+  "size": 31416293,
+  "tier": 2,
+  "review": "reports/E017.md",
+  "paper": "papers/E017.pdf",
+  "check": "checks/E017.py",
+  "clips": [
+   {
+    "file": "evidence/E017/01-p1.png",
+    "page": 1,
+    "box": [
+     19.0,
+     24.0,
+     395.0,
+     192.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E017/02-p11.png",
+    "page": 11,
+    "box": [
+     208.0,
+     193.0,
+     396.0,
+     359.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E017/03-p11.png",
+    "page": 11,
+    "box": [
+     18.0,
+     431.0,
+     395.0,
+     502.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ECCV 2026 PDF",
+    "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9141.pdf"
+   ],
+   [
+    "ECCV 2026 poster",
+    "https://eccv.ecva.net/virtual/2026/poster/5162"
+   ]
+  ],
+  "zh": {
+   "heading": "图 5 的横轴是耗时，正文却按输出词元数解读",
+   "aff": "首页 Zhentao Zou、Kunpeng Du、Xinghao Chen 等标注单位 2 Huawei Technologies。",
+   "where": "第 11 页 MagicBrush 图 5、图注及同页引用该图的正文。",
+   "finding": "图注称横向比较输出词元成本。正文进一步把图中趋势解释成文本和视觉输出词元总数增加带来的性能改善。图内标题和横轴显示的量是平均每个样本耗时，单位为秒。",
+   "method": "对照图内 Average seconds per Sample 和图下说明，横轴为 30.16、36.87、53.63、79.69 秒，对应 L1 为 0.074、0.067、0.058、0.049。图中未给出四组输出词元数或耗时到词元数的换算。",
+   "effect": "图中可以直接读出四组耗时及 L1 的关系，无法据此量化正文所称的词元增量。不同配置的生成速率可能不同。",
+   "limits": "耗时可能与输出长度相关。本项只核对该图展示的量和正文对它的解释，未判断实际词元数的变化方向。"
+  },
+  "en": {
+   "heading": "Figure 5 plots time while the text interprets the axis as output token count",
+   "aff": "Page 1 lists Zhentao Zou, Kunpeng Du, Xinghao Chen and others under affiliation 2, Huawei Technologies.",
+   "where": "Page 11, MagicBrush Figure 5, its caption and the paragraph citing it.",
+   "finding": "The caption describes output token cost. The paragraph explicitly attributes the trend to increasing the combined count of textual and visual output tokens. The internal title and axis measure average time per sample in seconds.",
+   "method": "Read the axis marked Average seconds per Sample. The four times are 30.16, 36.87, 53.63 and 79.69 seconds for L1 scores of 0.074, 0.067, 0.058 and 0.049. The figure provides neither token counts nor a conversion from time.",
+   "effect": "The plot shows how L1 varies with runtime across the four settings. It cannot quantify the claimed increment in tokens, since generation rates can differ across configurations.",
+   "limits": "Time may correlate with output length. This check concerns what the plot measures and how the text uses it. It does not determine the direction of any actual token-count change."
+  }
+ },
+ {
+  "id": "E025",
+  "uid": "H960DD4FF2FCF7F",
+  "venue": "ECCV",
+  "title": "RUTaL: Residual Upcycling with Task Ladder for Efficient Multi-Task Learning",
+  "authors": "Haiming Yao; Wei Luo; Qiyu Chen; Jianxing Liao; Wei You",
+  "doi": "",
+  "record": "https://eccv.ecva.net/virtual/2026/poster/4754",
+  "publisher_pdf": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7322.pdf",
+  "source": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7322.pdf",
+  "obtained": "2026-12-26T15:23:10+00:00",
+  "sha256": "a9ba3ec8713e64d28db52d115060701dd51716874ce7fd5b752d7faa0b820727",
+  "pages": 20,
+  "size": 11274930,
+  "tier": 2,
+  "review": "reports/E025.md",
+  "paper": "papers/E025.pdf",
+  "check": "checks/E025.py",
+  "clips": [
+   {
+    "file": "evidence/E025/01-p1.png",
+    "page": 1,
+    "box": [
+     101.0,
+     103.0,
+     510.0,
+     244.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E025/02-p9.png",
+    "page": 9,
+    "box": [
+     112.0,
+     525.0,
+     508.0,
+     624.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E025/03-p11.png",
+    "page": 11,
+    "box": [
+     110.0,
+     112.0,
+     510.0,
+     432.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E025/04-p13.png",
+    "page": 13,
+    "box": [
+     111.0,
+     111.0,
+     508.0,
+     211.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E025/05-p13.png",
+    "page": 13,
+    "box": [
+     109.0,
+     382.0,
+     510.0,
+     441.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ECCV 2026 PDF",
+    "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7322.pdf"
+   ],
+   [
+    "ECCV 2026 poster",
+    "https://eccv.ecva.net/virtual/2026/poster/4754"
+   ],
+   [
+    "[45] Maninis et al., Eq. (4)",
+    "https://openaccess.thecvf.com/content_CVPR_2019/papers/Maninis_Attentive_Single-Tasking_of_Multiple_Tasks_CVPR_2019_paper.pdf"
+   ]
+  ],
+  "zh": {
+   "heading": "表 1 的多任务全量微调增益与四项成绩不符",
+   "aff": "首页 Haiming Yao、Wei Luo、Qiyu Chen 等列单位 2 Advanced Computing and Storage Lab, Huawei Technologies Co. Ltd, China。",
+   "where": "第 9 页 §4.1 指定 Swin-Tiny 单任务全量微调为基线，并引用文献 [45]。见第 11 页表 1，另见第 13 页表 7(a) 与下方说明。",
+   "finding": "表 1 的 Multi-task full fine-tuning 报告 Δm 为 +2.23%。依所引定义，四项合成约为 +2.445%。另有一处较小的文字差异，表 7(a) 对 64 个专家列出 +8.07%，同页介绍该配置时写成 +8.04%。",
+   "method": "按 [45] 式（4），将 67.56、60.24、65.21、16.64 与基线 67.21、61.93、62.35、17.97 逐项相比，计算相对变化。前三项越高越好，最后的 RMSE 反号后取四项均值。八个数各容许 ±0.005，增益仍约在 2.420% 至 2.470%，与表列 2.23% 的舍入范围不相交。",
+   "effect": "同表 Polyhistor 复算约为 2.343%，与所列 2.34% 相符。按分项计算，多任务全量微调排在它之前，与表列两者的次序相反。RUTaL 所列 7.79% 仍较高。",
+   "limits": "不能仅据表格判断分项和汇总值哪个需要更正。表 7(a) 的 0.03 个百分点差异不改变增加专家后收益有限的解释。"
+  },
+  "en": {
+   "heading": "The multi-task full fine-tuning gain in Table 1 disagrees with the four task scores",
+   "aff": "Page 1 assigns Haiming Yao, Wei Luo, Qiyu Chen and others to affiliation 2, Advanced Computing and Storage Lab, Huawei Technologies Co. Ltd, China.",
+   "where": "Page 9, §4.1 cites [45] and sets the Swin-Tiny single-task full fine-tuning baseline. See Table 1 on page 11 and Table 7(a) with its discussion on page 13.",
+   "finding": "Multi-task full fine-tuning has a reported Δm of +2.23%. The cited definition gives about +2.445%. Separately, the 64-expert setting has +8.07% in Table 7(a) and +8.04% in the accompanying text.",
+   "method": "Using Eq. (4) of [45], compare 67.56, 60.24, 65.21 and 16.64 with 67.21, 61.93, 62.35 and 17.97. Average the four relative changes, reversing the last sign because lower RMSE is better. Allowing ±0.005 on each input gives roughly 2.420% to 2.470%, disjoint from the rounding interval for 2.23%.",
+   "effect": "Polyhistor gives about 2.343%, consistent with the reported 2.34%. The component scores put multi-task full fine-tuning above Polyhistor, reversing their printed order. RUTaL remains higher at a reported 7.79%.",
+   "limits": "The table cannot identify whether component scores or summaries need correction. The separate 0.03-point discrepancy in Table 7(a) does not change the diminishing-returns interpretation."
+  }
+ },
+ {
+  "id": "E028",
+  "uid": "H9B457870E05BE7",
+  "venue": "ECCV",
+  "title": "DARL: Efficient Document-to-Markup Generation via Look-Ahead Diffusion Trajectory Sampling",
+  "authors": "Wentao Yang; Yongxin Shi; Rui Tang; Peirong Zhang; Shihang Wu; Huiguo He; Zheng Huang; Dezhi Peng; Minghui Liao; Lianwen Jin",
+  "doi": "",
+  "record": "https://eccv.ecva.net/virtual/2026/poster/5755",
+  "publisher_pdf": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/12800.pdf",
+  "source": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/12800.pdf",
+  "obtained": "2026-12-26T15:37:28+00:00",
+  "sha256": "a61627fad76010bd1a26b040a6f26b0dcf286d7619d81e7afbf0505e3bceb715",
+  "pages": 19,
+  "size": 4690632,
+  "tier": 2,
+  "review": "reports/E028.md",
+  "paper": "papers/E028.pdf",
+  "check": "checks/E028.py",
+  "clips": [
+   {
+    "file": "evidence/E028/01-p1.png",
+    "page": 1,
+    "box": [
+     99.0,
+     101.0,
+     516.0,
+     297.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E028/02-p11.png",
+    "page": 11,
+    "box": [
+     100.0,
+     290.0,
+     512.0,
+     448.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E028/03-p12.png",
+    "page": 12,
+    "box": [
+     110.0,
+     306.0,
+     509.0,
+     383.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ECCV 2026 PDF",
+    "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/12800.pdf"
+   ],
+   [
+    "ECCV 2026 poster",
+    "https://eccv.ecva.net/virtual/2026/poster/5755"
+   ]
+  ],
+  "zh": {
+   "heading": "表 2 的八项分类中，DARL 仅三项高于正文选用的自回归基线",
+   "aff": "首页 Zheng Huang、Dezhi Peng、Minghui Liao 列单位 3 Huawei Technologies Ltd., Shenzhen, China。",
+   "where": "第 11 页表 2 及表注，第 12 页 olmOCR-Bench 结果段。",
+   "finding": "表注称 DARL 在多数类别上优于自回归基线和其他并行解码方法。正文以总分 78.9 的原始 dots.ocr (AR) 为对照。与该行相比，DARL 有三项更高、一项相同、四项更低。",
+   "method": "将 Base 至 Long Tiny Text 八列逐一相减，差值为 −1.1、−2.6、+7.0、−0.7、+20.9、+3.3、0、−4.5。即使多栏排版同为 82.9 是舍入掩盖的胜出，也至多四项。若改用加星号的微调基线，仍只有四项更高。",
+   "effect": "DARL 的总分 81.7 高于原始基线的 78.9，其中 Old Scans 增加 20.9 点。总分优势没有覆盖过半类别，正文强调的多栏排版在原始对照下未显示提升。",
+   "limits": "只核对所列点估计。平均耗时 28.65 秒与 12.61 秒支持约 2.27 倍加速，此项不涉及统计显著性或其他数据集。"
+  },
+  "en": {
+   "heading": "DARL leads the cited autoregressive baseline in three of eight Table 2 categories",
+   "aff": "Page 1 lists Zheng Huang, Dezhi Peng and Minghui Liao under affiliation 3, Huawei Technologies Ltd., Shenzhen, China.",
+   "where": "Table 2 and caption on page 11, and the olmOCR-Bench paragraph on page 12.",
+   "finding": "The caption claims that DARL beats the autoregressive baseline and other parallel methods across most categories. The text uses the original dots.ocr (AR) with an overall score of 78.9. DARL scores higher in three categories, ties one and scores lower in four.",
+   "method": "Subtract the original baseline from DARL across Base through Long Tiny Text. The differences are −1.1, −2.6, +7.0, −0.7, +20.9, +3.3, 0 and −4.5. Even if the 82.9 tie on Multi Column masks a win, the count reaches only four. The starred fine-tuned baseline also gives four wins.",
+   "effect": "The overall score rises from 78.9 to 81.7, including a 20.9-point gain on Old Scans. The gains do not span a majority of categories. The highlighted Multi Column comparison shows no visible increase over the original baseline.",
+   "limits": "Only printed point estimates are compared. The times of 28.65 and 12.61 seconds support the 2.27× speedup. This does not assess significance or other datasets."
+  }
+ },
+ {
+  "id": "E035",
+  "uid": "HC3442A83EAB865",
+  "venue": "ECCV",
+  "title": "Stabilizing Ultra-Low-Bit Quantization of Multimodal LLMs via Global Bit Allocation",
+  "authors": "Guilin Li; Yuexiao Ma; Yue Zhang; Xinxiong Wu; Jiaqi Zhou; Qingheng Zhang; Yan Zhang; Fei Chao; Xiawu Zheng; Rongrong Ji",
+  "doi": "",
+  "record": "https://eccv.ecva.net/virtual/2026/poster/5767",
+  "publisher_pdf": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/12861.pdf",
+  "source": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/12861.pdf",
+  "obtained": "2026-12-26T15:24:18+00:00",
+  "sha256": "3755d3ec94bd1991b18fdceec6262829d8cf1728adc9ebd788166c81d89868ee",
+  "pages": 17,
+  "size": 5429974,
+  "tier": 2,
+  "review": "reports/E035.md",
+  "paper": "papers/E035.pdf",
+  "check": "checks/E035.py",
+  "clips": [
+   {
+    "file": "evidence/E035/01-p1.png",
+    "page": 1,
+    "box": [
+     96.0,
+     103.0,
+     511.0,
+     249.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E035/02-p12.png",
+    "page": 12,
+    "box": [
+     104.0,
+     109.0,
+     512.0,
+     251.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E035/03-p13.png",
+    "page": 13,
+    "box": [
+     107.0,
+     109.0,
+     511.0,
+     208.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E035/04-p14.png",
+    "page": 14,
+    "box": [
+     104.0,
+     222.0,
+     513.0,
+     394.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ECCV 2026 PDF",
+    "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/12861.pdf"
+   ],
+   [
+    "ECCV 2026 poster",
+    "https://eccv.ecva.net/virtual/2026/poster/5767"
+   ]
+  ],
+  "zh": {
+   "heading": "表 3 的均分颠倒两项基线的次序，影响所报 15.5 的增益",
+   "aff": "首页 Jiaqi Zhou 和 Qingheng Zhang 标注单位 2 Huawei Technologies Ltd., Nanjing, China。",
+   "where": "第 12 页表 2 的 AVG 定义，第 13 页表 3 的 2 位量化消融和第 14 页对应说明。",
+   "finding": "表 3 将 GPTQ 和 FlatQuant 的 AVG 分别列为 53.5 和 51.1。六项均值为 55.235 和 55.9733。第 14 页称 FlatQuant 平均略优于 GPTQ，与分项均值吻合，和所列 AVG 的次序相反。",
+   "method": "即使两行共享一套非负权重也无法得到这两个 AVG。对每项算两倍 FlatQuant 减 GPTQ，最小为 50.07，但对 AVG 同算只得 48.7。允许原数各有 0.1 的误差以覆盖一位小数截断，分项下限 49.77 仍高于汇总上限 49.0。",
+   "effect": "表注提到的 15.5 正好等于所列 GloBitQ 与 FlatQuant 的分差 66.6−51.1。三行都按六项等权计算，GloBitQ 均值 66.6633，比 FlatQuant 高 10.69 点，比 GPTQ 高约 11.43 点，仍然领先。",
+   "limits": "此处报告分数差。未假定表注的百分号代表相对变化。第 14 页提到 GPTQ 重新实验，因此只比较表 3 内的数据，不把其他表的不同配置视为错误。"
+  },
+  "en": {
+   "heading": "Table 3 reverses the two baseline averages and affects the claimed 15.5 gain",
+   "aff": "Page 1 gives Jiaqi Zhou and Qingheng Zhang affiliation 2, Huawei Technologies Ltd., Nanjing, China.",
+   "where": "Table 2 on page 12 defines AVG. See Table 3 on page 13 and the two-bit ablation discussion on page 14.",
+   "finding": "The GPTQ and FlatQuant averages are printed as 53.5 and 51.1. The six scores average 55.235 and 55.9733. The statement on page 14 that FlatQuant does slightly better agrees with the components and contradicts the printed AVG order.",
+   "method": "Even common nonnegative weights cannot yield both reported averages. Twice FlatQuant minus GPTQ is at least 50.07 across tasks, but only 48.7 for AVG. Allowing 0.1 per entry to cover truncation to one decimal leaves a lower bound of 49.77 for tasks and an upper bound of 49.0 for AVG.",
+   "effect": "The caption’s 15.5 matches the displayed GloBitQ minus FlatQuant gap of 66.6−51.1. Averaging all three rows equally across tasks gives GloBitQ 66.6633, ahead of FlatQuant by 10.69 points and GPTQ by about 11.43. GloBitQ still leads.",
+   "limits": "The comparison uses score differences and leaves the meaning of the caption’s percent sign open. Page 14 describes a GPTQ rerun, so only Table 3 values enter this check."
+  }
+ },
+ {
+  "id": "E036",
+  "uid": "HC71F9ABE67F5CD",
+  "venue": "ECCV",
+  "title": "TRINITY: A Multi-Perspective Benchmark for Personal-Style Video Highlight Detection",
+  "authors": "Qianqian Chen; Hyun Bin Kim; Denzel Elden Wijaya; Yang Yi; Bo Liu; Yangkai Ding",
+  "doi": "",
+  "record": "https://eccv.ecva.net/virtual/2026/poster/5563",
+  "publisher_pdf": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/11419.pdf",
+  "source": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/11419.pdf",
+  "obtained": "2026-12-26T15:33:32+00:00",
+  "sha256": "305f44f74480366b00698a2c97f970c9e09ad1234a76ac8243bfe445421d6130",
+  "pages": 18,
+  "size": 4142058,
+  "tier": 2,
+  "review": "reports/E036.md",
+  "paper": "papers/E036.pdf",
+  "check": "checks/E036.py",
+  "clips": [
+   {
+    "file": "evidence/E036/01-p1.png",
+    "page": 1,
+    "box": [
+     101.0,
+     106.0,
+     508.0,
+     224.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E036/02-p13.png",
+    "page": 13,
+    "box": [
+     101.0,
+     109.0,
+     511.0,
+     327.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E036/03-p13.png",
+    "page": 13,
+    "box": [
+     108.0,
+     473.0,
+     510.0,
+     596.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ECCV 2026 PDF",
+    "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/11419.pdf"
+   ],
+   [
+    "ECCV 2026 poster",
+    "https://eccv.ecva.net/virtual/2026/poster/5563"
+   ]
+  ],
+  "zh": {
+   "heading": "表 5 的 D2 平均值与三个视角的分数不符",
+   "aff": "首页 Qianqian Chen、Hyun Bin Kim 等六名作者下方列出的单位为 Huawei Technologies Co., Ltd.",
+   "where": "第 13 页表 5 的 D1、D2、D3 三行及本页数据集消融说明。",
+   "finding": "D2 使用事件和自然场景数据训练。在截取比例 15% 下，Event、Nature、Emotion 的 39.98、57.89、45.98 平均为 47.95，表列 48.25。在 50% 下，68.70、67.71、61.06 平均约为 65.82，表列 64.32。",
+   "method": "D1 和 D3 的两列均值与等权复算相符。也可检验三行能否共用其他非负权重。在 50% 下逐列算 D2 + 2×D3 − D1，三个视角为 137.37、138.23、137.94，而 Avg. 仅 136.35。每个组合的舍入误差最多 0.02，平均值仍低于所有分项。脚本也给出 15% 下的同类检验。",
+   "effect": "按三个视角等权计算，50% 下从 D2 到 D3 加入情绪数据后的增幅约为 3.65 点，表列差值为 5.16 点。15% 下增幅约为 7.76 点，表列差值为 7.46 点。两者方向不变。",
+   "limits": "仅能确认分项和平均值不能同时按同一套视角权重成立。没有原始评估记录，不能据此指定应改哪个单元格。"
+  },
+  "en": {
+   "heading": "The D2 averages in Table 5 disagree with the three perspective scores",
+   "aff": "Page 1 lists Huawei Technologies Co., Ltd. under the six authors, including Qianqian Chen and Hyun Bin Kim.",
+   "where": "Page 13, Table 5 rows D1–D3 and the accompanying dataset ablation.",
+   "finding": "D2 trains on Event and Nature. At 15%, the Event, Nature and Emotion scores of 39.98, 57.89 and 45.98 average 47.95 against a reported 48.25. At 50%, the scores of 68.70, 67.71 and 61.06 average about 65.82 against 64.32.",
+   "method": "The D1 and D3 means agree at both cutoffs. To check other common nonnegative weights at 50%, compute D2 + 2×D3 − D1 by column. The three perspectives give 137.37, 138.23 and 137.94, while Avg. gives 136.35. Rounding moves each combination by at most 0.02, leaving the aggregate below every component. The script includes a corresponding check at 15%.",
+   "effect": "Using equal weights, adding Emotion from D2 to D3 raises the 50% result by about 3.65 points versus 5.16 printed. At 15% the increase is about 7.76 versus 7.46 points. Both directions hold.",
+   "limits": "The components and averages cannot all follow common perspective weights. Without evaluation records this does not identify which cells need revision."
+  }
+ },
+ {
+  "id": "E004",
+  "uid": "H0C18122FAFF243",
+  "venue": "ECCV",
+  "title": "Control-DINO: Feature Space Conditioning for Controllable Image-to-Video Diffusion",
+  "authors": "Edoardo A. Dominici; Thomas Deixelberger; Konstantinos Vardis; Markus Steinberger",
+  "doi": "",
+  "record": "https://eccv.ecva.net/virtual/2026/poster/4902",
+  "publisher_pdf": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7924.pdf",
+  "source": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7924.pdf",
+  "obtained": "2026-12-26T15:21:35+00:00",
+  "sha256": "3b097655de75eaceb139bd97609ee80f815824fc24fe41fb30f14f868e13f1f8",
+  "pages": 19,
+  "size": 26686605,
+  "tier": 3,
+  "review": "reports/E004.md",
+  "paper": "papers/E004.pdf",
+  "check": "checks/E004.py",
+  "clips": [
+   {
+    "file": "evidence/E004/01-p1.png",
+    "page": 1,
+    "box": [
+     101.0,
+     105.0,
+     509.0,
+     249.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E004/02-p15.png",
+    "page": 15,
+    "box": [
+     110.0,
+     309.0,
+     508.0,
+     386.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E004/03-p9.png",
+    "page": 9,
+    "box": [
+     111.0,
+     468.0,
+     509.0,
+     600.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ECCV 2026 PDF",
+    "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7924.pdf"
+   ],
+   [
+    "ECCV 2026 poster",
+    "https://eccv.ecva.net/virtual/2026/poster/4902"
+   ]
+  ],
+  "zh": {
+   "heading": "讨论段指向表 3，但表中没有分指导强度的结果",
+   "aff": "首页 Edoardo A. Dominici 等标注单位 1 Huawei, Switzerland，Thomas Deixelberger 等标注单位 2 Huawei, Austria。",
+   "where": "第 15 页讨论段及第 9 页表 3。",
+   "finding": "讨论段说明为公平比较固定了指导强度，又称表 3 展示不同强度下的控制与多样性关系。表中只有 Wan 2.2 Depth、Wan 2.2 Canny 和 Control-DINO 三种方法，每种一行。",
+   "method": "按表题和表头核对变化因素。表题讨论随机种子，列为重建及视频质量指标，未标出各档指导强度。前一张表的 8 和 16 是采帧步长。",
+   "effect": "读者能比较三种控制方法，无法据表 3 追踪同一方法随指导强度的变化。",
+   "limits": "仅限表格指引。不能据此判断是否另做过强度实验，也不质疑已列数值。"
+  },
+  "en": {
+   "heading": "Table 3 does not show the guidance-scale comparison cited in the discussion",
+   "aff": "Page 1 assigns Edoardo A. Dominici to Huawei, Switzerland (1), and Thomas Deixelberger to Huawei, Austria (2), among others.",
+   "where": "Discussion on page 15 and Table 3 on page 9.",
+   "finding": "After stating that guidance is fixed for fairness, the discussion directs readers to Table 3 for control versus diversity across scales. It lists one row each for Wan 2.2 Depth, Wan 2.2 Canny and Control-DINO.",
+   "method": "Read the caption and headers. The caption describes variation across seeds. The columns report reconstruction and video quality, with no guidance-scale levels. The 8 and 16 in the preceding table are frame strides.",
+   "effect": "Readers can compare control methods but cannot follow a given method across guidance scales in this table.",
+   "limits": "This concerns the table reference only. It does not establish whether a separate sweep was run or challenge the values shown."
+  }
+ }
+]

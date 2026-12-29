@@ -1,0 +1,34 @@
+# ECCV 2026 · Review of Huawei-affiliated papers
+
+[中文索引](README.md)　·　[Repository](../README.md)　·　[Verification](VERIFY.md)　·　[Bilingual data](confirmed.csv)　·　[Sources and hashes](sources.csv)
+
+This release contains **11 papers**. Each lists a Huawei affiliation in the byline and has at least one issue verifiable from the supplied evidence. Each paper counts once at its highest supported tier.
+
+The findings concern specific published statements. They do not establish intent or misconduct. Screening continues. The included count cannot estimate a venue-wide or institution-wide issue rate.
+
+| Tier | Papers |
+|---|---:|
+| I · A main claim needs revision or qualification | 0 |
+| II · Local substantive issue | 10 |
+| III · Label, citation or typographical issue | 1 |
+
+## II · Local substantive issue
+
+| ID | Paper and review | Verified finding | Files |
+|---|---|---|---|
+| E002 | [RiO-DETR: DETR for Real-time Oriented Object Detection](reports/E002.md) | Two AP50 entries in Table 1 disagree with the 15 class scores | [PDF](papers/E002.pdf) · [Code](checks/E002.py) |
+| E006 | [BATQuant: Outlier-Resilient MXFP4 Quantization via Learnable Block-wise Optimization](reports/E006.md) | Three averages in Table 3 fall outside the rounding range of the five-task means | [PDF](papers/E006.pdf) · [Code](checks/E006.py) |
+| E008 | [EquiSteer: Cross-Attention Steering Towards a Fairer Text-Guided Image Generation](reports/E008.md) | The TEI average deviation in Table 1 disagrees with the eight profession ratios | [PDF](papers/E008.pdf) · [Code](checks/E008.py) |
+| E009 | [Fourier Compressor: Frequency-Domain Visual Token Compression for Vision-Language Models](reports/E009.md) | Equation (13) omits the frequency-dependent normalization in Eq. (2) | [PDF](papers/E009.pdf) · [Code](checks/E009.py) |
+| E011 | [GuideMe: Multi-Domain Task Guidance and Intervention in Streaming Video](reports/E011.md) | The four Doubao-Seed-1.8 outcomes in Table 2 sum to 93.9% | [PDF](papers/E011.pdf) · [Code](checks/E011.py) |
+| E017 | [Unlocking Complex Image Editing via Natively Interleaved Visual Textual CoT with Deep Confidence Reasoning](reports/E017.md) | Figure 5 plots time while the text interprets the axis as output token count | [PDF](papers/E017.pdf) · [Code](checks/E017.py) |
+| E025 | [RUTaL: Residual Upcycling with Task Ladder for Efficient Multi-Task Learning](reports/E025.md) | The multi-task full fine-tuning gain in Table 1 disagrees with the four task scores | [PDF](papers/E025.pdf) · [Code](checks/E025.py) |
+| E028 | [DARL: Efficient Document-to-Markup Generation via Look-Ahead Diffusion Trajectory Sampling](reports/E028.md) | DARL leads the cited autoregressive baseline in three of eight Table 2 categories | [PDF](papers/E028.pdf) · [Code](checks/E028.py) |
+| E035 | [Stabilizing Ultra-Low-Bit Quantization of Multimodal LLMs via Global Bit Allocation](reports/E035.md) | Table 3 reverses the two baseline averages and affects the claimed 15.5 gain | [PDF](papers/E035.pdf) · [Code](checks/E035.py) |
+| E036 | [TRINITY: A Multi-Perspective Benchmark for Personal-Style Video Highlight Detection](reports/E036.md) | The D2 averages in Table 5 disagree with the three perspective scores | [PDF](papers/E036.pdf) · [Code](checks/E036.py) |
+
+## III · Label, citation or typographical issue
+
+| ID | Paper and review | Verified finding | Files |
+|---|---|---|---|
+| E004 | [Control-DINO: Feature Space Conditioning for Controllable Image-to-Video Diffusion](reports/E004.md) | Table 3 does not show the guidance-scale comparison cited in the discussion | [PDF](papers/E004.pdf) · [Code](checks/E004.py) |
