@@ -118,12 +118,14 @@ No repository-wide license is granted for third-party papers, excerpts or source
 
 ## 另存版本与在线优先 / Separate manuscripts and online-first papers
 
-另有 8 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。
+另有 14 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。
 
-The 8 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately.
+The 14 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately.
 
 [逐篇目录 / Individual reviews](2026-versions.md)　·　[CSV](2026-versions.csv)
 
 SIGIR 2026 · 7　[中文](SIGIR-2026/README.md) · [English](SIGIR-2026/index.en.md)
 
 ICTIR 2026 · 1　[中文](ICTIR-2026/README.md) · [English](ICTIR-2026/index.en.md)
+
+WWW 2026 · 6　[中文](WWW-2026/README.md) · [English](WWW-2026/index.en.md)
