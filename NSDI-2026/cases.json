@@ -1,0 +1,246 @@
+[
+ {
+  "id": "SSDO",
+  "tier": 2,
+  "title": "A Fast Solver-Free Algorithm for Traffic Engineering in Large-Scale Data Center Network",
+  "authors": "Yingming Mao, Xi'an Jiaotong University and Shanghai Innovation Institute; Qiaozhu Zhai, Xi'an Jiaotong University; Ximeng Liu, Shanghai Jiao Tong University; Zhen Yao and Xia Zhu, Huawei; Yuzhou Zhou, Xi'an Jiaotong University",
+  "issue": "NSDI 2026",
+  "url": "https://www.usenix.org/conference/nsdi26/presentation/mao",
+  "source": "https://www.usenix.org/system/files/nsdi26-mao.pdf",
+  "sha256": "2e15ea55c21e72508177d758dffef047c49bf23e88297cb1c80a374dbdcc679a",
+  "pages": 20,
+  "clips": [
+   [
+    1,
+    34,
+    250,
+    582,
+    387
+   ],
+   [
+    9,
+    46,
+    66,
+    300,
+    218
+   ],
+   [
+    17,
+    47,
+    96,
+    302,
+    586
+   ],
+   [
+    17,
+    312,
+    637,
+    565,
+    728
+   ],
+   [
+    18,
+    47,
+    69,
+    300,
+    442
+   ]
+  ],
+  "zh": "两条路径共用一条链路时，算法 3 可以错过最优分流",
+  "en": "Algorithm 3 can miss the optimal split when two paths share a link"
+ },
+ {
+  "id": "PolicyCache",
+  "tier": 2,
+  "title": "PolicyCache: Intra-flow Learning in Congestion Control",
+  "authors": "Han Tian, Han Wang, and Wenbo Li, University of Science and Technology of China; Xudong Liao, Decang Sun, and Wenxue Li, Hong Kong University of Science and Technology; Donghui Chen, Bin Huang, and Senbo Fu, Huawei Technologies Co., Ltd.; Junxue Zhang, University of Science and Technology of China; Dian Shen, Southeast University; Kai Chen, Hong Kong University of Science and Technology",
+  "issue": "NSDI 2026",
+  "url": "https://www.usenix.org/conference/nsdi26/presentation/shen",
+  "source": "https://www.usenix.org/system/files/nsdi26-tian.pdf",
+  "sha256": "dc7be35a21bedfcba120ca806a5ab473a3d1fad1e73d5588d52195ea29bb269c",
+  "pages": 22,
+  "clips": [
+   [
+    1,
+    32,
+    250,
+    583,
+    417
+   ],
+   [
+    9,
+    313,
+    435,
+    564,
+    515
+   ],
+   [
+    10,
+    49,
+    100,
+    300,
+    157
+   ],
+   [
+    17,
+    313,
+    598,
+    565,
+    727
+   ],
+   [
+    18,
+    313,
+    315,
+    565,
+    419
+   ],
+   [
+    19,
+    49,
+    68,
+    300,
+    470
+   ],
+   [
+    20,
+    48,
+    68,
+    565,
+    420
+   ]
+  ],
+  "zh": "单流时，收敛证明给稳态总速率划出的区间为空",
+  "en": "The convergence proof gives an empty steady-state interval for one flow"
+ },
+ {
+  "id": "DistVS",
+  "tier": 3,
+  "title": "DistVS: Large-scale Vector Search with Compute-Memory Disaggregation",
+  "authors": "Peiqi Yin, The Chinese University of Hong Kong; Xiao Yan, Wuhan University; Shiyuan Deng, Huawei Cloud; Hui Li, Yifan Zhu, and Xiangyu Zhi, The Chinese University of Hong Kong; Jingqi Mao, Ran Xu, and Wenliang Zhang, Huawei Cloud; James Cheng, The Chinese University of Hong Kong",
+  "issue": "NSDI 2026",
+  "url": "https://www.usenix.org/conference/nsdi26/presentation/yin",
+  "source": "https://www.usenix.org/system/files/nsdi26-yin.pdf",
+  "sha256": "176a04a1a52005ed30151dcee34607bfc663f939765d3724f03149d7363e7707",
+  "pages": 20,
+  "clips": [
+   [
+    1,
+    37,
+    244,
+    580,
+    408
+   ],
+   [
+    10,
+    68,
+    198
+   ],
+   [
+    10,
+    312,
+    416,
+    565,
+    588
+   ],
+   [
+    11,
+    69,
+    273
+   ]
+  ],
+  "zh": "表 3 的 Deep 吞吐量把千位分隔符印成了小数点",
+  "en": "Table 3 prints a decimal point in place of a thousands separator for Deep"
+ },
+ {
+  "id": "Wormhole",
+  "tier": 2,
+  "title": "Supercharging Packet-level Network Simulation of Large Model Training via Memoization and Fast-Forwarding",
+  "authors": "Fei Long, Tsinghua University; Kaihui Gao and Li Chen, Zhongguancun Laboratory; Dan Li and Yiwei Zhang, Tsinghua University; Fei Gui, Zhongguancun Laboratory; Yitao Xing, Wenjia Wei, and Bingyang Liu, Huawei",
+  "issue": "NSDI 2026",
+  "url": "https://www.usenix.org/conference/nsdi26/presentation/long",
+  "source": "https://www.usenix.org/system/files/nsdi26-long.pdf",
+  "sha256": "46f113c39d14a55b5f38cb0ea95a6933e5ead5b59894b2450561a9fe6914d502",
+  "pages": 22,
+  "clips": [
+   [
+    1,
+    35,
+    241,
+    580,
+    410
+   ],
+   [
+    2,
+    48,
+    520,
+    300,
+    601
+   ],
+   [
+    11,
+    70,
+    194
+   ],
+   [
+    11,
+    312,
+    580,
+    566,
+    729
+   ],
+   [
+    13,
+    312,
+    519,
+    565,
+    611
+   ]
+  ],
+  "zh": "从 9 小时缩短到 5 分钟，对应 108 倍加速",
+  "en": "Nine hours to five minutes implies a 108-fold speedup"
+ },
+ {
+  "id": "Wasabi",
+  "tier": 2,
+  "title": "Hierarchical Integration of WebAssembly in Serverless for Efficiency and Interoperability",
+  "authors": "Mohammadamin Baqershahi, Changyuan Lin, and Visal Saosuo, University of British Columbia; Paul Chen, Huawei Technologies Canada; Mohammad Shahrad, University of British Columbia",
+  "issue": "NSDI 2026",
+  "url": "https://www.usenix.org/conference/nsdi26/presentation/baqershahi",
+  "source": "https://www.usenix.org/system/files/nsdi26-baqershahi.pdf",
+  "sha256": "66a059230868c835dbeff0a52ef80e4bcdfb57cf83aaf18b11b334e2320a87e7",
+  "pages": 19,
+  "clips": [
+   [
+    1,
+    46,
+    247,
+    572,
+    384
+   ],
+   [
+    9,
+    313,
+    333,
+    565,
+    402
+   ],
+   [
+    9,
+    313,
+    644,
+    565,
+    727
+   ],
+   [
+    10,
+    48,
+    250,
+    303,
+    550
+   ]
+  ],
+  "zh": "四组对照中有两组的 Pod 创建次数降幅不到 98%",
+  "en": "Pod creations fall by less than 98% in two of four comparisons"
+ }
+]
