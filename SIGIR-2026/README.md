@@ -19,4 +19,4 @@
 |---|---|---|---|
 | 一级 | [Efficient Multi-Cohort Inference for Long-Term Effects and Lifetime Value in A/B Testing with User Learning](reports/S01.md) | 共享队列时，逆方差合并可能增加方差 | [2604.20777v1](originals/S01.pdf) · [核验](checks/S01.py) |
 | 二级 | [One Adapts to Any: Meta Reward Modeling for Personalized LLM Alignment](reports/S05.md) | 两行总体准确率超出了等分用户组的均值范围 | [2601.18731v2](originals/S05.pdf) · [核验](checks/S05.py) |
-| 三级 | [FollowTable: A Benchmark for Instruction-Following Table Retrieval](reports/S06.md) | 第 5.3 节连续重复了同一段表 4 导语 | [2605.00400v1](originals/S06.pdf) · [核验](checks/S06.py) |
+| 一级 | [FollowTable: A Benchmark for Instruction-Following Table Retrieval](reports/S06.md) | 当查询排序已经理想且保持不变，式 (4) 无法给出图 7 中的满分 | [2605.00400v1](originals/S06.pdf) · [核验](checks/S06.py) |
