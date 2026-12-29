@@ -10,8 +10,8 @@
 
 | 版本说明 | I | II | III | 合计 |
 |---|---:|---:|---:|---:|
-| 其他署名预印本 | 2 | 130 | 34 | 166 |
-| 全部 | 2 | 130 | 34 | 166 |
+| 其他署名预印本 | 2 | 141 | 36 | 179 |
+| 全部 | 2 | 141 | 36 | 179 |
 
 I · 主要结论须修正或补充条件
 
@@ -31,14 +31,25 @@ III · 标注、引文或排印问题
 | II | [How Does Personalized Memory Shape LLM Behavior? Benchmarking Rational Preference Utilization in Personalized Assistants](reports/R260116621.md)<br>2601.16621v1 | 表 11 的 GPT-4.1 加 RP-Reasoner 总体微准确率低于两个分组 | [PDF](papers/R260116621.pdf) · [核验](checks/R260116621.py) |
 | II | [Sparsity-Aware Low-Rank Representation for Efficient Fine-Tuning of Large Language Models](reports/R260116991.md)<br>2601.16991v3 | 表 2 中 SALR 在一项 MMLU 比较落后，另一项打平 | [PDF](papers/R260116991.pdf) · [核验](checks/R260116991.py) |
 | II | [A Balanced Neuro-Symbolic Approach for Commonsense Abductive Logic](reports/R260118595.md)<br>2601.18595v1 | 每道题的思维链生成次数可以超出文中给出的上限 | [PDF](papers/R260118595.pdf) · [核验](checks/R260118595.py) |
+| II | [Accelerating Generative Recommendation via Simple Categorical User Sequence Compression](reports/R260119158.md)<br>2601.19158v1 | 表 1 两行 GenRank 改善率的比较方向写反 | [PDF](papers/R260119158.pdf) · [核验](checks/R260119158.py) |
 | II | [Beyond Speedup -- Utilizing KV Cache for Sampling and Reasoning](reports/R260120326.md)<br>2601.20326v1 | 快慢思考切换器的输入有两种不等价的汇总方式 | [PDF](papers/R260120326.pdf) · [核验](checks/R260120326.py) |
+| II | [FreeFix: Boosting 3D Gaussian Splatting via Fine-Tuning-Free Diffusion Models](reports/R260120857.md)<br>2601.20857v1 | 按逐场景结果平均，StreetCrafter 的 Waymo KID 无法得到表 1 的 0.157 | [PDF](papers/R260120857.pdf) · [核验](checks/R260120857.py) |
+| II | [MAR: Efficient Large Language Models via Module-aware Architecture Refinement](reports/R260121503.md)<br>2601.21503v1 | 表 1 的 57.20% 与六项准确率和正文所报的 57.93% 不符 | [PDF](papers/R260121503.pdf) · [核验](checks/R260121503.py) |
 | II | [ARTIS: Agentic Risk-Aware Test-Time Scaling via Iterative Simulation](reports/R260201709.md)<br>2602.01709v3 | ARTIS 的两项明细未覆盖表 5 总数，新增生成量中自评占比不足一半 | [PDF](papers/R260201709.pdf) · [核验](checks/R260201709.py) |
+| II | [When Elo Lies: Hidden Biases in Codeforces-Based Evaluation of Large Language Models](reports/R260205891.md)<br>2602.05891v1 | 第 2 页的 Elo 方程对最后两名没有有限解 | [PDF](papers/R260205891.pdf) · [核验](checks/R260205891.py) |
+| II | [Protean Compiler: An Agile Framework to Drive Fine-grain Phase Ordering](reports/R260206142.md)<br>2602.06142v3 | 表 7 的平均收敛次数与 25 项记录不符，表 6 也有三处均值差异 | [PDF](papers/R260206142.pdf) · [核验](checks/R260206142.py) |
+| II | [Driving with DINO: Vision Foundation Features as a Unified Bridge for Sim-to-Real Generation in Autonomous Driving](reports/R260206159.md)<br>2602.06159v3 | 附录 D 把进入前两名的 Road 写成 Sidewalk | [PDF](papers/R260206159.pdf) · [核验](checks/R260206159.py) |
+| II | [Supercharging Packet-level Network Simulation of Large Model Training via Memoization and Fast-Forwarding](reports/R260210615.md)<br>2602.10615v1 | 从 9 小时缩至 5 分钟是 108 倍加速 | [PDF](papers/R260210615.pdf) · [核验](checks/R260210615.py) |
 | II | [CLI-Gym: Scalable CLI Task Generation via Agentic Environment Inversion](reports/R260210999.md)<br>2602.10999v1 | 表 9 的 29 个仓库合计 1,616 个任务，比表题少 39 个 | [PDF](papers/R260210999.pdf) · [核验](checks/R260210999.py) |
 | II | [Automated Optimization Modeling via a Localizable Error-Driven Perspective](reports/R260211164.md)<br>2602.11164v1 | 表 1 中两项基线的宏平均与六项成绩不符 | [PDF](papers/R260211164.pdf) · [核验](checks/R260211164.py) |
 | II | [BrowseComp-$V^3$: A Visual, Vertical, and Verifiable Benchmark for Multimodal Browsing Agents](reports/R260212876.md)<br>2602.12876v2 | 表 2 的四个平均成功率无法按图 2 的题数复算 | [PDF](papers/R260212876.pdf) · [核验](checks/R260212876.py) |
+| II | [Real-time Rendering with a Neural Irradiance Volume](reports/R260212949.md)<br>2602.12949v1 | 客厅场景的体积误差没有达到摘要给出的十倍改善下限 | [PDF](papers/R260212949.pdf) · [核验](checks/R260212949.py) |
 | II | [VETime: Vision Enhanced Zero-Shot Time Series Anomaly Detection](reports/R260216681.md)<br>2602.16681v4 | 按表 1 声明排除星号结果后，VETime 在 44 项中应有 25 次第一 | [PDF](papers/R260216681.pdf) · [核验](checks/R260216681.py) |
+| II | [SegSEM: Enabling and Enhancing SAM2 for SEM Contour Extraction](reports/R260220471.md)<br>2602.20471v2 | 表 I 的十组 F1 平均为 0.9387，正文写成 0.941 | [PDF](papers/R260220471.pdf) · [核验](checks/R260220471.py) |
 | II | [FastCode: Fast and Cost-Efficient Code Understanding and Reasoning](reports/R260301012.md)<br>2603.01012v2 | LongCodeQA 的美元费用随长度翻倍，正文称按平方增长 | [PDF](papers/R260301012.pdf) · [核验](checks/R260301012.py) |
+| II | [UniTalking: A Unified Audio-Video Framework for Talking Portrait Generation](reports/R260301418.md)<br>2603.01418v1 | 式（1）把时间从状态中减去，丢失了独立的时间输入 | [PDF](papers/R260301418.pdf) · [核验](checks/R260301418.py) |
 | II | [Cross-Resolution Distribution Matching for Diffusion Distillation](reports/R260306136.md)<br>2603.06136v2 | 表 1 中 YOSO 的 HPS 均值与四个分项不符 | [PDF](papers/R260306136.pdf) · [核验](checks/R260306136.py) |
+| II | [Efficient Personalized Reranking with Semi-Autoregressive Generation and Online Knowledge Distillation](reports/R260307107.md)<br>2603.07107v1 | 式（1）中两个注意力矩阵的内维通常不相等 | [PDF](papers/R260307107.pdf) · [核验](checks/R260307107.py) |
 | II | [UIS-Digger: Towards Comprehensive Research Agent Systems for Real-world Unindexed Information Seeking](reports/R260308117.md)<br>2603.08117v3 | 图 4 记录了训练前的 crawl 调用，正文却称从未调用 | [PDF](papers/R260308117.pdf) · [核验](checks/R260308117.py) |
 | II | [Scene Generation at Absolute Scale: Utilizing Semantic and Geometric Guidance From Text for Accurate and Interpretable 3D Indoor Scene Generation](reports/R260313910.md)<br>2603.13910v2 | 算法 1 返回时尚未评估表 4 的最后一轮相机尺度 | [PDF](papers/R260313910.pdf) · [核验](checks/R260313910.py) |
 | II | [Towards Generalizable Robotic Manipulation in Dynamic Environments](reports/R260315620.md)<br>2603.15620v3 | 相同的 35 个任务分数给出了两个不同的 π0.5 均值 | [PDF](papers/R260315620.pdf) · [核验](checks/R260315620.py) |
@@ -157,6 +168,8 @@ III · 标注、引文或排印问题
 | II | [RePair: Mining Multi-Directional Regional Preferences from Imperfect Pairs](reports/R261224868.md)<br>2612.24868v2 | 表 5 中偏好强度加权一行的五项均分约为 0.532，表列 0.536 | [PDF](papers/R261224868.pdf) · [核验](checks/R261224868.py) |
 | III | [EDCO: Dynamic Curriculum Orchestration for Domain-specific Large Language Model Fine-tuning](reports/R260103725.md)<br>2601.03725v1 | 38.70% 的适用范围写成了两个领域 | [PDF](papers/R260103725.pdf) · [核验](checks/R260103725.py) |
 | III | [The Post-Training Dilemma: Why We Should Rethink the Sequential SFT-RL Paradigm](reports/R260107389.md)<br>2601.07389v3 | 表 1 的六行只有五种步数组合，附录另报了 7B 模型结果 | [PDF](papers/R260107389.pdf) · [核验](checks/R260107389.py) |
+| III | [M2XFP: A Metadata-Augmented Microscaling Data Format for Efficient Low-bit Quantization](reports/R260119213.md)<br>2601.19213v2 | 表 2 的标题漏列参与平均的 BoolQ | [PDF](papers/R260119213.pdf) · [核验](checks/R260119213.py) |
+| III | [Hebbian Learning with Global Direction](reports/R260121367.md)<br>2601.21367v1 | 表 1 给 DeepHebb 架构标的文献号与正文、表 3 不同 | [PDF](papers/R260121367.pdf) · [核验](checks/R260121367.py) |
 | III | [OVD: On-policy Verbal Distillation](reports/R260121968.md)<br>2601.21968v2 | 附录 D 对表 12 粗体数值的说明误指表 1 | [PDF](papers/R260121968.pdf) · [核验](checks/R260121968.py) |
 | III | [Empowering Time Series Analysis with Large-Scale Multimodal Pretraining](reports/R260205646.md)<br>2602.05646v2 | 表 15 的两项基线平均绝对误差与四个时距的等权均值不符 | [PDF](papers/R260205646.pdf) · [核验](checks/R260205646.py) |
 | III | [FeatureBench: Benchmarking Agentic Coding for Complex Feature Development](reports/R260210975.md)<br>2602.10975v1 | 表 11 的标题多列了一个比较对象 SWE-Bench | [PDF](papers/R260210975.pdf) · [核验](checks/R260210975.py) |
