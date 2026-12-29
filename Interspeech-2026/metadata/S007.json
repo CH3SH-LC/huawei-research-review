@@ -1,0 +1,61 @@
+{
+  "page": "https://www.isca-archive.org/interspeech_2026/cui26_interspeech.html",
+  "meta": [
+    {
+      "name": "citation_title",
+      "content": "TurnGuide: Enhancing Meaningful Full Duplex Spoken Interactions via Dynamic Turn-Level Text-Speech Interleaving"
+    },
+    {
+      "name": "citation_conference_title",
+      "content": "Proc. Interspeech 2026"
+    },
+    {
+      "name": "citation_publication_date",
+      "content": "2026"
+    },
+    {
+      "name": "citation_firstpage",
+      "content": "5962"
+    },
+    {
+      "name": "citation_lastpage",
+      "content": "5970"
+    },
+    {
+      "name": "citation_author",
+      "content": "Cui, Wenqian"
+    },
+    {
+      "name": "citation_author",
+      "content": "Zhu, Lei"
+    },
+    {
+      "name": "citation_author",
+      "content": "Li, Xiao-Hui"
+    },
+    {
+      "name": "citation_author",
+      "content": "Guo, Zhihan"
+    },
+    {
+      "name": "citation_author",
+      "content": "Bai, Haoli"
+    },
+    {
+      "name": "citation_author",
+      "content": "Hou, Lu"
+    },
+    {
+      "name": "citation_author",
+      "content": "King, Irwin"
+    },
+    {
+      "name": "citation_pdf_url",
+      "content": "https://www.isca-archive.org/interspeech_2026/cui26_interspeech.pdf"
+    },
+    {
+      "name": "citation_doi",
+      "content": "10.21437/Interspeech.2026-1141"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-language="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Interspeech 2026 · 华为署名论文复核 / Huawei affiliation review</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="ui.js"></script></head>
+<body>
+<header>
+ <button id="browse" aria-controls="panel" aria-expanded="false"><span lang="zh">目录</span><span lang="en">Browse</span></button>
+ <a id="home" href="README.md">Interspeech <b>2026</b></a><span class="mast"><span lang="zh">华为署名论文复核</span><span lang="en">Review of papers with Huawei affiliations</span></span>
+ <a id="method" href="VERIFY.md"><span lang="zh">方法</span><span lang="en">Method</span></a>
+ <button id="lang"><span lang="zh">English</span><span lang="en">中文</span></button>
+</header>
+<noscript>请打开 <a href="README.md">中文索引</a> 或 <a href="index.en.md">English index</a>.</noscript>
+<div class="layout">
+ <nav id="panel">
+ <div class="actions"><input id="query" type="search" placeholder="检索论文、问题、DOI" aria-label="检索论文 / Search">
+ <div class="filters"><button data-tier="0" aria-pressed="true"><span lang="zh">全部</span><span lang="en">All</span> 3</button><button data-tier="2" aria-pressed="false"><span lang="zh">2 级</span><span lang="en">Tier 2</span> · 1</button><button data-tier="3" aria-pressed="false"><span lang="zh">3 级</span><span lang="en">Tier 3</span> · 2</button></div>
+ <div id="count" role="status"></div></div>
+ <ul><li data-tier="2" data-key="S002" data-text="Next-Turn: Duration-Aware Streaming Endpoint Detection via Time-to-Next-Speech-Onset Prediction 10.21437/interspeech.2026-1053 Tristan Tsoi">
+ <a href="#S002"><small>S002　<span lang="zh">局部实质问题</span><span lang="en">Local finding</span></small><b><span lang="zh">Next-Turn 的增益并未随停顿次数单调上升</span><span lang="en">Next-Turn gains do not increase monotonically with pause count</span></b></a></li><li data-tier="3" data-key="S005" data-text="EmoInstruct-TTS: Dual-Path Instruction-Guided Emotional Speech Synthesis 10.21437/interspeech.2026-1834 Jiasheng Chen">
+ <a href="#S005"><small>S005　<span lang="zh">标注与引文</span><span lang="en">Labels and citations</span></small><b><span lang="zh">EmoInstruct-TTS 表 4 说按说话人标出最优值，表内却没有区分说话人</span><span lang="en">EmoInstruct-TTS Table 4 promises per-speaker highlights without separating speakers</span></b></a></li><li data-tier="3" data-key="S007" data-text="TurnGuide: Enhancing Meaningful Full Duplex Spoken Interactions via Dynamic Turn-Level Text-Speech Interleaving 10.21437/interspeech.2026-1141 Lei Zhu">
+ <a href="#S007"><small>S007　<span lang="zh">标注与引文</span><span lang="en">Labels and citations</span></small><b><span lang="zh">TurnGuide 把两种训练权重都标为 L2:1</span><span lang="en">TurnGuide labels two different training ratios L2:1</span></b></a></li></ul>
+ </nav>
+ <main><article id="S002" hidden tabindex="-1">
+ <div class="kicker"><b>S002</b><span><span lang="zh">2 级</span><span lang="en">Tier 2</span>　·　<span lang="zh">局部实质问题</span><span lang="en">Local finding</span></span></div>
+ <h1><span lang="zh">Next-Turn 的增益并未随停顿次数单调上升</span><span lang="en">Next-Turn gains do not increase monotonically with pause count</span></h1>
+ <div class="title">Next-Turn: Duration-Aware Streaming Endpoint Detection via Time-to-Next-Speech-Onset Prediction</div>
+ <nav class="sources"><strong><a href="papers/S002.pdf" target="_blank" rel="noopener noreferrer">PDF · 5 pp. ↗</a></strong>
+ <a href="https://doi.org/10.21437/interspeech.2026-1053" target="_blank" rel="noopener noreferrer">DOI ↗</a><a href="reports/S002.md">Markdown</a>
+ <button class="print"><span lang="zh">打印此篇</span><span lang="en">Print report</span></button></nav>
+ <div class="body" lang="zh"><p>第 4 页图 3 及下方的停顿次数分析，比较两种系统相对二分类基线的 ACC₃₂₀ 绝对增益。正文称停顿越多，增益单调增加。按无停顿、1 次、2 次、3 次、至少 4 次的顺序，Single REG 的增益为 5.1、0.6、0.7、4.7、3.8 个百分点。即使先排除无停顿组，最后一步仍下降 0.9 个百分点。</p><p>采用二分类推断的 Joint CLS 对应数值为 5.1、0.0、1.4、5.9、7.6。只看至少一次停顿的四组，Joint CLS 的增益确实依次上升。计入无停顿组时，第一步则下降 5.1 个百分点。</p><p>这些数值支持联合模型在多次停顿组中有较大增益。需要限定的是单调性适用于哪个系统和哪些组。0.0 可能经过舍入，不能据此断言该组没有任何收益。</p></div><div class="body" lang="en"><p>Figure 3 on page 4 and the pause-count analysis below it compare absolute gains in ACC₃₂₀ over a binary baseline. The text describes the gains as monotonically increasing. For zero, one, two, three and at least four pauses, Single REG gains 5.1, 0.6, 0.7, 4.7 and 3.8 percentage points. Even after excluding the group with no pauses, the last step drops by 0.9 points.</p><p>Joint CLS with binary inference gains 5.1, 0.0, 1.4, 5.9 and 7.6 points. Its gains do increase across the four groups with at least one pause. Including the group with no pauses introduces an initial drop of 5.1 points.</p><p>These figures support larger gains for Joint CLS in pause-heavy groups. The monotonicity claim needs to specify the system and the subset. A printed 0.0 could reflect rounding and cannot establish zero benefit.</p></div>
+ <aside><a href="recalculate.py"><span lang="zh">复算代码</span><span lang="en">Recalculate</span></a> <code>python recalculate.py S002</code></aside>
+ <h2><span lang="zh">原文与署名</span><span lang="en">Source evidence</span></h2><figure><figcaption><span lang="zh">摘图 1</span><span lang="en">Excerpt 1</span>　·　<a href="papers/S002.pdf#page=4" target="_blank" rel="noopener noreferrer">PDF p. 4 ↗</a></figcaption>
+  <a href="evidence/S002-1.png" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="evidence/S002-1.png" alt="S002 • PDF p. 4"></a></figure><figure><figcaption><span lang="zh">首页署名</span><span lang="en">Title page</span>　·　<a href="papers/S002.pdf#page=1" target="_blank" rel="noopener noreferrer">PDF p. 1 ↗</a></figcaption>
+  <a href="evidence/S002-0.png" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="evidence/S002-0.png" alt="S002 • PDF p. 1"></a></figure>
+ <p class="meta"><span lang="zh">署名示例</span><span lang="en">Affiliation example</span> · Tristan Tsoi · Huawei　
+ <a href="metadata/S002.json" target="_blank" rel="noopener noreferrer">Metadata / JSON ↗</a><br></p>
+ <footer><a href="https://www.isca-archive.org/interspeech_2026/tsoi26_interspeech.html" target="_blank" rel="noopener noreferrer">ISCA Archive ↗</a>　<a href="https://www.isca-archive.org/interspeech_2026/tsoi26_interspeech.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a><br>SHA-256　<code>076b087aa8644b27b351289cb3857a1a4247c3870402e5c7258e7122a046d520</code><br>
+ <span lang="zh">页码从随附官方 PDF 第 1 页算起。</span><span lang="en">Page numbers start at 1 in the enclosed official PDF.</span>
+ <br><span lang="zh">复核只针对文中列明的内容，不判断动机或认定学术不端。</span><span lang="en">Findings concern the cited material and do not establish intent or misconduct.</span></footer>
+ </article><article id="S005" hidden tabindex="-1">
+ <div class="kicker"><b>S005</b><span><span lang="zh">3 级</span><span lang="en">Tier 3</span>　·　<span lang="zh">标注与引文</span><span lang="en">Labels and citations</span></span></div>
+ <h1><span lang="zh">EmoInstruct-TTS 表 4 说按说话人标出最优值，表内却没有区分说话人</span><span lang="en">EmoInstruct-TTS Table 4 promises per-speaker highlights without separating speakers</span></h1>
+ <div class="title">EmoInstruct-TTS: Dual-Path Instruction-Guided Emotional Speech Synthesis</div>
+ <nav class="sources"><strong><a href="papers/S005.pdf" target="_blank" rel="noopener noreferrer">PDF · 5 pp. ↗</a></strong>
+ <a href="https://doi.org/10.21437/interspeech.2026-1834" target="_blank" rel="noopener noreferrer">DOI ↗</a><a href="reports/S005.md">Markdown</a>
+ <button class="print"><span lang="zh">打印此篇</span><span lang="en">Print report</span></button></nav>
+ <div class="body" lang="zh"><p>第 4 页表 4 的标题提到男声、女声，末句说明每位说话人的最优结果用粗体显示。看表头，除模型名外只有 ECS 和 WER 两列。每种配置只有一对数值，行列均没有说话人标识。对照上方表 3，可以看到该表另设 Speaker 列，按 Female 和 Male 分组。</p><p>按表 4 实际显示的五行结果，Dual-Path 的 ECS 为 0.870，最高。CosyVoice3 的 WER 为 1.97%，最低。读者可以核对这两个总体名次，却无法从表 4 分别读出两位说话人的最优值。</p><p>问题限于表注与表格结构的对应。没有证据表明表中数值错误，也无法从这张表判断作者如何合并说话人的结果。</p></div><div class="body" lang="en"><p>The caption of Table 4 on page 4 refers to male and female speakers and says that the best results for each speaker appear in bold. The table contains only a model column and two metrics, ECS and WER. Each configuration has a single pair of scores, with no speaker labels on either axis. Table 3 just above it has an explicit Speaker column and separate Female and Male blocks.</p><p>Across the five visible rows of Table 4, Dual-Path has the highest ECS at 0.870 and CosyVoice3 the lowest WER at 1.97%. Those rankings can be checked. The best values for the two speakers cannot be read separately.</p><p>This is a mismatch between the caption and the table structure. It does not show that the values are wrong or establish how speaker results were combined.</p></div>
+ <aside><a href="recalculate.py"><span lang="zh">复算代码</span><span lang="en">Recalculate</span></a> <code>python recalculate.py S005</code></aside>
+ <h2><span lang="zh">原文与署名</span><span lang="en">Source evidence</span></h2><figure><figcaption><span lang="zh">摘图 1</span><span lang="en">Excerpt 1</span>　·　<a href="papers/S005.pdf#page=4" target="_blank" rel="noopener noreferrer">PDF p. 4 ↗</a></figcaption>
+  <a href="evidence/S005-1.png" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="evidence/S005-1.png" alt="S005 • PDF p. 4"></a></figure><figure><figcaption><span lang="zh">首页署名</span><span lang="en">Title page</span>　·　<a href="papers/S005.pdf#page=1" target="_blank" rel="noopener noreferrer">PDF p. 1 ↗</a></figcaption>
+  <a href="evidence/S005-0.png" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="evidence/S005-0.png" alt="S005 • PDF p. 1"></a></figure>
+ <p class="meta"><span lang="zh">署名示例</span><span lang="en">Affiliation example</span> · Jiasheng Chen · Huawei　
+ <a href="metadata/S005.json" target="_blank" rel="noopener noreferrer">Metadata / JSON ↗</a><br></p>
+ <footer><a href="https://www.isca-archive.org/interspeech_2026/wu26f_interspeech.html" target="_blank" rel="noopener noreferrer">ISCA Archive ↗</a>　<a href="https://www.isca-archive.org/interspeech_2026/wu26f_interspeech.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a><br>SHA-256　<code>ea8fe5dfbdc72759482483ee387436e3cfcac38793dfe099c58cadabf0b43450</code><br>
+ <span lang="zh">页码从随附官方 PDF 第 1 页算起。</span><span lang="en">Page numbers start at 1 in the enclosed official PDF.</span>
+ <br><span lang="zh">复核只针对文中列明的内容，不判断动机或认定学术不端。</span><span lang="en">Findings concern the cited material and do not establish intent or misconduct.</span></footer>
+ </article><article id="S007" hidden tabindex="-1">
+ <div class="kicker"><b>S007</b><span><span lang="zh">3 级</span><span lang="en">Tier 3</span>　·　<span lang="zh">标注与引文</span><span lang="en">Labels and citations</span></span></div>
+ <h1><span lang="zh">TurnGuide 把两种训练权重都标为 L2:1</span><span lang="en">TurnGuide labels two different training ratios L2:1</span></h1>
+ <div class="title">TurnGuide: Enhancing Meaningful Full Duplex Spoken Interactions via Dynamic Turn-Level Text-Speech Interleaving</div>
+ <nav class="sources"><strong><a href="papers/S007.pdf" target="_blank" rel="noopener noreferrer">PDF · 9 pp. ↗</a></strong>
+ <a href="https://doi.org/10.21437/interspeech.2026-1141" target="_blank" rel="noopener noreferrer">DOI ↗</a><a href="reports/S007.md">Markdown</a>
+ <button class="print"><span lang="zh">打印此篇</span><span lang="en">Print report</span></button></nav>
+ <div class="body" lang="zh"><p>第 6 页讨论增加文本训练权重的第 3 点，连续两次用 TurnGuide L2:1 指称两个设置。紧接着列出的文本和语音词元损失权重比分别是 2:1 和 3:1。</p><p>第 5 页表 2 将两行分别标为 L2:1 和 L3:1，最右侧 Overall 得分为 7.70 和 7.79。按同段列举比例的顺序，第二个标签应为 L3:1。此处只需区分两种设置，表中数值和排名不需要据此改动。</p></div><div class="body" lang="en"><p>Observation 3 on page 6 describes two training settings with the same label, TurnGuide L2:1. The text then gives two different ratios for the loss weights of text and speech tokens, 2:1 and 3:1.</p><p>Table 2 on page 5 labels the rows L2:1 and L3:1 and gives Overall scores of 7.70 and 7.79. Following the order of ratios in the paragraph, the second label should read L3:1. This correction distinguishes the settings without changing any score or rank.</p></div>
+ <aside></aside>
+ <h2><span lang="zh">原文与署名</span><span lang="en">Source evidence</span></h2><figure><figcaption><span lang="zh">摘图 1</span><span lang="en">Excerpt 1</span>　·　<a href="papers/S007.pdf#page=5" target="_blank" rel="noopener noreferrer">PDF p. 5 ↗</a></figcaption>
+  <a href="evidence/S007-1.png" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="evidence/S007-1.png" alt="S007 • PDF p. 5"></a></figure><figure><figcaption><span lang="zh">摘图 2</span><span lang="en">Excerpt 2</span>　·　<a href="papers/S007.pdf#page=6" target="_blank" rel="noopener noreferrer">PDF p. 6 ↗</a></figcaption>
+  <a href="evidence/S007-2.png" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="evidence/S007-2.png" alt="S007 • PDF p. 6"></a></figure><figure><figcaption><span lang="zh">首页署名</span><span lang="en">Title page</span>　·　<a href="papers/S007.pdf#page=1" target="_blank" rel="noopener noreferrer">PDF p. 1 ↗</a></figcaption>
+  <a href="evidence/S007-0.png" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="evidence/S007-0.png" alt="S007 • PDF p. 1"></a></figure>
+ <p class="meta"><span lang="zh">署名示例</span><span lang="en">Affiliation example</span> · Lei Zhu · Huawei　
+ <a href="metadata/S007.json" target="_blank" rel="noopener noreferrer">Metadata / JSON ↗</a><br></p>
+ <footer><a href="https://www.isca-archive.org/interspeech_2026/cui26_interspeech.html" target="_blank" rel="noopener noreferrer">ISCA Archive ↗</a>　<a href="https://www.isca-archive.org/interspeech_2026/cui26_interspeech.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a><br>SHA-256　<code>5738a1c48090e63be0265f35fec8ca882d30a2750c599a0c7c37cae704bb9f2a</code><br>
+ <span lang="zh">页码从随附官方 PDF 第 1 页算起。</span><span lang="en">Page numbers start at 1 in the enclosed official PDF.</span>
+ <br><span lang="zh">复核只针对文中列明的内容，不判断动机或认定学术不端。</span><span lang="en">Findings concern the cited material and do not establish intent or misconduct.</span></footer>
+ </article>
+ <div class="step"><button id="prev">← <span lang="zh">上一篇</span><span lang="en">Previous</span></button><button id="next"><span lang="zh">下一篇</span><span lang="en">Next</span> →</button></div>
+ </main>
+</div></body></html>

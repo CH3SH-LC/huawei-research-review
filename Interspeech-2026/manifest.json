@@ -1,0 +1,123 @@
+[
+  {
+    "code": "S002",
+    "tier": 2,
+    "title": "Next-Turn: Duration-Aware Streaming Endpoint Detection via Time-to-Next-Speech-Onset Prediction",
+    "issue_zh": "Next-Turn 的增益并未随停顿次数单调上升",
+    "issue_en": "Next-Turn gains do not increase monotonically with pause count",
+    "pages": 5,
+    "file": "papers/S002.pdf",
+    "report": "reports/S002.md",
+    "sha256": "076b087aa8644b27b351289cb3857a1a4247c3870402e5c7258e7122a046d520",
+    "doi": "10.21437/interspeech.2026-1053",
+    "page": "https://www.isca-archive.org/interspeech_2026/tsoi26_interspeech.html",
+    "pdf_url": "https://www.isca-archive.org/interspeech_2026/tsoi26_interspeech.pdf",
+    "author_example": "Tristan Tsoi",
+    "evidence": [
+      {
+        "page": 1,
+        "rect": [
+          42,
+          73,
+          557,
+          210
+        ],
+        "file": "evidence/S002-0.png"
+      },
+      {
+        "page": 4,
+        "rect": [
+          40,
+          152,
+          302,
+          443
+        ],
+        "file": "evidence/S002-1.png"
+      }
+    ]
+  },
+  {
+    "code": "S005",
+    "tier": 3,
+    "title": "EmoInstruct-TTS: Dual-Path Instruction-Guided Emotional Speech Synthesis",
+    "issue_zh": "EmoInstruct-TTS 表 4 说按说话人标出最优值，表内却没有区分说话人",
+    "issue_en": "EmoInstruct-TTS Table 4 promises per-speaker highlights without separating speakers",
+    "pages": 5,
+    "file": "papers/S005.pdf",
+    "report": "reports/S005.md",
+    "sha256": "ea8fe5dfbdc72759482483ee387436e3cfcac38793dfe099c58cadabf0b43450",
+    "doi": "10.21437/interspeech.2026-1834",
+    "page": "https://www.isca-archive.org/interspeech_2026/wu26f_interspeech.html",
+    "pdf_url": "https://www.isca-archive.org/interspeech_2026/wu26f_interspeech.pdf",
+    "author_example": "Jiasheng Chen",
+    "evidence": [
+      {
+        "page": 1,
+        "rect": [
+          40,
+          76,
+          557,
+          225
+        ],
+        "file": "evidence/S005-0.png"
+      },
+      {
+        "page": 4,
+        "rect": [
+          40,
+          296,
+          300,
+          604
+        ],
+        "file": "evidence/S005-1.png"
+      }
+    ]
+  },
+  {
+    "code": "S007",
+    "tier": 3,
+    "title": "TurnGuide: Enhancing Meaningful Full Duplex Spoken Interactions via Dynamic Turn-Level Text-Speech Interleaving",
+    "issue_zh": "TurnGuide 把两种训练权重都标为 L2:1",
+    "issue_en": "TurnGuide labels two different training ratios L2:1",
+    "pages": 9,
+    "file": "papers/S007.pdf",
+    "report": "reports/S007.md",
+    "sha256": "5738a1c48090e63be0265f35fec8ca882d30a2750c599a0c7c37cae704bb9f2a",
+    "doi": "10.21437/interspeech.2026-1141",
+    "page": "https://www.isca-archive.org/interspeech_2026/cui26_interspeech.html",
+    "pdf_url": "https://www.isca-archive.org/interspeech_2026/cui26_interspeech.pdf",
+    "author_example": "Lei Zhu",
+    "evidence": [
+      {
+        "page": 1,
+        "rect": [
+          40,
+          75,
+          557,
+          195
+        ],
+        "file": "evidence/S007-0.png"
+      },
+      {
+        "page": 5,
+        "rect": [
+          40,
+          69,
+          557,
+          210
+        ],
+        "file": "evidence/S007-1.png"
+      },
+      {
+        "page": 6,
+        "rect": [
+          40,
+          614,
+          300,
+          696
+        ],
+        "file": "evidence/S007-2.png"
+      }
+    ]
+  }
+]

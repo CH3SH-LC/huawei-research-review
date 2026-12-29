@@ -1,0 +1,65 @@
+{
+  "page": "https://www.isca-archive.org/interspeech_2026/tsoi26_interspeech.html",
+  "meta": [
+    {
+      "name": "citation_title",
+      "content": "Next-Turn: Duration-Aware Streaming Endpoint Detection via Time-to-Next-Speech-Onset Prediction"
+    },
+    {
+      "name": "citation_conference_title",
+      "content": "Proc. Interspeech 2026"
+    },
+    {
+      "name": "citation_publication_date",
+      "content": "2026"
+    },
+    {
+      "name": "citation_firstpage",
+      "content": "1277"
+    },
+    {
+      "name": "citation_lastpage",
+      "content": "1281"
+    },
+    {
+      "name": "citation_author",
+      "content": "Tsoi, Tristan"
+    },
+    {
+      "name": "citation_author",
+      "content": "Deng, Jiajun"
+    },
+    {
+      "name": "citation_author",
+      "content": "Zhu, Yingke"
+    },
+    {
+      "name": "citation_author",
+      "content": "Dang, Huu Quyen"
+    },
+    {
+      "name": "citation_author",
+      "content": "Cao, Tianxiang"
+    },
+    {
+      "name": "citation_author",
+      "content": "Kuzmin, Nikita"
+    },
+    {
+      "name": "citation_author",
+      "content": "Zhong, Tao"
+    },
+    {
+      "name": "citation_author",
+      "content": "Lui, Simon"
+    },
+    {
+      "name": "citation_pdf_url",
+      "content": "https://www.isca-archive.org/interspeech_2026/tsoi26_interspeech.pdf"
+    },
+    {
+      "name": "citation_doi",
+      "content": "10.21437/Interspeech.2026-1053"
+    }
+  ]
+}

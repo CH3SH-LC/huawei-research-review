@@ -1,0 +1,69 @@
+{
+  "page": "https://www.isca-archive.org/interspeech_2026/wu26f_interspeech.html",
+  "meta": [
+    {
+      "name": "citation_title",
+      "content": "EmoInstruct-TTS: Dual-Path Instruction-Guided Emotional Speech Synthesis"
+    },
+    {
+      "name": "citation_conference_title",
+      "content": "Proc. Interspeech 2026"
+    },
+    {
+      "name": "citation_publication_date",
+      "content": "2026"
+    },
+    {
+      "name": "citation_firstpage",
+      "content": "4286"
+    },
+    {
+      "name": "citation_lastpage",
+      "content": "4290"
+    },
+    {
+      "name": "citation_author",
+      "content": "Wu, Minghui"
+    },
+    {
+      "name": "citation_author",
+      "content": "Liu, Ganjun"
+    },
+    {
+      "name": "citation_author",
+      "content": "Fang, Zikun"
+    },
+    {
+      "name": "citation_author",
+      "content": "Meng, Ting"
+    },
+    {
+      "name": "citation_author",
+      "content": "Wu, Hongchuan"
+    },
+    {
+      "name": "citation_author",
+      "content": "Xu, Bingao"
+    },
+    {
+      "name": "citation_author",
+      "content": "Cai, Yonglong"
+    },
+    {
+      "name": "citation_author",
+      "content": "Chen, Jiasheng"
+    },
+    {
+      "name": "citation_author",
+      "content": "Du, Jun"
+    },
+    {
+      "name": "citation_pdf_url",
+      "content": "https://www.isca-archive.org/interspeech_2026/wu26f_interspeech.pdf"
+    },
+    {
+      "name": "citation_doi",
+      "content": "10.21437/Interspeech.2026-1834"
+    }
+  ]
+}
