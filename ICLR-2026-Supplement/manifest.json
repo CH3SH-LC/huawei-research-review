@@ -206,6 +206,97 @@
   ]
  },
  {
+  "id": "I001",
+  "uid": "H02E4750C5ADCBB",
+  "venue": "ICLR",
+  "title": "UIS-Digger: Towards Comprehensive Research Agent Systems for Real-world Unindexed Information Seeking",
+  "authors": "Chang Liu; Chuqiao Kuang; Tianyi Zhuang; Yuxin Cheng; Huichi Zhou; Xiaoguang Li; Lifeng Shang",
+  "doi": "",
+  "record": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/440a34859a9ba4cc59d415aa435f5568-Abstract-Conference.html",
+  "publisher_pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/440a34859a9ba4cc59d415aa435f5568-Paper-Conference.pdf",
+  "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/440a34859a9ba4cc59d415aa435f5568-Paper-Conference.pdf",
+  "obtained": "2026-12-26T16:22:58+00:00",
+  "sha256": "e46605ff4bf555e992c74618e6dbdbad1affae90330175f8704f5e70e1646f5b",
+  "pages": 21,
+  "size": 2120307,
+  "tier": 2,
+  "review": "reports/I001.md",
+  "paper": "papers/I001.pdf",
+  "check": "checks/I001.py",
+  "clips": [
+   {
+    "file": "evidence/I001/01-p1.png",
+    "page": 1,
+    "box": [
+     94.0,
+     19.0,
+     521.0,
+     224.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I001/02-p9.png",
+    "page": 9,
+    "box": [
+     96.0,
+     706.0,
+     516.0,
+     738.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I001/03-p10.png",
+    "page": 10,
+    "box": [
+     98.0,
+     76.0,
+     514.0,
+     564.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ICLR 2026 PDF",
+    "https://proceedings.iclr.cc/paper_files/paper/2026/file/440a34859a9ba4cc59d415aa435f5568-Paper-Conference.pdf"
+   ],
+   [
+    "ICLR 2026 · publication record",
+    "https://iclr.cc/virtual/2026/poster/10008653"
+   ]
+  ],
+  "zh": {
+   "heading": "图 4 记录了训练前的 crawl 调用，正文却称从未调用",
+   "aff": "第 1 页 Chang Liu、Chuqiao Kuang、Tianyi Zhuang、Xiaoguang Li、Lifeng Shang 均标 1，对应 Huawei Technologies Ltd.。",
+   "where": "第 9 页末至第 10 页 §4.3，图 4 右侧上下两图及图下有关 crawl 的段落。",
+   "finding": "作者称未经训练的模型完全没有调用 crawl，并把这项能力的出现归于 SFT。Pangu-38B 的零样本柱在答对组为 0.0，在答错组却为 1.4。后者已经记录了调用。",
+   "method": "在右图上下两个面板中都选第三组 crawl，读取图例 Zero-shot 对应的第一根柱。答错组另外三项为 1.9、0.7、9.0，加上 1.4 得 13.0，与所示总数 12.9 仅差 0.1，符合分项取整。",
+   "effect": "可以说答对组从训练后才开始显示非零调用，不能据两组合称训练前完全不会调用。调用次数也不能证明调用成功。",
+   "limits": "图中答错组训练后为 4.8、13.0，频次增加的趋势成立。这里不质疑 UIS-QA 的准确率。"
+  },
+  "en": {
+   "heading": "Figure 4 records crawl calls before training despite the claim of no calls",
+   "aff": "Page 1 marks Chang Liu, Chuqiao Kuang, Tianyi Zhuang, Xiaoguang Li and Lifeng Shang with 1 for Huawei Technologies Ltd.",
+   "where": "Section 4.3 spanning pages 9–10, both right-hand panels of Figure 4 and the paragraph discussing crawl.",
+   "finding": "The prose says the untrained model fails to invoke crawl altogether and that this capability appears after SFT. For Pangu-38B the zero-shot bar reads 0.0 for correct cases but 1.4 for incorrect cases. The latter already records calls.",
+   "method": "Read the first bar marked Zero-shot in the third group, crawl, in each panel. For incorrect cases, adding 1.4 to the other three values, 1.9, 0.7 and 9.0, gives 13.0, within rounding of the plotted total of 12.9.",
+   "effect": "A claim of no calls before training fits the correct cases alone. The two panels together rule out that claim across cases. Call counts do not establish successful use.",
+   "limits": "For incorrect cases the later stages give 4.8 and 13.0, supporting an increase. This observation does not challenge UIS-QA accuracy."
+  }
+ },
+ {
   "id": "I004",
   "uid": "H109226C31FE448",
   "venue": "ICLR",
@@ -721,6 +812,111 @@
    "member": "",
    "archive_sha256": "",
    "retrieved": "2026-12-29T09:21:57.791398+00:00"
+  }
+ },
+ {
+  "id": "I056",
+  "uid": "H74B3142C38759E",
+  "venue": "ICLR",
+  "title": "Beyond Speedup - Utilizing KV Cache for Sampling and Reasoning",
+  "authors": "Zeyu XING; Xing Li; Hui-Ling Zhen; Mingxuan Yuan; Sinno Jialin Pan",
+  "doi": "",
+  "record": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/d147f24cac1b6cd88753ca830e462bdc-Abstract-Conference.html",
+  "publisher_pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/d147f24cac1b6cd88753ca830e462bdc-Paper-Conference.pdf",
+  "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/d147f24cac1b6cd88753ca830e462bdc-Paper-Conference.pdf",
+  "obtained": "2026-12-26T16:14:50+00:00",
+  "sha256": "0ab17d1ee7e18baf03fe5f828b677f53c428a1a80c18d561984a69f47e917ce5",
+  "pages": 16,
+  "size": 532086,
+  "tier": 2,
+  "review": "reports/I056.md",
+  "paper": "papers/I056.pdf",
+  "check": "checks/I056.py",
+  "clips": [
+   {
+    "file": "evidence/I056/01-p1.png",
+    "page": 1,
+    "box": [
+     98.0,
+     19.0,
+     514.0,
+     206.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I056/02-p8.png",
+    "page": 8,
+    "box": [
+     97.0,
+     376.0,
+     515.0,
+     468.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I056/03-p9.png",
+    "page": 9,
+    "box": [
+     97.0,
+     546.0,
+     515.0,
+     661.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I056/04-p15.png",
+    "page": 15,
+    "box": [
+     99.0,
+     115.0,
+     514.0,
+     213.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ICLR 2026 PDF",
+    "https://proceedings.iclr.cc/paper_files/paper/2026/file/d147f24cac1b6cd88753ca830e462bdc-Paper-Conference.pdf"
+   ],
+   [
+    "ICLR 2026 · publication record",
+    "https://iclr.cc/virtual/2026/poster/10010484"
+   ]
+  ],
+  "zh": {
+   "heading": "快慢思考切换器的输入有两种不等价的汇总方式",
+   "aff": "第 1 页 Xing Li、Hui-Ling Zhen、Mingxuan Yuan 的上标 2 对应 Huawei Technologies Co., Ltd.。",
+   "where": "第 8 页 §6.1 的 Pool 定义，第 9 页 §6.2 的输入构造和第 15 页表 6 的 Fast/Slow Thinking 行。",
+   "finding": "§6.1 将层、注意力头和词元位置三个维度都写为均值池化。实验设置则将各注意力头拼接，在选中的词元位置上求和，仅在选中的层之间求平均。表 6 同样列出拼接、求和、平均。",
+   "method": "取一层、两个头和两个位置，只看键向量的一维。若两头在两个位置上的值分别为 (1, 3) 和 (5, 7)，全取平均得到 4。保留头维度并按位置求和得到 (4, 12)，连输出维度也不同。",
+   "effect": "两种写法会给难度预测器提供不同形状和大小的输入。按实验描述复现时，读者需要采用 §6.2 和表 6 的约定。",
+   "limits": "方法段可能只是概述，但没有标明这里改用了另一种汇总方式。没有检查代码，无法由此判断哪种写法生成了报告的分数。"
+  },
+  "en": {
+   "heading": "Two different pooling rules for the fast/slow thinking controller",
+   "aff": "On page 1, Xing Li, Hui-Ling Zhen and Mingxuan Yuan have superscript 2 for Huawei Technologies Co., Ltd.",
+   "where": "Pool in §6.1 on page 8, the experimental setup in §6.2 on page 9, and the Fast/Slow Thinking row of Table 6 on page 15.",
+   "finding": "Section 6.2 describes mean pooling across layers, heads and token positions. The experiment concatenates heads, sums selected token positions and averages selected layers. Table 6 confirms the sequence of concatenation, sum and average.",
+   "method": "Consider one layer, two heads, two positions and one key component. Give the heads position values (1, 3) and (5, 7). Averaging all four entries gives 4. Keeping the heads separate and summing positions gives (4, 12), which even has a different dimension.",
+   "effect": "The two descriptions yield inputs of different shapes and magnitudes for the difficulty predictor. Reproducing the stated setup calls for the convention in §6.2 and Table 6.",
+   "limits": "The methodology may be a summary, but it does not identify a change in pooling. This check does not establish which rule produced the reported scores."
   }
  },
  {
@@ -1721,6 +1917,188 @@
     }
    }
   ]
+ },
+ {
+  "id": "I044",
+  "uid": "H6154D571DAF3F3",
+  "venue": "ICLR",
+  "title": "A Balanced Neuro-Symbolic Approach for Commonsense Abductive Logic",
+  "authors": "Joseph Cotnareanu; Didier Chételat; Yingxue Zhang; Mark Coates",
+  "doi": "",
+  "record": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/1b44b878bb782e6954cd888628510e90-Abstract-Conference.html",
+  "publisher_pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/1b44b878bb782e6954cd888628510e90-Paper-Conference.pdf",
+  "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/1b44b878bb782e6954cd888628510e90-Paper-Conference.pdf",
+  "obtained": "2026-12-26T16:22:11+00:00",
+  "sha256": "274bd110494d3e45dfa5f29e6f73e4518d75ae7b2440a045987863fa7200e0fd",
+  "pages": 26,
+  "size": 2969550,
+  "tier": 3,
+  "review": "reports/I044.md",
+  "paper": "papers/I044.pdf",
+  "check": "checks/I044.py",
+  "clips": [
+   {
+    "file": "evidence/I044/01-p1.png",
+    "page": 1,
+    "box": [
+     97.0,
+     19.0,
+     517.0,
+     195.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I044/02-p8.png",
+    "page": 8,
+    "box": [
+     99.0,
+     276.0,
+     515.0,
+     650.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I044/03-p10.png",
+    "page": 10,
+    "box": [
+     100.0,
+     95.0,
+     266.0,
+     322.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I044/04-p17.png",
+    "page": 17,
+    "box": [
+     102.0,
+     85.0,
+     509.0,
+     423.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ICLR 2026 PDF",
+    "https://proceedings.iclr.cc/paper_files/paper/2026/file/1b44b878bb782e6954cd888628510e90-Paper-Conference.pdf"
+   ],
+   [
+    "ICLR 2026 · publication record",
+    "https://iclr.cc/virtual/2026/poster/10009522"
+   ]
+  ],
+  "zh": {
+   "heading": "表 1 和表 2 有五处区间端点排布相反，表 5 写错了方法名",
+   "aff": "第 1 页 Didier Chetelat 和 Yingxue Zhang 的上标 2 对应 Huawei Noah’s Ark Lab。",
+   "where": "第 8 页表 1 的 ESNLI 和 CosmosQA，第 10 页表 2 的 No Both 行，第 17 页表 5。",
+   "finding": "表 1 的 108 组小字中有 104 组把较大端点放在上面。例外是 ESNLI 的 COT 三格及 CosmosQA 的 LLM-Tres 第一格。表 2 也只有 No Both 一行把 75.2 放在 77.2 上方。表 5 将表 4 中的 ARGOS 拼成了 AROGS。",
+   "method": "按页面从上到下读两个端点。表 1 的例外依次为 95.8/96.4、86.9/88.4、98.9/99.4 和 72.1/74.0。表 2 的另外四行均把较大端点放在上方。对照表 4 和表 5 中的 FOLIO 8B 完整模型行，两处都是 81%。",
+   "effect": "如果按固定位置读取上界和下界，五格会颠倒。读数时可按数值大小区分区间端点。方法名的拼法也需要统一。",
+   "limits": "两端点仍然可读。这里不判断区间估计是否正确，也不据此质疑显著性检验。"
+  },
+  "en": {
+   "heading": "Five interval pairs switch order in Tables 1 and 2, and Table 5 transposes letters in ARGOS",
+   "aff": "Page 1 marks Didier Chetelat and Yingxue Zhang with 2 for Huawei Noah’s Ark Lab.",
+   "where": "Page 8, Table 1, ESNLI and CosmosQA, page 10, Table 2, No Both, and page 17, Table 5.",
+   "finding": "In 104 of 108 pairs in Table 1 the larger endpoint appears on top. The exceptions are the three COT cells for ESNLI and the first LLM-Tres cell for CosmosQA. Only No Both in Table 2 places 75.2 over 77.2. Table 5 spells ARGOS from Table 4 as AROGS.",
+   "method": "Reading top to bottom, the four exceptions in Table 1 are 95.8/96.4, 86.9/88.4, 98.9/99.4 and 72.1/74.0. In Table 2 the other four rows place the larger number on top. Both full-model FOLIO 8B entries on page 17 give 81%.",
+   "effect": "Interpreting upper and lower limits by their positions would reverse five pairs. Readers can recover the bounds by ordering the values. The method label also needs correction.",
+   "limits": "The endpoints remain readable. This check does not assess interval estimation or the significance tests."
+  }
+ },
+ {
+  "id": "I065",
+  "uid": "H903B759F14B02B",
+  "venue": "ICLR",
+  "title": "FeatureBench: Benchmarking Agentic Coding for Complex Feature Development",
+  "authors": "Qixing Zhou; JiaCheng Zhang; Haiyang Wang; Rui Hao; Jiahe Wang; Minghao Han; Yuxue Yang; Shuzhe Wu; Feiyang Pan; Lue Fan; Dandan Tu; Zhaoxiang Zhang",
+  "doi": "",
+  "record": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/25203d1cc8c58381eab578f4fcf9c4f8-Abstract-Conference.html",
+  "publisher_pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/25203d1cc8c58381eab578f4fcf9c4f8-Paper-Conference.pdf",
+  "source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/25203d1cc8c58381eab578f4fcf9c4f8-Paper-Conference.pdf",
+  "obtained": "2026-12-26T16:14:54+00:00",
+  "sha256": "db07fc1221edd13dda39f46d40506a361ef40a8d9cb9a9ed66a28960898f4407",
+  "pages": 37,
+  "size": 2581343,
+  "tier": 3,
+  "review": "reports/I065.md",
+  "paper": "papers/I065.pdf",
+  "check": "checks/I065.py",
+  "clips": [
+   {
+    "file": "evidence/I065/01-p1.png",
+    "page": 1,
+    "box": [
+     98.0,
+     19.0,
+     516.0,
+     191.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/I065/02-p18.png",
+    "page": 18,
+    "box": [
+     98.0,
+     71.0,
+     514.0,
+     264.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ICLR 2026 PDF",
+    "https://proceedings.iclr.cc/paper_files/paper/2026/file/25203d1cc8c58381eab578f4fcf9c4f8-Paper-Conference.pdf"
+   ],
+   [
+    "ICLR 2026 · publication record",
+    "https://iclr.cc/virtual/2026/poster/10011585"
+   ]
+  ],
+  "zh": {
+   "heading": "表 11 的标题多列了一个比较对象 SWE-Bench",
+   "aff": "第 1 页 Qixing Zhou、Jiacheng Zhang、Haiyang Wang、Minghao Han、Shuzhe Wu、Feiyang Pan 和 Dandan Tu 均有上标 2，对应 Huawei Technologies Co., Ltd。",
+   "where": "第 18 页附录 D 上方的表 10 和表 11。",
+   "finding": "表 11 的标题说把 FeatureBench 与 SWE-Bench 和 commit0 对比。该表的 Benchmark 栏只有 commit0 和 FeatureBench 两行，没有 SWE-Bench。",
+   "method": "从 Full Implementation、Realistic Software Development、Scalability 三列所在的表头往下读至表 11 标题。再看相邻表 10，它确实列有 SWE-Bench，但列的是任务来源等另一组指标。",
+   "effect": "标题会让读者误以为在表 11 能查到 SWE-Bench 的三项对照。可删去标题中的 SWE-Bench 或补列其数据。",
+   "limits": "仅核对表题与行名，不判定缺失行应填什么结果。"
+  },
+  "en": {
+   "heading": "Table 11 names SWE-Bench in the caption but has no row for it",
+   "aff": "On page 1, Qixing Zhou, Jiacheng Zhang, Haiyang Wang, Minghao Han, Shuzhe Wu, Feiyang Pan and Dandan Tu carry superscript 2 for Huawei Technologies Co., Ltd.",
+   "where": "Page 18, Tables 10 and 11 above Appendix D.",
+   "finding": "The caption of Table 11 promises a comparison of FeatureBench with both SWE-Bench and commit0. Its Benchmark column contains just commit0 and FeatureBench.",
+   "method": "Read down from the headings Full Implementation, Realistic Software Development and Scalability to the caption of Table 11. The adjacent Table 10 does contain SWE-Bench but compares different attributes, including task source.",
+   "effect": "Readers cannot find the three promised SWE-Bench entries in Table 11. The caption could drop SWE-Bench or the table could supply the missing row.",
+   "limits": "This is a caption check. It does not infer any missing values."
+  }
  },
  {
   "id": "I096",
