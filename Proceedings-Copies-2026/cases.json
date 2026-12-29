@@ -1,0 +1,337 @@
+[
+ {
+  "id": "RealisticTritonBench",
+  "tier": 2,
+  "title": "RealisticTritonBench: A Benchmark for Triton-Kernel Generation in Real-World AI Frameworks",
+  "authors": "Jinjun Huang, Zhongzhen Wen, Tongtong Xu, Meng Yan, Xin Xia, Zhongxin Liu",
+  "issue": "ASE 2026 · pp. 2037–2049",
+  "url": "https://doi.org/10.1145/3832783.3837457",
+  "source": "https://yanmeng.github.io/papers/ASE262.pdf",
+  "sha256": "4075a7e23a5e2294b24694dfd7e84782a850d4517418d427da4296112435e05e",
+  "pages": 13,
+  "clips": [
+   [
+    1,
+    44,
+    69,
+    569,
+    213
+   ],
+   [
+    1,
+    313,
+    479,
+    565,
+    566
+   ],
+   [
+    6,
+    47,
+    79,
+    565,
+    220
+   ],
+   [
+    6,
+    312,
+    555,
+    565,
+    618
+   ],
+   [
+    8,
+    46,
+    243,
+    302,
+    300
+   ],
+   [
+    9,
+    48,
+    75,
+    565,
+    354
+   ]
+  ],
+  "zh": "表 4 的新内核补丁平均应用率高出约 1.21 个百分点",
+  "en": "The mean new-kernel patch application rate in Table 4 is about 1.21 percentage points too high"
+ },
+ {
+  "id": "CoreCapture",
+  "tier": 2,
+  "title": "CoreCapture: Anomaly-Aware System Trace Sampling for Resource-Constrained Mobile Devices",
+  "authors": "Yongqian Sun, Xiaotian Wang, Yicheng Sui, Jintao Feng, Yue Zhang, Shenglin Zhang, Bowen Zheng, Qiang Li, Wei Liang, Dan Pei",
+  "issue": "SIGOPS ATC 2026 · pp. 953–968",
+  "url": "https://doi.org/10.1145/3828523.3857128",
+  "source": "https://nkcs.iops.ai/wp-content/uploads/2026/11/CoreCapture.pdf",
+  "sha256": "3fe128618f606947bd29e258e659d407784e9302b6623e19de32f7b8e9adfb11",
+  "pages": 16,
+  "clips": [
+   [
+    1,
+    45,
+    67,
+    568,
+    298
+   ],
+   [
+    1,
+    312,
+    486,
+    565,
+    591
+   ],
+   [
+    10,
+    311,
+    589,
+    566,
+    725
+   ],
+   [
+    11,
+    47,
+    66,
+    318,
+    209
+   ]
+  ],
+  "zh": "移除语义流与移除时间流的 F1 降幅在正文中对调",
+  "en": "The text swaps the F1 drops for removing the semantic and temporal streams"
+ },
+ {
+  "id": "AllianceCoder",
+  "tier": 3,
+  "title": "What to Retrieve for Effective Retrieval-Augmented Code Generation? An Empirical Study and Beyond",
+  "authors": "Wenchao Gu, Juntao Chen, Yanlin Wang, Tianyue Jiang, Xingzhe Li, Mingwei Liu, Xilin Liu, Yuchi Ma, Zibin Zheng",
+  "issue": "ICSE 2026 · pp. 118–130",
+  "url": "https://doi.org/10.1145/3744916.3773224",
+  "source": "https://mediatum.ub.tum.de/doc/1873779/document.pdf",
+  "sha256": "200fb68b41e918b3b16d82b84950a3442c1f1a2c3e214d39764be99450f762fe",
+  "pages": 13,
+  "clips": [
+   [
+    1,
+    46,
+    67,
+    567,
+    311
+   ],
+   [
+    1,
+    312,
+    313,
+    566,
+    393
+   ],
+   [
+    4,
+    312,
+    77,
+    566,
+    237
+   ],
+   [
+    5,
+    47,
+    77,
+    303,
+    292
+   ],
+   [
+    8,
+    47,
+    77,
+    566,
+    181
+   ],
+   [
+    10,
+    45,
+    78,
+    569,
+    187
+   ],
+   [
+    11,
+    312,
+    565,
+    566,
+    617
+   ]
+  ],
+  "zh": "§5.1 把初步实验指向了另一张表，CoderEval 的同名分数也有两种写法",
+  "en": "Section 5.1 cites the wrong table for the preliminary experiment, with two readings of a CoderEval score"
+ },
+ {
+  "id": "CFMoE",
+  "tier": 2,
+  "title": "CFMoE: Cache-Friendly Mixture of Experts Model Serving System on Edge Devices",
+  "authors": "Haoyu Zhang, Hongyi Wang, Jianwei Zheng, Yu Li, Tianyang Jiang, Zhenhua Li, Ning Jia",
+  "issue": "MobiCom 2026 · pp. 780–795",
+  "url": "https://doi.org/10.1145/3795866.3844455",
+  "source": "https://www.thucloud.com/zhenhua/papers/[MobiCom'26]%20Cache%20Friendly%20MoE.pdf",
+  "sha256": "45d039423b316956b554aad4b6eecaf42fd208c1db36eec9da55d9235c977b07",
+  "pages": 16,
+  "clips": [
+   [
+    1,
+    43,
+    68,
+    571,
+    194
+   ],
+   [
+    1,
+    310,
+    309,
+    565,
+    401
+   ],
+   [
+    10,
+    312,
+    588,
+    567,
+    676
+   ],
+   [
+    13,
+    44,
+    77,
+    570,
+    308
+   ]
+  ],
+  "zh": "表 3 三项模型分数差和一项缓存指标差与同行数值不符",
+  "en": "Three score differences and one cache metric difference in Table 3 disagree with their inputs"
+ },
+ {
+  "id": "GFA",
+  "tier": 3,
+  "title": "Learning Graphical Models Under Low-Rank Factor Analysis Structure",
+  "authors": "Rui Zhou, Jiaxi Ying, Wenqiang Pu, Licheng Zhao, Wenjie Wang",
+  "issue": "ICASSP 2026",
+  "url": "https://doi.org/10.1109/icassp55912.2026.11463936",
+  "source": "https://ruihkust.github.io/_pages/papers/conferences/ICASSP2026-FAS.pdf",
+  "sha256": "05b9f1859a1f2c831b6a7a7e95942174724b46ff605ce36fe039f0000766d686",
+  "pages": 5,
+  "clips": [
+   [
+    1,
+    45,
+    71,
+    572,
+    204
+   ],
+   [
+    1,
+    41,
+    730,
+    575,
+    778
+   ],
+   [
+    2,
+    47,
+    289,
+    304,
+    693
+   ],
+   [
+    2,
+    309,
+    528,
+    566,
+    733
+   ],
+   [
+    3,
+    311,
+    142,
+    565,
+    276
+   ],
+   [
+    3,
+    309,
+    444,
+    566,
+    539
+   ]
+  ],
+  "zh": "式 (7) 下的转置位置使矩阵乘法无法进行",
+  "en": "The transpose below Equation (7) makes the matrix product undefined"
+ },
+ {
+  "id": "C2MAB-V",
+  "tier": 1,
+  "title": "Constraint-Aware Combinatorial Bandits: Theoretical Foundations and Network Applications",
+  "authors": "Xiangxiang Dai, Jin Li, Xutong Liu, Anqi Yu, John C.S. Lui",
+  "issue": "INFOCOM 2026",
+  "url": "https://doi.org/10.1109/infocom59046.2026.11571205",
+  "source": "https://www.cse.cuhk.edu.hk/~cslui/PUBLICATION/Constraint-Aware_Combinatorial_Bandits_Theoretical_Foundations_and_Network_Applications.pdf",
+  "sha256": "d6d8a312b449e2f93dd1b9489b345848e72b55dabebd3ffafa94ea1030ddde5e",
+  "pages": 10,
+  "clips": [
+   [
+    1,
+    37,
+    81,
+    558,
+    223
+   ],
+   [
+    1,
+    13,
+    154,
+    38,
+    687
+   ],
+   [
+    2,
+    299,
+    596,
+    550,
+    728
+   ],
+   [
+    3,
+    0,
+    0,
+    595,
+    842
+   ],
+   [
+    4,
+    0,
+    0,
+    595,
+    842
+   ],
+   [
+    5,
+    0,
+    0,
+    595,
+    842
+   ],
+   [
+    6,
+    0,
+    0,
+    595,
+    842
+   ],
+   [
+    8,
+    298,
+    123,
+    549,
+    266
+   ]
+  ],
+  "zh": "算法允许缩小探索半径，此时定理 1 的有限轮遗憾上界有反例",
+  "en": "Scaling the exploration radius as allowed by Algorithm 1 can violate the finite-horizon bound in Theorem 1"
+ }
+]
