@@ -2,9 +2,9 @@
 
 [全部逐篇索引 / All reviews](2026.md)　·　[双语清单 / Bilingual CSV](2026.csv)　·　[ICLR 首批复核范围 / Initial ICLR scope](#initial)
 
-本库目前收录 **143 篇**有可核实问题的论文。其中 **4 篇**的主要结论需要修正或补充条件，**122 篇**有局部实质问题，**17 篇**仅有标注、引文或排印问题。点开逐篇索引可查原文、核查过程和结论边界。
+本库目前收录 **147 篇**有可核实问题的论文。其中 **5 篇**的主要结论需要修正或补充条件，**125 篇**有局部实质问题，**17 篇**仅有标注、引文或排印问题。点开逐篇索引可查原文、核查过程和结论边界。
 
-This collection currently documents **143 papers** with verifiable issues. In **4**, a main claim needs revision or qualification. **122** have local substantive issues. **17** have only labeling, citation or typographical issues. The index links to each paper, its checks and the limits of the finding.
+This collection currently documents **147 papers** with verifiable issues. In **5**, a main claim needs revision or qualification. **125** have local substantive issues. **17** have only labeling, citation or typographical issues. The index links to each paper, its checks and the limits of the finding.
 
 每篇按影响最大的已核实事项计一次。仅凭会议作者登记、邮箱、经费或致谢不算华为署名。查核仍在进行，收录数不能估算整体问题率。这里不对动机或学术不端作认定。
 
@@ -13,7 +13,7 @@ Each paper counts once at its highest supported tier. Conference registration, e
 | 会议 / Venue | 中文 | English | I | II | III | 合计 / Total |
 |---|---|---|---:|---:|---:|---:|
 | ICLR 2026 · 首批 / Initial set | [逐篇索引](ICLR-2026/README.md) | [Index](ICLR-2026/index.en.md) | 4 | 81 | 5 | 90 |
-| ICLR 2026 · 补查 / Supplement | [逐篇索引](ICLR-2026-Supplement/README.md) | [Index](ICLR-2026-Supplement/index.en.md) | 0 | 0 | 1 | 1 |
+| ICLR 2026 · 补查 / Supplement | [逐篇索引](ICLR-2026-Supplement/README.md) | [Index](ICLR-2026-Supplement/index.en.md) | 1 | 3 | 1 | 5 |
 | AAAI 2026 | [逐篇索引](AAAI-2026/README.md) | [Index](AAAI-2026/index.en.md) | 0 | 8 | 0 | 8 |
 | CVPR 2026 | [逐篇索引](CVPR-2026/README.md) | [Index](CVPR-2026/index.en.md) | 0 | 33 | 11 | 44 |
 
