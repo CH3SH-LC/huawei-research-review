@@ -12,9 +12,9 @@ This section covers signed manuscripts that authors link to ICLR 2027 in a paper
 
 [2026 逐篇索引 / 2026 reviews](2026.md)　·　[双语清单 / Bilingual CSV](2026.csv)　·　[ICLR 首批复核范围 / Initial ICLR scope](#initial)
 
-2026 年会议与期刊索引目前收录 **498 篇**有可核实问题的论文。其中 **18 篇**的主要结论需要修正或补充条件，**421 篇**有局部实质问题，**59 篇**仅有标注、引文或排印问题。点开逐篇索引可查原文、核查过程和结论边界。
+2026 年会议与期刊索引目前收录 **499 篇**有可核实问题的论文。其中 **18 篇**的主要结论需要修正或补充条件，**422 篇**有局部实质问题，**59 篇**仅有标注、引文或排印问题。点开逐篇索引可查原文、核查过程和结论边界。
 
-The 2026 conference and journal index currently documents **498 papers** with verifiable issues. In **18**, a main claim needs revision or qualification. **421** have local substantive issues. **59** have only labeling, citation or typographical issues. The index links to each paper, its checks and the limits of the finding.
+The 2026 conference and journal index currently documents **499 papers** with verifiable issues. In **18**, a main claim needs revision or qualification. **422** have local substantive issues. **59** have only labeling, citation or typographical issues. The index links to each paper, its checks and the limits of the finding.
 
 每篇按影响最大的已核实事项计一次。仅凭会议作者登记、邮箱、经费或致谢不算华为署名。查核仍在进行，收录数不能估算整体问题率。这里不对动机或学术不端作认定。
 
@@ -50,6 +50,7 @@ Each paper counts once at its highest supported tier. Conference registration, e
 | PACMPL · POPL 2026 | [逐篇索引](POPL-2026/README.md) | [Index](POPL-2026/index.en.md) | 0 | 1 | 0 | 1 |
 | 信号与通信期刊 / Signal processing and communications journals | [逐篇索引](Signals-Journals-2026/README.md) | [Index](Signals-Journals-2026/index.en.md) | 0 | 3 | 0 | 3 |
 | 机器学习与代码 / Machine learning and code | [逐篇索引](ML-Code-2026/README.md) | [Index](ML-Code-2026/index.en.md) | 0 | 1 | 0 | 1 |
+| 智能系统 / AI systems | [逐篇索引](AI-Systems-2026/README.md) | [Index](AI-Systems-2026/index.en.md) | 0 | 1 | 0 | 1 |
 
 **ICLR 2026 首轮名单的 146 篇。** 原先提出问题的 132 篇中，90 篇有可核实问题。另查最初未出问题报告的 14 篇，12 篇有可核实问题。合计 29 篇无华为作者单位，117 篇有华为署名。其中 15 篇未确认问题，其余 102 篇里，5 篇涉及主要论断或核心方法（含一项有条件的判断），89 篇为局部实质问题，8 篇只涉及标注或排印。该名单在复核前已按线索筛选。后续从会议全量名单中新找到的论文另计。
 
@@ -129,9 +130,9 @@ No repository-wide license is granted for third-party papers, excerpts or source
 
 ## 另存版本与在线优先 / Separate manuscripts and online-first papers
 
-另有 41 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。
+另有 43 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。
 
-The 41 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately.
+The 43 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately.
 
 [逐篇目录 / Individual reviews](2026-versions.md)　·　[CSV](2026-versions.csv)
 
@@ -152,3 +153,5 @@ KDD 2026 · 12　[中文](KDD-2026/README.md) · [English](KDD-2026/index.en.md)
 期刊另存稿 / Journal copies · 4　[中文](Journal-Copies-2026/README.md) · [English](Journal-Copies-2026/index.en.md)
 
 机器学习与代码 / Machine learning and code · 1　[中文](ML-Code-2026/README.md) · [English](ML-Code-2026/index.en.md)
+
+智能系统 / AI systems · 2　[中文](AI-Systems-2026/README.md) · [English](AI-Systems-2026/index.en.md)

@@ -1,0 +1,152 @@
+[
+ {
+  "id": "Metro",
+  "tier": 2,
+  "title": "Highly Scalable and Low-Latency Optical Network for Distributed Edge-AI Workloads Based on Wavelength and Path Switching in Multiple Metro Optical Rings",
+  "authors": "Chengliang Zhang, Yuyang Liu, Qirui Fan, Anxu Zhang, Xiaoli Huo, Junjie Li, Xiang Liu",
+  "issue": "Journal of Lightwave Technology 44(22), November 2026",
+  "url": "https://doi.org/10.1109/jlt.2026.3705159",
+  "source": "https://ieeexplore.ieee.org/ielx8/50/11810782/11569890.pdf?arnumber=11569890",
+  "sha256": "33e6db4520ba3e2c2956c117c70e45a46140a39637d21a1900427d1d02aa127d",
+  "pages": 9,
+  "clips": [
+   [
+    1,
+    45,
+    626,
+    302,
+    713
+   ],
+   [
+    3,
+    295,
+    162,
+    558,
+    466
+   ],
+   [
+    4,
+    43,
+    45,
+    566,
+    247
+   ],
+   [
+    6,
+    38,
+    443,
+    300,
+    748
+   ],
+   [
+    6,
+    293,
+    198,
+    562,
+    312
+   ],
+   [
+    7,
+    294,
+    282,
+    574,
+    413
+   ],
+   [
+    8,
+    297,
+    513,
+    574,
+    655
+   ]
+  ],
+  "zh": "八站全互换中，环网两个出口的容量不足以支持与直连网相同的传输时间",
+  "en": "In an eight-site all-to-all exchange the ring cut cannot match the direct transfer time"
+ },
+ {
+  "id": "GR00T",
+  "tier": 3,
+  "title": "Physical Artificial Intelligence in Consumer Electronics",
+  "authors": "Haiwei Dong, Jun Yang",
+  "issue": "IEEE Consumer Electronics Magazine 15(1), 2026 · HAL v2",
+  "url": "https://doi.org/10.1109/mce.2025.3588306",
+  "source": "https://hal.science/hal-05249068/document",
+  "sha256": "b2391264940eb450213b0d00c798ac6b35f7f66dd9f0e30f8b11465d688d24fc",
+  "pages": 5,
+  "clips": [
+   [
+    2,
+    38,
+    194,
+    555,
+    324
+   ],
+   [
+    4,
+    40,
+    492,
+    301,
+    678
+   ],
+   [
+    4,
+    301,
+    589,
+    567,
+    650
+   ]
+  ],
+  "zh": "GR00T N1 的输入帧尺寸与 NVIDIA 模型卡不符",
+  "en": "The GR00T N1 input dimensions differ from NVIDIA’s model card"
+ },
+ {
+  "id": "ArkTS",
+  "tier": 2,
+  "title": "Automating code generation for a new ecosystem: establishing baselines with large language model based code generation for ArkTS and HarmonyOS",
+  "authors": "Mehmet Cem Aytekin, Fatma Gizem Çallı, Mustafa Umut Demirezen",
+  "issue": "Automated Software Engineering 33(2), 2026 · Research Square v1 (2025)",
+  "url": "https://doi.org/10.1007/s10515-026-00599-9",
+  "source": "https://www.researchsquare.com/article/rs-7362986/latest.pdf",
+  "sha256": "929a204a961cda7cc9d66fbfc6e2382d3a9aa6d2884f29109a9006ded9f5509e",
+  "pages": 33,
+  "clips": [
+   [
+    1,
+    20,
+    132,
+    556,
+    320
+   ],
+   [
+    1,
+    20,
+    411,
+    557,
+    627
+   ],
+   [
+    7,
+    43,
+    100,
+    508,
+    261
+   ],
+   [
+    31,
+    52,
+    586,
+    507,
+    679
+   ],
+   [
+    32,
+    52,
+    80,
+    510,
+    133
+   ]
+  ],
+  "zh": "指定的 ArkTS-Test 文件只有指令列，没有单列参考实现",
+  "en": "The designated ArkTS-Test file has one instruction column and no separate reference implementations"
+ }
+]

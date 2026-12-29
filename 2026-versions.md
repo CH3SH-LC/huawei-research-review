@@ -2,9 +2,9 @@
 
 [首页 / Home](README.md)　·　[CSV](2026-versions.csv)
 
-另有 41 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。
+另有 43 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。
 
-The 41 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately.
+The 43 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately.
 
 出版记录用于对照题名与出版信息。报告只涉及所附文件，未确认作者稿与出版稿逐字相同。 / Publication records identify the corresponding works. Each finding applies only to the attached file. Author manuscripts have not been established as identical to the published versions.
 
@@ -113,3 +113,12 @@ The 41 reviews below apply to the versions supplied. They are excluded from the 
 | 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
 |---|---|---|---|---|
 | II | [EffiReasonTrans: RL-Optimized Reasoning for Code Translation](ML-Code-2026/reports/EffiReasonTrans.zh.md)<br>[中文](ML-Code-2026/reports/EffiReasonTrans.zh.md) · [English](ML-Code-2026/reports/EffiReasonTrans.en.md) | 稍短的输出在算法 2 中能获得奖励，在公开函数中却一律为零<br>A slightly shorter output earns credit in Algorithm 2 but always receives zero in the released function | 期刊关联作者稿 / Journal-linked manuscript | [PDF](ML-Code-2026/papers/EffiReasonTrans.pdf) · [核验 / Code](ML-Code-2026/checks/EffiReasonTrans.py) · [题录 / Record](https://doi.org/10.1109/tse.2026.3693795) |
+
+## 智能系统 / AI systems
+
+[中文](AI-Systems-2026/README.md) · [English](AI-Systems-2026/index.en.md)
+
+| 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
+|---|---|---|---|---|
+| III | [Physical Artificial Intelligence in Consumer Electronics](AI-Systems-2026/reports/GR00T.zh.md)<br>[中文](AI-Systems-2026/reports/GR00T.zh.md) · [English](AI-Systems-2026/reports/GR00T.en.md) | GR00T N1 的输入帧尺寸与 NVIDIA 模型卡不符<br>The GR00T N1 input dimensions differ from NVIDIA’s model card | 期刊关联作者稿 / Journal-linked manuscript | [PDF](AI-Systems-2026/papers/GR00T.pdf) · [核验 / Code](AI-Systems-2026/checks/GR00T.py) · [题录 / Record](https://doi.org/10.1109/mce.2025.3588306) |
+| II | [Automating code generation for a new ecosystem: establishing baselines with large language model based code generation for ArkTS and HarmonyOS](AI-Systems-2026/reports/ArkTS.zh.md)<br>[中文](AI-Systems-2026/reports/ArkTS.zh.md) · [English](AI-Systems-2026/reports/ArkTS.en.md) | 指定的 ArkTS-Test 文件只有指令列，没有单列参考实现<br>The designated ArkTS-Test file has one instruction column and no separate reference implementations | 期刊关联作者稿 / Journal-linked manuscript | [PDF](AI-Systems-2026/papers/ArkTS.pdf) · [核验 / Code](AI-Systems-2026/checks/ArkTS.py) · [题录 / Record](https://doi.org/10.1007/s10515-026-00599-9) |
