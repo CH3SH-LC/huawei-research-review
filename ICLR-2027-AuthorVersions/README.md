@@ -8,15 +8,15 @@
 
 每篇按影响最大的确证问题计一次。核查未判断作者动机，也不能据此认定学术不端。
 
-本页共链接 24 份报告。10 份由稿件或题录标明会议，另有 14 份以作者公告为据。后一组与预印本目录共用报告。
+本页共链接 26 份报告。10 份由稿件或题录标明会议，另有 16 份以作者公告为据。后一组与预印本目录共用报告。
 
 下表已包含页面末尾由作者公告确认会议关联的稿件。
 
 | 版本说明 | I | II | III | 合计 |
 |---|---:|---:|---:|---:|
-| 作者标为录用或会议论文 | 0 | 13 | 6 | 19 |
+| 作者标为录用或会议论文 | 0 | 14 | 7 | 21 |
 | 作者仅标为投稿或在审 | 0 | 4 | 1 | 5 |
-| 全部 | 0 | 17 | 7 | 24 |
+| 全部 | 0 | 18 | 8 | 26 |
 
 I · 主要结论须修正或补充条件
 
@@ -56,6 +56,7 @@ III · 标注、引文或排印问题
 | II | [RoboHarness: Memory-Driven Orchestration of Heterogeneous Robot Policies for Long-Horizon Planning](../arXiv-2026/reports/R260718060.md)<br>2607.18060v3 | 表 1 中两条基线的总分不符合表注的统一加权规则 | [作者说明](https://github.com/markli1hoshipu/markli1hoshipu/blob/2c9108d71ca40f640c05bc9048552998c381fdd5/README.md)<br>Zhiyuan Li 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R260718060.pdf) · [核验](../arXiv-2026/checks/R260718060.py) |
 | II | [AdaFlash: Adaptive Speculative Decoding via On-Policy Distilled Diffusion Drafters](../arXiv-2026/reports/R260719223.md)<br>2607.19223v3 | 按数据集逐项看，表 1 和表 8 各有一项未取得正文所述的加速优势 | [作者说明](https://www.lamda.nju.edu.cn/qianyy/)<br>Yu-Yang Qian 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R260719223.pdf) · [核验](../arXiv-2026/checks/R260719223.py) |
 | II | [ReCAP: Retrieval-Guided Capability Reuse for Multimodal Continual Instruction Tuning](../arXiv-2026/reports/R260937889.md)<br>2609.37889v1 | 表 8 默认行的六项成绩不能得到所列均值 70.67 | [作者说明](https://www.lamda.nju.edu.cn/zhoudw/publication.html)<br>Da-Wei Zhou 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R260937889.pdf) · [核验](../arXiv-2026/checks/R260937889.py) |
+| II | [Disentangling Self-Distillation: Measuring and Modeling Acquisition and Retention](../arXiv-2026/reports/R260939494.md)<br>2609.39494v2 | 表 3a 的五档更新率没有涵盖图 2a 结论所用的最高档 | [作者说明](https://fr.linkedin.com/in/luiszuin/fr)<br>Luis Henrique Zuin 的公告摘要，短链指向该文，未指定版本，未取得独立帖子链接 · [PDF](../arXiv-2026/papers/R260939494.pdf) · [核验](../arXiv-2026/checks/R260939494.py) |
 | II | [D-Loop: Looped Diffusion Drafting for Speculative Decoding](../arXiv-2026/reports/R261006011.md)<br>2610.06011v1 | 表 5 的接受长度在六项和五项上提高，正文分别少数一项 | [作者说明](https://tonyckc.github.io/)<br>Kecheng Chen 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R261006011.pdf) · [核验](../arXiv-2026/checks/R261006011.py) |
 | II | [PrismaCoder: Pushing the Boundaries of Open Multimodal Code Intelligence through Decomposed Rubric Synthesis](../arXiv-2026/reports/R261020538.md)<br>2610.20538v1 | 三项基线分数在主表与附录中不同，HTML 最低错误率也被同时归给两个模型 | [作者说明](https://qiushisun.github.io/)<br>Qiushi Sun 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R261020538.pdf) · [核验](../arXiv-2026/checks/R261020538.py) |
 | II | [QRAE: Query-Relevant Attention Entropy for Context Compression in DeepSearch Agents](../arXiv-2026/reports/R261107976.md)<br>2611.07976v2 | 表 1 五项基线成功率无法按公开题数和单次判分口径舍入得到 | [作者说明](https://wangyaqing.github.io/publications/)<br>Yaqing Wang 的论文目录，题名与全部作者相符，未指定预印本版本 · [PDF](../arXiv-2026/papers/R261107976.pdf) · [核验](../arXiv-2026/checks/R261107976.py) |
@@ -63,4 +64,5 @@ III · 标注、引文或排印问题
 | III | [Action-Space Shaping for LLM Agents: Measuring and Mitigating Tool-Schema Bias](../arXiv-2026/reports/R260934971.md)<br>2609.34971v2 | 同一项消融结果在表 11 中为 0.08，正文写成 0.09 | [作者说明](https://cartus.github.io/publications/)<br>Zhijiang Guo 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R260934971.pdf) · [核验](../arXiv-2026/checks/R260934971.py) |
 | III | [Spatial Grafting: Grounding 3D Features for Flow-Matching Robot Policies](../arXiv-2026/reports/R260935249.md)<br>2609.35249v1 | 表 VIII 缺少正文承诺的 Spatial Forcing 逐任务成绩 | [作者说明](https://github.com/markli1hoshipu/markli1hoshipu/blob/2c9108d71ca40f640c05bc9048552998c381fdd5/README.md)<br>Zhiyuan Li 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R260935249.pdf) · [核验](../arXiv-2026/checks/R260935249.py) |
 | III | [UniAVC: Unified Audio-Video Creation via Progressive Training and Asymmetric Scheduling](../arXiv-2026/reports/R261024791.md)<br>2610.24791v3 | 两处消融分析对音频质量指标 AQ 的分类不一致 | [作者说明](https://github.com/HKUST-LongGroup/uniavc-model/blob/85cad75e449a3d1fd5837ce3a7a4d9d9b993ddc4/README.md#L22)<br>作者公告 · [PDF](../arXiv-2026/papers/R261024791.pdf) · [核验](../arXiv-2026/checks/R261024791.py) |
+| III | [ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents](../arXiv-2026/reports/R261203336.md)<br>2612.03336v1 | SWE-rebench 与 SWE-smith 的论文集年份均为 2025，参考文献写成了 2026 | [作者说明](https://chaofantao.top/)<br>Chaofan Tao 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R261203336.pdf) · [核验](../arXiv-2026/checks/R261203336.py) |
 | II | [OpenSIR: Open-Ended Self-Improving Reasoner](../arXiv-2025/reports/R251100602.md)<br>2511.00602v4 | 表 3 的三项有效率与文中每组 300 题的计数口径不相容 | [作者说明](https://kwanwaichung.github.io/)<br>Wai-Chung Kwan 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2025/papers/R251100602.pdf) · [核验](../arXiv-2025/checks/R251100602.py) |
