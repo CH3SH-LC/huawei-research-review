@@ -2,14 +2,14 @@
 
 [English index](index.en.md)　·　[仓库首页](../README.md)　·　[核验说明](VERIFY.md)　·　[双语数据](confirmed.csv)　·　[来源和哈希](sources.csv)
 
-此批共收录 **32 篇**。每篇须在论文作者单位中明确列出华为，且能从所附证据核实至少一处具体问题。每篇按影响最大的已核实问题计一次。
+此批共收录 **33 篇**。每篇须在论文作者单位中明确列出华为，且能从所附证据核实至少一处具体问题。每篇按影响最大的已核实问题计一次。
 
 核查只涉及文中具体陈述，不能据此认定动机或学术不端。筛查仍在进行，不能用收录篇数估算整个会议或机构的问题率。
 
 | 层级 | 篇数 |
 |---|---:|
 | I · 主要结论须修正或补充条件 | 1 |
-| II · 局部实质问题 | 25 |
+| II · 局部实质问题 | 26 |
 | III · 标注、引文或排印问题 | 6 |
 
 ## I · 主要结论须修正或补充条件
@@ -47,6 +47,7 @@
 | E075 | [EchoVLA: Robotic Vision-Language-Action Model with Synergistic Declarative Memory for Mobile Manipulation](reports/E075.md) | 按每项 20 次试验，表 5 的 0.03 无法由成功次数算出 | [PDF](papers/E075.pdf) · [核验](checks/E075.py) |
 | E078 | [SRUM: Fine-Grained Self-Rewarding for Unified Multimodal Models](reports/E078.md) | 3D Spatial 未超过表中最高分，摘要中的总体增幅跨越两种推理模式 | [PDF](papers/E078.pdf) · [核验](checks/E078.py) |
 | E081 | [LESV: Language Embedded Sparse Voxel Fusion for Open-Vocabulary 3D Scene Understanding](reports/E081.md) | ramen 场景的两项 mIoU 与表 2 不符，19 类任务的领先幅度也须注明对手 | [PDF](papers/E081.pdf) · [核验](checks/E081.py) |
+| EX2349 | [Confidence-Based Mesh Extraction from 3D Gaussians](reports/EX2349.md) | ScanNet++ 六个场景中有一个由 RaDe-GS 领先 | [PDF](papers/EX2349.pdf) · [核验](checks/EX2349.py) |
 
 ## III · 标注、引文或排印问题
 

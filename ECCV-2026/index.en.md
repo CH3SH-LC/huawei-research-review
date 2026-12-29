@@ -2,14 +2,14 @@
 
 [中文索引](README.md)　·　[Repository](../README.md)　·　[Verification](VERIFY.md)　·　[Bilingual data](confirmed.csv)　·　[Sources and hashes](sources.csv)
 
-This release contains **32 papers**. Each lists a Huawei affiliation in the byline and has at least one issue verifiable from the supplied evidence. Each paper counts once at its highest supported tier.
+This release contains **33 papers**. Each lists a Huawei affiliation in the byline and has at least one issue verifiable from the supplied evidence. Each paper counts once at its highest supported tier.
 
 The findings concern specific published statements. They do not establish intent or misconduct. Screening continues. The included count cannot estimate a venue-wide or institution-wide issue rate.
 
 | Tier | Papers |
 |---|---:|
 | I · A main claim needs revision or qualification | 1 |
-| II · Local substantive issue | 25 |
+| II · Local substantive issue | 26 |
 | III · Label, citation or typographical issue | 6 |
 
 ## I · A main claim needs revision or qualification
@@ -47,6 +47,7 @@ The findings concern specific published statements. They do not establish intent
 | E075 | [EchoVLA: Robotic Vision-Language-Action Model with Synergistic Declarative Memory for Mobile Manipulation](reports/E075.md) | The 0.03 success rate in Table 5 cannot come from 20 binary trials | [PDF](papers/E075.pdf) · [Code](checks/E075.py) |
 | E078 | [SRUM: Fine-Grained Self-Rewarding for Unified Multimodal Models](reports/E078.md) | The 3D Spatial score trails the table leader, and the abstract’s overall comparison spans two modes | [PDF](papers/E078.pdf) · [Code](checks/E078.py) |
 | E081 | [LESV: Language Embedded Sparse Voxel Fusion for Open-Vocabulary 3D Scene Understanding](reports/E081.md) | The ramen mIoU pair differs from Table 2, and the 19-class margin depends on the comparator | [PDF](papers/E081.pdf) · [Code](checks/E081.py) |
+| EX2349 | [Confidence-Based Mesh Extraction from 3D Gaussians](reports/EX2349.md) | RaDe-GS leads on one of the six ScanNet++ scenes | [PDF](papers/EX2349.pdf) · [Code](checks/EX2349.py) |
 
 ## III · Label, citation or typographical issue
 
