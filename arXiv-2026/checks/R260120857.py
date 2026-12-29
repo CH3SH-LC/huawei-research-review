@@ -20,3 +20,9 @@ a=sum(flat)/len(flat)
 b=sum(sum(xs)/len(xs) for xs in seq.values())/len(seq)
 assert len(flat)==7 and len(seq)==5 and min(a,b)-.0005>.1575
 print(seq,sum(flat),a,b)
+
+
+assert 'decrease in SSIM and LPIPS' in p(12)
+assert 'LPIPS↓ FreeFix w/o Affine 20.03 0.517 0.317 FreeFix 19.72 0.520 0.287' in p(16)
+print('LPIPS delta',.317-.287)
+

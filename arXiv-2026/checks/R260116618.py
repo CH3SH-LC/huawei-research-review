@@ -28,6 +28,22 @@ def check(pdf):
     assert D('22.82')-D('13.99')==D('8.83')
     assert D('22.82')-D('21.78')==D('1.04')
 
+    # Check the font at the exact column position in this version.
+    assert 'Bold marks the best' in pages[2]
+    with fitz.open(pdf) as doc:
+        spans = [s for b in doc[2].get_text('dict')['blocks'] if 'lines' in b
+                 for line in b['lines'] for s in line['spans']
+                 if abs(s['bbox'][0]-392)<2 and 211<s['bbox'][1]<277]
+        cells = [(s['text'],s['font']) for s in sorted(spans,key=lambda z:z['bbox'][1])]
+        print('CVSS-T, S2T fra2en, after DPO',cells)
+        assert [s for s,f in cells] == ['20.94','20.61','20.86','20.75']
+        assert cells[-1][1].endswith('-Medi') and all(f.endswith('-Regu') for s,f in cells[:-1])
+        assert D(cells[-1][0]) < D(cells[-2][0]) < D(cells[0][0])
+    assert '[18] Sergey Edunov, “Understanding back-translation at scale,” arXiv preprint arXiv:1808.09381, 2018. [19]' in pages[4]
+    print('Compare [18] by hand with the four authors at https://arxiv.org/abs/1808.09381')
+    assert 'Translatron2 [9]' in pages[0]
+    assert 'Translatotron 2: High-quality direct speech' in pages[4].split('[9]')[1]
+
 if __name__ == "__main__":
     paper = Path(__file__).resolve().parents[1] / "papers" / "R260116618.pdf"
     check(Path(sys.argv[1]) if len(sys.argv) > 1 else paper)
