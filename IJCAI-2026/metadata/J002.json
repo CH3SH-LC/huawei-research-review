@@ -1,0 +1,89 @@
+{
+  "page": "https://ijcai.org/proceedings/2026/670",
+  "meta": [
+    {
+      "name": "citation_title",
+      "content": "Mitigating Tool Overuse for LLMs via Active Knowledge Boundary Probing"
+    },
+    {
+      "name": "citation_author",
+      "content": "Yang, Zhaoyu"
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "School of Computer Science and Engineering , Southeast University , China"
+    },
+    {
+      "name": "citation_author",
+      "content": "Ke, Wenjun"
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "School of Computer Science and Engineering , Southeast University , China; Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisciplinary Applications (Southeast University) , Ministry of Education , China"
+    },
+    {
+      "name": "citation_author",
+      "content": "Li, Yuanyao"
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "Huawei Technologies , China"
+    },
+    {
+      "name": "citation_author",
+      "content": "Liu, Yuchen"
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "Huawei Technologies , China"
+    },
+    {
+      "name": "citation_author",
+      "content": "Xu, Junqi"
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "Soochow University , China"
+    },
+    {
+      "name": "citation_author",
+      "content": "Wang, Peng"
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "School of Computer Science and Engineering , Southeast University , China; Key Laboratory of New Generation Artificial Intelligence Technology and Its Interdisciplinary Applications (Southeast University) , Ministry of Education , China"
+    },
+    {
+      "name": "citation_author",
+      "content": "Xu, Hengyuan"
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "College of Software Engineering , Southeast University , China"
+    },
+    {
+      "name": "citation_publication_date",
+      "content": "2026"
+    },
+    {
+      "name": "citation_conference_title",
+      "content": "Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence"
+    },
+    {
+      "name": "citation_firstpage",
+      "content": "6018"
+    },
+    {
+      "name": "citation_lastpage",
+      "content": "6026"
+    },
+    {
+      "name": "citation_doi",
+      "content": "10.24963/ijcai.2026/670"
+    },
+    {
+      "name": "citation_pdf_url",
+      "content": "https://ijcai.org/proceedings/2026/0670.pdf"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-language="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>IJCAI 2026 · 华为署名论文复核 / Huawei affiliation review</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="ui.js"></script></head>
+<body>
+<header>
+ <button id="browse" aria-controls="panel" aria-expanded="false"><span lang="zh">目录</span><span lang="en">Browse</span></button>
+ <a id="home" href="README.md">IJCAI <b>2026</b></a><span class="mast"><span lang="zh">华为署名论文复核</span><span lang="en">Review of papers with Huawei affiliations</span></span>
+ <a id="method" href="VERIFY.md"><span lang="zh">方法</span><span lang="en">Method</span></a>
+ <button id="lang"><span lang="zh">English</span><span lang="en">中文</span></button>
+</header>
+<noscript>请打开 <a href="README.md">中文索引</a> 或 <a href="index.en.md">English index</a>.</noscript>
+<div class="layout">
+ <nav id="panel">
+ <div class="actions"><input id="query" type="search" placeholder="检索论文、问题、DOI" aria-label="检索论文 / Search">
+ <div class="filters"><button data-tier="0" aria-pressed="true"><span lang="zh">全部</span><span lang="en">All</span> 3</button><button data-tier="2" aria-pressed="false"><span lang="zh">2 级</span><span lang="en">Tier 2</span> · 3</button></div>
+ <div id="count" role="status"></div></div>
+ <ul><li data-tier="2" data-key="J001" data-text="Representation-Aware Modularity: Efficient Cross-Task Generalization for LLMs 10.24963/ijcai.2026/638 Ping Li">
+ <a href="#J001"><small>J001　<span lang="zh">局部实质问题</span><span lang="en">Local finding</span></small><b><span lang="zh">RaMod 加入 AG 后，首个词元的等待时间延长了 93 毫秒</span><span lang="en">Adding AG to RaMod increases the wait for the first token by 93 ms</span></b></a></li><li data-tier="2" data-key="J002" data-text="Mitigating Tool Overuse for LLMs via Active Knowledge Boundary Probing 10.24963/ijcai.2026/670 Yuchen Liu">
+ <a href="#J002"><small>J002　<span lang="zh">局部实质问题</span><span lang="en">Local finding</span></small><b><span lang="zh">RADAR 去掉语义聚类后，两组信噪比都上升，正文却写成下降</span><span lang="en">RADAR reports a drop in SNR without semantic clustering, but both table entries rise</span></b></a></li><li data-tier="2" data-key="J004" data-text="LFS: Learnable Frame Selector for Event-Aware and Temporally Diverse Video Captioning 10.24963/ijcai.2026/107 Lianying Chao">
+ <a href="#J004"><small>J004　<span lang="zh">局部实质问题</span><span lang="en">Local finding</span></small><b><span lang="zh">LFS 的两处增量算错了，中文准确率少算 0.04 个百分点，镜头相似度多算 0.04</span><span lang="en">Two LFS gains are off by 0.04 in opposite directions</span></b></a></li></ul>
+ </nav>
+ <main><article id="J001" hidden tabindex="-1">
+ <div class="kicker"><b>J001</b><span><span lang="zh">2 级</span><span lang="en">Tier 2</span>　·　<span lang="zh">局部实质问题</span><span lang="en">Local finding</span></span></div>
+ <h1><span lang="zh">RaMod 加入 AG 后，首个词元的等待时间延长了 93 毫秒</span><span lang="en">Adding AG to RaMod increases the wait for the first token by 93 ms</span></h1>
+ <div class="title">Representation-Aware Modularity: Efficient Cross-Task Generalization for LLMs</div>
+ <nav class="sources"><strong><a href="papers/J001.pdf" target="_blank" rel="noopener noreferrer">PDF · 10 pp. ↗</a></strong>
+ <a href="https://doi.org/10.24963/ijcai.2026/638" target="_blank" rel="noopener noreferrer">DOI ↗</a><a href="reports/J001.md">Markdown</a>
+ <button class="print"><span lang="zh">打印此篇</span><span lang="en">Print report</span></button></nav>
+ <div class="body" lang="zh"><p>第 6 页第 4.4 节称，加入基于注意力的词元选择机制（AG）后，平均表现有所提高，首词元延迟（TTFT）也减少了不到 0.1 秒。该句跨至第 7 页，明确把不含 AG 的 RaMod-Fix 作为对照。</p><p>看第 6 页表 3 的前两行。Phi-2 上，不含 AG 时的 TTFT 是 0.381 秒，含 AG 时为 0.474 秒。相减得到 +0.093 秒。变化量确实小于 0.1 秒，方向却是延长。表 2 的 RaMod-Fix 和 RaMod-AG 两行给出了同一对数值。</p><p>平均表现从 67.2% 增至 67.6%，提高 0.4 个百分点。每个后续输出词元耗时仍为 0.024 秒，显存仍为 11.6 GB。按这组表值，表现的提升伴随首词元等待时间增加，不能同时算作响应提速。</p></div><div class="body" lang="en"><p>Section 4.4 on page 6 describes a gain in average performance and a reduction of less than 0.1 seconds in time to first token (TTFT) after adding attention-guided token selection (AG). The sentence continues onto page 7 and identifies the comparison as RaMod-Fix, the variant without AG.</p><p>The first two rows of Table 3 on page 6 give a TTFT of 0.381 seconds without AG and 0.474 seconds with AG on Phi-2. The change is +0.093 seconds. Its magnitude is below 0.1 seconds, but the wait gets longer. The RaMod-Fix and RaMod-AG rows in Table 2 give the same pair.</p><p>Average performance rises from 67.2% to 67.6%, a gain of 0.4 percentage points. Time per subsequent output token stays at 0.024 seconds and memory at 11.6 GB. These results show a performance gain accompanied by a longer initial wait.</p></div>
+ <aside><a href="recalculate.py"><span lang="zh">复算代码</span><span lang="en">Recalculate</span></a> <code>python recalculate.py J001</code></aside>
+ <h2><span lang="zh">原文与署名</span><span lang="en">Source evidence</span></h2><figure><figcaption><span lang="zh">摘图 1</span><span lang="en">Excerpt 1</span>　·　<a href="papers/J001.pdf#page=6" target="_blank" rel="noopener noreferrer">PDF p. 6 ↗</a></figcaption>
+  <a href="evidence/J001-1.png" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="evidence/J001-1.png" alt="J001 • PDF p. 6"></a></figure><figure><figcaption><span lang="zh">摘图 2</span><span lang="en">Excerpt 2</span>　·　<a href="papers/J001.pdf#page=6" target="_blank" rel="noopener noreferrer">PDF p. 6 ↗</a></figcaption>
+  <a href="evidence/J001-2.png" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="evidence/J001-2.png" alt="J001 • PDF p. 6"></a></figure><figure><figcaption><span lang="zh">摘图 3</span><span lang="en">Excerpt 3</span>　·　<a href="papers/J001.pdf#page=7" target="_blank" rel="noopener noreferrer">PDF p. 7 ↗</a></figcaption>
+  <a href="evidence/J001-3.png" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="evidence/J001-3.png" alt="J001 • PDF p. 7"></a></figure><figure><figcaption><span lang="zh">首页署名</span><span lang="en">Title page</span>　·　<a href="papers/J001.pdf#page=1" target="_blank" rel="noopener noreferrer">PDF p. 1 ↗</a></figcaption>
+  <a href="evidence/J001-0.png" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="evidence/J001-0.png" alt="J001 • PDF p. 1"></a></figure>
+ <p class="meta"><span lang="zh">署名示例</span><span lang="en">Affiliation example</span> · Ping Li · Huawei　
+ <a href="metadata/J001.json" target="_blank" rel="noopener noreferrer">Metadata / JSON ↗</a><br></p>
+ <footer><a href="https://ijcai.org/proceedings/2026/638" target="_blank" rel="noopener noreferrer">IJCAI ↗</a>　<a href="https://www.ijcai.org/proceedings/2026/0638.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a><br>SHA-256　<code>002e669f438d838e7aac933ef903795b6e9caf89fc4fa25a863d84cd48ad73bc</code><br>
+ <span lang="zh">页码从随附官方 PDF 第 1 页算起。</span><span lang="en">Page numbers start at 1 in the enclosed official PDF.</span>
+ <br><span lang="zh">复核只针对文中列明的内容，不判断动机或认定学术不端。</span><span lang="en">Findings concern the cited material and do not establish intent or misconduct.</span></footer>
+ </article><article id="J002" hidden tabindex="-1">
+ <div class="kicker"><b>J002</b><span><span lang="zh">2 级</span><span lang="en">Tier 2</span>　·　<span lang="zh">局部实质问题</span><span lang="en">Local finding</span></span></div>
+ <h1><span lang="zh">RADAR 去掉语义聚类后，两组信噪比都上升，正文却写成下降</span><span lang="en">RADAR reports a drop in SNR without semantic clustering, but both table entries rise</span></h1>
+ <div class="title">Mitigating Tool Overuse for LLMs via Active Knowledge Boundary Probing</div>
+ <nav class="sources"><strong><a href="papers/J002.pdf" target="_blank" rel="noopener noreferrer">PDF · 9 pp. ↗</a></strong>
+ <a href="https://doi.org/10.24963/ijcai.2026/670" target="_blank" rel="noopener noreferrer">DOI ↗</a><a href="reports/J002.md">Markdown</a>
+ <button class="print"><span lang="zh">打印此篇</span><span lang="en">Print report</span></button></nav>
+ <div class="body" lang="zh"><p>第 5 页第 3.3 节讨论去掉语义聚类（SC）的效果。段落末尾说，去掉这一组件会降低信噪比（SNR）。第 6 页表 2 可直接对照每组的 RADAR 和 w/o SC 两行。</p><p>在 Math 组，去掉 SC 后 SNR 从 2.41 增至 2.70，上升 0.29。在 Time 组，SNR 从 3.36 增至 4.02，上升 0.66。表头的向上箭头也指明该项越大越好。两组方向一致，无须选择平均权重。</p><p>同一表中，去掉 SC 后 Math 的翻转率从 18.1 升至 19.8，Time 从 21.5 升至 22.5。综合指标 QSI 则分别从 3.93 降至 3.72、从 3.68 降至 3.63。这些变化支持正文关于稳定性下降的部分。需要纠正的是 SNR 方向，不足以据此判断应该移除 SC。</p></div><div class="body" lang="en"><p>Section 3.3 on page 5 ends its discussion of semantic clustering (SC) by saying that removing it lowers the signal-to-noise ratio (SNR). Table 2 on page 6 allows a direct comparison of the RADAR and w/o SC rows within each group.</p><p>On Math, removing SC raises SNR from 2.41 to 2.70, a gain of 0.29. On Time, it raises SNR from 3.36 to 4.02, a gain of 0.66. The table marks higher SNR as preferable. Both comparisons point in the same direction, regardless of averaging.</p><p>The flip rate does rise from 18.1 to 19.8 on Math and from 21.5 to 22.5 on Time without SC. Overall QSI falls from 3.93 to 3.72 and from 3.68 to 3.63, respectively. Those entries support the concern about stability. The discrepancy is specific to the direction of SNR and does not settle whether to remove SC.</p></div>
+ <aside><a href="recalculate.py"><span lang="zh">复算代码</span><span lang="en">Recalculate</span></a> <code>python recalculate.py J002</code></aside>
+ <h2><span lang="zh">原文与署名</span><span lang="en">Source evidence</span></h2><figure><figcaption><span lang="zh">摘图 1</span><span lang="en">Excerpt 1</span>　·　<a href="papers/J002.pdf#page=5" target="_blank" rel="noopener noreferrer">PDF p. 5 ↗</a></figcaption>
+  <a href="evidence/J002-1.png" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="evidence/J002-1.png" alt="J002 • PDF p. 5"></a></figure><figure><figcaption><span lang="zh">摘图 2</span><span lang="en">Excerpt 2</span>　·　<a href="papers/J002.pdf#page=6" target="_blank" rel="noopener noreferrer">PDF p. 6 ↗</a></figcaption>
+  <a href="evidence/J002-2.png" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="evidence/J002-2.png" alt="J002 • PDF p. 6"></a></figure><figure><figcaption><span lang="zh">首页署名</span><span lang="en">Title page</span>　·　<a href="papers/J002.pdf#page=1" target="_blank" rel="noopener noreferrer">PDF p. 1 ↗</a></figcaption>
+  <a href="evidence/J002-0.png" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="evidence/J002-0.png" alt="J002 • PDF p. 1"></a></figure>
+ <p class="meta"><span lang="zh">署名示例</span><span lang="en">Affiliation example</span> · Yuchen Liu · Huawei　
+ <a href="metadata/J002.json" target="_blank" rel="noopener noreferrer">Metadata / JSON ↗</a><br></p>
+ <footer><a href="https://ijcai.org/proceedings/2026/670" target="_blank" rel="noopener noreferrer">IJCAI ↗</a>　<a href="https://www.ijcai.org/proceedings/2026/0670.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a><br>SHA-256　<code>09387a213574736479a53cfab7d36c6862a6548ab15d3a1f0744397f78243d28</code><br>
+ <span lang="zh">页码从随附官方 PDF 第 1 页算起。</span><span lang="en">Page numbers start at 1 in the enclosed official PDF.</span>
+ <br><span lang="zh">复核只针对文中列明的内容，不判断动机或认定学术不端。</span><span lang="en">Findings concern the cited material and do not establish intent or misconduct.</span></footer>
+ </article><article id="J004" hidden tabindex="-1">
+ <div class="kicker"><b>J004</b><span><span lang="zh">2 级</span><span lang="en">Tier 2</span>　·　<span lang="zh">局部实质问题</span><span lang="en">Local finding</span></span></div>
+ <h1><span lang="zh">LFS 的两处增量算错了，中文准确率少算 0.04 个百分点，镜头相似度多算 0.04</span><span lang="en">Two LFS gains are off by 0.04 in opposite directions</span></h1>
+ <div class="title">LFS: Learnable Frame Selector for Event-Aware and Temporally Diverse Video Captioning</div>
+ <nav class="sources"><strong><a href="papers/J004.pdf" target="_blank" rel="noopener noreferrer">PDF · 9 pp. ↗</a></strong>
+ <a href="https://doi.org/10.24963/ijcai.2026/107" target="_blank" rel="noopener noreferrer">DOI ↗</a><a href="reports/J004.md">Markdown</a>
+ <button class="print"><span lang="zh">打印此篇</span><span lang="en">Print report</span></button></nav>
+ <div class="body" lang="zh"><p>两处比较都以 Qwen3-VL-8B 为基线。第 5 页表 1 的 ICH-CC-zh 准确率从 74.25% 升至 77.43%，差为 3.18 个百分点。表中增量和上方正文都写成 3.14。</p><p>第 6 页表 2 的 Camera 栏，每格斜线后是相似度。该项从 2.69 升至 2.97，相减得 0.28，表中却列为 0.32。这里的单位是相似度分数。</p><p>假定两个端点和增量均独立四舍五入至百分位，三次舍入至多共同造成 0.015 的差异。两处偏差的绝对值都是 0.04。复算两表四条增量行的 26 个数，另外 24 项都能从所列分项相减得到。两项提升的方向不受影响，也无法据此判断端点和增量究竟哪一项需要改动。</p><p>表 2 另有一处与读数有关的标粗问题。表注将粗体解释为开源模型中的最优分数。只比较两条采用 LFS 的结果，Short 栏的相似度分别是 1.77（AuroraCap）和 1.75（Qwen3），标粗的是较低的 1.75。若两条 LFS 结果同在比较范围内，该项不能按粗体判断最优。</p></div><div class="body" lang="en"><p>Both comparisons use Qwen3-VL-8B as the baseline. In Table 1 on page 5, ICH-CC-zh accuracy rises from 74.25% to 77.43%, a gain of 3.18 percentage points. The delta row and the paragraph above it both report 3.14.</p><p>In the Camera column of Table 2 on page 6, similarity is the number after the slash. It rises from 2.69 to 2.97. Subtraction gives 0.28, while the delta row gives 0.32 in similarity units.</p><p>If both endpoints and the change are independently rounded to the nearest hundredth, the combined discrepancy cannot exceed 0.015. Both gaps have magnitude 0.04. Across the four delta rows in the two tables, the other 24 of 26 entries agree with direct subtraction. Both improvements remain positive. The comparison cannot tell which original cell should change.</p><p>Table 2 also uses boldface to indicate the best scores among open-source models. Even restricting the comparison to the two LFS rows, Short similarity is 1.77 with AuroraCap and 1.75 with Qwen3. The lower 1.75 is bold. If both LFS rows are eligible, this highlight cannot identify the best score.</p></div>
+ <aside><a href="recalculate.py"><span lang="zh">复算代码</span><span lang="en">Recalculate</span></a> <code>python recalculate.py J004</code></aside>
+ <h2><span lang="zh">原文与署名</span><span lang="en">Source evidence</span></h2><figure><figcaption><span lang="zh">摘图 1</span><span lang="en">Excerpt 1</span>　·　<a href="papers/J004.pdf#page=5" target="_blank" rel="noopener noreferrer">PDF p. 5 ↗</a></figcaption>
+  <a href="evidence/J004-1.png" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="evidence/J004-1.png" alt="J004 • PDF p. 5"></a></figure><figure><figcaption><span lang="zh">摘图 2</span><span lang="en">Excerpt 2</span>　·　<a href="papers/J004.pdf#page=6" target="_blank" rel="noopener noreferrer">PDF p. 6 ↗</a></figcaption>
+  <a href="evidence/J004-2.png" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="evidence/J004-2.png" alt="J004 • PDF p. 6"></a></figure><figure><figcaption><span lang="zh">首页署名</span><span lang="en">Title page</span>　·　<a href="papers/J004.pdf#page=1" target="_blank" rel="noopener noreferrer">PDF p. 1 ↗</a></figcaption>
+  <a href="evidence/J004-0.png" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="evidence/J004-0.png" alt="J004 • PDF p. 1"></a></figure>
+ <p class="meta"><span lang="zh">署名示例</span><span lang="en">Affiliation example</span> · Lianying Chao · Huawei　
+ <a href="metadata/J004.json" target="_blank" rel="noopener noreferrer">Metadata / JSON ↗</a><br></p>
+ <footer><a href="https://ijcai.org/proceedings/2026/107" target="_blank" rel="noopener noreferrer">IJCAI ↗</a>　<a href="https://www.ijcai.org/proceedings/2026/0107.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a><br>SHA-256　<code>be51d74351fafb43ab40f7a37c74f0080ab101644061db5e331508898ce5d394</code><br>
+ <span lang="zh">页码从随附官方 PDF 第 1 页算起。</span><span lang="en">Page numbers start at 1 in the enclosed official PDF.</span>
+ <br><span lang="zh">复核只针对文中列明的内容，不判断动机或认定学术不端。</span><span lang="en">Findings concern the cited material and do not establish intent or misconduct.</span></footer>
+ </article>
+ <div class="step"><button id="prev">← <span lang="zh">上一篇</span><span lang="en">Previous</span></button><button id="next"><span lang="zh">下一篇</span><span lang="en">Next</span> →</button></div>
+ </main>
+</div></body></html>

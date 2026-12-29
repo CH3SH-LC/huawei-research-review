@@ -1,0 +1,89 @@
+{
+  "page": "https://ijcai.org/proceedings/2026/638",
+  "meta": [
+    {
+      "name": "citation_title",
+      "content": "Representation-Aware Modularity: Efficient Cross-Task Generalization for LLMs"
+    },
+    {
+      "name": "citation_author",
+      "content": "Gong, Zheng"
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "Thrust of Artificial Intelligence , Hong Kong University of Science and Technology (Guangzhou )"
+    },
+    {
+      "name": "citation_author",
+      "content": "Sun, Ying"
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "The 63rd Research Institute , National University of Defense Technology"
+    },
+    {
+      "name": "citation_author",
+      "content": "Wang, Chao"
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "School of Artificial Intelligence and Data Science , University of Science and Technology of China"
+    },
+    {
+      "name": "citation_author",
+      "content": "Huo, Xiaohui"
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "Thrust of Artificial Intelligence , Hong Kong University of Science and Technology (Guangzhou )"
+    },
+    {
+      "name": "citation_author",
+      "content": "Li, Ping"
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "Huawei Cloud"
+    },
+    {
+      "name": "citation_author",
+      "content": "Zheng, Yi"
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "Huawei Cloud"
+    },
+    {
+      "name": "citation_author",
+      "content": "Wang, Zhefeng"
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "Huawei Cloud"
+    },
+    {
+      "name": "citation_publication_date",
+      "content": "2026"
+    },
+    {
+      "name": "citation_conference_title",
+      "content": "Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence"
+    },
+    {
+      "name": "citation_firstpage",
+      "content": "5729"
+    },
+    {
+      "name": "citation_lastpage",
+      "content": "5738"
+    },
+    {
+      "name": "citation_doi",
+      "content": "10.24963/ijcai.2026/638"
+    },
+    {
+      "name": "citation_pdf_url",
+      "content": "https://ijcai.org/proceedings/2026/0638.pdf"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+[
+  {
+    "code": "J001",
+    "tier": 2,
+    "title": "Representation-Aware Modularity: Efficient Cross-Task Generalization for LLMs",
+    "issue_zh": "RaMod 加入 AG 后，首个词元的等待时间延长了 93 毫秒",
+    "issue_en": "Adding AG to RaMod increases the wait for the first token by 93 ms",
+    "pages": 10,
+    "file": "papers/J001.pdf",
+    "report": "reports/J001.md",
+    "sha256": "002e669f438d838e7aac933ef903795b6e9caf89fc4fa25a863d84cd48ad73bc",
+    "doi": "10.24963/ijcai.2026/638",
+    "page": "https://ijcai.org/proceedings/2026/638",
+    "pdf_url": "https://www.ijcai.org/proceedings/2026/0638.pdf",
+    "author_example": "Ping Li",
+    "evidence": [
+      {
+        "page": 1,
+        "rect": [
+          43,
+          82,
+          565,
+          222
+        ],
+        "file": "evidence/J001-0.png"
+      },
+      {
+        "page": 6,
+        "rect": [
+          306,
+          314,
+          564,
+          430
+        ],
+        "file": "evidence/J001-1.png"
+      },
+      {
+        "page": 6,
+        "rect": [
+          306,
+          607,
+          567,
+          711
+        ],
+        "file": "evidence/J001-2.png"
+      },
+      {
+        "page": 7,
+        "rect": [
+          43,
+          235,
+          129,
+          250
+        ],
+        "file": "evidence/J001-3.png"
+      }
+    ]
+  },
+  {
+    "code": "J002",
+    "tier": 2,
+    "title": "Mitigating Tool Overuse for LLMs via Active Knowledge Boundary Probing",
+    "issue_zh": "RADAR 去掉语义聚类后，两组信噪比都上升，正文却写成下降",
+    "issue_en": "RADAR reports a drop in SNR without semantic clustering, but both table entries rise",
+    "pages": 9,
+    "file": "papers/J002.pdf",
+    "report": "reports/J002.md",
+    "sha256": "09387a213574736479a53cfab7d36c6862a6548ab15d3a1f0744397f78243d28",
+    "doi": "10.24963/ijcai.2026/670",
+    "page": "https://ijcai.org/proceedings/2026/670",
+    "pdf_url": "https://www.ijcai.org/proceedings/2026/0670.pdf",
+    "author_example": "Yuchen Liu",
+    "evidence": [
+      {
+        "page": 1,
+        "rect": [
+          42,
+          84,
+          568,
+          250
+        ],
+        "file": "evidence/J002-0.png"
+      },
+      {
+        "page": 5,
+        "rect": [
+          39,
+          566,
+          305,
+          658
+        ],
+        "file": "evidence/J002-1.png"
+      },
+      {
+        "page": 6,
+        "rect": [
+          39,
+          49,
+          305,
+          223
+        ],
+        "file": "evidence/J002-2.png"
+      }
+    ]
+  },
+  {
+    "code": "J004",
+    "tier": 2,
+    "title": "LFS: Learnable Frame Selector for Event-Aware and Temporally Diverse Video Captioning",
+    "issue_zh": "LFS 的两处增量算错了，中文准确率少算 0.04 个百分点，镜头相似度多算 0.04",
+    "issue_en": "Two LFS gains are off by 0.04 in opposite directions",
+    "pages": 9,
+    "file": "papers/J004.pdf",
+    "report": "reports/J004.md",
+    "sha256": "be51d74351fafb43ab40f7a37c74f0080ab101644061db5e331508898ce5d394",
+    "doi": "10.24963/ijcai.2026/107",
+    "page": "https://ijcai.org/proceedings/2026/107",
+    "pdf_url": "https://www.ijcai.org/proceedings/2026/0107.pdf",
+    "author_example": "Lianying Chao",
+    "evidence": [
+      {
+        "page": 1,
+        "rect": [
+          41,
+          83,
+          566,
+          181
+        ],
+        "file": "evidence/J004-0.png"
+      },
+      {
+        "page": 5,
+        "rect": [
+          305,
+          263,
+          567,
+          610
+        ],
+        "file": "evidence/J004-1.png"
+      },
+      {
+        "page": 6,
+        "rect": [
+          40,
+          263,
+          566,
+          522
+        ],
+        "file": "evidence/J004-2.png"
+      }
+    ]
+  }
+]

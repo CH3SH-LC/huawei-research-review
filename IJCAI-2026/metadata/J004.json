@@ -1,0 +1,113 @@
+{
+  "page": "https://ijcai.org/proceedings/2026/107",
+  "meta": [
+    {
+      "name": "citation_title",
+      "content": "LFS: Learnable Frame Selector for Event-Aware and Temporally Diverse Video Captioning"
+    },
+    {
+      "name": "citation_author",
+      "content": "Chao, Lianying"
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "GTS , AI Data Department , Huawei Technologies Co., Ltd."
+    },
+    {
+      "name": "citation_author",
+      "content": "Yin, Linfeng"
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "GTS , AI Data Department , Huawei Technologies Co., Ltd."
+    },
+    {
+      "name": "citation_author",
+      "content": "Ren, Peiyu"
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "GTS , AI Data Department , Huawei Technologies Co., Ltd."
+    },
+    {
+      "name": "citation_author",
+      "content": "Jiang, Yifan"
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "GTS , AI Data Department , Huawei Technologies Co., Ltd."
+    },
+    {
+      "name": "citation_author",
+      "content": "Ren, Qiaoyu"
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "GTS , AI Data Department , Huawei Technologies Co., Ltd."
+    },
+    {
+      "name": "citation_author",
+      "content": "Shan, Dingcheng"
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "GTS , AI Data Department , Huawei Technologies Co., Ltd."
+    },
+    {
+      "name": "citation_author",
+      "content": "Pang, Jingcheng"
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "GTS , AI Data Department , Huawei Technologies Co., Ltd."
+    },
+    {
+      "name": "citation_author",
+      "content": "Wu, Sijie"
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "GTS , AI Data Department , Huawei Technologies Co., Ltd."
+    },
+    {
+      "name": "citation_author",
+      "content": "Li, Xubin"
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "GTS , AI Data Department , Huawei Technologies Co., Ltd."
+    },
+    {
+      "name": "citation_author",
+      "content": "Zhang, Kai"
+    },
+    {
+      "name": "citation_author_institution",
+      "content": "GTS , AI Data Department , Huawei Technologies Co., Ltd."
+    },
+    {
+      "name": "citation_publication_date",
+      "content": "2026"
+    },
+    {
+      "name": "citation_conference_title",
+      "content": "Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence"
+    },
+    {
+      "name": "citation_firstpage",
+      "content": "953"
+    },
+    {
+      "name": "citation_lastpage",
+      "content": "961"
+    },
+    {
+      "name": "citation_doi",
+      "content": "10.24963/ijcai.2026/107"
+    },
+    {
+      "name": "citation_pdf_url",
+      "content": "https://ijcai.org/proceedings/2026/0107.pdf"
+    }
+  ]
+}
