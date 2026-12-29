@@ -1,0 +1,36 @@
+{
+  "DOI": "10.1109/cvprf71909.2026.00933",
+  "title": [
+    "Hierarchical Textual Knowledge for Enhanced Image Clustering"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        6
+      ]
+    ]
+  },
+  "publisher": "IEEE",
+  "container-title": [
+    "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition- FINDINGS Track (CVPRF)"
+  ],
+  "author": [
+    {
+      "given": "Weipeng",
+      "family": "Jiang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Technologies Ltd."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ]
+}

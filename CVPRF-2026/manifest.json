@@ -1,0 +1,384 @@
+[
+  {
+    "code": "F013",
+    "version": "CVPRF 2026 · UCL",
+    "title": "Beyond Syntax: Action Semantics Learning for App Agents",
+    "tier": 1,
+    "zh": "两条鲁棒性定理的严格不等式都允许反例",
+    "en": "Both strict robustness guarantees admit a tie",
+    "doi": "10.1109/cvprf71909.2026.00905",
+    "url": "https://discovery.ucl.ac.uk/id/eprint/10232949/1/Tang_Beyond_Syntax_Action_Semantics_Learning_for_App_Agents_CVPRF_2026_paper.pdf",
+    "author": "Jianheng Liu",
+    "pages": 11,
+    "sha256": "96b5fa5c7e98acaa42c06bc30f3bd466e018ea729384f41d26c801956c9c929e",
+    "file": "papers/F013.pdf",
+    "report": "reports/F013.md",
+    "evidence": [
+      {
+        "pdf": "papers/F013.pdf",
+        "page": 1,
+        "file": "evidence/F013-0.png",
+        "rect": [
+          40,
+          90,
+          573,
+          205
+        ]
+      },
+      {
+        "pdf": "papers/F013.pdf",
+        "page": 3,
+        "file": "evidence/F013-1.png",
+        "rect": [
+          305,
+          360,
+          573,
+          518
+        ]
+      },
+      {
+        "pdf": "papers/F013.pdf",
+        "page": 3,
+        "file": "evidence/F013-2.png",
+        "rect": [
+          305,
+          587,
+          573,
+          727
+        ]
+      },
+      {
+        "pdf": "papers/F013.pdf",
+        "page": 4,
+        "file": "evidence/F013-3.png",
+        "rect": [
+          40,
+          64,
+          307,
+          111
+        ]
+      },
+      {
+        "pdf": "papers/F013.pdf",
+        "page": 4,
+        "file": "evidence/F013-4.png",
+        "rect": [
+          40,
+          247,
+          307,
+          465
+        ]
+      },
+      {
+        "pdf": "papers/F013.pdf",
+        "page": 4,
+        "file": "evidence/F013-5.png",
+        "rect": [
+          305,
+          235,
+          573,
+          307
+        ]
+      },
+      {
+        "pdf": "papers/F013.pdf",
+        "page": 6,
+        "file": "evidence/F013-6.png",
+        "rect": [
+          40,
+          422,
+          307,
+          579
+        ]
+      },
+      {
+        "pdf": "papers/F013.pdf",
+        "page": 7,
+        "file": "evidence/F013-7.png",
+        "rect": [
+          40,
+          65,
+          573,
+          217
+        ]
+      },
+      {
+        "pdf": "papers/F013-proof.pdf",
+        "page": 12,
+        "file": "evidence/F013-8.png",
+        "rect": [
+          40,
+          70,
+          573,
+          728
+        ]
+      }
+    ]
+  },
+  {
+    "code": "F003",
+    "version": "arXiv:2604.11144v1",
+    "title": "Hierarchical Textual Knowledge for Enhanced Image Clustering",
+    "tier": 2,
+    "zh": "KEC 搭配 TAC 的三项均值与 20 个数据集的明细不符",
+    "en": "Three KEC with TAC averages disagree with the 20 dataset rows",
+    "doi": "10.1109/cvprf71909.2026.00933",
+    "url": "https://arxiv.org/pdf/2604.11144v1",
+    "author": "Weipeng Jiang",
+    "pages": 20,
+    "sha256": "97c16ff1fbbafa2a560c61c001d8645b30cfb04b462b4cf7d07853f9afa22e28",
+    "file": "papers/F003.pdf",
+    "report": "reports/F003.md",
+    "evidence": [
+      {
+        "pdf": "papers/F003.pdf",
+        "page": 1,
+        "file": "evidence/F003-0.png",
+        "rect": [
+          40,
+          88,
+          573,
+          173
+        ]
+      },
+      {
+        "pdf": "papers/F003.pdf",
+        "page": 6,
+        "file": "evidence/F003-1.png",
+        "rect": [
+          40,
+          60,
+          573,
+          290
+        ]
+      },
+      {
+        "pdf": "papers/F003.pdf",
+        "page": 14,
+        "file": "evidence/F003-2.png",
+        "rect": [
+          40,
+          64,
+          573,
+          686
+        ]
+      }
+    ]
+  },
+  {
+    "code": "F006",
+    "version": "arXiv:2512.24742v1",
+    "title": "Splatwizard: A Benchmark Toolkit for 3D Gaussian Splatting Compression",
+    "tier": 3,
+    "zh": "原始 3DGS 的调度表编号指向 Trimming the Fat",
+    "en": "The reference for vanilla 3DGS points to Trimming the Fat",
+    "doi": "10.1109/cvprf71909.2026.00221",
+    "url": "https://arxiv.org/pdf/2512.24742v1",
+    "author": "Jiawei Li",
+    "pages": 17,
+    "sha256": "98004ed8127a0b7410253c82766d6cc3bb39634f803ac6308e3d736d4d8e6cfd",
+    "file": "papers/F006.pdf",
+    "report": "reports/F006.md",
+    "evidence": [
+      {
+        "pdf": "papers/F006.pdf",
+        "page": 1,
+        "file": "evidence/F006-0.png",
+        "rect": [
+          40,
+          86,
+          573,
+          205
+        ]
+      },
+      {
+        "pdf": "papers/F006.pdf",
+        "page": 3,
+        "file": "evidence/F006-1.png",
+        "rect": [
+          305,
+          655,
+          573,
+          720
+        ]
+      },
+      {
+        "pdf": "papers/F006.pdf",
+        "page": 4,
+        "file": "evidence/F006-2.png",
+        "rect": [
+          40,
+          368,
+          307,
+          534
+        ]
+      },
+      {
+        "pdf": "papers/F006.pdf",
+        "page": 12,
+        "file": "evidence/F006-3.png",
+        "rect": [
+          40,
+          116,
+          307,
+          430
+        ]
+      }
+    ]
+  },
+  {
+    "code": "F007",
+    "version": "arXiv:2601.11442v1",
+    "title": "Map2thought: Explicit 3D Spatial Reasoning via Metric Cognitive Maps",
+    "tier": 2,
+    "zh": "Map2Thought 的一半数据得分和距离任务增幅各有两种读法",
+    "en": "Map2Thought reports inconsistent half-data accuracy and distance gains",
+    "doi": "10.1109/cvprf71909.2026.00687",
+    "url": "https://arxiv.org/pdf/2601.11442v1",
+    "author": "Zhensong Zhang",
+    "pages": 21,
+    "sha256": "b626df1095b684886113c2d16686a204fa6bb416be32ce166fe08fc9ff8d254d",
+    "file": "papers/F007.pdf",
+    "report": "reports/F007.md",
+    "evidence": [
+      {
+        "pdf": "papers/F007.pdf",
+        "page": 1,
+        "file": "evidence/F007-0.png",
+        "rect": [
+          40,
+          90,
+          573,
+          188
+        ]
+      },
+      {
+        "pdf": "papers/F007.pdf",
+        "page": 1,
+        "file": "evidence/F007-1.png",
+        "rect": [
+          40,
+          550,
+          307,
+          645
+        ]
+      },
+      {
+        "pdf": "papers/F007.pdf",
+        "page": 2,
+        "file": "evidence/F007-2.png",
+        "rect": [
+          40,
+          352,
+          307,
+          419
+        ]
+      },
+      {
+        "pdf": "papers/F007.pdf",
+        "page": 8,
+        "file": "evidence/F007-3.png",
+        "rect": [
+          40,
+          315,
+          307,
+          370
+        ]
+      },
+      {
+        "pdf": "papers/F007.pdf",
+        "page": 8,
+        "file": "evidence/F007-4.png",
+        "rect": [
+          40,
+          412,
+          307,
+          578
+        ]
+      }
+    ]
+  },
+  {
+    "code": "F010",
+    "version": "arXiv:2604.10436v1",
+    "title": "Signreasoner: Compositional Reasoning for Complex Traffic Sign Understanding via Functional Structure Units",
+    "tier": 2,
+    "zh": "SignReasoner 的结构化评测有一个反例，两项消融增益也对调了",
+    "en": "SignReasoner has an exception to the protocol comparison and two reversed gains",
+    "doi": "10.1109/cvprf71909.2026.00844",
+    "url": "https://arxiv.org/pdf/2604.10436v1",
+    "author": "Ruibin Wang",
+    "pages": 16,
+    "sha256": "29f949564d1d6ed141cbfa7c95f780d75694778ba435244fc07b1422807b3a31",
+    "file": "papers/F010.pdf",
+    "report": "reports/F010.md",
+    "evidence": [
+      {
+        "pdf": "papers/F010.pdf",
+        "page": 1,
+        "file": "evidence/F010-0.png",
+        "rect": [
+          40,
+          80,
+          573,
+          196
+        ]
+      },
+      {
+        "pdf": "papers/F010.pdf",
+        "page": 6,
+        "file": "evidence/F010-1.png",
+        "rect": [
+          305,
+          641,
+          573,
+          717
+        ]
+      },
+      {
+        "pdf": "papers/F010.pdf",
+        "page": 7,
+        "file": "evidence/F010-2.png",
+        "rect": [
+          40,
+          65,
+          573,
+          308
+        ]
+      },
+      {
+        "pdf": "papers/F010.pdf",
+        "page": 7,
+        "file": "evidence/F010-3.png",
+        "rect": [
+          40,
+          322,
+          307,
+          371
+        ]
+      },
+      {
+        "pdf": "papers/F010.pdf",
+        "page": 7,
+        "file": "evidence/F010-4.png",
+        "rect": [
+          305,
+          320,
+          573,
+          415
+        ]
+      },
+      {
+        "pdf": "papers/F010.pdf",
+        "page": 8,
+        "file": "evidence/F010-5.png",
+        "rect": [
+          40,
+          582,
+          307,
+          635
+        ]
+      }
+    ]
+  }
+]

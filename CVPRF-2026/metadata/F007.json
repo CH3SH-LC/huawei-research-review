@@ -1,0 +1,100 @@
+{
+  "DOI": "10.1109/cvprf71909.2026.00687",
+  "title": [
+    "Map2thought: Explicit 3D Spatial Reasoning via Metric Cognitive Maps"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        6
+      ]
+    ]
+  },
+  "publisher": "IEEE",
+  "container-title": [
+    "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition- FINDINGS Track (CVPRF)"
+  ],
+  "author": [
+    {
+      "given": "Zhensong",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Noah's Ark Lab"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Dave Zhenyu",
+      "family": "Chen",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Noah's Ark Lab"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Songcen",
+      "family": "Xu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Noah's Ark Lab"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Eduardo",
+      "family": "Pérez-Pellitero",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Noah's Ark Lab"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Youngkyoon",
+      "family": "Jang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Noah's Ark Lab"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ]
+}

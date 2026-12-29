@@ -1,0 +1,84 @@
+{
+  "DOI": "10.1109/cvprf71909.2026.00905",
+  "title": [
+    "Beyond Syntax: Action Semantics Learning for App Agents"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        6
+      ]
+    ]
+  },
+  "publisher": "IEEE",
+  "container-title": [
+    "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition- FINDINGS Track (CVPRF)"
+  ],
+  "author": [
+    {
+      "given": "Jianheng",
+      "family": "Liu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Noah's Ark Lab"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jingxuan",
+      "family": "Chen",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Noah's Ark Lab"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jianye",
+      "family": "Hao",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Noah's Ark Lab"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kun",
+      "family": "Shao",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Noah's Ark Lab"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ]
+}

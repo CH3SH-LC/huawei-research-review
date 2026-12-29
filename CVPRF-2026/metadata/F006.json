@@ -1,0 +1,36 @@
+{
+  "DOI": "10.1109/cvprf71909.2026.00221",
+  "title": [
+    "Splatwizard: A Benchmark Toolkit for 3D Gaussian Splatting Compression"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        6
+      ]
+    ]
+  },
+  "publisher": "IEEE",
+  "container-title": [
+    "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition- FINDINGS Track (CVPRF)"
+  ],
+  "author": [
+    {
+      "given": "Jiawei",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Technologies Ltd."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ]
+}
