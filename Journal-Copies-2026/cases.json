@@ -1,0 +1,188 @@
+[
+ {
+  "id": "Rebit",
+  "tier": 2,
+  "title": "Markovian Dynamics of Single-Rebit Open Quantum Systems with Applications to Colour Perception",
+  "authors": "Michel Berthier, Gabriel Niebel, Edoardo Provenzi",
+  "issue": "International Journal of Theoretical Physics 65, 178 (2026) · HAL v3",
+  "url": "https://doi.org/10.1007/s10773-026-06379-1",
+  "source": "https://hal.science/hal-05043008v3/document",
+  "sha256": "3c81d909f725363097fc4d9075d46e74281e26bb6d594d9282bf14330e8b4ba6",
+  "pages": 31,
+  "clips": [
+   [
+    2,
+    98,
+    310
+   ],
+   [
+    4,
+    348,
+    542
+   ],
+   [
+    5,
+    64,
+    282
+   ],
+   [
+    6,
+    61,
+    195
+   ],
+   [
+    7,
+    62,
+    163
+   ],
+   [
+    9,
+    166,
+    269
+   ],
+   [
+    20,
+    60,
+    288
+   ]
+  ],
+  "zh": "满足式（5）全部明列条件的连续半群仍可把状态送出单位圆盘",
+  "en": "A continuous semigroup passing the explicit tests in (5) can leave the state disk"
+ },
+ {
+  "id": "Tensor",
+  "tier": 2,
+  "title": "Tensor Decompositions for Signal Processing: Theory, Advances, and Applications",
+  "authors": "Neriman Tokcan, Shakir Showkat Sofi, Van Tien Pham, Clémence Prévost, Sofiane Kharbech, Baptiste Magnier, Thanh Phuong Nguyen, Yassine Zniyed, Lieven de Lathauwer",
+  "issue": "Signal Processing 238, 110191 (2026) · HAL v2 (2025)",
+  "url": "https://doi.org/10.1016/j.sigpro.2025.110191",
+  "source": "https://hal.science/hal-05135784/document",
+  "sha256": "efa7470335b03953cc1b66bdac15d1cdb42c8441b1379889a18ef119c32d41af",
+  "pages": 56,
+  "clips": [
+   [
+    2,
+    48,
+    127,
+    555,
+    287
+   ],
+   [
+    8,
+    48,
+    574,
+    544,
+    756
+   ],
+   [
+    9,
+    48,
+    394,
+    544,
+    633
+   ],
+   [
+    15,
+    48,
+    285,
+    544,
+    482
+   ]
+  ],
+  "zh": "式（13）的三个独立求和只能生成秩至多为一的张量",
+  "en": "Three independent sums in Equation (13) produce at most a rank-one tensor"
+ },
+ {
+  "id": "WiFi",
+  "tier": 2,
+  "title": "3D Wi-Fi Signal Measurement in Realistic Digital Twin Testbed Environments Using Ray Tracing",
+  "authors": "Mengyuan Wang, Haopeng Wang, Haiwei Dong, Abdulmotaleb El Saddik",
+  "issue": "IEEE TIM (2026) · HAL v1",
+  "url": "https://doi.org/10.1109/tim.2026.3660422",
+  "source": "https://hal.science/hal-05507601v1/document",
+  "sha256": "00d33c41e8d655d7af748bc78b87a84a099f4a8250f026f2a6366a2fa8618e01",
+  "pages": 14,
+  "clips": [
+   [
+    2,
+    38,
+    672,
+    306,
+    755
+   ],
+   [
+    2,
+    37,
+    211,
+    305,
+    352
+   ],
+   [
+    9,
+    43,
+    701,
+    564,
+    763
+   ],
+   [
+    9,
+    307,
+    372,
+    568,
+    474
+   ],
+   [
+    9,
+    307,
+    615,
+    568,
+    761
+   ],
+   [
+    10,
+    36,
+    45,
+    570,
+    326
+   ]
+  ],
+  "zh": "两条中心视距链路的信干噪比一升一降",
+  "en": "The two central line-of-sight links move in opposite directions on SINR"
+ },
+ {
+  "id": "F5G",
+  "tier": 3,
+  "title": "A Real-Time Energy-Efficient Monitoring and Management Framework for Sustainability of F5G-Advanced Networks",
+  "authors": "Waleed Akbar, Francisco Javier Vilchez, Pablo Armingol Robles, Lluis Gifre, Ricard Vilalta, Óscar González de Dios, Juan Pedro Fernández-Palacios, Yi Lin, Liang Zhang, Raül Muñoz",
+  "issue": "IEEE Communications Magazine 64(3), March 2026 · author copy",
+  "url": "https://doi.org/10.1109/mcom.001.2500288",
+  "source": "https://zenodo.org/records/18933750/files/A%20Real-Time%20Energy-Efficient%20Monitoring%20and%20Management%20Framework%20for%20Sustainability%20of%20F5G-Advanced%20Networks.pdf",
+  "sha256": "1af35ecdf7b3846755dda226a14c5d8d13ece316e846ff077b622bd5aff71047",
+  "pages": 7,
+  "clips": [
+   [
+    1,
+    39,
+    682,
+    302,
+    745
+   ],
+   [
+    6,
+    41,
+    259,
+    569,
+    573
+   ],
+   [
+    6,
+    43,
+    659,
+    303,
+    751
+   ]
+  ],
+  "zh": "图 6 的纵轴写每秒包数，图注写每分钟包数",
+  "en": "Figure 6 labels packets per second on its axis and packets per minute in its caption"
+ }
+]

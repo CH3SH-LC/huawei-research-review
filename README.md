@@ -128,9 +128,9 @@ No repository-wide license is granted for third-party papers, excerpts or source
 
 ## 另存版本与在线优先 / Separate manuscripts and online-first papers
 
-另有 36 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。
+另有 40 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。
 
-The 36 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately.
+The 40 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately.
 
 [逐篇目录 / Individual reviews](2026-versions.md)　·　[CSV](2026-versions.csv)
 
@@ -147,3 +147,5 @@ KDD 2026 · 12　[中文](KDD-2026/README.md) · [English](KDD-2026/index.en.md)
 2026 年在线优先 / Online first in 2026 · 1　[中文](Online-First-2026/README.md) · [English](Online-First-2026/index.en.md)
 
 机器学习论文作者稿 / Machine learning manuscripts · 5　[中文](ML-Manuscripts-2026/README.md) · [English](ML-Manuscripts-2026/index.en.md)
+
+期刊另存稿 / Journal copies · 4　[中文](Journal-Copies-2026/README.md) · [English](Journal-Copies-2026/index.en.md)

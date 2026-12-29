@@ -2,9 +2,9 @@
 
 [首页 / Home](README.md)　·　[CSV](2026-versions.csv)
 
-另有 36 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。
+另有 40 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。
 
-The 36 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately.
+The 40 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately.
 
 出版记录用于对照题名与出版信息。报告只涉及所附文件，未确认作者稿与出版稿逐字相同。 / Publication records identify the corresponding works. Each finding applies only to the attached file. Author manuscripts have not been established as identical to the published versions.
 
@@ -94,3 +94,14 @@ The 36 reviews below apply to the versions supplied. They are excluded from the 
 | II | [Leveraging User Perception for 6G Edge-Cloud Orchestration of Networked Extended Reality](ML-Manuscripts-2026/reports/XR.zh.md)<br>[中文](ML-Manuscripts-2026/reports/XR.zh.md) · [English](ML-Manuscripts-2026/reports/XR.en.md) | 同步感知任务中，表 2 的支持向量机单独领先<br>Table 2 gives the support vector machine a sole lead on synchronization | 期刊关联作者稿 / Journal-linked manuscript | [PDF](ML-Manuscripts-2026/papers/XR.pdf) · [核验 / Code](ML-Manuscripts-2026/checks/XR.py) · [题录 / Record](https://doi.org/10.1109/mcom.003.2400594) |
 | III | [TongGuOCR: a layout-aware and token-augmented OCR framework for Chinese historical documents](ML-Manuscripts-2026/reports/TongGuOCR.zh.md)<br>[中文](ML-Manuscripts-2026/reports/TongGuOCR.zh.md) · [English](ML-Manuscripts-2026/reports/TongGuOCR.en.md) | 图 4 标注 Gemini 3.1 Pro，正文却用这张图评价 GPT-5.5<br>Figure 4 labels Gemini 3.1 Pro while the text discusses GPT-5.5 | 期刊关联作者稿 / Journal-linked manuscript | [PDF](ML-Manuscripts-2026/papers/TongGuOCR.pdf) · [核验 / Code](ML-Manuscripts-2026/checks/TongGuOCR.py) · [题录 / Record](https://doi.org/10.1038/s40494-026-03097-z) |
 | II | [ROS-LLM: A Framework for Embodied AI](ML-Manuscripts-2026/reports/ROS-LLM.zh.md)<br>[中文](ML-Manuscripts-2026/reports/ROS-LLM.zh.md) · [English](ML-Manuscripts-2026/reports/ROS-LLM.en.md) | 式（5）选择较小的回报，算法 1 却保留回报较大的候选<br>Equation (5) minimizes return while Algorithm 1 retains the larger return | 期刊关联作者稿 / Journal-linked manuscript | [PDF](ML-Manuscripts-2026/papers/ROS-LLM.pdf) · [核验 / Code](ML-Manuscripts-2026/checks/ROS-LLM.py) · [题录 / Record](https://doi.org/10.1038/s42256-026-01186-z) |
+
+## 期刊另存稿 / Journal copies
+
+[中文](Journal-Copies-2026/README.md) · [English](Journal-Copies-2026/index.en.md)
+
+| 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
+|---|---|---|---|---|
+| II | [Markovian Dynamics of Single-Rebit Open Quantum Systems with Applications to Colour Perception](Journal-Copies-2026/reports/Rebit.zh.md)<br>[中文](Journal-Copies-2026/reports/Rebit.zh.md) · [English](Journal-Copies-2026/reports/Rebit.en.md) | 满足式（5）全部明列条件的连续半群仍可把状态送出单位圆盘<br>A continuous semigroup passing the explicit tests in (5) can leave the state disk | 期刊关联作者稿 / Journal-linked manuscript | [PDF](Journal-Copies-2026/papers/Rebit.pdf) · [核验 / Code](Journal-Copies-2026/checks/Rebit.py) · [题录 / Record](https://doi.org/10.1007/s10773-026-06379-1) |
+| II | [Tensor Decompositions for Signal Processing: Theory, Advances, and Applications](Journal-Copies-2026/reports/Tensor.zh.md)<br>[中文](Journal-Copies-2026/reports/Tensor.zh.md) · [English](Journal-Copies-2026/reports/Tensor.en.md) | 式（13）的三个独立求和只能生成秩至多为一的张量<br>Three independent sums in Equation (13) produce at most a rank-one tensor | 期刊关联作者稿 / Journal-linked manuscript | [PDF](Journal-Copies-2026/papers/Tensor.pdf) · [核验 / Code](Journal-Copies-2026/checks/Tensor.py) · [题录 / Record](https://doi.org/10.1016/j.sigpro.2025.110191) |
+| II | [3D Wi-Fi Signal Measurement in Realistic Digital Twin Testbed Environments Using Ray Tracing](Journal-Copies-2026/reports/WiFi.zh.md)<br>[中文](Journal-Copies-2026/reports/WiFi.zh.md) · [English](Journal-Copies-2026/reports/WiFi.en.md) | 两条中心视距链路的信干噪比一升一降<br>The two central line-of-sight links move in opposite directions on SINR | 期刊关联作者稿 / Journal-linked manuscript | [PDF](Journal-Copies-2026/papers/WiFi.pdf) · [核验 / Code](Journal-Copies-2026/checks/WiFi.py) · [题录 / Record](https://doi.org/10.1109/tim.2026.3660422) |
+| III | [A Real-Time Energy-Efficient Monitoring and Management Framework for Sustainability of F5G-Advanced Networks](Journal-Copies-2026/reports/F5G.zh.md)<br>[中文](Journal-Copies-2026/reports/F5G.zh.md) · [English](Journal-Copies-2026/reports/F5G.en.md) | 图 6 的纵轴写每秒包数，图注写每分钟包数<br>Figure 6 labels packets per second on its axis and packets per minute in its caption | 期刊关联作者稿 / Journal-linked manuscript | [PDF](Journal-Copies-2026/papers/F5G.pdf) · [核验 / Code](Journal-Copies-2026/checks/F5G.py) · [题录 / Record](https://doi.org/10.1109/mcom.001.2500288) |
