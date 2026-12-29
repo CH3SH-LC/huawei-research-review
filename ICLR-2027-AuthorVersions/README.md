@@ -13,7 +13,7 @@
 | 自述录用或会议论文 | 42 | 40 | 2 | 24 | 18 |
 | 仅自述投稿或在审 | 7 | 7 | 0 | 5 | 2 |
 
-[逐项明细 · 29 份报告，43 组发现，含 2 组需额外假设的复算](findings.zh.md) · [CSV](findings.csv)
+[逐项明细 · 29 份报告，43 组发现，含 2 组需额外假设的复算](findings.zh.md) · [CSV](findings.csv) · [早期版本对照](history/README.md)
 
 [离线复核全部报告](verify_findings.py)　在仓库根目录运行 `python ICLR-2027-AuthorVersions/verify_findings.py --images`。省略 `--images` 可跳过截图重绘。脚本核对索引与文件，复跑各报告的计算。文字释义需对照原页判断。
 

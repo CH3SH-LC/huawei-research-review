@@ -13,7 +13,7 @@ The review covers 49 signed manuscripts totalling 1,343 pages. It covers the tex
 | Acceptance or conference publication reported | 42 | 40 | 2 | 24 | 18 |
 | Submission or review reported only | 7 | 7 | 0 | 5 | 2 |
 
-[43 groups across 29 reports, including 2 assumption-dependent checks](findings.en.md) · [CSV](findings.csv)
+[43 groups across 29 reports, including 2 assumption-dependent checks](findings.en.md) · [CSV](findings.csv) · [Revision history](history/index.en.md)
 
 [Check every report offline](verify_findings.py)　From the repository root, run `python ICLR-2027-AuthorVersions/verify_findings.py --images`. Omit `--images` to skip rendering. The script checks the indexes, files and calculations. Interpretations still require reading the cited pages.
 
