@@ -10,8 +10,8 @@
 
 | 版本说明 | I | II | III | 合计 |
 |---|---:|---:|---:|---:|
-| 其他署名预印本 | 4 | 160 | 42 | 206 |
-| 全部 | 4 | 160 | 42 | 206 |
+| 其他署名预印本 | 4 | 168 | 43 | 215 |
+| 全部 | 4 | 168 | 43 | 215 |
 
 I · 主要结论须修正或补充条件
 
@@ -151,6 +151,8 @@ III · 标注、引文或排印问题
 | II | [Disentangling Self-Distillation: Measuring and Modeling Acquisition and Retention](reports/R260939494.md)<br>2609.39494v2 | 表 3a 的五档更新率没有涵盖图 2a 结论所用的最高档 | [PDF](papers/R260939494.pdf) · [核验](checks/R260939494.py) |
 | II | [The Weakest Link: Distilling LLM Reasoning with Worst-Case Constrained Reinforcement Learning](reports/R261000332.md)<br>2610.00332v1 | 式 (5) 的惩罚晚一步，附录 D 的负阈值也无法筛出图 2 所需的轨迹 | [PDF](papers/R261000332.pdf) · [核验](checks/R261000332.py) |
 | II | [Neither Black nor White: Balancing Semantic and Collaborative Signals with Graph-Informed Semantic IDs (GrIS)](reports/R261001533.md)<br>2610.01533v1 | 表 5 的 Sports 和 Toys 两组指标顺序与表 3、表 7 相反 | [PDF](papers/R261001533.pdf) · [核验](checks/R261001533.py) |
+| II | [HARPO: Hallucination-Aware Reinforcement Learning for Faithful and Creative Language Generation](reports/R261003063.md)<br>2610.03063v1 | 两项 F1 超过精确率与召回率的调和平均 | [PDF](papers/R261003063.pdf) · [核验](checks/R261003063.py) |
+| II | [Lightweight, Rubric-Guided Trajectory Evaluation for Production AI Agents](reports/R261003315.md)<br>2610.03315v1 | AgentRx 的 21/77 与同格的 40.2% 不符 | [PDF](papers/R261003315.pdf) · [核验](checks/R261003315.py) |
 | II | [Outcome-Guided On-Policy Self-Distillation](reports/R261005070.md)<br>2610.05070v1 | 按文中每题 12 次、每套 30 题的口径，两个 OG-OPSD 分数无法由单轮计数得到 | [PDF](papers/R261005070.pdf) · [核验](checks/R261005070.py) |
 | II | [D-Loop: Looped Diffusion Drafting for Speculative Decoding](reports/R261006011.md)<br>2610.06011v1 | 表 5 的接受长度在六项和五项上提高，正文分别少数一项 | [PDF](papers/R261006011.pdf) · [核验](checks/R261006011.py) |
 | II | [Real-time Rendering of Pre-integrated Neural Emitters](reports/R261006762.md)<br>2610.06762v1 | 附录 D 的时变训练时长概括和 Neon 的每秒速率与表中预算不符 | [PDF](papers/R261006762.pdf) · [核验](checks/R261006762.py) |
@@ -169,8 +171,13 @@ III · 标注、引文或排印问题
 | II | [From Outcomes to Steps: Reliable Success-Aware Critic Learning for Long-Horizon Language Agents](reports/R261027623.md)<br>2610.27623v1 | 表 3 的两项 pass@4 平均为 62.71，正文和表格均报 62.47 | [PDF](papers/R261027623.pdf) · [核验](checks/R261027623.py) |
 | II | [On-Policy Transition Distillation](reports/R261028048.md)<br>2610.28048v1 | 表 1 有两项 LiveCodeBench 通过率无法由 279 道题的通过题数得到 | [PDF](papers/R261028048.pdf) · [核验](checks/R261028048.py) |
 | II | [ECHO: Emergent Common-Mode Hidden Offsets Drive Vocabulary Collapse in Preference Optimization](reports/R261029410.md)<br>2610.29410v1 | 命题 2 漏掉了成对逻辑损失自身的二阶项 | [PDF](papers/R261029410.pdf) · [核验](checks/R261029410.py) |
+| II | [Better Reasoning, Not Just Bigger Models: A Structure-Grounded Framework for Efficient and Reliable Inference](reports/R261030611.md)<br>2610.30611v1 | 两条基线的平均首次命中轮次超过逐轮命中率允许的上限 | [PDF](papers/R261030611.pdf) · [核验](checks/R261030611.py) |
+| II | [Select-TTT: Query-Conditioned Selective Fast Weight Updates for In-Place Test-Time Training](reports/R261036794.md)<br>2610.36794v1 | Select-TTT 式（10）截断后，平均学习率可降至原值的约 34% | [PDF](papers/R261036794.pdf) · [核验](checks/R261036794.py) |
+| II | [VGIQA: Fine-Grained Image Quality Assessment with Visual Grounding Rewards](reports/R261037186.md)<br>2610.37186v1 | VGIQA 的分类准确率无法按 1,000 张图像复算，表 4 的 PLCC 平均列也不符 | [PDF](papers/R261037186.pdf) · [核验](checks/R261037186.py) |
 | II | [Coupled Guidance for Flow Matching](reports/R261040109.md)<br>2610.40109v1 | 图像修补中，耦合 ΠGDM 并未在所有指标上胜过朴素 ΠGDM+ | [PDF](papers/R261040109.pdf) · [核验](checks/R261040109.py) |
+| II | [Counterfactual Pairwise Augmentation Improves Small Pointwise LLM Judges](reports/R261041149.md)<br>2610.41149v1 | 两种总体最优点重合时，式（9）漏掉最优合并权重 1/2 | [PDF](papers/R261041149.pdf) · [核验](checks/R261041149.py) |
 | II | [Trainable Vector Quantization for Large Language Models](reports/R261041822.md)<br>2610.41822v1 | Llama2-70B 上的 QuIP# 配对比较有一处反例 | [PDF](papers/R261041822.pdf) · [核验](checks/R261041822.py) |
+| II | [Ascend-SpMM: Accelerating Sparse Matrix-Dense Matrix Multiplication on Ascend NPUs](reports/R261101936.md)<br>2611.01936v1 | 表 5 的 14 列加速比分布中，7 列与 820 个矩阵的分母不相容 | [PDF](papers/R261101936.pdf) · [核验](checks/R261101936.py) |
 | II | [Specification-Aware Predictive Uncertainty Decomposition](reports/R261102956.md)<br>2611.02956v1 | 附录 M 没有正文所指的六种熵估计量对照结果 | [PDF](papers/R261102956.pdf) · [核验](checks/R261102956.py) |
 | II | [O$^2$PD: Overlap-Gated On-Policy Distillation on Reliable Prefix](reports/R261107731.md)<br>2611.07731v1 | ESR 在第二组低于 OPD，算法 1 也漏掉了前缀损失的累加 | [PDF](papers/R261107731.pdf) · [核验](checks/R261107731.py) |
 | II | [QRAE: Query-Relevant Attention Entropy for Context Compression in DeepSearch Agents](reports/R261107976.md)<br>2611.07976v2 | 表 1 五项基线成功率无法按公开题数和单次判分口径舍入得到 | [PDF](papers/R261107976.pdf) · [核验](checks/R261107976.py) |
@@ -181,6 +188,7 @@ III · 标注、引文或排印问题
 | II | [From Rewarding What Models Say to How They Think: Attention Process Reward Model for LLM Reinforcement Learning](reports/R261130627.md)<br>2611.30627v1 | 表 7 对注意力建模增益的说明混用了两行结果 | [PDF](papers/R261130627.pdf) · [核验](checks/R261130627.py) |
 | II | [From Memory Access to Evidence Sufficiency: Diagnosing and Addressing Demand--Evidence Misalignment](reports/R261132088.md)<br>2611.32088v1 | 图 4 的 189 项未覆盖需求不足以分给 221 道未完全覆盖的题 | [PDF](papers/R261132088.pdf) · [核验](checks/R261132088.py) |
 | II | [Navigating the Boolean Hypercube: Sharpness-Aware Minimization Directly in Discrete Loss Landscapes](reports/R261136343.md)<br>2611.36343v1 | 四次试验的平均熵舍入后达到上限，表 5 所列标准差 5 比特无法成立 | [PDF](papers/R261136343.pdf) · [核验](checks/R261136343.py) |
+| II | [Parvulus: A 10M-Scale World Action Model for Robot Manipulation](reports/R261137870.md)<br>2611.37870v1 | Parvulus 的视觉子集成绩与分项不符，语言评测六类合计仅覆盖 524 项 | [PDF](papers/R261137870.pdf) · [核验](checks/R261137870.py) |
 | II | [Need-Aware Multi-Objective Reinforcement Learning for Emotionally Intelligent LLM Agents](reports/R261140462.md)<br>2611.40462v1 | 图 6 中与 Avg 相关性最高的是 NJud.，正文写成了 Ove. | [PDF](papers/R261140462.pdf) · [核验](checks/R261140462.py) |
 | II | [LegoReview: Scaling Code Review Data with Verification from Pull Request Histories](reports/R261200862.md)<br>2612.00862v1 | 表 9 的高优先级记录占 30.8%，正文写作 32.4% | [PDF](papers/R261200862.pdf) · [核验](checks/R261200862.py) |
 | II | [From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents](reports/R261216865.md)<br>2612.16865v1 | 表 26 两行配对数采用不同的计数单位 | [PDF](papers/R261216865.pdf) · [核验](checks/R261216865.py) |
@@ -223,6 +231,7 @@ III · 标注、引文或排印问题
 | III | [IDs That Mean Something: A Hands-On Tutorial on Semantic IDs for Recommender Systems](reports/R261104140.md)<br>2611.04140v1 | 表 1 的 SIGIR 2024 教程引文指向另一篇综述 | [PDF](papers/R261104140.pdf) · [核验](checks/R261104140.py) |
 | III | [VidUEU-Agent: A Data-Curation Agent for Multimodal Understanding, Editing, and Unified Tasks](reports/R261104418.md)<br>2611.04418v1 | 第 7 页的 compared 在行中被拆开，附录列出的 Average 也未见于表 2 | [PDF](papers/R261104418.pdf) · [核验](checks/R261104418.py) |
 | III | [MACaQ: Fast, Model Agnostic Calibrated Quantization for Low-Precision Weights and Activations](reports/R261110649.md)<br>2611.10649v2 | 表 4 的短序列长度是 1，正文写作 512 | [PDF](papers/R261110649.pdf) · [核验](checks/R261110649.py) |
+| III | [XAI-Driven Confidence Estimation for OOD-Resilient Runtime Prediction](reports/R261113199.md)<br>2611.13199v1 | 图 7 的题注重复图 4 的嵌入散点图说明 | [PDF](papers/R261113199.pdf) · [核验](checks/R261113199.py) |
 | III | [DLA: Decomposed Latent Attention for Looped Language Models](reports/R261202990.md)<br>2612.02990v2 | 首页作者栏有上标 3，单位栏重复使用 2 | [PDF](papers/R261202990.pdf) · [核验](checks/R261202990.py) |
 | III | [AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs](reports/R261203065.md)<br>2612.03065v1 | 附录 F 介绍运行记录时留下未解析的附录编号 | [PDF](papers/R261203065.pdf) · [核验](checks/R261203065.py) |
 | III | [ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents](reports/R261203336.md)<br>2612.03336v1 | SWE-rebench 与 SWE-smith 的论文集年份均为 2025，参考文献写成了 2026 | [PDF](papers/R261203336.pdf) · [核验](checks/R261203336.py) |
