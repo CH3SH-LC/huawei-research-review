@@ -10,8 +10,8 @@ Each paper counts once at its highest verified tier. The findings establish neit
 
 | Author status | I | II | III | Total |
 |---|---:|---:|---:|---:|
-| Other signed preprints | 2 | 141 | 36 | 179 |
-| All | 2 | 141 | 36 | 179 |
+| Other signed preprints | 2 | 143 | 37 | 182 |
+| All | 2 | 143 | 37 | 182 |
 
 I · A main claim needs revision or qualification
 
@@ -28,6 +28,8 @@ III · Label, citation or typographical issue
 | II | [SWE-Lego: Pushing the Limits of Supervised Fine-tuning for Software Issue Resolving](reports/R260101426.md)<br>2601.01426v2 | Figure 11a shows ties at K = 1 and 2, so it does not show a lead at every K | [PDF](papers/R260101426.pdf) · [Code](checks/R260101426.py) |
 | II | [Punctuation-aware Hybrid Trainable Sparse Attention for Large Language Models](reports/R260102819.md)<br>2601.02819v1 | Table 2 assigns 48.28 to dense inference alone, and equal weighting reverses the Top-K=4 ranking in Table 3 | [PDF](papers/R260102819.pdf) · [Code](checks/R260102819.py) |
 | II | [HAPS: Hierarchical LLM Routing with Joint Architecture and Parameter Search](reports/R260105903.md)<br>2601.05903v2 | HAPS’s 47.40 ± 0.90 is incompatible with 500 binary scores per seed and three seeds | [PDF](papers/R260105903.pdf) · [Code](checks/R260105903.py) |
+| II | [SmoothCLAP: Soft-Target Enhanced Contrastive Language\--Audio Pretraining for Affective Computing](reports/R260112591.md)<br>2601.12591v1 | Figure 2 gives ParaCLAP a UAR of 0.603 against 0.600 in the table and prose | [PDF](papers/R260112591.pdf) · [Code](checks/R260112591.py) |
+| II | [PROST-LLM: Progressively Enhancing the Speech-to-Speech Translation Capability in LLMs](reports/R260116618.md)<br>2601.16618v1 | Three BLEU comparisons differ from Table 1 | [PDF](papers/R260116618.pdf) · [Code](checks/R260116618.py) |
 | II | [How Does Personalized Memory Shape LLM Behavior? Benchmarking Rational Preference Utilization in Personalized Assistants](reports/R260116621.md)<br>2601.16621v1 | The GPT-4.1 plus RP-Reasoner micro accuracy in Table 11 falls below both groups | [PDF](papers/R260116621.pdf) · [Code](checks/R260116621.py) |
 | II | [Sparsity-Aware Low-Rank Representation for Efficient Fine-Tuning of Large Language Models](reports/R260116991.md)<br>2601.16991v3 | SALR trails SparseLoRA on one MMLU comparison and ties at the printed precision on another | [PDF](papers/R260116991.pdf) · [Code](checks/R260116991.py) |
 | II | [A Balanced Neuro-Symbolic Approach for Commonsense Abductive Logic](reports/R260118595.md)<br>2601.18595v1 | The number of chain-of-thought calls per problem can exceed the stated bound | [PDF](papers/R260118595.pdf) · [Code](checks/R260118595.py) |
@@ -128,7 +130,7 @@ III · Label, citation or typographical issue
 | II | [PhyMo: A Physical-Field Modality for Multimodal AI4Physics](reports/R260927554.md)<br>2609.27554v1 | Boreas qualifies the abstract’s claim, and Table 3’s gain exceeds every displayed component gain | [PDF](papers/R260927554.pdf) · [Code](checks/R260927554.py) |
 | II | [PQ-HSA: Reusing Product-Quantized Scores for Hybrid Sparse-Approximate Attention](reports/R260933746.md)<br>2609.33746v1 | Appendix C omits the fitted coefficients promised for the cost model | [PDF](papers/R260933746.pdf) · [Code](checks/R260933746.py) |
 | II | [QiYao-M: Multimodal Time Series Foundation Model with Role-Aware Modeling of Endogenous and Exogenous Modalities](reports/R260934842.md)<br>2609.34842v1 | The four CALF errors on Climate do not average to the reported MAE | [PDF](papers/R260934842.pdf) · [Code](checks/R260934842.py) |
-| II | [EviSplat: Preserving Multi-View Evidence in 3D Gaussian Splatting for Open-Vocabulary Segmentation](reports/R260934853.md)<br>2609.34853v1 | Two storage labels in Figure C.3 disagree with the stated accounting, and Figure 3 shows two of the three stated queries | [PDF](papers/R260934853.pdf) · [Code](checks/R260934853.py) |
+| II | [EviSplat: Preserving Multi-View Evidence in 3D Gaussian Splatting for Open-Vocabulary Segmentation](reports/R260934853.md)<br>2609.34853v1 | Figure C.3 storage labels conflict with the stated exclusion of shared storage | [PDF](papers/R260934853.pdf) · [Code](checks/R260934853.py) |
 | II | [Action-Space Shaping for LLM Agents: Measuring and Mitigating Tool-Schema Bias](reports/R260934971.md)<br>2609.34971v2 | Page 7 puts single-tool changes within 0.10 of native, but Table 8 includes two drops of 0.23 | [PDF](papers/R260934971.pdf) · [Code](checks/R260934971.py) |
 | II | [Sage: Formalization with Semantic Correction](reports/R260935790.md)<br>2609.35790v3 | The two counts of assertion problems in a set of 223 IMO problems differ by three | [PDF](papers/R260935790.pdf) · [Code](checks/R260935790.py) |
 | II | [AVSG: Accelerated Vectorized Sparse Gather for Efficient KV Cache Offload in Sparse-Attention LLM Serving](reports/R260937538.md)<br>2609.37538v2 | Table 2 implies about 2.50 GB more HBM per chip, while the text reports about 4 GB | [PDF](papers/R260937538.pdf) · [Code](checks/R260937538.py) |
@@ -168,6 +170,7 @@ III · Label, citation or typographical issue
 | II | [RePair: Mining Multi-Directional Regional Preferences from Imperfect Pairs](reports/R261224868.md)<br>2612.24868v2 | The Preference-Strength row of Table 5 averages 0.5322 across dimensions, versus 0.536 reported | [PDF](papers/R261224868.pdf) · [Code](checks/R261224868.py) |
 | III | [EDCO: Dynamic Curriculum Orchestration for Domain-specific Large Language Model Fine-tuning](reports/R260103725.md)<br>2601.03725v1 | The reported 38.70% applies to Wireless alone | [PDF](papers/R260103725.pdf) · [Code](checks/R260103725.py) |
 | III | [The Post-Training Dilemma: Why We Should Rethink the Sequential SFT-RL Paradigm](reports/R260107389.md)<br>2601.07389v3 | Table 1 has six rows but five step-count settings, and the appendix also reports 7B results | [PDF](papers/R260107389.pdf) · [Code](checks/R260107389.py) |
+| III | [ICo3D: An Interactive Conversational 3D Virtual Human](reports/R260113148.md)<br>2601.13148v1 | Macron has the lowest Sync-E but ranks second in Sync-C | [PDF](papers/R260113148.pdf) · [Code](checks/R260113148.py) |
 | III | [M2XFP: A Metadata-Augmented Microscaling Data Format for Efficient Low-bit Quantization](reports/R260119213.md)<br>2601.19213v2 | Table 2 caption omits BoolQ from the benchmarks used in the average | [PDF](papers/R260119213.pdf) · [Code](checks/R260119213.py) |
 | III | [Hebbian Learning with Global Direction](reports/R260121367.md)<br>2601.21367v1 | Table 1 cites a different source for DeepHebb than the text and Table 3 | [PDF](papers/R260121367.pdf) · [Code](checks/R260121367.py) |
 | III | [OVD: On-policy Verbal Distillation](reports/R260121968.md)<br>2601.21968v2 | Appendix D points to the wrong table for the bold entries in Table 12 | [PDF](papers/R260121968.pdf) · [Code](checks/R260121968.py) |

@@ -10,8 +10,8 @@
 
 | 版本说明 | I | II | III | 合计 |
 |---|---:|---:|---:|---:|
-| 其他署名预印本 | 2 | 141 | 36 | 179 |
-| 全部 | 2 | 141 | 36 | 179 |
+| 其他署名预印本 | 2 | 143 | 37 | 182 |
+| 全部 | 2 | 143 | 37 | 182 |
 
 I · 主要结论须修正或补充条件
 
@@ -28,6 +28,8 @@ III · 标注、引文或排印问题
 | II | [SWE-Lego: Pushing the Limits of Supervised Fine-tuning for Software Issue Resolving](reports/R260101426.md)<br>2601.01426v2 | 图 11a 的两条曲线在 K = 1 和 2 重合，未显示所有 K 下都领先 | [PDF](papers/R260101426.pdf) · [核验](checks/R260101426.py) |
 | II | [Punctuation-aware Hybrid Trainable Sparse Attention for Large Language Models](reports/R260102819.md)<br>2601.02819v1 | 表 2 的 48.28 只对应稠密推理，表 3 的 Top-K=4 排名按分项等权计算会翻转 | [PDF](papers/R260102819.pdf) · [核验](checks/R260102819.py) |
 | II | [HAPS: Hierarchical LLM Routing with Joint Architecture and Parameter Search](reports/R260105903.md)<br>2601.05903v2 | 按 500 道二元题和三个种子，HAPS 的 47.40 ± 0.90 不能同时成立 | [PDF](papers/R260105903.pdf) · [核验](checks/R260105903.py) |
+| II | [SmoothCLAP: Soft-Target Enhanced Contrastive Language\--Audio Pretraining for Affective Computing](reports/R260112591.md)<br>2601.12591v1 | 图 2 的 ParaCLAP 混淆矩阵复算得到 0.603，正文和表 1 写 0.600 | [PDF](papers/R260112591.pdf) · [核验](checks/R260112591.py) |
+| II | [PROST-LLM: Progressively Enhancing the Speech-to-Speech Translation Capability in LLMs](reports/R260116618.md)<br>2601.16618v1 | 表 1 的 BLEU 增幅和起点差距有三处与正文不符 | [PDF](papers/R260116618.pdf) · [核验](checks/R260116618.py) |
 | II | [How Does Personalized Memory Shape LLM Behavior? Benchmarking Rational Preference Utilization in Personalized Assistants](reports/R260116621.md)<br>2601.16621v1 | 表 11 的 GPT-4.1 加 RP-Reasoner 总体微准确率低于两个分组 | [PDF](papers/R260116621.pdf) · [核验](checks/R260116621.py) |
 | II | [Sparsity-Aware Low-Rank Representation for Efficient Fine-Tuning of Large Language Models](reports/R260116991.md)<br>2601.16991v3 | 表 2 中 SALR 在一项 MMLU 比较落后，另一项打平 | [PDF](papers/R260116991.pdf) · [核验](checks/R260116991.py) |
 | II | [A Balanced Neuro-Symbolic Approach for Commonsense Abductive Logic](reports/R260118595.md)<br>2601.18595v1 | 每道题的思维链生成次数可以超出文中给出的上限 | [PDF](papers/R260118595.pdf) · [核验](checks/R260118595.py) |
@@ -128,7 +130,7 @@ III · 标注、引文或排印问题
 | II | [PhyMo: A Physical-Field Modality for Multimodal AI4Physics](reports/R260927554.md)<br>2609.27554v1 | Boreas 的均值排名与摘要概括有出入，表 3 的增幅也超出三个分项的上限 | [PDF](papers/R260927554.pdf) · [核验](checks/R260927554.py) |
 | II | [PQ-HSA: Reusing Product-Quantized Scores for Hybrid Sparse-Approximate Attention](reports/R260933746.md)<br>2609.33746v1 | 附录 C 缺少正文指定的成本模型拟合系数 | [PDF](papers/R260933746.pdf) · [核验](checks/R260933746.py) |
 | II | [QiYao-M: Multimodal Time Series Foundation Model with Role-Aware Modeling of Endogenous and Exogenous Modalities](reports/R260934842.md)<br>2609.34842v1 | Climate 表中 CALF 的四项 MAE 与平均值不符 | [PDF](papers/R260934842.pdf) · [核验](checks/R260934842.py) |
-| II | [EviSplat: Preserving Multi-View Evidence in 3D Gaussian Splatting for Open-Vocabulary Segmentation](reports/R260934853.md)<br>2609.34853v1 | 图 C.3 的两项存储量不符合文中的计量公式，图 3 也少于正文所说的三个查询 | [PDF](papers/R260934853.pdf) · [核验](checks/R260934853.py) |
+| II | [EviSplat: Preserving Multi-View Evidence in 3D Gaussian Splatting for Open-Vocabulary Segmentation](reports/R260934853.md)<br>2609.34853v1 | 图 C.3 的存储量与排除共享存储的计量规则不相容 | [PDF](papers/R260934853.pdf) · [核验](checks/R260934853.py) |
 | II | [Action-Space Shaping for LLM Agents: Measuring and Mitigating Tool-Schema Bias](reports/R260934971.md)<br>2609.34971v2 | 正文称单工具表示变体与原始得分相差不超过 0.10，表 8 中有两处相差 0.23 | [PDF](papers/R260934971.pdf) · [核验](checks/R260934971.py) |
 | II | [Sage: Formalization with Semantic Correction](reports/R260935790.md)<br>2609.35790v3 | 223 道 IMO 题中有多少道断言题？两处统计相差 3 道 | [PDF](papers/R260935790.pdf) · [核验](checks/R260935790.py) |
 | II | [AVSG: Accelerated Vectorized Sparse Gather for Efficient KV Cache Offload in Sparse-Attention LLM Serving](reports/R260937538.md)<br>2609.37538v2 | 表 2 的每芯片显存使用差约为 2.50 GB，正文写约 4 GB | [PDF](papers/R260937538.pdf) · [核验](checks/R260937538.py) |
@@ -168,6 +170,7 @@ III · 标注、引文或排印问题
 | II | [RePair: Mining Multi-Directional Regional Preferences from Imperfect Pairs](reports/R261224868.md)<br>2612.24868v2 | 表 5 中偏好强度加权一行的五项均分约为 0.532，表列 0.536 | [PDF](papers/R261224868.pdf) · [核验](checks/R261224868.py) |
 | III | [EDCO: Dynamic Curriculum Orchestration for Domain-specific Large Language Model Fine-tuning](reports/R260103725.md)<br>2601.03725v1 | 38.70% 的适用范围写成了两个领域 | [PDF](papers/R260103725.pdf) · [核验](checks/R260103725.py) |
 | III | [The Post-Training Dilemma: Why We Should Rethink the Sequential SFT-RL Paradigm](reports/R260107389.md)<br>2601.07389v3 | 表 1 的六行只有五种步数组合，附录另报了 7B 模型结果 | [PDF](papers/R260107389.pdf) · [核验](checks/R260107389.py) |
+| III | [ICo3D: An Interactive Conversational 3D Virtual Human](reports/R260113148.md)<br>2601.13148v1 | Macron 的最低值属于 Sync-E，正文写为 Sync-C | [PDF](papers/R260113148.pdf) · [核验](checks/R260113148.py) |
 | III | [M2XFP: A Metadata-Augmented Microscaling Data Format for Efficient Low-bit Quantization](reports/R260119213.md)<br>2601.19213v2 | 表 2 的标题漏列参与平均的 BoolQ | [PDF](papers/R260119213.pdf) · [核验](checks/R260119213.py) |
 | III | [Hebbian Learning with Global Direction](reports/R260121367.md)<br>2601.21367v1 | 表 1 给 DeepHebb 架构标的文献号与正文、表 3 不同 | [PDF](papers/R260121367.pdf) · [核验](checks/R260121367.py) |
 | III | [OVD: On-policy Verbal Distillation](reports/R260121968.md)<br>2601.21968v2 | 附录 D 对表 12 粗体数值的说明误指表 1 | [PDF](papers/R260121968.pdf) · [核验](checks/R260121968.py) |

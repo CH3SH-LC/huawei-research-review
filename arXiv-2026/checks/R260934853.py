@@ -30,7 +30,7 @@ assert 'three queries' in p(9) and 'coffee' in fig and 'tea in a glass' in fig
 assert fig.count('IoU')==6
 print('Inspect Figure 3 on page 9, two rows by three columns',fig)
 
-# Provenance check only. The five reported numbers also occur in an earlier paper.
+# Provenance and declared averaging rule. The five reported numbers also occur in an earlier paper.
 source=Path(sys.argv[2]) if len(sys.argv)>2 else Path(__file__).resolve().parents[1]/'sources'/'R260934853'/'cen25a.pdf'
 assert hashlib.sha256(source.read_bytes()).hexdigest()=='f01a493270b895b7113f6973d8c0e04f61f58af729316c9873bbfe43dfbb5296'
 with fitz.open(source) as ref:
@@ -41,4 +41,14 @@ assert 'LEGaussians (Shi et al., 2024) '+sequence.replace(' 46.9',' – – – 
 assert 'LEGAUSSIANS '+sequence in older.upper()
 values=[D(v) for v in sequence.split()]
 assert sum(values[:4])/4==D('49.7')
-print('表 C.1 另核来源，未计入 / Table C.1 provenance only, excluded',values)
+print('表 C.1 沿用来源 / Table C.1 inherited values',values)
+
+assert 'The reported mean over scenes is unweighted.' in p(14)
+assert 'codebooks (3.00 MiB)' in p(20) and 'shared components are excluded' in p(20)
+assert 'three semantic scales' in p(7) and 'K = 256 per scale' in p(7)
+margin=sum(values[:4])/4-D('.05')-(values[-1]+D('.05'))
+assert margin==D('2.70')
+N,L,K=694128,3,256
+example=[D(d*(2*N+4*L*K))/2**20+D('3.00')/4 for d in [16,32]]
+assert [x.quantize(D('.1'))for x in example]==[D('22.0'),D('43.2')]
+print('含固定项的假设示例 / Hypothetical example including fixed storage',example,'MiB')

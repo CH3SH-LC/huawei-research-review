@@ -780,6 +780,204 @@
   "retrieval_url": "https://export.arxiv.org/pdf/2601.05903"
  },
  {
+  "id": "R260112591",
+  "uid": "HD555D4C9799476",
+  "venue": "arXiv",
+  "title": "SmoothCLAP: Soft-Target Enhanced Contrastive Language\\--Audio Pretraining for Affective Computing",
+  "authors": "Xin Jing; Jiadong Wang; Andreas Triantafyllopoulos; Maurice Gerczuk; Shahin Amiriparian; Jun Luo; Björn Schuller",
+  "doi": "10.48550/arxiv.2601.12591",
+  "record": "https://arxiv.org/abs/2601.12591v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2601.12591v1",
+  "source": "https://export.arxiv.org/pdf/2601.12591",
+  "obtained": "2026-12-26T20:09:19+00:00",
+  "sha256": "3a1c7d401729f54d57000d32cbc72306579dfd3471d860a4297b3f81eea0d9bf",
+  "pages": 5,
+  "size": 616849,
+  "tier": 2,
+  "review": "reports/R260112591.md",
+  "paper": "papers/R260112591.pdf",
+  "check": "checks/R260112591.py",
+  "clips": [
+   {
+    "file": "evidence/R260112591/01-p1.png",
+    "page": 1,
+    "box": [
+     41.0,
+     87.0,
+     571.0,
+     218.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260112591/02-p4.png",
+    "page": 4,
+    "box": [
+     40.0,
+     72.0,
+     572.0,
+     274.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260112591/03-p4.png",
+    "page": 4,
+    "box": [
+     41.0,
+     572.0,
+     308.0,
+     646.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2601.12591v1",
+    "https://arxiv.org/abs/2601.12591v1"
+   ]
+  ],
+  "zh": {
+   "heading": "图 2 的 ParaCLAP 混淆矩阵复算得到 0.603，正文和表 1 写 0.600",
+   "aff": "第 1 页 Shahin Amiriparian 和 Jun Luo 的 † 对应 Huawei, Netherlands。",
+   "where": "第 4 页表 1、图 2 和第 3.2 节解释该图的段落。",
+   "finding": "正文紧接着图 2 的讨论把 IEMOCAP 上两种方法的未加权平均召回率写成 0.600 和 0.606。图中两张矩阵分别得到 0.602900 和 0.605900。按三位小数报告时，只有后者与表 1 相符。",
+   "method": "图中纵轴为真实类别。两图四行合计都是 1708、1636、1103、1084，总样本数均为 5531。取各行对角数除以行合计再作等权平均。ParaCLAP 对角数为 609、764、845、891，SmoothCLAP 为 755、825、733、881。脚本据原 PDF 文字坐标重排 32 个计数。",
+   "effect": "按图中整数计算，两者差距约为 0.003，表中差距为 0.006。SmoothCLAP 的领先方向不变。",
+   "limits": "只指出图中样本与所引分数不能直接对应。若表用了另一轮预测或多轮汇总，需说明图表口径。未据此断言哪一项代表实际实验。"
+  },
+  "en": {
+   "heading": "Figure 2 gives ParaCLAP a UAR of 0.603 against 0.600 in the table and prose",
+   "aff": "The dagger for Shahin Amiriparian and Jun Luo on page 1 refers to Huawei, Netherlands.",
+   "where": "Page 4, Table 1, Figure 2 and the discussion of the figure in Section 3.2.",
+   "finding": "The discussion gives IEMOCAP unweighted average recalls of 0.600 and 0.606. The matrices yield 0.602900 and 0.605900 respectively. At three decimal places only the latter matches Table 1.",
+   "method": "Rows are true classes. Both matrices have row totals 1708, 1636, 1103 and 1084, totaling 5531 examples. Divide each diagonal count by its row total and average the four recalls equally. The diagonals are 609, 764, 845, 891 for ParaCLAP and 755, 825, 733, 881 for SmoothCLAP. The script reconstructs the 32 counts from their PDF coordinates.",
+   "effect": "The gap is approximately 0.003 in the figure versus 0.006 in the table. SmoothCLAP still leads.",
+   "limits": "This identifies a mismatch between the displayed counts and the quoted scores. Another run or an average over runs would require clarification. The check does not establish which represents the underlying experiment."
+  },
+  "version": "2601.12591v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2601.12591"
+ },
+ {
+  "id": "R260116618",
+  "uid": "H63A175EF79C18E",
+  "venue": "arXiv",
+  "title": "PROST-LLM: Progressively Enhancing the Speech-to-Speech Translation Capability in LLMs",
+  "authors": "Jing Xu; Jiaqi Wang; Daxin Tan; Xiao Chen",
+  "doi": "10.48550/arxiv.2601.16618",
+  "record": "https://arxiv.org/abs/2601.16618v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2601.16618v1",
+  "source": "https://export.arxiv.org/pdf/2601.16618",
+  "obtained": "2026-12-26T20:09:01+00:00",
+  "sha256": "9a0614e1829b663365b7a142c8dabf31fc01ac0bedc467e43d21e461e5c856ec",
+  "pages": 5,
+  "size": 452042,
+  "tier": 2,
+  "review": "reports/R260116618.md",
+  "paper": "papers/R260116618.pdf",
+  "check": "checks/R260116618.py",
+  "clips": [
+   {
+    "file": "evidence/R260116618/01-p1.png",
+    "page": 1,
+    "box": [
+     42.0,
+     80.0,
+     572.0,
+     206.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260116618/02-p3.png",
+    "page": 3,
+    "box": [
+     41.0,
+     73.0,
+     570.0,
+     276.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260116618/03-p3.png",
+    "page": 3,
+    "box": [
+     302.0,
+     603.0,
+     577.0,
+     705.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260116618/04-p4.png",
+    "page": 4,
+    "box": [
+     42.0,
+     70.0,
+     307.0,
+     211.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2601.16618v1",
+    "https://arxiv.org/abs/2601.16618v1"
+   ]
+  ],
+  "zh": {
+   "heading": "表 1 的 BLEU 增幅和起点差距有三处与正文不符",
+   "aff": "第 1 页 Daxin Tan 和 Xiao Chen 的星号对应 Huawei Artificial Intelligence Laboratory (Leibniz)。",
+   "where": "第 3 页表 1，第 3 页末至第 4 页左栏开头。",
+   "finding": "按表中相同语向和训练方案对比，CVSS-T 上三任务学习、METEOR、法译英的增幅为 0.74，正文写 0.86。CVSS-C 的 METEOR 增幅范围从 0.84 写起，但同表有 0.80。CVSS-C 英译法从初始模型到级联系统的差距为 13.62，正文写 14.38。",
+   "method": "读取 S2ST 的 BLEU 列。第一处为 17.20−16.46。第二处，模态链法译英为 21.59−20.79，低于正文示例的英译法 25.04−24.20。第三处为 28.27−14.65。终点差距 28.27−25.12=3.15 和法译英两端 22.82−13.99=8.83、22.82−21.78=1.04 均与正文吻合，支持这一列的选择。",
+   "effect": "这些差异改变了给出的最小提升及起始差距。所列对照的提升方向不变。",
+   "limits": "只核表 1 已印分数。每个两位小数的分数允许 0.005 的取整误差，仍不能解释这些差别。未重新评测译文。"
+  },
+  "en": {
+   "heading": "Three BLEU comparisons differ from Table 1",
+   "aff": "The stars for Daxin Tan and Xiao Chen on page 1 refer to Huawei Artificial Intelligence Laboratory (Leibniz).",
+   "where": "Page 3, Table 1 and the paragraph continuing at the top left of page 4.",
+   "finding": "For CVSS-T, tri-task learning, METEOR and French to English, the gain is 0.74 versus the stated 0.86. The reported CVSS-C range starts at 0.84 although one METEOR gain is 0.80. For CVSS-C English to French the initial gap to the cascade is 13.62 versus 14.38 in the text.",
+   "method": "Use S2ST BLEU. The first difference is 17.20−16.46. For the chain of modality, French to English gives 21.59−20.79, below the cited English to French example of 25.04−24.20. The initial English to French gap is 28.27−14.65. The final gap of 28.27−25.12=3.15 and the French to English endpoints of 22.82−13.99=8.83 and 22.82−21.78=1.04 match the text, supporting that column selection.",
+   "effect": "The minimum gain and starting gap change. These paired comparisons still show improvements.",
+   "limits": "Each two-decimal score allows a rounding error of 0.005. This cannot bridge these gaps. No translations were reevaluated."
+  },
+  "version": "2601.16618v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2601.16618"
+ },
+ {
   "id": "R260116621",
   "uid": "H8338BA42767142",
   "venue": "arXiv",
@@ -13711,6 +13909,34 @@
      2.2,
      2.2
     ]
+   },
+   {
+    "file": "evidence/R260934853/08-p7.png",
+    "page": 7,
+    "box": [
+     95.0,
+     391.0,
+     515.0,
+     481.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260934853/09-p14.png",
+    "page": 14,
+    "box": [
+     95.0,
+     603.0,
+     515.0,
+     699.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
    }
   ],
   "references": [
@@ -13732,23 +13958,63 @@
    ]
   ],
   "zh": {
-   "heading": "图 C.3 的两项存储量不符合文中的计量公式，图 3 也少于正文所说的三个查询",
+   "heading": "图 C.3 的存储量与排除共享存储的计量规则不相容",
    "aff": "第 1 页 Seunghun Lee 的上标 3 对应 HUAWEI, Singapore。作者项目页另把他列在 DGIST 名下，这里以 2609.34853v1 的署名页为准。",
-   "where": "第 20 页附录 C.3 的计量说明和第 21 页图 C.3，另见第 9 页表 3、图 3 及其下方的定性比较。",
-   "finding": "图 C.3 对 FIGURINES 场景固定几何与码本大小，排除共享存储。在 299 个视角处，图中标注 D=16 和 D=32 的局部表示分别占用 22.0 和 43.2 MiB。按文中列出的存储项，后者应为前者的两倍。",
+   "where": "第 7 页实现设置，第 9 页表 3，第 20 页附录 C.3，第 21 页图 C.3。",
+   "finding": "图 C.3 在 FIGURINES 的 299 个视角处标出 D=16 占 22.0 MiB，D=32 占 43.2 MiB。图注固定几何和码本大小，并排除共享存储。附录 C.3 的表 3 计量说明把四个场景共 3.00 MiB 的码本列为共同排除项。按这个规则，D 翻倍以后，两项局部存储量应当成倍变化。",
    "method": "N 个高斯各存 D 个 FP16 数值，L 个尺度的解码矩阵各存 DK 个 FP32 数值。总字节数为 2ND+4LDK=D(2N+4LK)。每项都随 D 成正比。给 22.0 留出 ±0.05 MiB 的舍入余量，翻倍后为 43.9 至 44.1 MiB，和 43.2 对应的 43.15 至 43.25 MiB 不相交。",
-   "effect": "两项标注不能同时由该公式得到。若仍按约 44 MiB 比较，结论方向不变，仍小于图中稀疏表示的 46.5 MiB。第 9 页另称图 3 展示三个查询，图中实际只有 coffee 和 tea in a glass 两行。三列分别是基线、仅用实例先验和 EviSplat。",
-   "limits": "表 3 汇总四个场景，173.3 和 346.7 MiB 经舍入可以相容。这里只核对图 C.3 中单个场景的标注和图 3 的查询数，不判断实际内存用量或分割成绩。共同作者 Seunghun Lee 在个人主页将此文列为 ICLR 2027，未独立核实会议决定。 表 C.1 中 LEGaussians 的四项分数等权平均为 49.7，所列均值为 46.9。表注说明沿用既有结果，Cen 等人（ICML 2025，第 7 页表 1）已列出相同的五个数。没有证据表明本稿重新计算了这项均值，此项不另计。"
+   "effect": "这两个标注无法同时满足所写的存储规则。即使按约 44 MiB 比较，该场景的局部表示仍小于图中稀疏表示的 46.5 MiB。表 3 的四场景合计 173.3 与 346.7 MiB 可以由舍入解释。",
+   "limits": "另一种计法能得到图上数字。假设四个场景平分 3.00 MiB 的码本，并计入每场景的 0.75 MiB。取 L=3、K=256 和假设的 N=694,128，两项变成 21.97998 和 43.20996 MiB，按一位小数恰为 22.0 和 43.2。这样计入码本需解释它为何不属于图 C.3 排除的共享项。这个例子不能证明作者用了该计法，也没有给出实际高斯数。未判断实测内存或分割性能。"
   },
   "en": {
-   "heading": "Two storage labels in Figure C.3 disagree with the stated accounting, and Figure 3 shows two of the three stated queries",
+   "heading": "Figure C.3 storage labels conflict with the stated exclusion of shared storage",
    "aff": "On page 1, Seunghun Lee carries superscript 3 for HUAWEI, Singapore. The project page lists him under DGIST. This review uses the byline of 2609.34853v1.",
-   "where": "Section C.3 on page 20 and Figure C.3 on page 21. See also Table 3, Figure 3 and the qualitative comparison on page 9.",
-   "finding": "Figure C.3 fixes geometry and codebook size for FIGURINES and excludes shared storage. At 299 views, it labels the D=16 and D=32 local fields as 22.0 and 43.2 MiB. The listed storage components require the second amount to be twice the first.",
+   "where": "Settings on page 7, Table 3 on page 9, Section C.3 on page 20 and Figure C.3 on page 21.",
+   "finding": "At 299 views on FIGURINES, Figure C.3 reports 22.0 MiB at D=16 and 43.2 MiB at D=32. The caption fixes geometry and codebook size and excludes shared storage. The accounting for Table 3 in Section C.3 places the 3.00 MiB of codebooks across the four scenes among the common exclusions. Under that convention, doubling D doubles the local payload.",
    "method": "Each of N Gaussians stores D values in FP16. Each of L decoder matrices stores DK values in FP32. The total is 2ND+4LDK=D(2N+4LK) bytes. Doubling D doubles each term. Allowing ±0.05 MiB for rounding of 22.0 gives a doubled range of 43.9 to 44.1 MiB, disjoint from 43.15 to 43.25 MiB for the reported 43.2.",
-   "effect": "Both labels cannot follow from this accounting. Even at about 44 MiB the field would still be smaller than the 46.5 MiB sparse representation. Separately, page 9 describes three queries in Figure 3. Its two rows show coffee and tea in a glass. The three columns compare the baseline, instance prior alone and EviSplat.",
-   "limits": "The four-scene totals of 173.3 and 346.7 MiB in Table 3 are compatible after rounding. This check concerns the single-scene labels and the query count. It does not establish actual memory use or segmentation performance. Coauthor Seunghun Lee lists this paper under ICLR 2027 on his homepage. The conference decision was not independently verified. The four LEGaussians scores in Table C.1 average 49.7 with equal weights. The reported mean is 46.9. The caption says earlier results are reproduced as reported. All five values already appear in Cen et al. (ICML 2025, Table 1, p. 7). We found no evidence of a new calculation in this manuscript and did not count this as a separate finding."
+   "effect": "Both labels cannot follow from the stated accounting. Even at about 44 MiB the field would remain smaller than the 46.5 MiB sparse representation. The four-scene totals of 173.3 and 346.7 MiB in Table 3 are compatible after rounding.",
+   "limits": "An alternative calculation can reproduce both labels. Allocate the 3.00 MiB codebooks equally to four scenes and include 0.75 MiB per scene. With L=3, K=256 and a hypothetical N=694,128, the payloads become 21.97998 and 43.20996 MiB, which round to 22.0 and 43.2. This interpretation requires an explanation of why the codebooks fall outside the shared items excluded from Figure C.3. The example establishes neither the actual count nor the accounting used. Runtime memory and segmentation accuracy were not tested."
   },
+  "additional": [
+   {
+    "tier": 2,
+    "zh": {
+     "heading": "表 C.1 沿用的 LEGaussians 均值与附录 B 的等权规则不符",
+     "where": "第 14 页附录 B 的 Averaging，第 15 页表 C.1 的 2D 组。对照 Cen 等人 ICML 2025 论文第 7 页表 1。",
+     "finding": "附录 B 说明跨场景均值不加权。LEGaussians 一行四个场景的 mIoU 是 60.3、44.5、52.6 和 41.4，所列均值为 46.9。",
+     "method": "四项合计 198.8，除以 4 得 49.7。对每项和所列均值都允许 ±0.05 个百分点的舍入误差后，两侧仍至少相差 2.7 个百分点。",
+     "effect": "若按附录 B 统一比较，读者从这四个场景无法得到 46.9。按 49.7 比较也不改变该行与 EviSplat 的先后次序。",
+     "limits": "表注明示沿用既有结果。Cen 等人先前的论文已列出相同的五个数。问题是本表没有解释这一行如何适用所述均值规则。无法确定哪一格需修改，也没有证据表明本稿作者重新算错了平均数。"
+    },
+    "en": {
+     "heading": "The inherited LEGaussians mean in Table C.1 conflicts with the unweighted rule in Appendix B",
+     "where": "Averaging in Appendix B, page 14, and the 2D group of Table C.1 on page 15. Compare Table 1, page 7 of Cen et al., ICML 2025.",
+     "finding": "Appendix B specifies an unweighted mean across scenes. The four LEGaussians mIoU scores are 60.3, 44.5, 52.6 and 41.4. The mean column reports 46.9.",
+     "method": "The four scores sum to 198.8 and average 49.7. Allowing ±0.05 percentage points on each input and on the reported mean leaves a gap of at least 2.7 points.",
+     "effect": "Applying the stated rule to this row cannot reproduce 46.9. Using 49.7 would still leave this row below EviSplat.",
+     "limits": "The caption says prior results are reproduced as reported. Cen et al. had already printed the same five numbers. The table leaves the application of the stated rule to this row unexplained. We cannot identify the cell to correct or attribute an independent miscalculation to the authors."
+    }
+   },
+   {
+    "tier": 3,
+    "zh": {
+     "heading": "图 3 有两个查询，正文称有三个",
+     "where": "第 9 页图 3 及图后的定性比较。",
+     "finding": "正文称展示三个查询。图中只有 coffee 和 tea in a glass 两行。",
+     "method": "每行分别有基线、仅用实例先验、EviSplat 三项 IoU，共六个值。三列对应方法。",
+     "effect": "读者只能核对两个示例。",
+     "limits": "无法确定是否遗漏示例。只核对图文数量。"
+    },
+    "en": {
+     "heading": "Figure 3 has two queries where the text specifies three",
+     "where": "Figure 3 and the qualitative comparison on page 9.",
+     "finding": "The text describes three queries. The two displayed rows are coffee and tea in a glass.",
+     "method": "Each row has three IoU scores for the baseline, instance prior alone and EviSplat. Six scores are shown. The columns identify methods.",
+     "effect": "Readers can inspect two examples.",
+     "limits": "The figure does not establish whether an example was omitted. Only the count is checked."
+    }
+   }
+  ],
   "version": "2609.34853v1",
   "stage": "preprint",
   "attestation_zh": "公开署名稿",
@@ -18786,6 +19052,98 @@
   "attestation_zh": "公开署名稿",
   "attestation_en": "author manuscript",
   "retrieval_url": "https://export.arxiv.org/pdf/2601.07389"
+ },
+ {
+  "id": "R260113148",
+  "uid": "HE6F1AB92977DA5",
+  "venue": "arXiv",
+  "title": "ICo3D: An Interactive Conversational 3D Virtual Human",
+  "authors": "Richard Shaw; Youngkyoon Jang; Athanasios Papaioannou; Arthur Moreau; Helisa Dhamo; Zhensong Zhang; Eduardo Pérez-Pellitero",
+  "doi": "10.48550/arxiv.2601.13148",
+  "record": "https://arxiv.org/abs/2601.13148v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2601.13148v1",
+  "source": "https://export.arxiv.org/pdf/2601.13148",
+  "obtained": "2026-12-26T20:09:14+00:00",
+  "sha256": "169f555c5c96bd8af6302f6a573eadc37c03561725a71a13bc36923c0e87fff0",
+  "pages": 21,
+  "size": 9956896,
+  "tier": 3,
+  "review": "reports/R260113148.md",
+  "paper": "papers/R260113148.pdf",
+  "check": "checks/R260113148.py",
+  "clips": [
+   {
+    "file": "evidence/R260113148/01-p1.png",
+    "page": 1,
+    "box": [
+     55.0,
+     92.0,
+     541.0,
+     230.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260113148/02-p13.png",
+    "page": 13,
+    "box": [
+     299.0,
+     478.0,
+     548.0,
+     654.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260113148/03-p16.png",
+    "page": 16,
+    "box": [
+     53.0,
+     238.0,
+     548.0,
+     405.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2601.13148v1",
+    "https://arxiv.org/abs/2601.13148v1"
+   ]
+  ],
+  "zh": {
+   "heading": "Macron 的最低值属于 Sync-E，正文写为 Sync-C",
+   "aff": "第 1 页作者栏列 Noah’s Ark Lab, Huawei, London, UK。",
+   "where": "第 13 页对表 3 的讨论和第 16 页表 3。",
+   "finding": "正文称 Macron 的 Sync-C 最低，并将其解释为效果较好。表 3 标明置信度 Sync-C 越高越好，误差 Sync-E 越低越好。Macron 在两段音频上的本文 Sync-C 分别是 6.235 和 7.251，均排第二。",
+   "method": "在每个 Macron 列组中比较五个方法，排除 Ground Truth。音频 A 和 B 的最高 Sync-C 分别是 6.419 和 7.271，最低分别为 5.399 和 6.522。本文的 Sync-E 分别为 7.566 和 7.231，均是所列方法的最低值。",
+   "effect": "正文的指标名会误导读者理解方向。把该句的 Sync-C 读作 Sync-E 即与两列排序一致。",
+   "limits": "仅定位指标名冲突，不据此否定误差指标的领先或其他头像的结果。"
+  },
+  "en": {
+   "heading": "Macron has the lowest Sync-E but ranks second in Sync-C",
+   "aff": "The author block on page 1 lists Noah’s Ark Lab, Huawei, London, UK.",
+   "where": "Discussion on page 13 and Table 3 on page 16.",
+   "finding": "The discussion describes the lowest Macron Sync-C as evidence of better alignment. Table 3 marks confidence Sync-C as higher-is-better and error Sync-E as lower-is-better. The reported Macron Sync-C values are 6.235 and 7.251, second in each audio condition.",
+   "method": "Compare the five methods within each Macron block, excluding Ground Truth. The highest Sync-C values are 6.419 and 7.271, and the lowest are 5.399 and 6.522. The method’s Sync-E values, 7.566 and 7.231, are the minima among the methods.",
+   "effect": "The metric name changes the apparent direction. Reading Sync-E in that sentence aligns it with both rankings.",
+   "limits": "The discrepancy concerns the metric label. It does not negate the lead on the error metric or address other portraits."
+  },
+  "version": "2601.13148v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2601.13148"
  },
  {
   "id": "R260119213",
