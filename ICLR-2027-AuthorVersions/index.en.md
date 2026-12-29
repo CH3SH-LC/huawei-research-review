@@ -8,15 +8,15 @@ The status labels reflect the authors’ statements. The counts do not establish
 
 Each paper counts once at its highest verified tier. The findings establish neither intent nor misconduct.
 
-This index links to 12 distinct reports. The manuscript or its record identifies the conference for 9. Author announcements supply the link for 3 more, which share reports with the preprint directory.
+This index links to 19 distinct reports. The manuscript or its record identifies the conference for 9. Author announcements supply the link for 10 more, which share reports with the preprint directory.
 
 These totals include the manuscripts linked to author announcements at the end of this page.
 
 | Author status | I | II | III | Total |
 |---|---:|---:|---:|---:|
-| Authors report acceptance or conference publication | 0 | 4 | 4 | 8 |
+| Authors report acceptance or conference publication | 0 | 10 | 5 | 15 |
 | Authors report submission or review only | 0 | 3 | 1 | 4 |
-| All | 0 | 7 | 5 | 12 |
+| All | 0 | 13 | 6 | 19 |
 
 I · A main claim needs revision or qualification
 
@@ -49,6 +49,13 @@ The archived manuscript may predate the announcement. Each review applies only t
 
 | Tier | Paper and review | Finding | Evidence |
 |---|---|---|---|
-| II | [CLI-Gym: Scalable CLI Task Generation via Agentic Environment Inversion](../arXiv-2026/reports/R260210999.md)<br>2602.10999v1 | Table 9 lists 1,616 tasks across 29 repositories, 39 fewer than its caption | [Announcement](https://github.com/LiberCoders/CLI-Gym/blob/77e94db8abc45ee5cb1bc6eb5240eadca7065699/README.md#L28) · [PDF](../arXiv-2026/papers/R260210999.pdf) · [Code](../arXiv-2026/checks/R260210999.py) |
-| II | [LegoReview: Scaling Code Review Data with Verification from Pull Request Histories](../arXiv-2026/reports/R261200862.md)<br>2612.00862v1 | Table 9 implies a high-priority share of 30.8%, compared with 32.4% in the text | [Announcement](https://elvin-yiming-du.github.io/) · [PDF](../arXiv-2026/papers/R261200862.pdf) · [Code](../arXiv-2026/checks/R261200862.py) |
-| III | [UniAVC: Unified Audio-Video Creation via Progressive Training and Asymmetric Scheduling](../arXiv-2026/reports/R261024791.md)<br>2610.24791v3 | The two ablation discussions classify audio quality (AQ) differently | [Announcement](https://github.com/HKUST-LongGroup/uniavc-model/blob/85cad75e449a3d1fd5837ce3a7a4d9d9b993ddc4/README.md#L22) · [PDF](../arXiv-2026/papers/R261024791.pdf) · [Code](../arXiv-2026/checks/R261024791.py) |
+| II | [CLI-Gym: Scalable CLI Task Generation via Agentic Environment Inversion](../arXiv-2026/reports/R260210999.md)<br>2602.10999v1 | Table 9 lists 1,616 tasks across 29 repositories, 39 fewer than its caption | [Author statement](https://github.com/LiberCoders/CLI-Gym/blob/77e94db8abc45ee5cb1bc6eb5240eadca7065699/README.md#L28)<br>Author announcement · [PDF](../arXiv-2026/papers/R260210999.pdf) · [Code](../arXiv-2026/checks/R260210999.py) |
+| II | [OmniaBench: Benchmarking General AI Agents Across Diverse Scenarios](../arXiv-2026/reports/R260714989.md)<br>2607.14989v1 | Tool and entity averages disagree with task counts in both dataset summaries | [Author statement](https://gao-hongcheng.github.io/)<br>Hongcheng Gao · entry links to preprint · [PDF](../arXiv-2026/papers/R260714989.pdf) · [Code](../arXiv-2026/checks/R260714989.py) |
+| II | [AdaFlash: Adaptive Speculative Decoding via On-Policy Distilled Diffusion Drafters](../arXiv-2026/reports/R260719223.md)<br>2607.19223v3 | Tables 1 and 8 each contain a dataset-level exception to the stated speedup advantage | [Author statement](https://www.lamda.nju.edu.cn/qianyy/)<br>Yu-Yang Qian · entry links to preprint · [PDF](../arXiv-2026/papers/R260719223.pdf) · [Code](../arXiv-2026/checks/R260719223.py) |
+| II | [ReCAP: Retrieval-Guided Capability Reuse for Multimodal Continual Instruction Tuning](../arXiv-2026/reports/R260937889.md)<br>2609.37889v1 | The six scores in Table 8’s default row cannot yield 70.67 | [Author statement](https://www.lamda.nju.edu.cn/zhoudw/publication.html)<br>Da-Wei Zhou · entry links to preprint · [PDF](../arXiv-2026/papers/R260937889.pdf) · [Code](../arXiv-2026/checks/R260937889.py) |
+| II | [D-Loop: Looped Diffusion Drafting for Speculative Decoding](../arXiv-2026/reports/R261006011.md)<br>2610.06011v1 | Table 5 shows acceptance gains on six and five datasets, one more than stated in each case | [Author statement](https://tonyckc.github.io/)<br>Kecheng Chen · entry links to preprint · [PDF](../arXiv-2026/papers/R261006011.pdf) · [Code](../arXiv-2026/checks/R261006011.py) |
+| II | [PrismaCoder: Pushing the Boundaries of Open Multimodal Code Intelligence through Decomposed Rubric Synthesis](../arXiv-2026/reports/R261020538.md)<br>2610.20538v1 | Three baseline scores differ across tables, and the HTML discussion names two leaders | [Author statement](https://qiushisun.github.io/)<br>Qiushi Sun · entry links to preprint · [PDF](../arXiv-2026/papers/R261020538.pdf) · [Code](../arXiv-2026/checks/R261020538.py) |
+| II | [QRAE: Query-Relevant Attention Entropy for Context Compression in DeepSearch Agents](../arXiv-2026/reports/R261107976.md)<br>2611.07976v2 | Five baseline rates in Table 1 cannot be rounded from the stated single-run question counts | [Author statement](https://wangyaqing.github.io/publications/)<br>Yaqing Wang · matching title and full byline, no preprint version specified · [PDF](../arXiv-2026/papers/R261107976.pdf) · [Code](../arXiv-2026/checks/R261107976.py) |
+| II | [LegoReview: Scaling Code Review Data with Verification from Pull Request Histories](../arXiv-2026/reports/R261200862.md)<br>2612.00862v1 | Table 9 implies a high-priority share of 30.8%, compared with 32.4% in the text | [Author statement](https://elvin-yiming-du.github.io/)<br>Coauthor’s website, 22 December 2026 · [PDF](../arXiv-2026/papers/R261200862.pdf) · [Code](../arXiv-2026/checks/R261200862.py) |
+| III | [Action-Space Shaping for LLM Agents: Measuring and Mitigating Tool-Schema Bias](../arXiv-2026/reports/R260934971.md)<br>2609.34971v2 | The same ablation scores 0.08 in Table 11 and 0.09 in the text | [Author statement](https://cartus.github.io/publications/)<br>Zhijiang Guo · entry links to preprint · [PDF](../arXiv-2026/papers/R260934971.pdf) · [Code](../arXiv-2026/checks/R260934971.py) |
+| III | [UniAVC: Unified Audio-Video Creation via Progressive Training and Asymmetric Scheduling](../arXiv-2026/reports/R261024791.md)<br>2610.24791v3 | The two ablation discussions classify audio quality (AQ) differently | [Author statement](https://github.com/HKUST-LongGroup/uniavc-model/blob/85cad75e449a3d1fd5837ce3a7a4d9d9b993ddc4/README.md#L22)<br>Author announcement · [PDF](../arXiv-2026/papers/R261024791.pdf) · [Code](../arXiv-2026/checks/R261024791.py) |
