@@ -10,8 +10,8 @@
 
 | 版本说明 | I | II | III | 合计 |
 |---|---:|---:|---:|---:|
-| 其他署名预印本 | 1 | 73 | 19 | 93 |
-| 全部 | 1 | 73 | 19 | 93 |
+| 其他署名预印本 | 1 | 81 | 24 | 106 |
+| 全部 | 1 | 81 | 24 | 106 |
 
 I · 主要结论须修正或补充条件
 
@@ -25,8 +25,10 @@ III · 标注、引文或排印问题
 |---|---|---|---|
 | I | [Analytical Provisioning for Attention-FFN Disaggregated LLM Serving under Stochastic Workloads](reports/R260121351.md)<br>2601.21351v4 | r = 24 时，论文的高斯修正无法解释图 3 的吞吐差距 | [PDF](papers/R260121351.pdf) · [核验](checks/R260121351.py) |
 | II | [SWE-Lego: Pushing the Limits of Supervised Fine-tuning for Software Issue Resolving](reports/R260101426.md)<br>2601.01426v2 | 图 11a 的两条曲线在 K = 1 和 2 重合，未显示所有 K 下都领先 | [PDF](papers/R260101426.pdf) · [核验](checks/R260101426.py) |
+| II | [Punctuation-aware Hybrid Trainable Sparse Attention for Large Language Models](reports/R260102819.md)<br>2601.02819v1 | 表 2 的 48.28 只对应稠密推理，表 3 的 Top-K=4 排名按分项等权计算会翻转 | [PDF](papers/R260102819.pdf) · [核验](checks/R260102819.py) |
 | II | [HAPS: Hierarchical LLM Routing with Joint Architecture and Parameter Search](reports/R260105903.md)<br>2601.05903v2 | 按 500 道二元题和三个种子，HAPS 的 47.40 ± 0.90 不能同时成立 | [PDF](papers/R260105903.pdf) · [核验](checks/R260105903.py) |
 | II | [How Does Personalized Memory Shape LLM Behavior? Benchmarking Rational Preference Utilization in Personalized Assistants](reports/R260116621.md)<br>2601.16621v1 | 表 11 的 GPT-4.1 加 RP-Reasoner 总体微准确率低于两个分组 | [PDF](papers/R260116621.pdf) · [核验](checks/R260116621.py) |
+| II | [ARTIS: Agentic Risk-Aware Test-Time Scaling via Iterative Simulation](reports/R260201709.md)<br>2602.01709v3 | ARTIS 的两项明细未覆盖表 5 总数，新增生成量中自评占比不足一半 | [PDF](papers/R260201709.pdf) · [核验](checks/R260201709.py) |
 | II | [CLI-Gym: Scalable CLI Task Generation via Agentic Environment Inversion](reports/R260210999.md)<br>2602.10999v1 | 表 9 的 29 个仓库合计 1,616 个任务，比表题少 39 个 | [PDF](papers/R260210999.pdf) · [核验](checks/R260210999.py) |
 | II | [Automated Optimization Modeling via a Localizable Error-Driven Perspective](reports/R260211164.md)<br>2602.11164v1 | 表 1 中两项基线的宏平均与六项成绩不符 | [PDF](papers/R260211164.pdf) · [核验](checks/R260211164.py) |
 | II | [BrowseComp-$V^3$: A Visual, Vertical, and Verifiable Benchmark for Multimodal Browsing Agents](reports/R260212876.md)<br>2602.12876v2 | 表 2 的四个平均成功率无法按图 2 的题数复算 | [PDF](papers/R260212876.pdf) · [核验](checks/R260212876.py) |
@@ -36,11 +38,16 @@ III · 标注、引文或排印问题
 | II | [RLVR Training of LLMs Does Not Improve Thinking Ability for General QA: Evaluation Method and a Simple Solution](reports/R260320799.md)<br>2603.20799v1 | 19.29% 的增益对应更换回答阶段，正文却标为更换思考阶段 | [PDF](papers/R260320799.pdf) · [核验](checks/R260320799.py) |
 | II | [Fast and Accurate Probing of In-Training LLMs' Downstream Performances](reports/R260401025.md)<br>2604.01025v2 | 三种模型的评估成本交点都早于准备时间和单次成本所支持的结果 | [PDF](papers/R260401025.pdf) · [核验](checks/R260401025.py) |
 | II | [OP-GRPO: Efficient Off-Policy GRPO for Flow-Matching Models](reports/R260404142.md)<br>2604.04142v1 | 表 2 的 0.567 无法由同一行六项等权平均得到 | [PDF](papers/R260404142.pdf) · [核验](checks/R260404142.py) |
+| II | [HAWK: Head Importance-Aware Visual Token Pruning in Multimodal Models](reports/R260407812.md)<br>2604.07812v1 | HAWK 把剪枝率代入保留比例公式，所得词元数与表 2 不符 | [PDF](papers/R260407812.pdf) · [核验](checks/R260407812.py) |
 | II | [HiFloat4 Format for Language Model Pre-training on Ascend NPUs](reports/R260408826.md)<br>2604.08826v2 | 按图 4a 的损失指标，未加稳定化的 HiF4 落后于双项稳定化的 NVFP4 | [PDF](papers/R260408826.pdf) · [核验](checks/R260408826.py) |
 | II | [StreamCacheVGGT: Streaming Visual Geometry Transformers with Robust Scoring and Hybrid Cache Compression](reports/R260415237.md)<br>2604.15237v2 | ETH3D 的 200K 结果优于 OVGGT 同预算行，但未超过表中全部基线 | [PDF](papers/R260415237.pdf) · [核验](checks/R260415237.py) |
+| II | [Direct Product Flow Matching: Decoupling Radial and Angular Dynamics for Few-Shot Adaptation](reports/R260505054.md)<br>2605.05054v1 | 命题 1 从一条测地线上的零误差推不出翘曲函数全局恒定 | [PDF](papers/R260505054.pdf) · [核验](checks/R260505054.py) |
+| II | [Tackling the Data-Parallel Load Balancing Bottleneck in LLM Serving: Practical Online Routing at Scale](reports/R260506113.md)<br>2605.06113v3 | 部署版 BR-H 的 P95 时延只在排除预知结果的参考行后才最低 | [PDF](papers/R260506113.pdf) · [核验](checks/R260506113.py) |
 | II | [FocuSFT: Bilevel Optimization for Dilution-Aware Long-Context Fine-Tuning](reports/R260509932.md)<br>2605.09932v1 | GPQA 的两项 pass@1 不能由 198 题各投出一个答案得到 | [PDF](papers/R260509932.pdf) · [核验](checks/R260509932.py) |
 | II | [TurboVGGT: Fast Visual Geometry Reconstruction with Adaptive Alternating Attention](reports/R260514315.md)<br>2605.14315v2 | 同为 7-Scenes、步长 3，微调 VGGT 的推理耗时有两种记录 | [PDF](papers/R260514315.pdf) · [核验](checks/R260514315.py) |
+| II | [PSD: Pushing the Pareto Frontier of Diffusion LLMs via Parallel Speculative Decoding](reports/R260515609.md)<br>2605.15609v1 | 图 3 中 LoPA 的 GSM8K 降幅约为 0.99 个百分点，正文写成 2.0 | [PDF](papers/R260515609.pdf) · [核验](checks/R260515609.py) |
 | II | [CAM-Bench: A Benchmark for Computational and Applied Mathematics in Lean](reports/R260517255.md)<br>2605.17255v1 | Kimi-k2.6 的 2.25% 与按 778 个文件逐个计分的规则不相容 | [PDF](papers/R260517255.pdf) · [核验](checks/R260517255.py) |
+| II | [Fast and Stable Triangular Inversion for Delta-Rule Linear Transformers](reports/R260521325.md)<br>2605.21325v2 | 算法 6 的残差使用相反的符号，能把已经正确的逆矩阵改错 | [PDF](papers/R260521325.pdf) · [核验](checks/R260521325.py) |
 | II | [Claw-Anything: Benchmarking Always-On Personal Assistants with Broader Access to User's Digital World](reports/R260526086.md)<br>2605.26086v1 | Claude Sonnet 4.5 的分组通过率无法合成表 2 的 28.0% | [PDF](papers/R260526086.pdf) · [核验](checks/R260526086.py) |
 | II | [TunerDiT: Training-free Progressive Steering of Diffusion Transformer for Consistent Multi-Event Video Generation](reports/R260531590.md)<br>2605.31590v1 | 表 1b 的人评人数分别写成 18 和 14，另有一处指标名混用 | [PDF](papers/R260531590.pdf) · [核验](checks/R260531590.py) |
 | II | [What Makes Interaction Trajectories Effective for Training Terminal Agents?](reports/R260603461.md)<br>2606.03461v1 | 表 24 所列四类合计比标称总数少 558 条，另有两处效果量不一致 | [PDF](papers/R260603461.pdf) · [核验](checks/R260603461.py) |
@@ -60,6 +67,7 @@ III · 标注、引文或排印问题
 | II | [Vision Meets WiFi: Physics-Grounded Estimation of Volumetric Mechanical Properties](reports/R260807726.md)<br>2608.07726v2 | 增加发射器后六项误差中只有两项下降 | [PDF](papers/R260807726.pdf) · [核验](checks/R260807726.py) |
 | II | [UserToolBench: A User-Profile-Hidden Benchmark for Personalized Decision Making in Tool-Use LLMs](reports/R260810042.md)<br>2608.10042v1 | 表 12 的七个模型中，五个最常见的是顺序或依赖错误，两个最常见的是工具选错 | [PDF](papers/R260810042.pdf) · [核验](checks/R260810042.py) |
 | II | [KV-Pipe: On the Relation Between KV Sharing and Pipeline Parallel Efficiency in LLMs](reports/R260815943.md)<br>2608.15943v2 | 三组迭代耗时降幅使用了不一致的分母 | [PDF](papers/R260815943.pdf) · [核验](checks/R260815943.py) |
+| II | [OptiMAS: Automatically Optimize Multi-Agent System](reports/R260821918.md)<br>2608.21918v1 | WorkBench 上 Gemini3 的增益被少写了 5.7 个百分点 | [PDF](papers/R260821918.pdf) · [核验](checks/R260821918.py) |
 | II | [SHIFT-LLM: Distribution Shift Correction in Depth-Pruned LLMs](reports/R260825068.md)<br>2608.25068v1 | 七项任务均值与表 4、表 12 不符，影响正文报告的微调增益 | [PDF](papers/R260825068.pdf) · [核验](checks/R260825068.py) |
 | II | [RideSkill: A Hierarchical Algorithm for Generalized Ride Sharing with LLM-Driven Automatic Evolution](reports/R260902250.md)<br>2609.02250v2 | 长途目标下的乘车时间增量扣除绕行后还剩 0.29 分钟 | [PDF](papers/R260902250.pdf) · [核验](checks/R260902250.py) |
 | II | [EnvCraft: Synthesizing Executable Environments in Agentic RL for Claw-like Agent](reports/R260905576.md)<br>2609.05576v1 | 正文称每个基准独立评估 3 次，附录写每个模型 8 次 | [PDF](papers/R260905576.pdf) · [核验](checks/R260905576.py) |
@@ -101,8 +109,13 @@ III · 标注、引文或排印问题
 | III | [OVD: On-policy Verbal Distillation](reports/R260121968.md)<br>2601.21968v2 | 附录 D 对表 12 粗体数值的说明误指表 1 | [PDF](papers/R260121968.pdf) · [核验](checks/R260121968.py) |
 | III | [Empowering Time Series Analysis with Large-Scale Multimodal Pretraining](reports/R260205646.md)<br>2602.05646v2 | 表 15 的两项基线平均绝对误差与四个时距的等权均值不符 | [PDF](papers/R260205646.pdf) · [核验](checks/R260205646.py) |
 | III | [LifeBench: A Benchmark for Long-Horizon Multi-Source Memory](reports/R260303781.md)<br>2603.03781v1 | 正文把平均事件数写成了每位用户的固定总数 | [PDF](papers/R260303781.pdf) · [核验](checks/R260303781.py) |
+| III | [SVDP: Training-Free Contextual Sparsity Predictors for Fast LLM Inference](reports/R260314110.md)<br>2603.14110v2 | 附录将假设 A.14 和备注 A.17 引为定理 | [PDF](papers/R260314110.pdf) · [核验](checks/R260314110.py) |
+| III | [The GaoYao Benchmark: A Comprehensive Framework for Evaluating Multilingual and Multicultural Abilities of Large Language Models](reports/R260420225.md)<br>2604.20225v1 | 表 5 的“Top-10”栏每行只列出 7 至 9 个标签 | [PDF](papers/R260420225.pdf) · [核验](checks/R260420225.py) |
 | III | [GenRecon: Bridging Generative Priors for Multi-View 3D Scene Reconstruction](reports/R260523888.md)<br>2605.23888v1 | 第 4.2 节小标题将 conditioning 拼成 contitioning | [PDF](papers/R260523888.pdf) · [核验](checks/R260523888.py) |
 | III | [OffQ: Taming Structured Outliers in LLM Quantization by Offsetting](reports/R260607116.md)<br>2606.07116v1 | 表 1 列出 12 个模型，正文写成 10 个，DartQuant 的引文也指向另一篇论文 | [PDF](papers/R260607116.pdf) · [核验](checks/R260607116.py) |
+| III | [ADAPT: Attention Dynamics Alignment with Preference Tuning for Faithful MLLMs](reports/R260631054.md)<br>2606.31054v1 | 五处附录引用在 v1 中找不到对应章节，图 5 还指向了另一处理阶段 | [PDF](papers/R260631054.pdf) · [核验](checks/R260631054.py) |
+| III | [EmbodimentSemantic: A Spatial Scene-Graph Dataset and Benchmark for Vision-Language Models on Embodied Manipulation Trajectories](reports/R260700020.md)<br>2607.00020v1 | 表 2 与表 7 给同一任务编号配了不同场景 | [PDF](papers/R260700020.pdf) · [核验](checks/R260700020.py) |
+| III | [RAMP: Robust Ad Recommendation Under Limited Personalized-Feature Availability via Masking and Alignment Pathways](reports/R260717473.md)<br>2607.17473v1 | 训练成本和线上收益的两处附录引用均显示为问号 | [PDF](papers/R260717473.pdf) · [核验](checks/R260717473.py) |
 | III | [PRQuant: Permutation Residual Quantization for Low-Overhead Inference](reports/R260922106.md)<br>2609.22106v2 | 式（1）把 X 用在上投影和门控投影之前，段首却将它定义为下投影输入 | [PDF](papers/R260922106.pdf) · [核验](checks/R260922106.py) |
 | III | [DimPO: Dimensionality Reduction for Attention using Preference Optimization](reports/R260932579.md)<br>2609.32579v1 | 表 4 的表题写 38%，行标写 40% | [PDF](papers/R260932579.pdf) · [核验](checks/R260932579.py) |
 | III | [Action-Space Shaping for LLM Agents: Measuring and Mitigating Tool-Schema Bias](reports/R260934971.md)<br>2609.34971v2 | 同一项消融结果在表 11 中为 0.08，正文写成 0.09 | [PDF](papers/R260934971.pdf) · [核验](checks/R260934971.py) |
