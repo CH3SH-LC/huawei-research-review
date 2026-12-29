@@ -2,9 +2,9 @@
 
 [首页 / Home](README.md)　·　[CSV](2026-versions.csv)
 
-另有 26 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。
+另有 30 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。
 
-The 26 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately.
+The 30 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately.
 
 出版记录用于对照题名与出版信息。报告只涉及所附文件，未确认作者稿与出版稿逐字相同。 / Publication records identify the corresponding works. Each finding applies only to the attached file. Author manuscripts have not been established as identical to the published versions.
 
@@ -63,3 +63,14 @@ The 26 reviews below apply to the versions supplied. They are excluded from the 
 | II | [DECKBench: Benchmarking Multi-Agent Frameworks for Academic Slide Generation and Editing](KDD-2026/reports/K13.md)<br>[中文](KDD-2026/reports/K13.md) · [English](KDD-2026/reports/K13.md) | Auto-Slides 在 Fidelity 列居首，两个 Faith. 列均有更高分<br>Auto-Slides leads Fidelity but is surpassed in both Faith. columns | 另核作者稿 / Separate author manuscript | [PDF](KDD-2026/originals/K13.pdf) · [核验 / Code](KDD-2026/checks/K13.py) · [题录 / Record](https://doi.org/10.1145/3770855.3817525) |
 | II | [From Evidence to Trajectory: Abductive Reasoning Path Synthesis for Retrieval-Augmented Generation Agents Development](KDD-2026/reports/K18.md)<br>[中文](KDD-2026/reports/K18.md) · [English](KDD-2026/reports/K18.md) | 图 3 用打叉的网球运动员生日比较导演年龄<br>Figure 3 uses a crossed-out tennis player’s birth date to compare directors | 另核作者稿 / Separate author manuscript | [PDF](KDD-2026/originals/K18.pdf) · [核验 / Code](KDD-2026/checks/K18.py) · [题录 / Record](https://doi.org/10.1145/3770855.3817782) |
 | III | [FuXi-Linear: Unleashing the Power of Linear Attention in Long-term Time-aware Sequential Recommendation](KDD-2026/reports/K15.md)<br>[中文](KDD-2026/reports/K15.md) · [English](KDD-2026/reports/K15.md) | 多卡并行库的引文指向了管理文章<br>The citation for the multi-device library leads to a management article | 另核作者稿 / Separate author manuscript | [PDF](KDD-2026/originals/K15.pdf) · [核验 / Code](KDD-2026/checks/K15.py) · [题录 / Record](https://doi.org/10.1145/3770855.3818139) |
+
+## 期刊作者稿 / Journal author manuscripts
+
+[中文](Journal-Manuscripts-2026/README.md) · [English](Journal-Manuscripts-2026/index.en.md)
+
+| 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
+|---|---|---|---|---|
+| II | [FedBNR: A Fully Global Federated Gaussian Process](Journal-Manuscripts-2026/reports/FedBNR.zh.md)<br>[中文](Journal-Manuscripts-2026/reports/FedBNR.zh.md) · [English](Journal-Manuscripts-2026/reports/FedBNR.en.md) | 定理 3.5 把必然发生的误差事件的概率限定在 6.85% 以下<br>Theorem 3.5 bounds a certain event by less than 6.85% | 期刊作者稿 / Journal manuscript | [PDF](Journal-Manuscripts-2026/papers/FedBNR.pdf) · [核验 / Code](Journal-Manuscripts-2026/checks/FedBNR.py) · [题录 / Record](https://doi.org/10.1007/s10994-025-06936-5) |
+| II | [GUIGroup: Enabling Functional Layout Grouping With Multimodal Large Language Models](Journal-Manuscripts-2026/reports/GUIGroup.zh.md)<br>[中文](Journal-Manuscripts-2026/reports/GUIGroup.zh.md) · [English](Journal-Manuscripts-2026/reports/GUIGroup.en.md) | 四种消融版本中三种低于最强基线，完整模型的 F1 仍然最高<br>Three ablations fall below the strongest baseline while the full model still leads | 期刊作者稿 / Journal manuscript | [PDF](Journal-Manuscripts-2026/papers/GUIGroup.pdf) · [核验 / Code](Journal-Manuscripts-2026/checks/GUIGroup.py) · [题录 / Record](https://doi.org/10.1109/tse.2026.3688725) |
+| III | [Hierarchical Federated Learning in Device-to-Device Networks With Learning-Topology Co-Optimization](Journal-Manuscripts-2026/reports/HFL.zh.md)<br>[中文](Journal-Manuscripts-2026/reports/HFL.zh.md) · [English](Journal-Manuscripts-2026/reports/HFL.en.md) | 附录式（31）、（32）的左边少了梯度符号<br>The gradient symbol drops out of Equations (31) and (32) | 期刊作者稿 / Journal manuscript | [PDF](Journal-Manuscripts-2026/papers/HFL.pdf) · [核验 / Code](Journal-Manuscripts-2026/checks/HFL.py) · [题录 / Record](https://doi.org/10.1109/tmc.2026.3673393) |
+| II | [Stabilizing Asynchronous Decentralized Federated Learning via Representation Decoupling](Journal-Manuscripts-2026/reports/AsyncDFL.zh.md)<br>[中文](Journal-Manuscripts-2026/reports/AsyncDFL.zh.md) · [English](Journal-Manuscripts-2026/reports/AsyncDFL.en.md) | 静态链路的七步预测窗口内没有完整模型的传输结束时刻<br>No full model can finish inside the stated seven-step static prediction window | 期刊作者稿 / Journal manuscript | [PDF](Journal-Manuscripts-2026/papers/AsyncDFL.pdf) · [核验 / Code](Journal-Manuscripts-2026/checks/AsyncDFL.py) · [题录 / Record](https://doi.org/10.1109/jiot.2026.3759080) |

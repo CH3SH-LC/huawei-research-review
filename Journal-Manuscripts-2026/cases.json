@@ -1,0 +1,176 @@
+[
+ {
+  "id": "FedBNR",
+  "tier": 2,
+  "title": "FedBNR: A Fully Global Federated Gaussian Process",
+  "authors": "Haolin Yu, Kaiyang Guo, Mahdi Karami, Guojun Zhang, Hongliang Li, Xi Chen, Pascal Poupart",
+  "issue": "Machine Learning 115(3), 72 (2026) · author copy",
+  "url": "https://doi.org/10.1007/s10994-025-06936-5",
+  "source": "https://cs.uwaterloo.ca/~ppoupart/publications/federated-learning/FedBNR-A-Fully-Global-Federated-Gaussian-Process.pdf",
+  "sha256": "1011f5ae0665cebe6504d2e0a481105ac547a73aa820484d9cc749d8413d9fc5",
+  "pages": 41,
+  "clips": [
+   [
+    1,
+    127,
+    299
+   ],
+   [
+    8,
+    100,
+    302
+   ],
+   [
+    9,
+    392,
+    610
+   ],
+   [
+    30,
+    376,
+    550
+   ]
+  ],
+  "zh": "定理 3.5 把必然发生的误差事件的概率限定在 6.85% 以下",
+  "en": "Theorem 3.5 bounds a certain event by less than 6.85%"
+ },
+ {
+  "id": "GUIGroup",
+  "tier": 2,
+  "title": "GUIGroup: Enabling Functional Layout Grouping With Multimodal Large Language Models",
+  "authors": "Yulei Zhang, Yifan Yang, Zejun Zhang, Xiaoqian Li, Kui Liu, Zhenchang Xing, Xin Xia, Lingfeng Bao",
+  "issue": "IEEE TSE 52(6), 1944–1959 (2026) · author copy",
+  "url": "https://doi.org/10.1109/tse.2026.3688725",
+  "source": "https://baolingfeng.github.io/papers/TSE_GUIGroup.pdf",
+  "sha256": "9f8fcf14cf76360e5340410234d83e7a281bc73e7662c600d69dd680f2548d05",
+  "pages": 16,
+  "clips": [
+   [
+    1,
+    44,
+    626,
+    304,
+    750
+   ],
+   [
+    1,
+    45,
+    172,
+    303,
+    426
+   ],
+   [
+    7,
+    44,
+    54,
+    306,
+    348
+   ],
+   [
+    9,
+    310,
+    278,
+    565,
+    389
+   ],
+   [
+    10,
+    44,
+    324,
+    304,
+    449
+   ]
+  ],
+  "zh": "四种消融版本中三种低于最强基线，完整模型的 F1 仍然最高",
+  "en": "Three ablations fall below the strongest baseline while the full model still leads"
+ },
+ {
+  "id": "HFL",
+  "tier": 3,
+  "title": "Hierarchical Federated Learning in Device-to-Device Networks With Learning-Topology Co-Optimization",
+  "authors": "Mengfan Wu, Mate Boban, Falko Dressler",
+  "issue": "IEEE TMC 25(8), 12488–12505 (2026) · author copy",
+  "url": "https://doi.org/10.1109/tmc.2026.3673393",
+  "source": "https://www.tkn.tu-berlin.de/bib/wu2026hierarchical/wu2026hierarchical.pdf",
+  "sha256": "4893d8bf6f8659060cd5378b6299bde30914364a38c1f5c2051fdc7554ad48e1",
+  "pages": 26,
+  "clips": [
+   [
+    1,
+    44,
+    608,
+    305,
+    742
+   ],
+   [
+    8,
+    363,
+    737
+   ],
+   [
+    8,
+    307,
+    39,
+    568,
+    193
+   ],
+   [
+    9,
+    43,
+    307,
+    305,
+    523
+   ],
+   [
+    23,
+    389,
+    624
+   ]
+  ],
+  "zh": "附录式（31）、（32）的左边少了梯度符号",
+  "en": "The gradient symbol drops out of Equations (31) and (32)"
+ },
+ {
+  "id": "AsyncDFL",
+  "tier": 2,
+  "title": "Stabilizing Asynchronous Decentralized Federated Learning via Representation Decoupling",
+  "authors": "Mengfan Wu, Mate Boban, Falko Dressler",
+  "issue": "IEEE Internet of Things Journal (2026) · author copy",
+  "url": "https://doi.org/10.1109/jiot.2026.3759080",
+  "source": "https://www.tkn.tu-berlin.de/bib/wu2026stabilizing/wu2026stabilizing.pdf",
+  "sha256": "f9b291f4285309166b070666d6ca76fb0b377d39bdd78e1264b71ff0467ec43c",
+  "pages": 22,
+  "clips": [
+   [
+    1,
+    44,
+    664,
+    305,
+    747
+   ],
+   [
+    5,
+    307,
+    561,
+    567,
+    756
+   ],
+   [
+    6,
+    43,
+    424,
+    307,
+    497
+   ],
+   [
+    8,
+    310,
+    47,
+    568,
+    242
+   ]
+  ],
+  "zh": "静态链路的七步预测窗口内没有完整模型的传输结束时刻",
+  "en": "No full model can finish inside the stated seven-step static prediction window"
+ }
+]
