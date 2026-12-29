@@ -1,5 +1,120 @@
 [
  {
+  "id": "R261235007",
+  "uid": "H7D8339CFDE6D7E",
+  "venue": "arXiv",
+  "title": "Flexible Reveal-Orders for Reinforcement Learning of Masked Diffusion Language Models",
+  "authors": "Fadhel Ayed; Tomás Hüttebräucker; Mohamed Sana; Nicola Piovesan; Tareq Si Salem; Antonio De Domenico",
+  "doi": "10.48550/arxiv.2612.35007",
+  "record": "https://arxiv.org/abs/2612.35007v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2612.35007v1",
+  "source": "https://export.arxiv.org/pdf/2612.35007",
+  "obtained": "2026-12-26T19:14:25+00:00",
+  "sha256": "acc49575efb5225720944ba5fc2ab405ab2795f173fbbdc062a414fcf6d42d9d",
+  "pages": 24,
+  "size": 614608,
+  "tier": 2,
+  "review": "reports/R261235007.md",
+  "paper": "papers/R261235007.pdf",
+  "check": "checks/R261235007.py",
+  "clips": [
+   {
+    "file": "evidence/R261235007/01-p1.png",
+    "page": 1,
+    "box": [
+     96.0,
+     72.0,
+     516.0,
+     215.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261235007/02-p9.png",
+    "page": 9,
+    "box": [
+     96.0,
+     445.0,
+     516.0,
+     575.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261235007/03-p10.png",
+    "page": 10,
+    "box": [
+     96.0,
+     80.0,
+     516.0,
+     323.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261235007/04-p20.png",
+    "page": 20,
+    "box": [
+     96.0,
+     464.0,
+     516.0,
+     568.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261235007/05-p21.png",
+    "page": 21,
+    "box": [
+     96.0,
+     73.0,
+     516.0,
+     226.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [],
+  "zh": {
+   "heading": "图 3 有三个点低于基线，表 5 的对应增益却为正",
+   "aff": "第 1 页 Fadhel Ayed 等六名作者共列 Paris Research Center, Huawei Technologies。",
+   "where": "第 9 页温度分析，第 10 页图 3 下排，第 20 页附录 C.2 的开头及第 21 页表 5。",
+   "finding": "在 MATH 上，温度 1 和 4 对应的点都在基线下方，图中约低 0.34 和 0.38 个百分点。表 5 却分别写为高 0.8 和 0.6 个百分点。Countdown 在温度 2 时，图中约低 1.16 个百分点，表中写为高 0.6 个百分点。",
+   "method": "图 3 图题指定下排为轨迹方法、虚线为基线，生成长度与训练相同。附录 C.2 说明表 4、5 给出了这项温度分析的完整数值。按任务和温度逐一对齐，用相邻纵轴刻度标定比例。PDF 纵坐标向下增大，用基线纵坐标减去点心纵坐标，再乘每单位长度对应的百分点。脚本核对 4 个任务的 12 个点，并单列上述 3 个方向相反的点。仅看点在虚线上方还是下方也能判断方向。",
+   "effect": "读者会据图和表得出相反的判断，涉及这三个固定温度的表现是否超过 d2-StepMerge。若图和表实际使用不同评估设置，须注明差别。两种展示对各任务三个温度中哪一个最高的排序首位一致。",
+   "limits": "数值是从原 PDF 矢量图换算的近似读数。无需从图上估计末位小数即可确认正负号冲突。无法由此判定图、表哪一处应改，也不能据此判定主要训练结论失效。仅核 arXiv 2612.35007v1。"
+  },
+  "en": {
+   "heading": "Three points below the baseline in Figure 3 have positive gains in Table 5",
+   "aff": "All six authors, including Fadhel Ayed, share the affiliation Paris Research Center, Huawei Technologies on page 1.",
+   "where": "The temperature analysis on page 9, the lower row of Figure 3 on page 10, the opening of Appendix C.2 on page 20 and Table 5 on page 21.",
+   "finding": "For MATH at temperatures 1 and 4, the plotted points fall about 0.34 and 0.38 percentage points below the dashed baseline. Table 5 gives gains of 0.8 and 0.6 points. For Countdown at temperature 2, the plot is about 1.16 points below baseline while the table reports a gain of 0.6.",
+   "method": "The caption identifies the lower row as the trajectory method at training length and the dashed lines as the baselines. Appendix C.2 presents Tables 4 and 5 as the numerical results for this temperature analysis. Match each point by task and temperature and calibrate the vertical scale from adjacent tick marks. In PDF coordinates y increases downwards. Subtract the marker center y from the baseline y and convert the distance to percentage points. The script checks all 12 points across four tasks and identifies the three opposite signs. The signs can also be checked visually.",
+   "effect": "For these settings the plot and table give opposite answers about whether the method beats d2-StepMerge. If the evaluations differ, the distinction needs to be stated. Both displays agree on which of the three temperatures performs best for each task.",
+   "limits": "The plotted differences are estimates from vector coordinates in the PDF. The signs are visible without estimating the final decimal. These checks cannot identify which display should change or establish that the main training result is invalid. This review covers arXiv 2612.35007v1."
+  },
+  "version": "2612.35007v1",
+  "stage": "accepted",
+  "attestation_zh": "稿件首页",
+  "attestation_en": "first page",
+  "retrieval_url": "https://export.arxiv.org/pdf/2612.35007"
+ },
+ {
   "id": "R260619939",
   "uid": "HD2285C12BB0F6B",
   "venue": "arXiv",
@@ -715,5 +830,192 @@
   "attestation_en": "arXiv comments for this version",
   "retrieval_url": "https://export.arxiv.org/pdf/2610.11833",
   "arxiv_comment": "36 pages, 18 figures. Submitted to ICLR 2027"
+ },
+ {
+  "id": "R261005066",
+  "uid": "H32BE81112FF008",
+  "venue": "arXiv",
+  "title": "Salvation Lies Within: Eliciting Inherent Style Transfer in Step-Distilled Diffusion Models",
+  "authors": "Shengyin Sun; Yiming Li; Yingzhao Lian; Xing Li; Xingzhi Zhou; Anxin Tian; Zhili Wang; Haoyang Li; Ziqiang Cui; Chen Ma",
+  "doi": "10.48550/arxiv.2610.05066",
+  "record": "https://arxiv.org/abs/2610.05066v4",
+  "publisher_pdf": "https://arxiv.org/pdf/2610.05066v4",
+  "source": "https://export.arxiv.org/pdf/2610.05066",
+  "obtained": "2026-12-26T19:30:52+00:00",
+  "sha256": "6c44576abaa3f32ab7e6bc38b9b498889ad2e3e06fea12ad2304ad1a8d823456",
+  "pages": 29,
+  "size": 39867388,
+  "tier": 3,
+  "review": "reports/R261005066.md",
+  "paper": "papers/R261005066.pdf",
+  "check": "checks/R261005066.py",
+  "clips": [
+   {
+    "file": "evidence/R261005066/01-p1.png",
+    "page": 1,
+    "box": [
+     96.0,
+     69.0,
+     516.0,
+     201.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261005066/02-p1.png",
+    "page": 1,
+    "box": [
+     96.0,
+     480.0,
+     516.0,
+     610.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261005066/03-p3.png",
+    "page": 3,
+    "box": [
+     96.0,
+     87.0,
+     516.0,
+     190.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261005066/04-p13.png",
+    "page": 13,
+    "box": [
+     96.0,
+     185.0,
+     516.0,
+     334.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261005066/05-p6.png",
+    "page": 6,
+    "box": [
+     96.0,
+     591.0,
+     516.0,
+     660.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261005066/06-p9.png",
+    "page": 9,
+    "box": [
+     96.0,
+     240.0,
+     516.0,
+     585.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261005066/07-p14.png",
+    "page": 14,
+    "box": [
+     96.0,
+     200.0,
+     516.0,
+     275.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261005066/08-p27.png",
+    "page": 27,
+    "box": [
+     96.0,
+     550.0,
+     516.0,
+     725.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "Sun et al. · GDiffRetro · arXiv 2501.08001",
+    "https://arxiv.org/abs/2501.08001"
+   ],
+   [
+    "Sun et al. · JuDi · arXiv 2601.04766",
+    "https://arxiv.org/abs/2601.04766"
+   ]
+  ],
+  "zh": {
+   "heading": "两处背景引文分别指向逆合成预测和语言模型解码论文",
+   "aff": "第 1 页，Shengyin Sun、Yiming Li 等作者的上标 1 对应 Huawei Technologies。",
+   "where": "第 1 页第 1 节、第 3 页第 2 节和第 13 页参考文献。另见第 9 页图 5 与第 27 页图 13。",
+   "finding": "引言把 Sun 等（2025b）列在图像生成的步数蒸馏技术之后，该条参考文献指向分子逆合成预测研究 GDiffRetro。第 2 节把 Sun 等（2026b）列为风格学习与参考引导生成的工作，该条指向研究语言模型解码的 JuDi。",
+   "method": "按作者、年份和后缀逐项定位到第 13 页，用 arXiv 编号核对题名和摘要。2501.08001 研究逆合成预测。仅涉及扩散生成不足以作为图像生成步数蒸馏的例证。2601.04766 研究判别式解码中的分布差异，未给出该句所称的图像风格学习方法。",
+   "effect": "这两个引文不能承担所在句子赋予的例证作用。核查未否定同一句中的其他引文，也不推测应替换为哪篇论文。",
+   "limits": "结论仅限 arXiv 2610.05066v4 的引文对应和图例标注。没有证据表明这些问题改变了所报实验数值。"
+  },
+  "en": {
+   "heading": "Two background citations point to retrosynthesis prediction and language model decoding",
+   "aff": "On page 1, superscript 1 links Shengyin Sun, Yiming Li and other authors to Huawei Technologies.",
+   "where": "Section 1 on page 1, Section 2 on page 3 and the bibliography on page 13. See also Figure 5 on page 9 and Figure 13 on page 27.",
+   "finding": "The introduction lists Sun et al. (2025b) among examples of step distillation for image generation. The reference is GDiffRetro, a paper about molecular retrosynthesis prediction. Section 2 cites Sun et al. (2026b) as work on style learning and reference-guided generation. That reference is JuDi, a language model decoding paper.",
+   "method": "Match the author, year and letter suffix to the entries on page 13. Check the titles and abstracts using their arXiv identifiers. Paper 2501.08001 concerns retrosynthesis prediction. Its use of diffusion does not make it an example of image generation step distillation. Paper 2601.04766 studies distributional divergence in judge decoding and does not supply the image style learning method implied by the citation.",
+   "effect": "These two references do not support the roles assigned to them. This finding leaves the other citations in the same sentences open and does not identify the intended replacements.",
+   "limits": "The scope is limited to citation alignment and figure labels in arXiv 2610.05066v4. We found no evidence that these issues change the reported experimental values."
+  },
+  "additional": [
+   {
+    "tier": 3,
+    "zh": {
+     "heading": "同一项基线在图中写成 RGG，在表和方法中写成 RCG",
+     "where": "第 6 页第 4.1 节，第 9 页表 2 与图 5，第 14 页附录 A.1.1，第 27 页图 13。",
+     "finding": "正文和附录把 Reference-Guided Generation 缩写为 RCG，表 2 的两个模型分组也使用 RCG。两幅图共八个子图的图例都写成 RGG。",
+     "method": "核对每幅图中 DSE 与 Vanilla SFT 之间的第二个图例项，再与表格行名及附录的定义对照。",
+     "effect": "同一条基线的图表标签需要统一。",
+     "limits": "只确认两个缩写不一致，不借此断定代码或结果使用了哪一种配置。"
+    },
+    "en": {
+     "heading": "The same baseline is labeled RGG in the plots and RCG in the text and table",
+     "where": "Section 4.1 on page 6, Table 2 and Figure 5 on page 9, Appendix A.1.1 on page 14 and Figure 13 on page 27.",
+     "finding": "The text and appendix abbreviate Reference-Guided Generation as RCG. Both model groups in Table 2 use RCG as well. All eight panels in the figures label it RGG.",
+     "method": "Compare the second legend entry between DSE and Vanilla SFT in each panel with the row labels and the definition in the appendix.",
+     "effect": "The labels for this baseline should be made consistent.",
+     "limits": "The label mismatch does not identify which configuration was used in the implementation."
+    }
+   }
+  ],
+  "version": "2610.05066v4",
+  "stage": "submitted",
+  "attestation_zh": "稿件首页",
+  "attestation_en": "first page",
+  "retrieval_url": "https://export.arxiv.org/pdf/2610.05066"
  }
 ]
