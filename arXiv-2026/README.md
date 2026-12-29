@@ -10,8 +10,8 @@
 
 | 版本说明 | I | II | III | 合计 |
 |---|---:|---:|---:|---:|
-| 其他署名预印本 | 2 | 117 | 32 | 151 |
-| 全部 | 2 | 117 | 32 | 151 |
+| 其他署名预印本 | 2 | 120 | 33 | 155 |
+| 全部 | 2 | 120 | 33 | 155 |
 
 I · 主要结论须修正或补充条件
 
@@ -88,6 +88,8 @@ III · 标注、引文或排印问题
 | II | [Adaptive Depth Sparse Framework: Similarity-Driven Resource Allocation for Pre-Trained LLMs](reports/R260721291.md)<br>2607.21291v1 | 保留率为 90% 时，表 2 的最低困惑度属于 DLO | [PDF](papers/R260721291.pdf) · [核验](checks/R260721291.py) |
 | II | [ACRL: Adaptive Control of Training-Inference Discrepancy for Stable Reinforcement Learning](reports/R260724062.md)<br>2607.24062v1 | 绝对概率差较大的词元，权重校正幅度反而可能更小 | [PDF](papers/R260724062.pdf) · [核验](checks/R260724062.py) |
 | II | [HiFloat4 Format for End-To-End Reinforcement Learning Post-Training of Large Language Models](reports/R260726515.md)<br>2607.26515v2 | 表 4 的两项 AIME24 差距都比表内基线相减多 0.61 个百分点 | [PDF](papers/R260726515.pdf) · [核验](checks/R260726515.py) |
+| II | [CinemaTraj: Composing Atomic Camera Trajectories for 3D Scenes with LLM Agents](reports/R260726910.md)<br>2607.26910v1 | 附录 J 引用表 B.2 时把每场景 10 秒写成 25 秒 | [PDF](papers/R260726910.pdf) · [核验](checks/R260726910.py) |
+| II | [FAST-GS: Frequency Aware Space-time Gaussian Splatting for Photorealistic Dynamic Novel View Synthesis](reports/R260801958.md)<br>2608.01958v2 | Coffee Martini 的 PSNR 在指定比较组内排第一，正文写成第二 | [PDF](papers/R260801958.pdf) · [核验](checks/R260801958.py) |
 | II | [Beyond Average Performance: Dynamic Instance Clustering and Specialized Algorithm Design in LLM-Assisted Evolutionary Search](reports/R260803129.md)<br>2608.03129v1 | 表 8 的 CVRP 最佳样本组中 DyCA 排第三 | [PDF](papers/R260803129.pdf) · [核验](checks/R260803129.py) |
 | II | [SlimVLM: Sensitivity-aware Dynamic Structured Pruning with Adaptive Visual Token Selection for Efficient Vision-Language Models](reports/R260803580.md)<br>2608.03580v1 | 表 1 的 Wanda-sp 九项相对成绩均值为 46.66%，表列 55.23% | [PDF](papers/R260803580.pdf) · [核验](checks/R260803580.py) |
 | II | [RoRA: Role-Oriented Regional Allocation for Visual Token Pruning in MLLMs](reports/R260807088.md)<br>2608.07088v1 | RoRA 在 LLaVA-Next 保留 320 个 token 时的均值约为 93.45%，表中为 95.5% | [PDF](papers/R260807088.pdf) · [核验](checks/R260807088.py) |
@@ -105,6 +107,7 @@ III · 标注、引文或排印问题
 | II | [PhyMo: A Physical-Field Modality for Multimodal AI4Physics](reports/R260927554.md)<br>2609.27554v1 | Boreas 的均值排名与摘要概括有出入，表 3 的增幅也超出三个分项的上限 | [PDF](papers/R260927554.pdf) · [核验](checks/R260927554.py) |
 | II | [PQ-HSA: Reusing Product-Quantized Scores for Hybrid Sparse-Approximate Attention](reports/R260933746.md)<br>2609.33746v1 | 附录 C 缺少正文指定的成本模型拟合系数 | [PDF](papers/R260933746.pdf) · [核验](checks/R260933746.py) |
 | II | [QiYao-M: Multimodal Time Series Foundation Model with Role-Aware Modeling of Endogenous and Exogenous Modalities](reports/R260934842.md)<br>2609.34842v1 | Climate 表中 CALF 的四项 MAE 与平均值不符 | [PDF](papers/R260934842.pdf) · [核验](checks/R260934842.py) |
+| II | [EviSplat: Preserving Multi-View Evidence in 3D Gaussian Splatting for Open-Vocabulary Segmentation](reports/R260934853.md)<br>2609.34853v1 | 图 C.3 的两项存储量不符合文中的计量公式，图 3 也少于正文所说的三个查询 | [PDF](papers/R260934853.pdf) · [核验](checks/R260934853.py) |
 | II | [Action-Space Shaping for LLM Agents: Measuring and Mitigating Tool-Schema Bias](reports/R260934971.md)<br>2609.34971v2 | 正文称单工具表示变体与原始得分相差不超过 0.10，表 8 中有两处相差 0.23 | [PDF](papers/R260934971.pdf) · [核验](checks/R260934971.py) |
 | II | [Sage: Formalization with Semantic Correction](reports/R260935790.md)<br>2609.35790v3 | 223 道 IMO 题中有多少道断言题？两处统计相差 3 道 | [PDF](papers/R260935790.pdf) · [核验](checks/R260935790.py) |
 | II | [AVSG: Accelerated Vectorized Sparse Gather for Efficient KV Cache Offload in Sparse-Attention LLM Serving](reports/R260937538.md)<br>2609.37538v2 | 表 2 的每芯片显存使用差约为 2.50 GB，正文写约 4 GB | [PDF](papers/R260937538.pdf) · [核验](checks/R260937538.py) |
@@ -160,6 +163,7 @@ III · 标注、引文或排印问题
 | III | [ADAPT: Attention Dynamics Alignment with Preference Tuning for Faithful MLLMs](reports/R260631054.md)<br>2606.31054v1 | 五处附录引用在 v1 中找不到对应章节，图 5 还指向了另一处理阶段 | [PDF](papers/R260631054.pdf) · [核验](checks/R260631054.py) |
 | III | [EmbodimentSemantic: A Spatial Scene-Graph Dataset and Benchmark for Vision-Language Models on Embodied Manipulation Trajectories](reports/R260700020.md)<br>2607.00020v1 | 表 2 与表 7 给同一任务编号配了不同场景 | [PDF](papers/R260700020.pdf) · [核验](checks/R260700020.py) |
 | III | [DynActiveGS: Active Gaussian Splatting for Dynamic Scene Reconstruction](reports/R260801178.md)<br>2608.01178v2 | 第 5 页指向补充材料的算法号显示为两个问号 | [PDF](papers/R260801178.pdf) · [核验](checks/R260801178.py) |
+| III | [Marigold V2: Revisiting Diffusion Transformers for Monocular Depth Estimation](reports/R260908084.md)<br>2609.08084v1 | 表 1 的四行结果在表注指定的 PPD 论文中找不到 | [PDF](papers/R260908084.pdf) · [核验](checks/R260908084.py) |
 | III | [PRQuant: Permutation Residual Quantization for Low-Overhead Inference](reports/R260922106.md)<br>2609.22106v2 | 式（1）把 X 用在上投影和门控投影之前，段首却将它定义为下投影输入 | [PDF](papers/R260922106.pdf) · [核验](checks/R260922106.py) |
 | III | [DimPO: Dimensionality Reduction for Attention using Preference Optimization](reports/R260932579.md)<br>2609.32579v1 | 表 4 的表题写 38%，行标写 40% | [PDF](papers/R260932579.pdf) · [核验](checks/R260932579.py) |
 | III | [Spatial Grafting: Grounding 3D Features for Flow-Matching Robot Policies](reports/R260935249.md)<br>2609.35249v1 | 表 VIII 缺少正文承诺的 Spatial Forcing 逐任务成绩 | [PDF](papers/R260935249.pdf) · [核验](checks/R260935249.py) |

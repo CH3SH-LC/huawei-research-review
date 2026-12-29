@@ -25,3 +25,16 @@ assert '0.536 0.697 0.416 0.580' in p(7)
 assert '0.433 in reasoning quality (improving upon AutoRefine by 8.3%)' in p(8)
 assert (0.4325/0.3975-1)*100>8.8
 print('relative to baseline %',(0.433/0.397-1)*100,(0.580/0.536-1)*100)
+
+assert 'seven complex multi-hop QA benchmarks' in p(1)
+assert 'PopQA [28] are single-hop QA tasks' in p(6)
+assert 'Single-Hop QA Multi-Hop QA' in p(7)
+assert '49.2' in p(7) and '47.1' in p(7) and '4.6% 2.7%' in p(7)
+assert (49.15/47.15-1)*100>2.75
+print('PopQA',100*(49.2/47.1-1),100*(49.15/47.15-1))
+assert '𝑀initial trees and 𝑛expansions per tree' in p(11)
+assert '𝑀· 𝐵+ ·𝑛· 𝐵(𝐷−1)/2𝐷' in p(11)
+M,n,D,B=2,3,2,100
+c=B*(D-1)/(2*D)
+print('printed and counted cost',M*B+n*c,M*B+M*n*c)
+assert M*B+n*c==275 and M*B+M*n*c==350

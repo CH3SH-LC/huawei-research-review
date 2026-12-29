@@ -10,8 +10,8 @@ Each paper counts once at its highest verified tier. The findings establish neit
 
 | Author status | I | II | III | Total |
 |---|---:|---:|---:|---:|
-| Other signed preprints | 2 | 117 | 32 | 151 |
-| All | 2 | 117 | 32 | 151 |
+| Other signed preprints | 2 | 120 | 33 | 155 |
+| All | 2 | 120 | 33 | 155 |
 
 I · A main claim needs revision or qualification
 
@@ -88,6 +88,8 @@ III · Label, citation or typographical issue
 | II | [Adaptive Depth Sparse Framework: Similarity-Driven Resource Allocation for Pre-Trained LLMs](reports/R260721291.md)<br>2607.21291v1 | DLO has the lowest perplexity at 90% retention in Table 2 | [PDF](papers/R260721291.pdf) · [Code](checks/R260721291.py) |
 | II | [ACRL: Adaptive Control of Training-Inference Discrepancy for Stable Reinforcement Learning](reports/R260724062.md)<br>2607.24062v1 | A larger absolute token probability gap can produce a smaller weight adjustment | [PDF](papers/R260724062.pdf) · [Code](checks/R260724062.py) |
 | II | [HiFloat4 Format for End-To-End Reinforcement Learning Post-Training of Large Language Models](reports/R260726515.md)<br>2607.26515v2 | Two AIME24 deficits in Table 4 exceed the displayed score differences by 0.61 points | [PDF](papers/R260726515.pdf) · [Code](checks/R260726515.py) |
+| II | [CinemaTraj: Composing Atomic Camera Trajectories for 3D Scenes with LLM Agents](reports/R260726910.md)<br>2607.26910v1 | Appendix J cites Table B.2 with 25 seconds where the table gives 10 | [PDF](papers/R260726910.pdf) · [Code](checks/R260726910.py) |
+| II | [FAST-GS: Frequency Aware Space-time Gaussian Splatting for Photorealistic Dynamic Novel View Synthesis](reports/R260801958.md)<br>2608.01958v2 | Coffee Martini PSNR ranks first in the stated group but is described as second | [PDF](papers/R260801958.pdf) · [Code](checks/R260801958.py) |
 | II | [Beyond Average Performance: Dynamic Instance Clustering and Specialized Algorithm Design in LLM-Assisted Evolutionary Search](reports/R260803129.md)<br>2608.03129v1 | DyCA ranks third on the CVRP head subset in Table 8 | [PDF](papers/R260803129.pdf) · [Code](checks/R260803129.py) |
 | II | [SlimVLM: Sensitivity-aware Dynamic Structured Pruning with Adaptive Visual Token Selection for Efficient Vision-Language Models](reports/R260803580.md)<br>2608.03580v1 | The nine relative scores for Wanda-sp in Table 1 average 46.66%, versus 55.23% printed | [PDF](papers/R260803580.pdf) · [Code](checks/R260803580.py) |
 | II | [RoRA: Role-Oriented Regional Allocation for Visual Token Pruning in MLLMs](reports/R260807088.md)<br>2608.07088v1 | RoRA at 320 LLaVA-Next tokens averages about 93.45% versus 95.5% reported | [PDF](papers/R260807088.pdf) · [Code](checks/R260807088.py) |
@@ -105,6 +107,7 @@ III · Label, citation or typographical issue
 | II | [PhyMo: A Physical-Field Modality for Multimodal AI4Physics](reports/R260927554.md)<br>2609.27554v1 | Boreas qualifies the abstract’s claim, and Table 3’s gain exceeds every displayed component gain | [PDF](papers/R260927554.pdf) · [Code](checks/R260927554.py) |
 | II | [PQ-HSA: Reusing Product-Quantized Scores for Hybrid Sparse-Approximate Attention](reports/R260933746.md)<br>2609.33746v1 | Appendix C omits the fitted coefficients promised for the cost model | [PDF](papers/R260933746.pdf) · [Code](checks/R260933746.py) |
 | II | [QiYao-M: Multimodal Time Series Foundation Model with Role-Aware Modeling of Endogenous and Exogenous Modalities](reports/R260934842.md)<br>2609.34842v1 | The four CALF errors on Climate do not average to the reported MAE | [PDF](papers/R260934842.pdf) · [Code](checks/R260934842.py) |
+| II | [EviSplat: Preserving Multi-View Evidence in 3D Gaussian Splatting for Open-Vocabulary Segmentation](reports/R260934853.md)<br>2609.34853v1 | Two storage labels in Figure C.3 disagree with the stated accounting, and Figure 3 shows two of the three stated queries | [PDF](papers/R260934853.pdf) · [Code](checks/R260934853.py) |
 | II | [Action-Space Shaping for LLM Agents: Measuring and Mitigating Tool-Schema Bias](reports/R260934971.md)<br>2609.34971v2 | Page 7 puts single-tool changes within 0.10 of native, but Table 8 includes two drops of 0.23 | [PDF](papers/R260934971.pdf) · [Code](checks/R260934971.py) |
 | II | [Sage: Formalization with Semantic Correction](reports/R260935790.md)<br>2609.35790v3 | The two counts of assertion problems in a set of 223 IMO problems differ by three | [PDF](papers/R260935790.pdf) · [Code](checks/R260935790.py) |
 | II | [AVSG: Accelerated Vectorized Sparse Gather for Efficient KV Cache Offload in Sparse-Attention LLM Serving](reports/R260937538.md)<br>2609.37538v2 | Table 2 implies about 2.50 GB more HBM per chip, while the text reports about 4 GB | [PDF](papers/R260937538.pdf) · [Code](checks/R260937538.py) |
@@ -160,6 +163,7 @@ III · Label, citation or typographical issue
 | III | [ADAPT: Attention Dynamics Alignment with Preference Tuning for Faithful MLLMs](reports/R260631054.md)<br>2606.31054v1 | Five appendix references lack a destination in v1, and Figure 5 points to a later stage | [PDF](papers/R260631054.pdf) · [Code](checks/R260631054.py) |
 | III | [EmbodimentSemantic: A Spatial Scene-Graph Dataset and Benchmark for Vision-Language Models on Embodied Manipulation Trajectories](reports/R260700020.md)<br>2607.00020v1 | Tables 2 and 7 use the same task IDs for different scenes | [PDF](papers/R260700020.pdf) · [Code](checks/R260700020.py) |
 | III | [DynActiveGS: Active Gaussian Splatting for Dynamic Scene Reconstruction](reports/R260801178.md)<br>2608.01178v2 | The reference to the supplementary algorithm ends in two question marks | [PDF](papers/R260801178.pdf) · [Code](checks/R260801178.py) |
+| III | [Marigold V2: Revisiting Diffusion Transformers for Monocular Depth Estimation](reports/R260908084.md)<br>2609.08084v1 | Four rows in Table 1 cannot be traced to the PPD paper named in its caption | [PDF](papers/R260908084.pdf) · [Code](checks/R260908084.py) |
 | III | [PRQuant: Permutation Residual Quantization for Low-Overhead Inference](reports/R260922106.md)<br>2609.22106v2 | Equation (1) uses X before the up and gate projections, but the text defines it as the down-projection input | [PDF](papers/R260922106.pdf) · [Code](checks/R260922106.py) |
 | III | [DimPO: Dimensionality Reduction for Attention using Preference Optimization](reports/R260932579.md)<br>2609.32579v1 | Table 4 gives 38% in its caption and 40% in the row label | [PDF](papers/R260932579.pdf) · [Code](checks/R260932579.py) |
 | III | [Spatial Grafting: Grounding 3D Features for Flow-Matching Robot Policies](reports/R260935249.md)<br>2609.35249v1 | Table VIII omits the promised per-task results for Spatial Forcing | [PDF](papers/R260935249.pdf) · [Code](checks/R260935249.py) |
