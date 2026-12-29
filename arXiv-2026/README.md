@@ -10,8 +10,8 @@
 
 | 版本说明 | I | II | III | 合计 |
 |---|---:|---:|---:|---:|
-| 其他署名预印本 | 2 | 104 | 32 | 138 |
-| 全部 | 2 | 104 | 32 | 138 |
+| 其他署名预印本 | 2 | 117 | 32 | 151 |
+| 全部 | 2 | 117 | 32 | 151 |
 
 I · 主要结论须修正或补充条件
 
@@ -52,21 +52,33 @@ III · 标注、引文或排印问题
 | II | [HiFloat4 Format for Language Model Pre-training on Ascend NPUs](reports/R260408826.md)<br>2604.08826v2 | 按图 4a 的损失指标，未加稳定化的 HiF4 落后于双项稳定化的 NVFP4 | [PDF](papers/R260408826.pdf) · [核验](checks/R260408826.py) |
 | II | [StreamCacheVGGT: Streaming Visual Geometry Transformers with Robust Scoring and Hybrid Cache Compression](reports/R260415237.md)<br>2604.15237v2 | ETH3D 的 200K 结果优于 OVGGT 同预算行，但未超过表中全部基线 | [PDF](papers/R260415237.pdf) · [核验](checks/R260415237.py) |
 | II | [Face Anything: 4D Face Reconstruction from Any Image Sequence](reports/R260419702.md)<br>2604.19702v2 | 表 8 按三项指标计算名次，最终模型无法复现表列的并列第一 | [PDF](papers/R260419702.pdf) · [核验](checks/R260419702.py) |
+| II | [Compile-Time Java Stream Fusion via mapMulti](reports/R260502691.md)<br>2605.02691v1 | 表 2 中 Hone 的加速比超过正文所说的最高 5 倍 | [PDF](papers/R260502691.pdf) · [核验](checks/R260502691.py) |
 | II | [Direct Product Flow Matching: Decoupling Radial and Angular Dynamics for Few-Shot Adaptation](reports/R260505054.md)<br>2605.05054v1 | 命题 1 从一条测地线上的零误差推不出翘曲函数全局恒定 | [PDF](papers/R260505054.pdf) · [核验](checks/R260505054.py) |
+| II | [Accelerating MoE with Dynamic In-Switch Computing on Multi-GPUs](reports/R260505607.md)<br>2605.05607v1 | 第 VII-B 节两项参数与所列公开模型配置相差一倍 | [PDF](papers/R260505607.pdf) · [核验](checks/R260505607.py) |
 | II | [Tackling the Data-Parallel Load Balancing Bottleneck in LLM Serving: Practical Online Routing at Scale](reports/R260506113.md)<br>2605.06113v3 | 部署版 BR-H 的 P95 时延只在排除预知结果的参考行后才最低 | [PDF](papers/R260506113.pdf) · [核验](checks/R260506113.py) |
 | II | [FocuSFT: Bilevel Optimization for Dilution-Aware Long-Context Fine-Tuning](reports/R260509932.md)<br>2605.09932v1 | GPQA 的两项 pass@1 不能由 198 题各投出一个答案得到 | [PDF](papers/R260509932.pdf) · [核验](checks/R260509932.py) |
+| II | [Enhancing Instruction Prefetching via Cache and TLB Management](reports/R260512433.md)<br>2605.12433v1 | 图 19 的两项命中率在正文中归给了另一种预取器 | [PDF](papers/R260512433.pdf) · [核验](checks/R260512433.py) |
 | II | [TurboVGGT: Fast Visual Geometry Reconstruction with Adaptive Alternating Attention](reports/R260514315.md)<br>2605.14315v2 | 同为 7-Scenes、步长 3，微调 VGGT 的推理耗时有两种记录 | [PDF](papers/R260514315.pdf) · [核验](checks/R260514315.py) |
 | II | [PSD: Pushing the Pareto Frontier of Diffusion LLMs via Parallel Speculative Decoding](reports/R260515609.md)<br>2605.15609v1 | 图 3 中 LoPA 的 GSM8K 降幅约为 0.99 个百分点，正文写成 2.0 | [PDF](papers/R260515609.pdf) · [核验](checks/R260515609.py) |
+| II | [XSearch: Explainable Code Search via Concept-to-Code Alignment](reports/R260516046.md)<br>2605.16046v2 | 表 5 缺少正文所述的只去掉类型嵌入的对照 | [PDF](papers/R260516046.pdf) · [核验](checks/R260516046.py) |
 | II | [CAM-Bench: A Benchmark for Computational and Applied Mathematics in Lean](reports/R260517255.md)<br>2605.17255v1 | Kimi-k2.6 的 2.25% 与按 778 个文件逐个计分的规则不相容 | [PDF](papers/R260517255.pdf) · [核验](checks/R260517255.py) |
 | II | [Fast and Stable Triangular Inversion for Delta-Rule Linear Transformers](reports/R260521325.md)<br>2605.21325v2 | 算法 6 的残差使用相反的符号，能把已经正确的逆矩阵改错 | [PDF](papers/R260521325.pdf) · [核验](checks/R260521325.py) |
 | II | [Claw-Anything: Benchmarking Always-On Personal Assistants with Broader Access to User's Digital World](reports/R260526086.md)<br>2605.26086v1 | Claude Sonnet 4.5 的分组通过率无法合成表 2 的 28.0% | [PDF](papers/R260526086.pdf) · [核验](checks/R260526086.py) |
+| II | [Greening AI Inference with Accuracy and Latency-aware User Incentives](reports/R260527309.md)<br>2605.27309v1 | 时延效用公式在图示范围内无定义，且取不到正文的 0.8 | [PDF](papers/R260527309.pdf) · [核验](checks/R260527309.py) |
+| II | [EdgeFlow: Edge-Map Augmented VLM-Based Flowchart Processing for Industrial Requirements Engineering](reports/R260527332.md)<br>2605.27332v1 | FlowVQA 公开结果少 15 条，节点总数与表 I 也不同 | [PDF](papers/R260527332.pdf) · [核验](checks/R260527332.py) |
+| II | [HPO: Hysteretic Policy Optimization for Stable and Efficient Training under Sparse-Reward Regime](reports/R260530201.md)<br>2605.30201v1 | 一组中间对照无法分别隔离三项改动 | [PDF](papers/R260530201.pdf) · [核验](checks/R260530201.py) |
 | II | [TunerDiT: Training-free Progressive Steering of Diffusion Transformer for Consistent Multi-Event Video Generation](reports/R260531590.md)<br>2605.31590v1 | 表 1b 的人评人数分别写成 18 和 14，另有一处指标名混用 | [PDF](papers/R260531590.pdf) · [核验](checks/R260531590.py) |
 | II | [What Makes Interaction Trajectories Effective for Training Terminal Agents?](reports/R260603461.md)<br>2606.03461v1 | 表 24 所列四类合计比标称总数少 558 条，另有两处效果量不一致 | [PDF](papers/R260603461.pdf) · [核验](checks/R260603461.py) |
+| II | [IEA: Amateur-Friendly Conversational Image Editing Agent via Three Stages of Multitask Alignment](reports/R260608016.md)<br>2606.08016v1 | 表 2 的四个负值超出工具有效性奖励的范围 | [PDF](papers/R260608016.pdf) · [核验](checks/R260608016.py) |
 | II | [AlloSpatial: Agentic Harness Framework for Spatial Reasoning in Foundation Models](reports/R260608952.md)<br>2606.08952v1 | MindCube 表中 Think3D 的总分高于全部分项，与计入 BLINK 的跨基准均分一致 | [PDF](papers/R260608952.pdf) · [核验](checks/R260608952.py) |
+| II | [FlashTTS: Fast Streaming TTS with MTP Acceleration and X-pred Mean Flow Distillation](reports/R260609141.md)<br>2606.09141v2 | 正文称逐项报告 95% 置信区间，表 1 仅列 CMOS 点估计 | [PDF](papers/R260609141.pdf) · [核验](checks/R260609141.py) |
 | II | [IMUG-Bench: Benchmarking Unified Multimodal Models on Interleaved Understanding and Generation](reports/R260609169.md)<br>2606.09169v1 | 表 5 有五项任务只列单一输出模态，与“每个样本”图文交错的描述不符 | [PDF](papers/R260609169.pdf) · [核验](checks/R260609169.py) |
 | II | [Internalizing Geometric Law: Learning from Solver Residuals for Precision-Critical Generation](reports/R260609278.md)<br>2606.09278v1 | 内心示例给满足全部几何条件的初始点加了 50,000 的惩罚 | [PDF](papers/R260609278.pdf) · [核验](checks/R260609278.py) |
 | II | [OmniOPSD: Rationale-Privileged On-Policy Self-Distillation for Affective Computing](reports/R260615920.md)<br>2606.15920v3 | 表 1 的 OPPO 九项均分与列出的分数不符 | [PDF](papers/R260615920.pdf) · [核验](checks/R260615920.py) |
+| II | [Reasoning as Intersection: Consensus-Frame Alignment for Visual Focus in Video-MLLMs](reports/R260618441.md)<br>2606.18441v1 | 图 3 的帧集合和权重算不出右侧的先验概率 | [PDF](papers/R260618441.pdf) · [核验](checks/R260618441.py) |
 | II | [Score Approximation for Diffusion Models on Arbitrary Low-Dimensional Structures](reports/R260619894.md)<br>2606.19894v2 | 附录的采样规则得不到两组各 16,384 个原子 | [PDF](papers/R260619894.pdf) · [核验](checks/R260619894.py) |
+| II | [R$^2$-Searcher: Calibrating Retrieval and Reasoning Boundaries for Agentic Search](reports/R260628566.md)<br>2606.28566v1 | 表 1 的两行平均 F1 不相容，图 4(d) 的相对增幅也与正文不同 | [PDF](papers/R260628566.pdf) · [核验](checks/R260628566.py) |
+| II | [MEPA: Multi-Scale Representation Alignment for Visual Autoregressive Modeling with Mixture of Experts](reports/R260700371.md)<br>2607.00371v1 | 式（4）把概率相加，式（6）与（10）会漏掉选中的专家 | [PDF](papers/R260700371.pdf) · [核验](checks/R260700371.py) |
 | II | [UBEP: Re-architecting Expert Parallelism Communication Library for Production Superpods](reports/R260706202.md)<br>2607.06202v2 | 算法 1 在只剩一个候选专家时仍可反复进入同一状态 | [PDF](papers/R260706202.pdf) · [核验](checks/R260706202.py) |
 | II | [SpeedyGS: Content-Aware 3D Gaussian Splatting Compression via Two-Stage Optimization](reports/R260712656.md)<br>2607.12656v1 | Ours-Fast 的高码率大小分别写成 7.03 和 7.23 MB | [PDF](papers/R260712656.pdf) · [核验](checks/R260712656.py) |
 | II | [OmniaBench: Benchmarking General AI Agents Across Diverse Scenarios](reports/R260714989.md)<br>2607.14989v1 | 两张数据集统计表中的工具数和实体数无法按任务数复得 | [PDF](papers/R260714989.pdf) · [核验](checks/R260714989.py) |
@@ -100,6 +112,7 @@ III · 标注、引文或排印问题
 | II | [Does This Action Still Explain the Task? Reverse Scoring for Diffusion Language Model Agents](reports/R260938536.md)<br>2609.38536v1 | 反向策略与原条件分布何时一致，文中的两项判断都有反例 | [PDF](papers/R260938536.pdf) · [核验](checks/R260938536.py) |
 | II | [Disentangling Self-Distillation: Measuring and Modeling Acquisition and Retention](reports/R260939494.md)<br>2609.39494v2 | 表 3a 的五档更新率没有涵盖图 2a 结论所用的最高档 | [PDF](papers/R260939494.pdf) · [核验](checks/R260939494.py) |
 | II | [The Weakest Link: Distilling LLM Reasoning with Worst-Case Constrained Reinforcement Learning](reports/R261000332.md)<br>2610.00332v1 | 式 (5) 的惩罚晚一步，附录 D 的负阈值也无法筛出图 2 所需的轨迹 | [PDF](papers/R261000332.pdf) · [核验](checks/R261000332.py) |
+| II | [Neither Black nor White: Balancing Semantic and Collaborative Signals with Graph-Informed Semantic IDs (GrIS)](reports/R261001533.md)<br>2610.01533v1 | 表 5 的 Sports 和 Toys 两组指标顺序与表 3、表 7 相反 | [PDF](papers/R261001533.pdf) · [核验](checks/R261001533.py) |
 | II | [Outcome-Guided On-Policy Self-Distillation](reports/R261005070.md)<br>2610.05070v1 | 按文中每题 12 次、每套 30 题的口径，两个 OG-OPSD 分数无法由单轮计数得到 | [PDF](papers/R261005070.pdf) · [核验](checks/R261005070.py) |
 | II | [D-Loop: Looped Diffusion Drafting for Speculative Decoding](reports/R261006011.md)<br>2610.06011v1 | 表 5 的接受长度在六项和五项上提高，正文分别少数一项 | [PDF](papers/R261006011.pdf) · [核验](checks/R261006011.py) |
 | II | [Rethinking Faithfulness in LLMs: A Pairwise Context-Sensitive Perspective](reports/R261007894.md)<br>2610.07894v1 | 表 1 中过度回答率较高的模型有 34 个，正文写成 35 个 | [PDF](papers/R261007894.pdf) · [核验](checks/R261007894.py) |
