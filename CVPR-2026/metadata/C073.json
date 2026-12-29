@@ -1,0 +1,58 @@
+{
+  "DOI": "10.1109/cvpr54509.2026.03282",
+  "title": [
+    "Matching Every Pair to Track Every Point: PairFormer for All-Pairs Tracking and Video Trajectory Fields"
+  ],
+  "publisher": "IEEE",
+  "container-title": [
+    "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        6
+      ]
+    ]
+  },
+  "author": [
+    {
+      "given": "Benyuan",
+      "family": "Sun",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Central Media Technology Institute",
+          "place": [
+            "Huawei"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yi",
+      "family": "Yang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Central Media Technology Institute",
+          "place": [
+            "Huawei"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ]
+}

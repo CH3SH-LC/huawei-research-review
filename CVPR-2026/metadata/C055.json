@@ -1,0 +1,115 @@
+{
+  "DOI": "10.1109/cvpr54509.2026.03703",
+  "title": [
+    "DLWM: Dual Latent World Models enable Holistic Gaussian-centric Pre-training in Autonomous Driving"
+  ],
+  "publisher": "IEEE",
+  "container-title": [
+    "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        6
+      ]
+    ]
+  },
+  "author": [
+    {
+      "given": "Wending",
+      "family": "Zhou",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Foundation",
+          "department": [
+            "Model Department"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Xu",
+      "family": "Yan",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Foundation",
+          "department": [
+            "Model Department"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jiantao",
+      "family": "Gao",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Foundation",
+          "department": [
+            "Model Department"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yingjie",
+      "family": "Cai",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Foundation",
+          "department": [
+            "Model Department"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Bingbing",
+      "family": "Liu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Foundation",
+          "department": [
+            "Model Department"
+          ]
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ]
+}

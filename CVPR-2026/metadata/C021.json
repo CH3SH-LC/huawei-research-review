@@ -1,0 +1,68 @@
+{
+  "DOI": "10.1109/cvpr54509.2026.02956",
+  "title": [
+    "Diagnosing and Repairing Unsafe Channels in Vision-Language Models via Causal Discovery and Dual-Modal Safety Subspace Projection"
+  ],
+  "publisher": "IEEE",
+  "container-title": [
+    "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        6
+      ]
+    ]
+  },
+  "author": [
+    {
+      "given": "Yihang",
+      "family": "Lou",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Technologies Ltd."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Qingyi",
+      "family": "Si",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Technologies Ltd."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Shudong",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Technologies Ltd."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ]
+}

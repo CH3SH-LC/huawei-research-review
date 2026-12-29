@@ -1,0 +1,68 @@
+{
+  "DOI": "10.1109/cvpr54509.2026.03127",
+  "title": [
+    "ReaGEN: Adaptive Generation of Structured Chains-of-Thought for Efficient Multimodal Reasoning"
+  ],
+  "publisher": "IEEE",
+  "container-title": [
+    "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        6
+      ]
+    ]
+  },
+  "author": [
+    {
+      "given": "Ruiqing",
+      "family": "Tian",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Huawei Technologies"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mohan Sai",
+      "family": "Singamsetti",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Technologies"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Bahador",
+      "family": "Rashidi",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Technologies"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ]
+}

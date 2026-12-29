@@ -1,0 +1,132 @@
+{
+  "DOI": "10.1109/cvpr54509.2026.02763",
+  "title": [
+    "VideoWeaver: Multimodal Multi-View Video-to-Video Transfer for Embodied Agents"
+  ],
+  "publisher": "IEEE",
+  "container-title": [
+    "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        6
+      ]
+    ]
+  },
+  "author": [
+    {
+      "given": "George",
+      "family": "Eskandar",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Huawei Heisenberg Research Center"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Fengyi",
+      "family": "Shen",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Heisenberg Research Center"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mohammad",
+      "family": "Altillawi",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Heisenberg Research Center"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Dong",
+      "family": "Chen",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Heisenberg Research Center"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yang",
+      "family": "Bai",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Heisenberg Research Center"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Liudi",
+      "family": "Yang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Heisenberg Research Center"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ziyuan",
+      "family": "Liu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Heisenberg Research Center"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ]
+}

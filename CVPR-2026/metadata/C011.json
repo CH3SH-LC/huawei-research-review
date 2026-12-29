@@ -1,0 +1,84 @@
+{
+  "DOI": "10.1109/cvpr54509.2026.00043",
+  "title": [
+    "Fast Spatial Tracking with Visual Geometry Transformer"
+  ],
+  "publisher": "IEEE",
+  "container-title": [
+    "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        6
+      ]
+    ]
+  },
+  "author": [
+    {
+      "given": "Chengjie",
+      "family": "Huang",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Huawei Noah’s Ark Lab"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Guile",
+      "family": "Wu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Noah’s Ark Lab"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Dongfeng",
+      "family": "Bai",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Noah’s Ark Lab"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Bingbing",
+      "family": "Liu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Technologies"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ]
+}

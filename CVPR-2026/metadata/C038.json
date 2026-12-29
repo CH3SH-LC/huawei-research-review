@@ -1,0 +1,100 @@
+{
+  "DOI": "10.1109/cvpr54509.2026.01378",
+  "title": [
+    "PSR: Scaling Multi-Subject Personalized Image Generation with Pairwise Subject-Consistency Rewards"
+  ],
+  "publisher": "IEEE",
+  "container-title": [
+    "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        6
+      ]
+    ]
+  },
+  "author": [
+    {
+      "given": "Longhui",
+      "family": "Wei",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Inc."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Xin",
+      "family": "He",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Inc."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jianbo",
+      "family": "Ouyang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Inc."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Hui",
+      "family": "Lu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Inc."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Qi",
+      "family": "Tian",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Inc."
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ]
+}

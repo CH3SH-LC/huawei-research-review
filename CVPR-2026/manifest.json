@@ -1,0 +1,2382 @@
+[
+  {
+    "code": "C002",
+    "tier": 3,
+    "title": "FreqSIC: Frequency-aware Stereo Image Compression with Bi-directional Checkerboard Context Model",
+    "issue_zh": "FreqSIC 把五种消融变体写成四种",
+    "issue_en": "FreqSIC counts five ablations as four",
+    "pages": 10,
+    "file": "papers/C002.pdf",
+    "report": "reports/C002.md",
+    "sha256": "4638e8706355f96cbc325b691b19a1fa3de1a2e90dc9ebccae08a6997314bc2a",
+    "doi": "10.1109/cvpr54509.2026.01809",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Qin_FreqSIC_Frequency-aware_Stereo_Image_Compression_with_Bi-directional_Checkerboard_Context_Model_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Qin_FreqSIC_Frequency-aware_Stereo_Image_Compression_with_Bi-directional_Checkerboard_Context_Model_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/0e/0e4879085e902e87.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.01809",
+    "author_example": "Jiawei Li",
+    "legacy": "75",
+    "evidence": [
+      {
+        "file": "evidence/C002-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          234
+        ]
+      },
+      {
+        "file": "evidence/C002-1.png",
+        "page": 8,
+        "rect": [
+          38,
+          350,
+          307,
+          470
+        ]
+      },
+      {
+        "file": "evidence/C002-2.png",
+        "page": 8,
+        "rect": [
+          38,
+          530,
+          307,
+          660
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C003",
+    "tier": 2,
+    "title": "Global Prior Meets Local Consistency: Dual-Memory Augmented Vision-Language-Action Model for Efficient Robotic Manipulation",
+    "issue_zh": "OptimusVLA 的 CALVIN 平均长度与完成率不符",
+    "issue_en": "OptimusVLA reports incompatible CALVIN lengths and success rates",
+    "pages": 11,
+    "file": "papers/C003.pdf",
+    "report": "reports/C003.md",
+    "sha256": "aa1df6c1baf29614b31ddc1363199d11f79b4fe68515ec3c2b214e3117180611",
+    "doi": "10.1109/cvpr54509.2026.03277",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_Global_Prior_Meets_Local_Consistency_Dual-Memory_Augmented_Vision-Language-Action_Model_for_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_Global_Prior_Meets_Local_Consistency_Dual-Memory_Augmented_Vision-Language-Action_Model_for_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/02/02f47fd161f22989.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.03277",
+    "author_example": "Pengwei Xie",
+    "legacy": "56",
+    "evidence": [
+      {
+        "file": "evidence/C003-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          221
+        ]
+      },
+      {
+        "file": "evidence/C003-1.png",
+        "page": 5,
+        "rect": [
+          305,
+          68,
+          574,
+          290
+        ]
+      },
+      {
+        "file": "evidence/C003-2.png",
+        "page": 6,
+        "rect": [
+          38,
+          67,
+          574,
+          260
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C005",
+    "tier": 2,
+    "title": "Off The Grid: Detection of Primitives for Feed-Forward 3D Gaussian Splatting",
+    "issue_zh": "Off The Grid 的三档图像块合计 105%",
+    "issue_en": "Off The Grid allocates 105% of the patches",
+    "pages": 11,
+    "file": "papers/C005.pdf",
+    "report": "reports/C005.md",
+    "sha256": "ca4d40704ee97c53adbf28425807f6a723b32159ffedeb7f141c5ecd05e1f0fd",
+    "doi": "10.1109/cvpr54509.2026.01098",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Moreau_Off_The_Grid_Detection_of_Primitives_for_Feed-Forward_3D_Gaussian_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Moreau_Off_The_Grid_Detection_of_Primitives_for_Feed-Forward_3D_Gaussian_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/3a/3a215741fcf691a9.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.01098",
+    "author_example": "Arthur Moreau",
+    "legacy": "57",
+    "evidence": [
+      {
+        "file": "evidence/C005-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          195
+        ]
+      },
+      {
+        "file": "evidence/C005-1.png",
+        "page": 4,
+        "rect": [
+          38,
+          655,
+          307,
+          720
+        ]
+      },
+      {
+        "file": "evidence/C005-2.png",
+        "page": 4,
+        "rect": [
+          305,
+          234,
+          574,
+          284
+        ]
+      },
+      {
+        "file": "evidence/C005-3.png",
+        "page": 6,
+        "rect": [
+          38,
+          304,
+          574,
+          335
+        ]
+      },
+      {
+        "file": "evidence/C005-4.png",
+        "page": 6,
+        "rect": [
+          305,
+          484,
+          574,
+          555
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C007",
+    "tier": 2,
+    "title": "DREAM: Document Recognition with Explicit Adaptive Memory",
+    "issue_zh": "DREAM 将 Nougat 的参数量写成 250B，影响最小模型的判断",
+    "issue_en": "DREAM lists Nougat at 250B, changing which model is smallest",
+    "pages": 10,
+    "file": "papers/C007.pdf",
+    "report": "reports/C007.md",
+    "sha256": "e63d13b3b16a94343b0687f4394f54c574699817a6c04d869b4ca9a97bd5f44f",
+    "doi": "10.1109/cvpr54509.2026.00257",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_DREAM_Document_Recognition_with_Explicit_Adaptive_Memory_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_DREAM_Document_Recognition_with_Explicit_Adaptive_Memory_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/0c/0c666456a66512af.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.00257",
+    "author_example": "Borui Jiang",
+    "legacy": "53",
+    "evidence": [
+      {
+        "file": "evidence/C007-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          197
+        ]
+      },
+      {
+        "file": "evidence/C007-1.png",
+        "page": 6,
+        "rect": [
+          38,
+          65,
+          574,
+          255
+        ]
+      },
+      {
+        "file": "evidence/C007-2.png",
+        "page": 7,
+        "rect": [
+          38,
+          468,
+          307,
+          548
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C009",
+    "tier": 3,
+    "title": "HiconAgent: History Context-aware Policy Optimization for GUI Agents",
+    "issue_zh": "HiconAgent 括号中的算式得不到 2.47 倍",
+    "issue_en": "The ratio printed for HiconAgent gives 1.74× instead of 2.47×",
+    "pages": 11,
+    "file": "papers/C009.pdf",
+    "report": "reports/C009.md",
+    "sha256": "0209ea6a3c377dead0cb07d7e6f8563f177c94a23c3573f555532ce2e0749cd8",
+    "doi": "10.1109/cvpr54509.2026.01217",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_HiconAgent_History_Context-aware_Policy_Optimization_for_GUI_Agents_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhou_HiconAgent_History_Context-aware_Policy_Optimization_for_GUI_Agents_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/d0/d0cf10b21f15f24f.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.01217",
+    "author_example": "Kaiwen Zhou",
+    "legacy": "63",
+    "evidence": [
+      {
+        "file": "evidence/C009-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          189
+        ]
+      },
+      {
+        "file": "evidence/C009-1.png",
+        "page": 8,
+        "rect": [
+          38,
+          276,
+          307,
+          500
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C010",
+    "tier": 2,
+    "title": "SpaceMind: Camera-Guided Modality Fusion for Spatial Reasoning in Vision-Language Models",
+    "issue_zh": "SpaceMind 路线规划落后四个对照，SPBench 总分也与公式不符",
+    "issue_en": "SpaceMind trails four models on route planning and its SPBench total conflicts with the formula",
+    "pages": 12,
+    "file": "papers/C010.pdf",
+    "report": "reports/C010.md",
+    "sha256": "3b5f0bfca1d7d366faba682d5da9aa76c349f6b093f672f77dccef02583cb1f2",
+    "doi": "10.1109/cvpr54509.2026.01569",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_SpaceMind_Camera-Guided_Modality_Fusion_for_Spatial_Reasoning_in_Vision-Language_Models_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_SpaceMind_Camera-Guided_Modality_Fusion_for_Spatial_Reasoning_in_Vision-Language_Models_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/13/137459a276c1ed42.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.01569",
+    "author_example": "Ruosen Zhao",
+    "legacy": "582",
+    "evidence": [
+      {
+        "file": "evidence/C010-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          229
+        ]
+      },
+      {
+        "file": "evidence/C010-1.png",
+        "page": 6,
+        "rect": [
+          38,
+          65,
+          574,
+          350
+        ]
+      },
+      {
+        "file": "evidence/C010-2.png",
+        "page": 7,
+        "rect": [
+          38,
+          233,
+          574,
+          506
+        ]
+      },
+      {
+        "file": "evidence/C010-3.png",
+        "page": 8,
+        "rect": [
+          38,
+          278,
+          307,
+          357
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C011",
+    "tier": 2,
+    "title": "Fast Spatial Tracking with Visual Geometry Transformer",
+    "issue_zh": "Fast Spatial Tracking 表中 CoTracker 的平均 AJ 超过三个分项",
+    "issue_en": "The CoTracker mean AJ in Fast Spatial Tracking exceeds all three inputs",
+    "pages": 10,
+    "file": "papers/C011.pdf",
+    "report": "reports/C011.md",
+    "sha256": "efed23f1864b868ac78b6e1d8cd1f05a74b56ddc085ac1442101ebfb8975f7eb",
+    "doi": "10.1109/cvpr54509.2026.00043",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Fast_Spatial_Tracking_with_Visual_Geometry_Transformer_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Huang_Fast_Spatial_Tracking_with_Visual_Geometry_Transformer_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/be/bedd77a63f6f52f6.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.00043",
+    "author_example": "Chengjie Huang",
+    "legacy": "182",
+    "evidence": [
+      {
+        "file": "evidence/C011-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          175
+        ]
+      },
+      {
+        "file": "evidence/C011-1.png",
+        "page": 7,
+        "rect": [
+          38,
+          68,
+          574,
+          305
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C012",
+    "tier": 3,
+    "title": "Open-world Hand-Object Interaction Video Generation Based on Structure and Contact-aware Representation",
+    "issue_zh": "SCAR 的作者上标 2 在单位栏中找不到对应编号",
+    "issue_en": "SCAR has an author marker 2 with no affiliation numbered 2",
+    "pages": 11,
+    "file": "papers/C012.pdf",
+    "report": "reports/C012.md",
+    "sha256": "4d549d11a2e41c132d63b04706e88eaf31da3d8c2fed110dee1a99a874bdad10",
+    "doi": "10.1109/cvpr54509.2026.01497",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Open-world_Hand-Object_Interaction_Video_Generation_Based_on_Structure_and_Contact-aware_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yan_Open-world_Hand-Object_Interaction_Video_Generation_Based_on_Structure_and_Contact-aware_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/db/dbe7489739d049bf.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.01497",
+    "author_example": "Shunbo Zhou",
+    "legacy": "173",
+    "evidence": [
+      {
+        "file": "evidence/C012-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          229
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C016",
+    "tier": 2,
+    "title": "ParaUni: Enhance Generation in Unified Multimodal Model with Reinforcement-driven Hierarchical Parallel Information Interaction",
+    "issue_zh": "ParaUni 表中三项 GenEval 对照总分与六类得分不符",
+    "issue_en": "Three GenEval baseline totals in ParaUni disagree with the task scores",
+    "pages": 11,
+    "file": "papers/C016.pdf",
+    "report": "reports/C016.md",
+    "sha256": "de3b659af820f5c04f45d6569f8013f7473dab3a390448acf2388c4e97d25eac",
+    "doi": "10.1109/cvpr54509.2026.03900",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Tan_ParaUni_Enhance_Generation_in_Unified_Multimodal_Model_with_Reinforcement-driven_Hierarchical_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Tan_ParaUni_Enhance_Generation_in_Unified_Multimodal_Model_with_Reinforcement-driven_Hierarchical_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/42/422dddf653760f7b.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.03900",
+    "author_example": "Lin Liu",
+    "legacy": "179",
+    "evidence": [
+      {
+        "file": "evidence/C016-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          221
+        ]
+      },
+      {
+        "file": "evidence/C016-1.png",
+        "page": 6,
+        "rect": [
+          38,
+          70,
+          574,
+          340
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C019",
+    "tier": 2,
+    "title": "Don’t Show Pixels, Show Cues: Unlocking Visual Tool Reasoning in Language Models via Perception Programs",
+    "issue_zh": "P² 的三种小模型按同一算法平均提高 18.36 个百分点",
+    "issue_en": "Applying one averaging rule to P² gives an 18.36-point gain for smaller models",
+    "pages": 10,
+    "file": "papers/C019.pdf",
+    "report": "reports/C019.md",
+    "sha256": "2fb2496f60655529186ca9e2eb2050238f32a68dfc5839b42e204b5f7c8a349a",
+    "doi": "10.1109/cvpr54509.2026.00485",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Janjua_Dont_Show_Pixels_Show_Cues_Unlocking_Visual_Tool_Reasoning_in_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Janjua_Dont_Show_Pixels_Show_Cues_Unlocking_Visual_Tool_Reasoning_in_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/cd/cd1fb15f9c180e66.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.00485",
+    "author_example": "Muhammad Kamran Janjua",
+    "legacy": "69",
+    "evidence": [
+      {
+        "file": "evidence/C019-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          194
+        ]
+      },
+      {
+        "file": "evidence/C019-1.png",
+        "page": 2,
+        "rect": [
+          305,
+          335,
+          574,
+          428
+        ]
+      },
+      {
+        "file": "evidence/C019-2.png",
+        "page": 6,
+        "rect": [
+          38,
+          67,
+          574,
+          420
+        ]
+      },
+      {
+        "file": "evidence/C019-3.png",
+        "page": 8,
+        "rect": [
+          38,
+          298,
+          574,
+          458
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C020",
+    "tier": 2,
+    "title": "VideoWeaver: Multimodal Multi-View Video-to-Video Transfer for Embodied Agents",
+    "issue_zh": "VideoWeaver 把 MEt3R 标为越大越好，与所引定义相反",
+    "issue_en": "VideoWeaver reverses the direction of the cited MEt3R metric",
+    "pages": 11,
+    "file": "papers/C020.pdf",
+    "report": "reports/C020.md",
+    "sha256": "b310945775f66e270cbae1119241ac22b4ba6f64cd92d720a18eaf4a769f4b16",
+    "doi": "10.1109/cvpr54509.2026.02763",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Eskandar_VideoWeaver_Multimodal_Multi-View_Video-to-Video_Transfer_for_Embodied_Agents_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Eskandar_VideoWeaver_Multimodal_Multi-View_Video-to-Video_Transfer_for_Embodied_Agents_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/0c/0c4b723e7bda42ef.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.02763",
+    "author_example": "George Eskandar",
+    "legacy": "298",
+    "evidence": [
+      {
+        "file": "evidence/C020-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          215
+        ]
+      },
+      {
+        "file": "evidence/C020-1.png",
+        "page": 7,
+        "rect": [
+          38,
+          635,
+          307,
+          669
+        ]
+      },
+      {
+        "file": "evidence/C020-2.png",
+        "page": 7,
+        "rect": [
+          305,
+          475,
+          574,
+          510
+        ]
+      },
+      {
+        "file": "evidence/C020-3.png",
+        "page": 8,
+        "rect": [
+          38,
+          106,
+          307,
+          194
+        ]
+      },
+      {
+        "file": "evidence/C020-4.png",
+        "page": 8,
+        "rect": [
+          38,
+          371,
+          307,
+          429
+        ]
+      },
+      {
+        "file": "evidence/C020-5.png",
+        "page": 8,
+        "rect": [
+          38,
+          473,
+          307,
+          517
+        ]
+      },
+      {
+        "file": "evidence/C020-6.png",
+        "page": 9,
+        "rect": [
+          38,
+          315,
+          307,
+          354
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C021",
+    "tier": 2,
+    "title": "Diagnosing and Repairing Unsafe Channels in Vision-Language Models via Causal Discovery and Dual-Modal Safety Subspace Projection",
+    "issue_zh": "CARE 两表中的同名基线相差 23.68 个百分点",
+    "issue_en": "Two CARE tables differ by 23.68 points for the same baseline label",
+    "pages": 10,
+    "file": "papers/C021.pdf",
+    "report": "reports/C021.md",
+    "sha256": "7edf3cdc06b51729c0a4dcc38af4fcafd7425786a6b809df53033e4ffbb65975",
+    "doi": "10.1109/cvpr54509.2026.02956",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Fu_Diagnosing_and_Repairing_Unsafe_Channels_in_Vision-Language_Models_via_Causal_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Fu_Diagnosing_and_Repairing_Unsafe_Channels_in_Vision-Language_Models_via_Causal_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/90/90a46453b080c00b.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.02956",
+    "author_example": "Yihang Lou",
+    "legacy": "92",
+    "evidence": [
+      {
+        "file": "evidence/C021-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          207
+        ]
+      },
+      {
+        "file": "evidence/C021-1.png",
+        "page": 7,
+        "rect": [
+          38,
+          64,
+          574,
+          260
+        ]
+      },
+      {
+        "file": "evidence/C021-2.png",
+        "page": 7,
+        "rect": [
+          305,
+          267,
+          574,
+          439
+        ]
+      },
+      {
+        "file": "evidence/C021-3.png",
+        "page": 7,
+        "rect": [
+          38,
+          550,
+          307,
+          642
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C022",
+    "tier": 2,
+    "title": "Deeper Thought, Weaker Aim: Understanding and Mitigating Perceptual Impairment during Reasoning in Multimodal Large Language Models",
+    "issue_zh": "VRGA 在 MMStar 的四个模型上都增加了无关度",
+    "issue_en": "VRGA increases irrelevance on all four MMStar models",
+    "pages": 10,
+    "file": "papers/C022.pdf",
+    "report": "reports/C022.md",
+    "sha256": "22fb2895a35e8588280f416caca385297f705c157af0add064e09ba6cab7f32f",
+    "doi": "10.1109/cvpr54509.2026.01127",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Peng_Deeper_Thought_Weaker_Aim_Understanding_and_Mitigating_Perceptual_Impairment_during_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Peng_Deeper_Thought_Weaker_Aim_Understanding_and_Mitigating_Perceptual_Impairment_during_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/a7/a7df3d1eda2a4d43.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.01127",
+    "author_example": "Xueyu Wu",
+    "legacy": "49",
+    "evidence": [
+      {
+        "file": "evidence/C022-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          221
+        ]
+      },
+      {
+        "file": "evidence/C022-1.png",
+        "page": 7,
+        "rect": [
+          38,
+          404,
+          574,
+          608
+        ]
+      },
+      {
+        "file": "evidence/C022-2.png",
+        "page": 8,
+        "rect": [
+          305,
+          248,
+          574,
+          402
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C024",
+    "tier": 3,
+    "title": "Agentic Video Summarization via Self-Reflecting Multimodal Understanding",
+    "issue_zh": "AgenticVS 正文把 SumMe 的对照分数用于 TVSum",
+    "issue_en": "AgenticVS quotes the SumMe baseline in a TVSum comparison",
+    "pages": 11,
+    "file": "papers/C024.pdf",
+    "report": "reports/C024.md",
+    "sha256": "4191dc572a20d80a247a8ed00e280032c7c952a9dbe820f6016add3cc7b09e81",
+    "doi": "10.1109/cvpr54509.2026.03775",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Agentic_Video_Summarization_via_Self-Reflecting_Multimodal_Understanding_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Guo_Agentic_Video_Summarization_via_Self-Reflecting_Multimodal_Understanding_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/7c/7c5f9b5d126ba83b.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.03775",
+    "author_example": "Shuguang Dou",
+    "legacy": "201",
+    "evidence": [
+      {
+        "file": "evidence/C024-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          203
+        ]
+      },
+      {
+        "file": "evidence/C024-1.png",
+        "page": 6,
+        "rect": [
+          305,
+          69,
+          574,
+          354
+        ]
+      },
+      {
+        "file": "evidence/C024-2.png",
+        "page": 6,
+        "rect": [
+          305,
+          461,
+          574,
+          555
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C027",
+    "tier": 2,
+    "title": "CogniEdit: Dense Gradient Flow Optimization for Fine-Grained Image Editing",
+    "issue_zh": "CogniEdit 的消融排序与四项均值相反",
+    "issue_en": "The four-score mean reverses a CogniEdit ablation comparison",
+    "pages": 10,
+    "file": "papers/C027.pdf",
+    "report": "reports/C027.md",
+    "sha256": "8956247697415de2a7f135e3d0f778b9f1e4c56063f90b82da59d00e900935bd",
+    "doi": "10.1109/cvpr54509.2026.00113",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_CogniEdit_Dense_Gradient_Flow_Optimization_for_Fine-Grained_Image_Editing_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_CogniEdit_Dense_Gradient_Flow_Optimization_for_Fine-Grained_Image_Editing_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/68/689998b81ce7b286.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.00113",
+    "author_example": "Lin Liu",
+    "legacy": "79",
+    "evidence": [
+      {
+        "file": "evidence/C027-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          192
+        ]
+      },
+      {
+        "file": "evidence/C027-1.png",
+        "page": 7,
+        "rect": [
+          38,
+          66,
+          574,
+          217
+        ]
+      },
+      {
+        "file": "evidence/C027-2.png",
+        "page": 7,
+        "rect": [
+          305,
+          508,
+          574,
+          644
+        ]
+      },
+      {
+        "file": "evidence/C027-3.png",
+        "page": 8,
+        "rect": [
+          38,
+          73,
+          307,
+          180
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C029",
+    "tier": 3,
+    "title": "Text–Image Conditioned 3D Generation",
+    "issue_zh": "SimFusion 所引的纯文本 FD 值在表 1 中找不到",
+    "issue_en": "The text-only FD quoted for SimFusion is absent from Table 1",
+    "pages": 11,
+    "file": "papers/C029.pdf",
+    "report": "reports/C029.md",
+    "sha256": "e28abcd09d75b26299dc6a9438c129656f704462d90c3183c57c5242396e2963",
+    "doi": "10.1109/cvpr54509.2026.00064",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Cen_Text-Image_Conditioned_3D_Generation_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Cen_Text-Image_Conditioned_3D_Generation_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/2b/2be8c0c6aa3d65aa.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.00064",
+    "author_example": "Jiemin Fang",
+    "legacy": "199",
+    "evidence": [
+      {
+        "file": "evidence/C029-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          231
+        ]
+      },
+      {
+        "file": "evidence/C029-1.png",
+        "page": 4,
+        "rect": [
+          38,
+          160,
+          307,
+          311
+        ]
+      },
+      {
+        "file": "evidence/C029-2.png",
+        "page": 4,
+        "rect": [
+          38,
+          396,
+          307,
+          501
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C032",
+    "tier": 2,
+    "title": "OmniVTG: A Large-Scale Dataset and Training Paradigm for Open-World Video Temporal Grounding",
+    "issue_zh": "OmniVTG 的 TVGBench 首列有两个值",
+    "issue_en": "OmniVTG gives two values for the first TVGBench metric",
+    "pages": 10,
+    "file": "papers/C032.pdf",
+    "report": "reports/C032.md",
+    "sha256": "e5cb1e22b2ca35253cb6cb1663de4890d747889e4da9434d147ed77eae9210c2",
+    "doi": "10.1109/cvpr54509.2026.02297",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_OmniVTG_A_Large-Scale_Dataset_and_Training_Paradigm_for_Open-World_Video_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zheng_OmniVTG_A_Large-Scale_Dataset_and_Training_Paradigm_for_Open-World_Video_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/02/02a4c72286e2e858.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.02297",
+    "author_example": "Zihao Yin",
+    "legacy": "71",
+    "evidence": [
+      {
+        "file": "evidence/C032-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          234
+        ]
+      },
+      {
+        "file": "evidence/C032-1.png",
+        "page": 7,
+        "rect": [
+          38,
+          66,
+          574,
+          221
+        ]
+      },
+      {
+        "file": "evidence/C032-2.png",
+        "page": 8,
+        "rect": [
+          38,
+          136,
+          307,
+          230
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C033",
+    "tier": 2,
+    "title": "Color When It Counts: Grayscale-Guided Online Triggering for Always-On Streaming Video Sensing",
+    "issue_zh": "ColorTrigger 的回溯均分与三项明细不符，准确率曲线也有回落",
+    "issue_en": "ColorTrigger’s tracing mean conflicts with its inputs and the accuracy curve dips",
+    "pages": 10,
+    "file": "papers/C033.pdf",
+    "report": "reports/C033.md",
+    "sha256": "a3fde2a0d5da635be0a7115e67c6ded1080bcea6cf256a6e058302a1ebc1bf8e",
+    "doi": "10.1109/cvpr54509.2026.00916",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Cai_Color_When_It_Counts_Grayscale-Guided_Online_Triggering_for_Always-On_Streaming_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Cai_Color_When_It_Counts_Grayscale-Guided_Online_Triggering_for_Always-On_Streaming_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/84/84f31b63a41adc77.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.00916",
+    "author_example": "Songcen Xu",
+    "legacy": "38",
+    "evidence": [
+      {
+        "file": "evidence/C033-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          221
+        ]
+      },
+      {
+        "file": "evidence/C033-1.png",
+        "page": 6,
+        "rect": [
+          38,
+          369,
+          574,
+          584
+        ]
+      },
+      {
+        "file": "evidence/C033-2.png",
+        "page": 7,
+        "rect": [
+          305,
+          618,
+          574,
+          705
+        ]
+      },
+      {
+        "file": "evidence/C033-3.png",
+        "page": 8,
+        "rect": [
+          38,
+          67,
+          574,
+          254
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C034",
+    "tier": 2,
+    "title": "Where MLLMs Attend and What They Rely On: Explaining Autoregressive Token Generation",
+    "issue_zh": "EAGLE 对最强基线的提升为 18.56%，正文写成 19.3%",
+    "issue_en": "EAGLE’s gain over the strongest baseline is 18.56% versus 19.3% reported",
+    "pages": 10,
+    "file": "papers/C034.pdf",
+    "report": "reports/C034.md",
+    "sha256": "9ab0283c63446d75d9fac571ac9fb73766c309dd77ebe3ea925f4c585efd8700",
+    "doi": "10.1109/cvpr54509.2026.01591",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Where_MLLMs_Attend_and_What_They_Rely_On_Explaining_Autoregressive_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_Where_MLLMs_Attend_and_What_They_Rely_On_Explaining_Autoregressive_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/7f/7f2c1882544881c9.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.01591",
+    "author_example": "Shiming Liu",
+    "legacy": "187",
+    "evidence": [
+      {
+        "file": "evidence/C034-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          235
+        ]
+      },
+      {
+        "file": "evidence/C034-1.png",
+        "page": 6,
+        "rect": [
+          305,
+          388,
+          574,
+          484
+        ]
+      },
+      {
+        "file": "evidence/C034-2.png",
+        "page": 7,
+        "rect": [
+          38,
+          42,
+          574,
+          122
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C036",
+    "tier": 3,
+    "title": "ReaGEN: Adaptive Generation of Structured Chains-of-Thought for Efficient Multimodal Reasoning",
+    "issue_zh": "ReaGEN 表 2 的一处增幅应为 3.8 个百分点",
+    "issue_en": "One ReaGEN gain in Table 2 rounds to 3.8 points",
+    "pages": 10,
+    "file": "papers/C036.pdf",
+    "report": "reports/C036.md",
+    "sha256": "ec32524e92ae43b768ddd29b3f90cd7f532bed3945c3d211e217547059d11b7d",
+    "doi": "10.1109/cvpr54509.2026.03127",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Tian_ReaGEN_Adaptive_Generation_of_Structured_Chains-of-Thought_for_Efficient_Multimodal_Reasoning_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Tian_ReaGEN_Adaptive_Generation_of_Structured_Chains-of-Thought_for_Efficient_Multimodal_Reasoning_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/b7/b7bac4d69921254a.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.03127",
+    "author_example": "Ruiqing Tian",
+    "legacy": "37",
+    "evidence": [
+      {
+        "file": "evidence/C036-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          193
+        ]
+      },
+      {
+        "file": "evidence/C036-1.png",
+        "page": 7,
+        "rect": [
+          38,
+          68,
+          574,
+          250
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C037",
+    "tier": 2,
+    "title": "SLARM: Streaming and Language-Aligned Reconstruction Model for Dynamic Scenes",
+    "issue_zh": "SLARM 的动态区域 PSNR 增幅没有超过 1.5 dB",
+    "issue_en": "SLARM’s dynamic-region PSNR gain stays below 1.5 dB",
+    "pages": 12,
+    "file": "papers/C037.pdf",
+    "report": "reports/C037.md",
+    "sha256": "cdaa71f902b02cf91d5d34cb1041ab9bdcea5736e9f82d1197ca8fb2662c7e4b",
+    "doi": "10.1109/cvpr54509.2026.02707",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Qiu_SLARM_Streaming_and_Language-Aligned_Reconstruction_Model_for_Dynamic_Scenes_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Qiu_SLARM_Streaming_and_Language-Aligned_Reconstruction_Model_for_Dynamic_Scenes_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/ca/cadb45a764763835.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.02707",
+    "author_example": "Zhicheng Qiu",
+    "legacy": "184",
+    "evidence": [
+      {
+        "file": "evidence/C037-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          193
+        ]
+      },
+      {
+        "file": "evidence/C037-1.png",
+        "page": 7,
+        "rect": [
+          38,
+          64,
+          307,
+          257
+        ]
+      },
+      {
+        "file": "evidence/C037-2.png",
+        "page": 7,
+        "rect": [
+          38,
+          414,
+          307,
+          496
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C038",
+    "tier": 2,
+    "title": "PSR: Scaling Multi-Subject Personalized Image Generation with Pairwise Subject-Consistency Rewards",
+    "issue_zh": "PSR 的位置对齐领先幅度被放大十倍",
+    "issue_en": "PSR overstates the position-alignment margin tenfold",
+    "pages": 11,
+    "file": "papers/C038.pdf",
+    "report": "reports/C038.md",
+    "sha256": "a88d8e4adde9c3c25d364163365df08f1903d116c5922186f525b31d82b16b4a",
+    "doi": "10.1109/cvpr54509.2026.01378",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_PSR_Scaling_Multi-Subject_Personalized_Image_Generation_with_Pairwise_Subject-Consistency_Rewards_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_PSR_Scaling_Multi-Subject_Personalized_Image_Generation_with_Pairwise_Subject-Consistency_Rewards_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/c8/c82ed676fd77ab8f.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.01378",
+    "author_example": "Longhui Wei",
+    "legacy": "59",
+    "evidence": [
+      {
+        "file": "evidence/C038-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          202
+        ]
+      },
+      {
+        "file": "evidence/C038-1.png",
+        "page": 8,
+        "rect": [
+          38,
+          429,
+          574,
+          621
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C039",
+    "tier": 3,
+    "title": "Interact2Ar: Full-Body Human-Human Interaction Generation via Autoregressive Diffusion Models",
+    "issue_zh": "Interact2Ar 的峰值加加速度箭头与平滑度比较相反",
+    "issue_en": "The peak-jerk arrow in Interact2Ar reverses the smoothness comparison",
+    "pages": 11,
+    "file": "papers/C039.pdf",
+    "report": "reports/C039.md",
+    "sha256": "f6e8a35e327f955e01d07396b500496ad9c825129d6c57d38c03e165d822a0d2",
+    "doi": "10.1109/cvpr54509.2026.02198",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Ruiz-Ponce_Interact2Ar_Full-Body_Human-Human_Interaction_Generation_via_Autoregressive_Diffusion_Models_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Ruiz-Ponce_Interact2Ar_Full-Body_Human-Human_Interaction_Generation_via_Autoregressive_Diffusion_Models_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/3f/3f6f372a964cb22b.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.02198",
+    "author_example": "Pablo Ruiz-Ponce",
+    "legacy": "181",
+    "evidence": [
+      {
+        "file": "evidence/C039-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          211
+        ]
+      },
+      {
+        "file": "evidence/C039-1.png",
+        "page": 6,
+        "rect": [
+          38,
+          314,
+          307,
+          394
+        ]
+      },
+      {
+        "file": "evidence/C039-2.png",
+        "page": 7,
+        "rect": [
+          38,
+          70,
+          574,
+          177
+        ]
+      },
+      {
+        "file": "evidence/C039-3.png",
+        "page": 7,
+        "rect": [
+          38,
+          316,
+          574,
+          351
+        ]
+      },
+      {
+        "file": "evidence/C039-4.png",
+        "page": 8,
+        "rect": [
+          38,
+          568,
+          307,
+          644
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C040",
+    "tier": 2,
+    "title": "VisionDirector: Vision-Language Guided Closed-Loop Refinement for Generative Image Synthesis",
+    "issue_zh": "VisionDirector 的两千条指令平均有 14.626 个目标，低于摘要所说的 18 至 22 个",
+    "issue_en": "VisionDirector averages 14.626 goals per instruction, below the abstract’s 18–22",
+    "pages": 10,
+    "file": "papers/C040.pdf",
+    "report": "reports/C040.md",
+    "sha256": "67147ef1ae9d80638e8895883c403ae01681ca8d80439350f593cc3ee7d5f038",
+    "doi": "10.1109/cvpr54509.2026.00862",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Chu_VisionDirector_Vision-Language_Guided_Closed-Loop_Refinement_for_Generative_Image_Synthesis_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Chu_VisionDirector_Vision-Language_Guided_Closed-Loop_Refinement_for_Generative_Image_Synthesis_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/19/19162577347cf0ab.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.00862",
+    "author_example": "Haoxuan Che",
+    "legacy": "36",
+    "evidence": [
+      {
+        "file": "evidence/C040-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          248
+        ]
+      },
+      {
+        "file": "evidence/C040-1.png",
+        "page": 1,
+        "rect": [
+          38,
+          591,
+          307,
+          663
+        ]
+      },
+      {
+        "file": "evidence/C040-2.png",
+        "page": 3,
+        "rect": [
+          305,
+          70,
+          574,
+          255
+        ]
+      },
+      {
+        "file": "evidence/C040-3.png",
+        "page": 8,
+        "rect": [
+          38,
+          68,
+          574,
+          294
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C041",
+    "tier": 2,
+    "title": "DocSeeker: Structured Visual Reasoning with Evidence Grounding for Long Document Understanding",
+    "issue_zh": "DocSeeker 图中 70.1 到 86.0 的提升为 22.68%，标注为 37%",
+    "issue_en": "DocSeeker labels a rise from 70.1 to 86.0 as 37% instead of 22.68%",
+    "pages": 10,
+    "file": "papers/C041.pdf",
+    "report": "reports/C041.md",
+    "sha256": "2db3fc5ea1803adbb8e70b050ad166b6fb3277452c0d75b593a79fdaffbb7acc",
+    "doi": "10.1109/cvpr54509.2026.03834",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Yan_DocSeeker_Structured_Visual_Reasoning_with_Evidence_Grounding_for_Long_Document_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yan_DocSeeker_Structured_Visual_Reasoning_with_Evidence_Grounding_for_Long_Document_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/19/1923484b8c801490.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.03834",
+    "author_example": "Minghui Liao",
+    "legacy": "183",
+    "evidence": [
+      {
+        "file": "evidence/C041-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          193
+        ]
+      },
+      {
+        "file": "evidence/C041-1.png",
+        "page": 2,
+        "rect": [
+          38,
+          166,
+          307,
+          320
+        ]
+      },
+      {
+        "file": "evidence/C041-2.png",
+        "page": 2,
+        "rect": [
+          38,
+          581,
+          307,
+          640
+        ]
+      },
+      {
+        "file": "evidence/C041-3.png",
+        "page": 6,
+        "rect": [
+          38,
+          291,
+          574,
+          375
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C042",
+    "tier": 2,
+    "title": "HATS: Hardness-Aware Trajectory Synthesis for GUI Agents",
+    "issue_zh": "HATS 两张表中有 11 个相对差不能按本列复算",
+    "issue_en": "Eleven relative differences in two HATS tables fail a within-column check",
+    "pages": 11,
+    "file": "papers/C042.pdf",
+    "report": "reports/C042.md",
+    "sha256": "1062c7b5a65a4cd147aeee0b23fe0e98f1564fb58ca1323d304171dcef236d7e",
+    "doi": "10.1109/cvpr54509.2026.02564",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Shao_HATS_Hardness-Aware_Trajectory_Synthesis_for_GUI_Agents_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Shao_HATS_Hardness-Aware_Trajectory_Synthesis_for_GUI_Agents_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/da/da6b48e4ef800e74.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.02564",
+    "author_example": "Kaiwen Zhou",
+    "legacy": "72",
+    "evidence": [
+      {
+        "file": "evidence/C042-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          200
+        ]
+      },
+      {
+        "file": "evidence/C042-1.png",
+        "page": 5,
+        "rect": [
+          38,
+          68,
+          574,
+          292
+        ]
+      },
+      {
+        "file": "evidence/C042-2.png",
+        "page": 6,
+        "rect": [
+          38,
+          67,
+          574,
+          289
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C044",
+    "tier": 2,
+    "title": "TimeRipple: Accelerating vDiTs by Understanding the Spatio-Temporal Correlations in Latent Space",
+    "issue_zh": "TimeRipple 的理论加速比比较引用了相邻列的两个数",
+    "issue_en": "TimeRipple’s theoretical speedup comparison uses two figures from the adjacent column",
+    "pages": 11,
+    "file": "papers/C044.pdf",
+    "report": "reports/C044.md",
+    "sha256": "71fba0f7e2e33790c07e590efdca5f38c970597c647fe673691778ea4b03f6f3",
+    "doi": "10.1109/cvpr54509.2026.02396",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Mao_TimeRipples_Accelerating_vDiTs_by_Understanding_the_Spatio-Temporal_Correlations_in_Latent_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Mao_TimeRipples_Accelerating_vDiTs_by_Understanding_the_Spatio-Temporal_Correlations_in_Latent_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/b2/b221ea7b804ab987.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.02396",
+    "author_example": "Aiyue Chen",
+    "legacy": "",
+    "evidence": [
+      {
+        "file": "evidence/C044-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          225
+        ]
+      },
+      {
+        "file": "evidence/C044-1.png",
+        "page": 7,
+        "rect": [
+          38,
+          67,
+          574,
+          397
+        ]
+      },
+      {
+        "file": "evidence/C044-2.png",
+        "page": 7,
+        "rect": [
+          305,
+          662,
+          574,
+          721
+        ]
+      },
+      {
+        "file": "evidence/C044-3.png",
+        "page": 8,
+        "rect": [
+          38,
+          173,
+          307,
+          269
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C045",
+    "tier": 2,
+    "title": "LongVideo-R1: Smart Navigation for Low-cost Long Video Understanding",
+    "issue_zh": "LongVideo-R1 把约 3.3 万个训练样本称为 3.3 万条轨迹",
+    "issue_en": "LongVideo-R1 describes about 33,000 training samples as 33,000 trajectories",
+    "pages": 11,
+    "file": "papers/C045.pdf",
+    "report": "reports/C045.md",
+    "sha256": "1d9b904e07b17d5a89d64d189195808ff09996f652d37f8180c1ca0164684a1a",
+    "doi": "10.1109/cvpr54509.2026.03774",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Qiu_LongVideo-R1_Smart_Navigation_for_Low-cost_Long_Video_Understanding_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Qiu_LongVideo-R1_Smart_Navigation_for_Low-cost_Long_Video_Understanding_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/e7/e717d7f79e6cccc6.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.03774",
+    "author_example": "Lingxi Xie",
+    "legacy": "377",
+    "evidence": [
+      {
+        "file": "evidence/C045-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          175
+        ]
+      },
+      {
+        "file": "evidence/C045-1.png",
+        "page": 1,
+        "rect": [
+          38,
+          616,
+          307,
+          698
+        ]
+      },
+      {
+        "file": "evidence/C045-2.png",
+        "page": 4,
+        "rect": [
+          305,
+          619,
+          574,
+          707
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C049",
+    "tier": 3,
+    "title": "Reliev3R: Relieving Feed-forward 3D Reconstruction from Multi-View Geometric Annotations",
+    "issue_zh": "Reliev3R 图 4 把 ScanNet++ 指向了 ScanNet 的文献",
+    "issue_en": "Reliev3R points readers from ScanNet++ to the ScanNet reference",
+    "pages": 10,
+    "file": "papers/C049.pdf",
+    "report": "reports/C049.md",
+    "sha256": "017d667007e639332d120848ff55fcf6c4a2f67f6acddbc00f500ea0d24ff13a",
+    "doi": "10.1109/cvpr54509.2026.02039",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Reliev3R_Relieving_Feed-forward_3D_Reconstruction_from_Multi-View_Geometric_Annotations_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_Reliev3R_Relieving_Feed-forward_3D_Reconstruction_from_Multi-View_Geometric_Annotations_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/93/93350983157a5011.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.02039",
+    "author_example": "Xu Yan",
+    "legacy": "349",
+    "evidence": [
+      {
+        "file": "evidence/C049-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          219
+        ]
+      },
+      {
+        "file": "evidence/C049-1.png",
+        "page": 7,
+        "rect": [
+          38,
+          317,
+          307,
+          379
+        ]
+      },
+      {
+        "file": "evidence/C049-2.png",
+        "page": 8,
+        "rect": [
+          38,
+          535,
+          574,
+          607
+        ]
+      },
+      {
+        "file": "evidence/C049-3.png",
+        "page": 9,
+        "rect": [
+          38,
+          309,
+          307,
+          365
+        ]
+      },
+      {
+        "file": "evidence/C049-4.png",
+        "page": 10,
+        "rect": [
+          305,
+          168,
+          574,
+          218
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C052",
+    "tier": 2,
+    "title": "Boosting Vision-Language-Action Finetuning with Feasible Action Neighborhood Prior",
+    "issue_zh": "FAN 的任务最大增益为 9.3 个百分点，正文给出 7.2",
+    "issue_en": "FAN’s largest task gain is 9.3 points versus 7.2 reported",
+    "pages": 11,
+    "file": "papers/C052.pdf",
+    "report": "reports/C052.md",
+    "sha256": "a88359d699c7b0d61040339508cc2b1a122caa9b0370cf1767549e9bcab72745",
+    "doi": "10.1109/cvpr54509.2026.02609",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Niu_Boosting_Vision-Language-Action_Finetuning_with_Feasible_Action_Neighborhood_Prior_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Niu_Boosting_Vision-Language-Action_Finetuning_with_Feasible_Action_Neighborhood_Prior_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/57/57e5d73149d431e6.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.02609",
+    "author_example": "Qinghai Guo",
+    "legacy": "454",
+    "evidence": [
+      {
+        "file": "evidence/C052-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          207
+        ]
+      },
+      {
+        "file": "evidence/C052-1.png",
+        "page": 5,
+        "rect": [
+          38,
+          70,
+          307,
+          289
+        ]
+      },
+      {
+        "file": "evidence/C052-2.png",
+        "page": 6,
+        "rect": [
+          38,
+          69,
+          574,
+          315
+        ]
+      },
+      {
+        "file": "evidence/C052-3.png",
+        "page": 7,
+        "rect": [
+          38,
+          351,
+          307,
+          423
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C055",
+    "tier": 2,
+    "title": "DLWM: Dual Latent World Models enable Holistic Gaussian-centric Pre-training in Autonomous Driving",
+    "issue_zh": "DLWM 的 IoU 和 mIoU 表头与正文顺序相反",
+    "issue_en": "DLWM reverses IoU and mIoU between the header and text",
+    "pages": 11,
+    "file": "papers/C055.pdf",
+    "report": "reports/C055.md",
+    "sha256": "30963d94aeaaad5895d7994f13f17272c815b3e6db8f0b088ceed2dd95177404",
+    "doi": "10.1109/cvpr54509.2026.03703",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_DLWM_Dual_Latent_World_Models_enable_Holistic_Gaussian-centric_Pre-training_in_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhu_DLWM_Dual_Latent_World_Models_enable_Holistic_Gaussian-centric_Pre-training_in_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/e9/e96c64bace0b8ee5.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.03703",
+    "author_example": "Wending Zhou",
+    "legacy": "317",
+    "evidence": [
+      {
+        "file": "evidence/C055-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          216
+        ]
+      },
+      {
+        "file": "evidence/C055-1.png",
+        "page": 7,
+        "rect": [
+          305,
+          663,
+          574,
+          720
+        ]
+      },
+      {
+        "file": "evidence/C055-2.png",
+        "page": 8,
+        "rect": [
+          38,
+          67,
+          574,
+          205
+        ]
+      },
+      {
+        "file": "evidence/C055-3.png",
+        "page": 8,
+        "rect": [
+          38,
+          357,
+          307,
+          415
+        ]
+      },
+      {
+        "file": "evidence/C055-4.png",
+        "page": 8,
+        "rect": [
+          38,
+          516,
+          307,
+          568
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C058",
+    "tier": 2,
+    "title": "VES-RFT: Rewarding Visual Evidence Sensitivity to Mitigate Hallucinations in Large Vision–Language Models",
+    "issue_zh": "VES-RFT 的 Qwen 基线平均 F1 低于全部三个分项",
+    "issue_en": "VES-RFT’s Qwen baseline mean F1 is below all three inputs",
+    "pages": 10,
+    "file": "papers/C058.pdf",
+    "report": "reports/C058.md",
+    "sha256": "4248e5aedf9517744175a96acfc95be5022b36e3cdba681dcc8f402c1c2ab61d",
+    "doi": "10.1109/cvpr54509.2026.00392",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Hou_VES-RFT_Rewarding_Visual_Evidence_Sensitivity_to_Mitigate_Hallucinations_in_Large_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Hou_VES-RFT_Rewarding_Visual_Evidence_Sensitivity_to_Mitigate_Hallucinations_in_Large_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/4f/4f3265f1ffd400f8.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.00392",
+    "author_example": "Wenshuo Li",
+    "legacy": "61",
+    "evidence": [
+      {
+        "file": "evidence/C058-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          207
+        ]
+      },
+      {
+        "file": "evidence/C058-1.png",
+        "page": 7,
+        "rect": [
+          38,
+          68,
+          574,
+          392
+        ]
+      },
+      {
+        "file": "evidence/C058-2.png",
+        "page": 8,
+        "rect": [
+          38,
+          68,
+          307,
+          195
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C059",
+    "tier": 2,
+    "title": "GenieDrive: Towards Physics-Aware Driving World Model with 4D Occupancy Guided Video Generation",
+    "issue_zh": "GenieDrive 的重建 IoU 低于两项对照",
+    "issue_en": "Two baselines beat GenieDrive on reconstruction IoU",
+    "pages": 11,
+    "file": "papers/C059.pdf",
+    "report": "reports/C059.md",
+    "sha256": "42f77ab908d199e4f1aef448241f3ad9dc680035c4e03c236df8e3772694ec38",
+    "doi": "10.1109/cvpr54509.2026.03329",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_GenieDrive_Towards_Physics-Aware_Driving_World_Model_with_4D_Occupancy_Guided_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_GenieDrive_Towards_Physics-Aware_Driving_World_Model_with_4D_Occupancy_Guided_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/b2/b29744345f766be5.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.03329",
+    "author_example": "Liping Hou",
+    "legacy": "62",
+    "evidence": [
+      {
+        "file": "evidence/C059-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          205
+        ]
+      },
+      {
+        "file": "evidence/C059-1.png",
+        "page": 7,
+        "rect": [
+          38,
+          66,
+          574,
+          267
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C060",
+    "tier": 2,
+    "title": "HP-Edit: A Human-Preference Post-Training Framework for Image Editing",
+    "issue_zh": "HP-Edit 八类任务中六类单独第一，一类并列，一类第二",
+    "issue_en": "HP-Edit wins six categories outright, ties one and takes second in one",
+    "pages": 11,
+    "file": "papers/C060.pdf",
+    "report": "reports/C060.md",
+    "sha256": "2bc6fab4c2daefe3f0a76305d5d62c188489abf35f774a73ecd4a499166be71e",
+    "doi": "10.1109/cvpr54509.2026.04018",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_HP-Edit_A_Human-Preference_Post-Training_Framework_for_Image_Editing_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_HP-Edit_A_Human-Preference_Post-Training_Framework_for_Image_Editing_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/9d/9d95697e5d526205.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.04018",
+    "author_example": "Fan Li",
+    "legacy": "90",
+    "evidence": [
+      {
+        "file": "evidence/C060-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          191
+        ]
+      },
+      {
+        "file": "evidence/C060-1.png",
+        "page": 7,
+        "rect": [
+          38,
+          68,
+          574,
+          217
+        ]
+      },
+      {
+        "file": "evidence/C060-2.png",
+        "page": 7,
+        "rect": [
+          38,
+          460,
+          307,
+          512
+        ]
+      },
+      {
+        "file": "evidence/C060-3.png",
+        "page": 7,
+        "rect": [
+          38,
+          656,
+          307,
+          719
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C061",
+    "tier": 3,
+    "title": "VideoRealBench: A Chain-of-Thought Realism Evaluation Benchmark for Generated Human-Centric Videos",
+    "issue_zh": "VideoRealBench 把表 10 的 EvalCrafter 写成 VideoCrafter",
+    "issue_en": "VideoRealBench names VideoCrafter where Table 10 lists EvalCrafter",
+    "pages": 11,
+    "file": "papers/C061.pdf",
+    "report": "reports/C061.md",
+    "sha256": "943845e76a7830800d115e38b1300a4a91862efaafacabeac365ec3e3bdcbb59",
+    "doi": "10.1109/cvpr54509.2026.01732",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_VideoRealBench_A_Chain-of-Thought_Realism_Evaluation_Benchmark_for_Generated_Human-Centric_Videos_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_VideoRealBench_A_Chain-of-Thought_Realism_Evaluation_Benchmark_for_Generated_Human-Centric_Videos_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/ef/eff10c70aba72bea.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.01732",
+    "author_example": "Kehan Li",
+    "legacy": "176",
+    "evidence": [
+      {
+        "file": "evidence/C061-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          207
+        ]
+      },
+      {
+        "file": "evidence/C061-1.png",
+        "page": 3,
+        "rect": [
+          38,
+          88,
+          574,
+          216
+        ]
+      },
+      {
+        "file": "evidence/C061-2.png",
+        "page": 8,
+        "rect": [
+          305,
+          64,
+          574,
+          207
+        ]
+      },
+      {
+        "file": "evidence/C061-3.png",
+        "page": 8,
+        "rect": [
+          305,
+          451,
+          574,
+          530
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C062",
+    "tier": 2,
+    "title": "CGL: Advancing Continual GUI Learning via Reinforcement Fine-Tuning",
+    "issue_zh": "CGL 同一任务顺序的 SFT+Replay 轨迹准确率相差 3 个百分点",
+    "issue_en": "CGL gives two SFT+Replay trajectory accuracies three points apart for one task order",
+    "pages": 10,
+    "file": "papers/C062.pdf",
+    "report": "reports/C062.md",
+    "sha256": "3be5bfe95e24d18e466e7221043267f208a302446c5e72ed04141c378d68469a",
+    "doi": "10.1109/cvpr54509.2026.01421",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Yao_CGL_Advancing_Continual_GUI_Learning_via_Reinforcement_Fine-Tuning_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yao_CGL_Advancing_Continual_GUI_Learning_via_Reinforcement_Fine-Tuning_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/6d/6dab9cbdb091ad5e.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.01421",
+    "author_example": "Yihan Zeng",
+    "legacy": "102",
+    "evidence": [
+      {
+        "file": "evidence/C062-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          220
+        ]
+      },
+      {
+        "file": "evidence/C062-1.png",
+        "page": 7,
+        "rect": [
+          38,
+          145,
+          574,
+          235
+        ]
+      },
+      {
+        "file": "evidence/C062-2.png",
+        "page": 8,
+        "rect": [
+          38,
+          42,
+          574,
+          147
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C063",
+    "tier": 2,
+    "title": "Grounding Everything in Tokens for Multimodal Large Language Models",
+    "issue_zh": "GETok 所称 4.5 的增益比较了不同测试列",
+    "issue_en": "GETok’s reported gain of 4.5 compares different sets of tests",
+    "pages": 11,
+    "file": "papers/C063.pdf",
+    "report": "reports/C063.md",
+    "sha256": "48409e0f8f73163411bc079ef1ad17ef76208a4abd0c95854b6b2647d84a6852",
+    "doi": "10.1109/cvpr54509.2026.03837",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Ren_Grounding_Everything_in_Tokens_for_Multimodal_Large_Language_Models_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Ren_Grounding_Everything_in_Tokens_for_Multimodal_Large_Language_Models_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/a9/a9555e2fbe50bf6b.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.03837",
+    "author_example": "Zhongdao Wang",
+    "legacy": "218",
+    "evidence": [
+      {
+        "file": "evidence/C063-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          177
+        ]
+      },
+      {
+        "file": "evidence/C063-1.png",
+        "page": 6,
+        "rect": [
+          38,
+          67,
+          574,
+          258
+        ]
+      },
+      {
+        "file": "evidence/C063-2.png",
+        "page": 7,
+        "rect": [
+          38,
+          69,
+          574,
+          278
+        ]
+      },
+      {
+        "file": "evidence/C063-3.png",
+        "page": 7,
+        "rect": [
+          38,
+          646,
+          307,
+          701
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C064",
+    "tier": 2,
+    "title": "WPT: World-to-Policy Transfer via Online World Model Distillation",
+    "issue_zh": "WPT 的模仿奖励对轨迹误差是改善还是恶化，表格和正文给出相反方向",
+    "issue_en": "WPT’s text and table disagree on whether imitation reward improves trajectory error",
+    "pages": 11,
+    "file": "papers/C064.pdf",
+    "report": "reports/C064.md",
+    "sha256": "ea24aad7c8072f544846e1a31d5f9ac4782820c97b0bc65da595d7280f94a72f",
+    "doi": "10.1109/cvpr54509.2026.01665",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_WPT_World-to-Policy_Transfer_via_Online_World_Model_Distillation_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang_WPT_World-to-Policy_Transfer_via_Online_World_Model_Distillation_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/2d/2d2311a9789e7ee9.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.01665",
+    "author_example": "Zhan Qu",
+    "legacy": "307",
+    "evidence": [
+      {
+        "file": "evidence/C064-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          205
+        ]
+      },
+      {
+        "file": "evidence/C064-1.png",
+        "page": 7,
+        "rect": [
+          305,
+          575,
+          574,
+          640
+        ]
+      },
+      {
+        "file": "evidence/C064-2.png",
+        "page": 8,
+        "rect": [
+          38,
+          90,
+          307,
+          221
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C065",
+    "tier": 2,
+    "title": "GeodesicNVS: Probability Density Geodesic Flow Matching for Novel View Synthesis",
+    "issue_zh": "GeodesicNVS 的结构相似度提高，CLIP 相似度却下降",
+    "issue_en": "GeodesicNVS improves structural similarity while CLIP similarity falls",
+    "pages": 11,
+    "file": "papers/C065.pdf",
+    "report": "reports/C065.md",
+    "sha256": "4315687bc6f34f467fc69065194ff28a887acf3c6465b10372a2d55e60c58a14",
+    "doi": "10.1109/cvpr54509.2026.03757",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_GeodesicNVS_Probability_Density_Geodesic_Flow_Matching_for_Novel_View_Synthesis_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_GeodesicNVS_Probability_Density_Geodesic_Flow_Matching_for_Novel_View_Synthesis_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/32/326df2622c2292a4.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.03757",
+    "author_example": "Xuqin Wang",
+    "legacy": "296",
+    "evidence": [
+      {
+        "file": "evidence/C065-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          239
+        ]
+      },
+      {
+        "file": "evidence/C065-1.png",
+        "page": 7,
+        "rect": [
+          305,
+          374,
+          574,
+          491
+        ]
+      },
+      {
+        "file": "evidence/C065-2.png",
+        "page": 7,
+        "rect": [
+          38,
+          552,
+          307,
+          636
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C066",
+    "tier": 3,
+    "title": "MambaSIC: Mamba-based Stereo Image Compression with Bi-directional Multi-reference Entropy Model",
+    "issue_zh": "MambaSIC 两种熵模型的 V6、V7 编号对调",
+    "issue_en": "MambaSIC swaps V6 and V7 between two entropy models",
+    "pages": 10,
+    "file": "papers/C066.pdf",
+    "report": "reports/C066.md",
+    "sha256": "eafd5b85d082fa0498d9437d85d4932f6e1798980f65535be8768d0421500239",
+    "doi": "10.1109/cvpr54509.2026.00498",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Qin_MambaSIC_Mamba-based_Stereo_Image_Compression_with_Bi-directional_Multi-reference_Entropy_Model_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Qin_MambaSIC_Mamba-based_Stereo_Image_Compression_with_Bi-directional_Multi-reference_Entropy_Model_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/f5/f5b22de85077c44b.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.00498",
+    "author_example": "Jiawei Li",
+    "legacy": "185",
+    "evidence": [
+      {
+        "file": "evidence/C066-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          235
+        ]
+      },
+      {
+        "file": "evidence/C066-1.png",
+        "page": 8,
+        "rect": [
+          305,
+          255,
+          574,
+          459
+        ]
+      },
+      {
+        "file": "evidence/C066-2.png",
+        "page": 8,
+        "rect": [
+          38,
+          520,
+          307,
+          599
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C070",
+    "tier": 2,
+    "title": "CREval: An Automated Interpretable Evaluation for Creative Image Manipulation under Complex Instructions",
+    "issue_zh": "CREval 图中数量合计多出五项，引言的第二名也与总表不符",
+    "issue_en": "CREval’s counts differ by five and its introduction misidentifies second place",
+    "pages": 11,
+    "file": "papers/C070.pdf",
+    "report": "reports/C070.md",
+    "sha256": "2b0e55d182f2468a70fc1edc4a734f4e0b4e3415bf8999bab1ed81972709f452",
+    "doi": "10.1109/cvpr54509.2026.00846",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_CREval_An_Automated_Interpretable_Evaluation_for_Creative_Image_Manipulation_under_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_CREval_An_Automated_Interpretable_Evaluation_for_Creative_Image_Manipulation_under_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/4f/4f23302012670627.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.00846",
+    "author_example": "Fan Li",
+    "legacy": "50",
+    "evidence": [
+      {
+        "file": "evidence/C070-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          207
+        ]
+      },
+      {
+        "file": "evidence/C070-1.png",
+        "page": 2,
+        "rect": [
+          38,
+          72,
+          307,
+          184
+        ]
+      },
+      {
+        "file": "evidence/C070-2.png",
+        "page": 2,
+        "rect": [
+          305,
+          360,
+          574,
+          451
+        ]
+      },
+      {
+        "file": "evidence/C070-3.png",
+        "page": 4,
+        "rect": [
+          38,
+          68,
+          307,
+          321
+        ]
+      },
+      {
+        "file": "evidence/C070-4.png",
+        "page": 7,
+        "rect": [
+          38,
+          389,
+          574,
+          622
+        ]
+      },
+      {
+        "file": "evidence/C070-5.png",
+        "page": 6,
+        "rect": [
+          305,
+          328,
+          574,
+          378
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C071",
+    "tier": 2,
+    "title": "AnchorSplat: Feed-Forward 3D Gaussian Splatting With 3D Geometric Priors",
+    "issue_zh": "AnchorSplat 的近二十倍数量差只适用于 AnySplat",
+    "issue_en": "Only AnySplat approaches the twentyfold count comparison in AnchorSplat",
+    "pages": 10,
+    "file": "papers/C071.pdf",
+    "report": "reports/C071.md",
+    "sha256": "b8a833277647b52759db53b3f7cf2a415e403a4cb48115c6e43c8421de189877",
+    "doi": "10.1109/cvpr54509.2026.01766",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_AnchorSplat_Feed-Forward_3D_Gaussian_Splatting_With_3D_Geometric_Priors_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_AnchorSplat_Feed-Forward_3D_Gaussian_Splatting_With_3D_Geometric_Priors_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/59/59e36a34f51d22c8.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.01766",
+    "author_example": "Xiaoxue Zhang",
+    "legacy": "196",
+    "evidence": [
+      {
+        "file": "evidence/C071-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          208
+        ]
+      },
+      {
+        "file": "evidence/C071-1.png",
+        "page": 6,
+        "rect": [
+          38,
+          68,
+          574,
+          224
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C073",
+    "tier": 2,
+    "title": "Matching Every Pair to Track Every Point: PairFormer for All-Pairs Tracking and Video Trajectory Fields",
+    "issue_zh": "PairFormer 在八个数据集上有五项第一，正文称六项",
+    "issue_en": "PairFormer wins five of eight datasets where the text reports six",
+    "pages": 10,
+    "file": "papers/C073.pdf",
+    "report": "reports/C073.md",
+    "sha256": "328d958d684f11c0df360d732219f39eb2e713381a11cde69665db3038c39af1",
+    "doi": "10.1109/cvpr54509.2026.03282",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Matching_Every_Pair_to_Track_Every_Point_PairFormer_for_All-Pairs_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_Matching_Every_Pair_to_Track_Every_Point_PairFormer_for_All-Pairs_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/8a/8ac6cb30f1a6b6a9.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.03282",
+    "author_example": "Benyuan Sun",
+    "legacy": "314",
+    "evidence": [
+      {
+        "file": "evidence/C073-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          207
+        ]
+      },
+      {
+        "file": "evidence/C073-1.png",
+        "page": 6,
+        "rect": [
+          38,
+          67,
+          307,
+          245
+        ]
+      },
+      {
+        "file": "evidence/C073-2.png",
+        "page": 6,
+        "rect": [
+          305,
+          568,
+          574,
+          667
+        ]
+      }
+    ]
+  },
+  {
+    "code": "C075",
+    "tier": 3,
+    "title": "CADC: Content Adaptive Diffusion-Based Generative Image Compression",
+    "issue_zh": "CADC 的 KID 引文指向另一项超分辨率研究",
+    "issue_en": "CADC’s KID reference leads to a super-resolution study",
+    "pages": 11,
+    "file": "papers/C075.pdf",
+    "report": "reports/C075.md",
+    "sha256": "0a813c7cad0517118dde27ef7ff2dfff694c1a2394e03c1b2348efb5d377e09e",
+    "doi": "10.1109/cvpr54509.2026.03072",
+    "cvf": "https://openaccess.thecvf.com/content/CVPR2026/html/Sheng_CADC_Content_Adaptive_Diffusion-Based_Generative_Image_Compression_CVPR_2026_paper.html",
+    "cvf_pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Sheng_CADC_Content_Adaptive_Diffusion-Based_Generative_Image_Compression_CVPR_2026_paper.pdf",
+    "mirror": "https://huggingface.co/datasets/GenAI4ELab/papercli-papers-cvpr/resolve/b6e65dc8b20055e11a79b71c4a62c8e63e74bbe6/pdfs/cvpr/2026/e1/e1ceda1ff743184f.pdf",
+    "metadata": "https://api.crossref.org/works/10.1109/cvpr54509.2026.03072",
+    "author_example": "Jing Wang",
+    "legacy": "1184",
+    "evidence": [
+      {
+        "file": "evidence/C075-0.png",
+        "page": 1,
+        "rect": [
+          38,
+          95,
+          574,
+          189
+        ]
+      },
+      {
+        "file": "evidence/C075-1.png",
+        "page": 7,
+        "rect": [
+          38,
+          411,
+          307,
+          474
+        ]
+      },
+      {
+        "file": "evidence/C075-2.png",
+        "page": 11,
+        "rect": [
+          38,
+          279,
+          307,
+          343
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "DOI": "10.1109/cvpr54509.2026.03774",
+  "title": [
+    "LongVideo-R1: Smart Navigation for Low-cost Long Video Understanding"
+  ],
+  "publisher": "IEEE",
+  "container-title": [
+    "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        6
+      ]
+    ]
+  },
+  "author": [
+    {
+      "given": "Lingxi",
+      "family": "Xie",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Consumer Business Group"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Xinyue",
+      "family": "Huo",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Consumer Business Group"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Qi",
+      "family": "Tian",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Huawei Consumer Business Group"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ]
+}
