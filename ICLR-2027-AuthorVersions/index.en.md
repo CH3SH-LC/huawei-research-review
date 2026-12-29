@@ -13,6 +13,8 @@ The review covers 49 signed manuscripts totalling 1,343 pages. It covers the tex
 | Acceptance or conference publication reported | 42 | 40 | 2 | 24 | 18 |
 | Submission or review reported only | 7 | 7 | 0 | 5 | 2 |
 
+[43 groups across 29 reports, including 2 assumption-dependent checks](findings.en.md) · [CSV](findings.csv)
+
 No model retraining or large-scale evaluations were run. When a number could not be reproduced, the report states the calculation rule and alternative explanations that could change the interpretation.
 
 [Source details](venue-evidence.csv)　·　[Direct records only](direct-sources.csv)　·　[Revision check](editions.csv)
