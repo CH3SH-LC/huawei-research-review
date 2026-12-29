@@ -8,6 +8,8 @@
 
 This section covers signed manuscripts that authors link to ICLR 2027 in a paper, publication record or announcement. It separates author-reported acceptance from submission. The counts below exclude both groups.
 
+[按 PDF 查看全部核验记录 / Find reviews by PDF](catalog.md)　·　[跨年总表 / Catalogue](catalog.csv)　·　[ICLR 2027 已查稿件 / Reviewed manuscripts](ICLR-2027-AuthorVersions/reviewed.csv)
+
 ## 2026 年会议与期刊 / 2026 conferences and journals
 
 [2026 逐篇索引 / 2026 reviews](2026.md)　·　[双语清单 / Bilingual CSV](2026.csv)　·　[ICLR 首批复核范围 / Initial ICLR scope](#initial)
