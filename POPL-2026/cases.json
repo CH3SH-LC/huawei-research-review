@@ -1,0 +1,67 @@
+[
+ {
+  "id": "Recurrence",
+  "tier": 2,
+  "title": "Recurrence Sets for Proving Fair Non-termination under Axiomatic Memory Consistency Models",
+  "authors": "Thomas Haas, Roland Meyer, Hernán Ponce de León, Andrés Lomelí Garduño",
+  "issue": "Proc. ACM Program. Lang. 10(POPL), 45 (January 2026)",
+  "url": "https://doi.org/10.1145/3776687",
+  "source": "https://hernanponcedeleon.github.io/pdfs/popl2026.pdf",
+  "sha256": "661c647bb02131646dd0f1172b3adbf6afd8bcfcd389a36c8d3f40bfddd823b7",
+  "pages": 35,
+  "clips": [
+   [
+    1,
+    87,
+    181
+   ],
+   [
+    4,
+    364,
+    563
+   ],
+   [
+    5,
+    275,
+    466
+   ],
+   [
+    15,
+    446,
+    583
+   ],
+   [
+    18,
+    100,
+    308
+   ],
+   [
+    18,
+    482,
+    663
+   ],
+   [
+    19,
+    110,
+    211
+   ],
+   [
+    20,
+    327,
+    474
+   ],
+   [
+    21,
+    78,
+    457
+   ],
+   [
+    32,
+    81,
+    270
+   ]
+  ],
+  "zh": "引理 6.7 的合并图检查可能遗漏两个旧事件之间新出现的违规",
+  "en": "The merged graph in Lemma 6.7 can miss a new violation between two old events"
+ }
+]
