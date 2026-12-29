@@ -15,6 +15,12 @@
 
 未进行模型重训和大规模评测。无法复算时，报告注明计算口径以及可能改变判断的其他解释。
 
+[逐条来源](venue-evidence.csv)　·　[仅看有直接记录的稿件](direct-sources.csv)　·　[版本核对](editions.csv)
+
+按来源筛选，有 47 份可查到直接记录，其中 40 份标为录用或会议论文，7 份只标投稿或在审，合计 28 份有确证问题。另有 2 份仅见作者公告摘要，其中 1 份有确证问题。选择直接记录只改变会议归类的取证范围，不改变论文问题本身。
+
+2026-12-29 核对 arXiv 题录，49 份的当时最新版本号与存档一致。题录核对只比较版本号，不能确认会议定稿。
+
 作者对投稿或录用的说明与正式会议决定分开。这里的篇数不代表录用数，也不能用来计算整个会议或机构的问题率。
 
 每篇按影响最大的确证问题计一次。核查未判断作者动机，也不能据此认定学术不端。
@@ -66,7 +72,7 @@ III · 标注、引文或排印问题
 | II | [BrowseComp-$V^3$: A Visual, Vertical, and Verifiable Benchmark for Multimodal Browsing Agents](../arXiv-2026/reports/R260212876.md)<br>2602.12876v2 | 表 2 的四个平均成功率无法按图 2 的题数复算 | [作者说明](https://jiepengzhou.github.io/)<br>Jiepeng Zhou 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R260212876.pdf) · [核验](../arXiv-2026/checks/R260212876.py) |
 | II | [OmniaBench: Benchmarking General AI Agents Across Diverse Scenarios](../arXiv-2026/reports/R260714989.md)<br>2607.14989v1 | 两张数据集统计表中的工具数和实体数无法按任务数复得 | [作者说明](https://gao-hongcheng.github.io/)<br>Hongcheng Gao 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R260714989.pdf) · [核验](../arXiv-2026/checks/R260714989.py) |
 | II | [RoboHarness: Memory-Driven Orchestration of Heterogeneous Robot Policies for Long-Horizon Planning](../arXiv-2026/reports/R260718060.md)<br>2607.18060v3 | 表 1 中两条基线的总分不符合表注的统一加权规则 | [作者说明](https://github.com/markli1hoshipu/markli1hoshipu/blob/2c9108d71ca40f640c05bc9048552998c381fdd5/README.md)<br>Zhiyuan Li 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R260718060.pdf) · [核验](../arXiv-2026/checks/R260718060.py) |
-| II | [AdaFlash: Adaptive Speculative Decoding via On-Policy Distilled Diffusion Drafters](../arXiv-2026/reports/R260719223.md)<br>2607.19223v3 | 按数据集逐项看，表 1 和表 8 各有一项未取得正文所述的加速优势 | [作者说明](https://www.lamda.nju.edu.cn/qianyy/)<br>Yu-Yang Qian 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R260719223.pdf) · [核验](../arXiv-2026/checks/R260719223.py) |
+| II | [AdaFlash: Adaptive Speculative Decoding via On-Policy Distilled Diffusion Drafters](../arXiv-2026/reports/R260719223.md)<br>2607.19223v3 | 表 1 的 GSM8K 列把 1.59 倍加粗为最佳，另一个方法为 1.60 倍 | [作者说明](https://www.lamda.nju.edu.cn/qianyy/)<br>Yu-Yang Qian 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R260719223.pdf) · [核验](../arXiv-2026/checks/R260719223.py) |
 | II | [EviSplat: Preserving Multi-View Evidence in 3D Gaussian Splatting for Open-Vocabulary Segmentation](../arXiv-2026/reports/R260934853.md)<br>2609.34853v1 | 图 C.3 的存储量与排除共享存储的计量规则不相容 | [作者说明](https://seung-hun-lee.github.io/)<br>Seunghun Lee 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R260934853.pdf) · [核验](../arXiv-2026/checks/R260934853.py) |
 | II | [Action-Space Shaping for LLM Agents: Measuring and Mitigating Tool-Schema Bias](../arXiv-2026/reports/R260934971.md)<br>2609.34971v2 | 正文称单工具表示变体与原始得分相差不超过 0.10，表 8 中有两处相差 0.23 | [作者说明](https://cartus.github.io/publications/)<br>Zhijiang Guo 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R260934971.pdf) · [核验](../arXiv-2026/checks/R260934971.py) |
 | II | [ReCAP: Retrieval-Guided Capability Reuse for Multimodal Continual Instruction Tuning](../arXiv-2026/reports/R260937889.md)<br>2609.37889v1 | 表 8 默认行的六项成绩不能得到所列均值 70.67 | [作者说明](https://www.lamda.nju.edu.cn/zhoudw/publication.html)<br>Da-Wei Zhou 的论文目录，同条目列出预印本链接 · [PDF](../arXiv-2026/papers/R260937889.pdf) · [核验](../arXiv-2026/checks/R260937889.py) |
