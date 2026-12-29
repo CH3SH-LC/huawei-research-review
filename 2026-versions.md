@@ -2,9 +2,9 @@
 
 [首页 / Home](README.md)　·　[CSV](2026-versions.csv)
 
-另有 30 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。
+另有 31 份核查按实际取得的版本列出，未并入上述会议和期刊统计。作者稿中的问题可能已在后续版本中修正。早期在线文章按卷期年份另列。
 
-The 30 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately.
+The 31 reviews below apply to the versions supplied. They are excluded from the conference and journal totals above. Later editions may contain corrections. An article first posted online in 2026 and assigned to a later volume is listed separately.
 
 出版记录用于对照题名与出版信息。报告只涉及所附文件，未确认作者稿与出版稿逐字相同。 / Publication records identify the corresponding works. Each finding applies only to the attached file. Author manuscripts have not been established as identical to the published versions.
 
@@ -74,3 +74,11 @@ The 30 reviews below apply to the versions supplied. They are excluded from the 
 | II | [GUIGroup: Enabling Functional Layout Grouping With Multimodal Large Language Models](Journal-Manuscripts-2026/reports/GUIGroup.zh.md)<br>[中文](Journal-Manuscripts-2026/reports/GUIGroup.zh.md) · [English](Journal-Manuscripts-2026/reports/GUIGroup.en.md) | 四种消融版本中三种低于最强基线，完整模型的 F1 仍然最高<br>Three ablations fall below the strongest baseline while the full model still leads | 期刊作者稿 / Journal manuscript | [PDF](Journal-Manuscripts-2026/papers/GUIGroup.pdf) · [核验 / Code](Journal-Manuscripts-2026/checks/GUIGroup.py) · [题录 / Record](https://doi.org/10.1109/tse.2026.3688725) |
 | III | [Hierarchical Federated Learning in Device-to-Device Networks With Learning-Topology Co-Optimization](Journal-Manuscripts-2026/reports/HFL.zh.md)<br>[中文](Journal-Manuscripts-2026/reports/HFL.zh.md) · [English](Journal-Manuscripts-2026/reports/HFL.en.md) | 附录式（31）、（32）的左边少了梯度符号<br>The gradient symbol drops out of Equations (31) and (32) | 期刊作者稿 / Journal manuscript | [PDF](Journal-Manuscripts-2026/papers/HFL.pdf) · [核验 / Code](Journal-Manuscripts-2026/checks/HFL.py) · [题录 / Record](https://doi.org/10.1109/tmc.2026.3673393) |
 | II | [Stabilizing Asynchronous Decentralized Federated Learning via Representation Decoupling](Journal-Manuscripts-2026/reports/AsyncDFL.zh.md)<br>[中文](Journal-Manuscripts-2026/reports/AsyncDFL.zh.md) · [English](Journal-Manuscripts-2026/reports/AsyncDFL.en.md) | 静态链路的七步预测窗口内没有完整模型的传输结束时刻<br>No full model can finish inside the stated seven-step static prediction window | 期刊作者稿 / Journal manuscript | [PDF](Journal-Manuscripts-2026/papers/AsyncDFL.pdf) · [核验 / Code](Journal-Manuscripts-2026/checks/AsyncDFL.py) · [题录 / Record](https://doi.org/10.1109/jiot.2026.3759080) |
+
+## 2026 年在线优先 / Online first in 2026
+
+[中文](Online-First-2026/README.md) · [English](Online-First-2026/index.en.md)
+
+| 层级 / Tier | 文稿 / Paper | 问题 / Finding | 版本 / Version | 材料 / Files |
+|---|---|---|---|---|
+| II | [Antifragile perimeter control: Thriving on disruptions through reinforcement learning](Online-First-2026/reports/AntifragileRL.zh.md)<br>[中文](Online-First-2026/reports/AntifragileRL.zh.md) · [English](Online-First-2026/reports/AntifragileRL.en.md) | 供给扰动下的最终偏度在图 10 中为 0.54，结论却写成 0.46<br>Final skewness under supply disruption is 0.54 in Figure 10 and 0.46 in the conclusion | 2026 年在线，2027 年卷期 / Online 2026, issue 2027 | [PDF](Online-First-2026/papers/AntifragileRL.pdf) · [核验 / Code](Online-First-2026/checks/AntifragileRL.py) · [题录 / Record](https://doi.org/10.1016/j.ress.2026.113194) |
