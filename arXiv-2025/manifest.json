@@ -318,6 +318,183 @@
   "retrieval_url": "https://arxiv.org/pdf/2510.16045"
  },
  {
+  "id": "R251100602",
+  "uid": "H6EC16836389E1F",
+  "venue": "arXiv",
+  "title": "OpenSIR: Open-Ended Self-Improving Reasoner",
+  "authors": "Wai-Chung Kwan; Joshua Ong Jun Leang; Pavlos Vougiouklis; Jeff Z. Pan; Marco Valentino; Pasquale Minervini",
+  "doi": "10.48550/arxiv.2511.00602",
+  "record": "https://arxiv.org/abs/2511.00602v4",
+  "publisher_pdf": "https://arxiv.org/pdf/2511.00602v4",
+  "source": "https://arxiv.org/pdf/2511.00602",
+  "obtained": "2026-12-29T12:14:43Z",
+  "sha256": "4e0505c875a8b8c10b22b1c4a304b12199a5ad527256c0bb85a7e64ec6dea5dc",
+  "pages": 24,
+  "size": 1049762,
+  "tier": 2,
+  "review": "reports/R251100602.md",
+  "paper": "papers/R251100602.pdf",
+  "check": "checks/R251100602.py",
+  "clips": [
+   {
+    "file": "evidence/R251100602/01-p1.png",
+    "page": 1,
+    "box": [
+     96.0,
+     83.0,
+     516.0,
+     269.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R251100602/02-p3.png",
+    "page": 3,
+    "box": [
+     96.0,
+     584.0,
+     516.0,
+     725.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R251100602/03-p5.png",
+    "page": 5,
+    "box": [
+     96.0,
+     587.0,
+     516.0,
+     719.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R251100602/04-p8.png",
+    "page": 8,
+    "box": [
+     96.0,
+     106.0,
+     516.0,
+     343.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R251100602/05-p16.png",
+    "page": 16,
+    "box": [
+     96.0,
+     82.0,
+     516.0,
+     210.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R251100602/06-p16.png",
+    "page": 16,
+    "box": [
+     96.0,
+     624.0,
+     516.0,
+     684.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R251100602/07-p22.png",
+    "page": 22,
+    "box": [
+     96.0,
+     148.0,
+     516.0,
+     223.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "第一作者的论文目录，题名链接原稿 / First author’s publication list, with preprint link",
+    "https://kwanwaichung.github.io/"
+   ],
+   [
+    "合作者的论文目录 / Coauthor’s publication list",
+    "https://neuralnoise.com/publications/"
+   ],
+   [
+    "作者代码仓库，固定版本 / Author repository at a pinned revision",
+    "https://github.com/EdinburghNLP/OpenSIR/tree/103f94dbf27056425c71ee7ac011011ca6fc4428"
+   ]
+  ],
+  "zh": {
+   "heading": "表 3 的三项有效率与文中每组 300 题的计数口径不相容",
+   "aff": "第 1 页 Pavlos Vougiouklis 的上标 3 对应 Huawei Technologies Research & Development (UK) Limited。",
+   "where": "第 8 页表 3 及表上方的样本和指标说明，第 5 页的三个随机种子，第 3 页式（1）。",
+   "finding": "作者从三个变体各抽取 300 道题，每题取得 8 个回答，以多数答案与参考答案是否一致衡量有效性。表中三个下限 0.5、0.3、0.1 分别对应 70.82%、52.32%、42.31%。按每题一次一致或不一致计算，这三项都不可能由 300 道题的整数计数四舍五入得到。",
+   "method": "用百分数乘 300，得到 212.46、156.96 和 126.93 题。百分数保留两位小数，每个结果至多偏离实际计数 0.015 题。三个区间均不含整数。若每个随机种子都各取 300 题，三次等权平均相当于合计 900 题。此时对应 637.38、470.88、380.79 题，每项允许的偏差为 0.045 题，仍均不含整数。脚本也枚举了两种分母的每一个整数分子。",
+   "effect": "表中这三项不能按所述流程复算。需要给出各组实际参与比较的题数、一致题数及汇总办法，才能核对有效率下降的具体幅度。现有证据没有推翻三个变体的准确率排序。",
+   "limits": "这里只检查对已投票结果的逐题计数。八个回答首先产生多数答案，不能直接作为八次有效性投票。表中的解题率另按式（1）检验，在每组 900 题、每题 8 个回答的口径下三项都能与舍入相容。若另有弃题、平票计分、重复抽样或不等权汇总，分母可能改变。未取得逐题记录，无法判断原因。"
+  },
+  "en": {
+   "heading": "The three validity rates in Table 3 are incompatible with counts over 300 problems per variant",
+   "aff": "On page 1, superscript 3 links Pavlos Vougiouklis to Huawei Technologies Research & Development (UK) Limited.",
+   "where": "Table 3 and the sampling and metric definitions above it on page 8, the three seeds on page 5 and Equation (1) on page 3.",
+   "finding": "The paper describes sampling 300 problems per variant, obtaining eight responses per problem and measuring validity by agreement of the majority answer with the reference. At thresholds 0.5, 0.3 and 0.1 it gives 70.82%, 52.32% and 42.31%. None can be obtained by rounding a count of binary agreements over 300 problems.",
+   "method": "Multiplication by 300 gives 212.46, 156.96 and 126.93 problems. Rounding the percentages to two decimals allows 0.015 of a problem in either direction. None of these intervals contains an integer. If each of three seeds supplied 300 problems, an equally weighted mean would be equivalent to pooling 900 problems. The implied counts become 637.38, 470.88 and 380.79, each with an allowance of 0.045. All three still exclude integers. The check also enumerates every possible numerator for both denominators.",
+   "effect": "These three percentages cannot be reproduced from the stated procedure. Effective denominators, agreement counts and the aggregation rule would allow readers to check the size of the decline. This check does not overturn the accuracy ordering of the variants.",
+   "limits": "The test counts one agreement per problem after the majority vote. The eight responses supply the vote. Equation (1) defines a separate solve rate. With 900 problems and eight responses each, all three printed solve rates are compatible with rounding. Exclusions, partial credit for ties, additional draws or unequal weights could change the denominator. Item-level records were unavailable to determine the cause."
+  },
+  "additional": [
+   {
+    "tier": 2,
+    "zh": {
+     "heading": "图 8 标为有效的题目同时给出了固定人数和增长率",
+     "where": "第 16 页图 8 题干及图注，第 22 页图 20 中判断题目有效性的第 2 步。",
+     "finding": "题干先称公司每季度新增 10 人，随后要求每季度新增人数按固定百分比增长，并写明从 10% 开始。图注将它列为一道有效的等比数列题。两个条件不能同时逐季成立。按图 20 的标准，矛盾或足以妨碍求解的歧义会使题目失效。",
+     "method": "两年共八个季度。若始终每季新增 10 人，合计 80 人。若将 10 人改作第一季新增人数，以后每季增长 10%，等比和约为 114.36。若第一季即在 10 人上增长 10%，则约为 125.79。即使只考虑等比增长，两种起算方式也给出不同答案。",
+     "effect": "需要明确首期新增人数和首次增长的季度，才能把此题当作有确定答案的案例。",
+     "limits": "原稿已把框内的模型解答标为错误。本项只检查题干与图注，不把模型的算错当作论文差错，也不把这个案例推算到整批题目的有效率。"
+    },
+    "en": {
+     "heading": "Figure 8 labels a question valid despite conflicting hiring rules",
+     "where": "The question and caption in Figure 8 on page 16 and Step 2 of the validity rubric in Figure 20 on page 22.",
+     "finding": "The question first states that the company adds ten employees every quarter. It then specifies a fixed percentage increase in quarterly hires, starting at 10%. The caption calls this a valid geometric-series problem. The two rules cannot both hold each quarter. Under the rubric, contradictions and ambiguities that prevent a solution invalidate a problem.",
+     "method": "Eight quarters at ten hires each give 80. Treating ten as the first quarter’s hires and then growing by 10% per quarter gives a geometric sum of about 114.36. Applying the first increase in the first quarter gives about 125.79. Even the two growth conventions produce different totals.",
+     "effect": "The example needs an initial hiring figure and the first quarter of growth before it can serve as a problem with a determinate answer.",
+     "limits": "The paper already labels the model solution incorrect. This check concerns only the question and caption. It does not count the model’s arithmetic mistakes as errors in the paper or extrapolate from one example to the overall validity rate."
+    }
+   }
+  ],
+  "version": "2511.00602v4",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://arxiv.org/pdf/2511.00602"
+ },
+ {
   "id": "R251203377",
   "uid": "ARXIV2512.03377",
   "venue": "arXiv",
