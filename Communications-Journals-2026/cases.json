@@ -1,0 +1,145 @@
+[
+ {
+  "id": "TBM",
+  "tier": 2,
+  "title": "Tensor-Based Modulation-Enabled Signaling for Massive Unsourced Random Access in Cell-Free Networks",
+  "authors": "Ala Baccar, Sofiane Kharbech, Alexis Decurninge, Joumana Farah, Eric Pierre Simon",
+  "issue": "IEEE Access 14 (2026)",
+  "url": "https://doi.org/10.1109/access.2026.3731346",
+  "source": "https://hal.science/hal-05746871/document",
+  "sha256": "16dfad020d6c412b23187c50ca3d9031263960ec8116cdde22c259d51b01744f",
+  "pages": 15,
+  "clips": [
+   [
+    2,
+    27,
+    88,
+    550,
+    288
+   ],
+   [
+    8,
+    29,
+    196,
+    283,
+    394
+   ],
+   [
+    8,
+    30,
+    525,
+    284,
+    602
+   ],
+   [
+    9,
+    29,
+    58,
+    284,
+    509
+   ],
+   [
+    9,
+    28,
+    516,
+    284,
+    681
+   ],
+   [
+    9,
+    292,
+    489,
+    541,
+    739
+   ],
+   [
+    10,
+    32,
+    53,
+    541,
+    211
+   ]
+  ],
+  "zh": "算法 2 在同一轮反复覆盖已收到的消息",
+  "en": "Algorithm 2 overwrites messages already decoded in the same iteration"
+ },
+ {
+  "id": "PQoS",
+  "tier": 2,
+  "title": "6G-Enabled Cooperative Connected and Automated Mobility: Are We There Yet?",
+  "authors": "Mate Boban, Alessandro Bazzi, Claudia Campolo, Alexey Vinel, Mario Castaneda, Luca de Nardis, Eirini Liotou, Jérôme Härri, Nikolaos Koursioumpas, Lina Magoula, Barbara Masini, Antonella Molinaro, Lei Wan, Tommaso Zugno",
+  "issue": "IEEE OJ-ITS 7 (2026)",
+  "url": "https://doi.org/10.1109/ojits.2026.3749067",
+  "source": "https://publikationen.bibliothek.kit.edu/1000199263/196727130",
+  "sha256": "0cd1f09d84ca91b9c520fd2b5773ac34e9139f654bcc82e49d9fa983a8b68f89",
+  "pages": 29,
+  "clips": [
+   [
+    1,
+    32,
+    56,
+    574,
+    264
+   ],
+   [
+    17,
+    288,
+    53,
+    552,
+    266
+   ],
+   [
+    17,
+    286,
+    634,
+    565,
+    749
+   ],
+   [
+    18,
+    36,
+    46,
+    289,
+    147
+   ]
+  ],
+  "zh": "图 6 把噪声加在测试输入，文字写成训练输入",
+  "en": "Figure 6 labels test-time noise while the discussion describes noise during training"
+ },
+ {
+  "id": "ZDW",
+  "tier": 3,
+  "title": "FWM Nonlinearity Reduction Techniques for 2 and 10 km 3.2 Tb/s (16 × 200 Gb/s) O-Band IM/DD Systems",
+  "authors": "Silas Oettinghaus, Tom Wettlin, Stefano Calabró, Nebojša Stojanovic, Stephan Pachnicke",
+  "issue": "IEEE Photonics Technology Letters 38(21), November 2026",
+  "url": "https://doi.org/10.1109/lpt.2026.3666271",
+  "source": "https://ieeexplore.ieee.org/ielx8/68/11558580/11400538.pdf?arnumber=11400538",
+  "sha256": "9e108d08f3e403652f66cc3bddd8bf66376a2dd2d98abdaea759bf9b1ea1b866",
+  "pages": 4,
+  "clips": [
+   [
+    1,
+    44,
+    607,
+    304,
+    725
+   ],
+   [
+    2,
+    42,
+    627,
+    305,
+    731
+   ],
+   [
+    3,
+    33,
+    44,
+    576,
+    194
+   ]
+  ],
+  "zh": "图 2 同一段光纤的零色散波长分别标为 1243 和 1343 nm",
+  "en": "Figure 2 labels the same zero-dispersion wavelength as both 1243 and 1343 nm"
+ }
+]
