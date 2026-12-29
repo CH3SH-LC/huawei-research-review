@@ -1,0 +1,330 @@
+ICML 2026 · Offline calculation output · package digest count omitted
+
+223 Tier 1 Two paths with different curvatures refute the necessity claim in FlatLand
+PDF and page text checked: [4, 23, 24]
+lower-bound multiplier 1/6 distortion 0
+
+379 Tier 1 The sparse-attention proof needs restrictions on block selection and size
+PDF and page text checked: [4, 5, 8, 16]
+16 0.4768336387500008 0.5
+256 0.24909193434022128 0.25
+1024 0.19981162544773737 0.2
+
+489 Tier 1 A non-equiangular matrix attains equality in LoRA Theorem 3.3
+PDF and page text checked: [2, 5]
+[[Fraction(1, 2), Fraction(1, 2), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)], [Fraction(1, 2), Fraction(1, 2), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(0, 1), Fraction(1, 2), Fraction(1, 2), Fraction(0, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(0, 1), Fraction(1, 2), Fraction(1, 2), Fraction(0, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(1, 2), Fraction(1, 2)], [Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(1, 2), Fraction(1, 2)]]
+
+995 Tier 1 Both expected returns can rise while the ParetoPO batch objective falls
+PDF and page text checked: [4, 5, 14, 15]
+-3/320 5/128
+3/16 3/32 31/640 1/32
+binomial batch and individual -3/320 5/128
+
+35 Tier 2 VELR Table 2 marks a 1.87-point image-quality drop as a 0.53-point gain
+PDF and page text checked: [7]
+-187/100 73/100
+CogVideoX change, printed: -0.08 -.06
+CogVideoX change, printed: 7.58 12.28
+CogVideoX change, printed: 1.61 .46
+[590.6, 593.24, 585.08, 593.69, 593.87, 601.08] 55.752
+
+142 Tier 2 D-ARL contradicts itself on importance sampling in ARLHF
+PDF and page text checked: [5, 17]
+Manual comparison. No arithmetic assertion.
+
+143 Tier 2 Eight entries in CUSUM’s timing table match another model
+PDF and page text checked: [7, 8]
+16.865079365079364
+
+144 Tier 2 E²-LoRA trails MOS on both CUB-200 accuracy measures
+PDF and page text checked: [6, 7]
+7/50 19/100
+
+147 Tier 2 POET-X understates memory savings at sequence length 16,384
+PDF and page text checked: [4]
+31.43
+24.44
+16.92
+10.48
+
+151 Tier 2 MIPLIB-NL’s published maxima cannot support a size above ten million
+PDF and page text checked: [14, 23]
+1333760
+
+152 Tier 2 RePack trails PixelDiT in FID at 64 epochs and ties it at 80
+PDF and page text checked: [5, 6, 21]
+1/25
+
+156 Tier 2 SINQ Table 7 mixes average and total token changes
+PDF and page text checked: [11]
+668 263 931 465.5 930
+-254 353 99 49.5 99
+-491 6 -485 -242.5 -242
+
+157 Tier 2 All five averages in CCD Table 5 duplicate the MBPP column
+PDF and page text checked: [9]
+[58.1425, 59.0925, 59.76, 59.865, 59.3075] 0.9761904761904762
+
+158 Tier 2 HeadNorm’s eight-process example fails its training script’s divisibility check
+PDF and page text checked: [8, 14]
+5 78643200000
+
+161 Tier 2 TuneAhead’s bucket accuracies contradict the grouping rule and 370 runs cannot yield Table 1
+PDF and page text checked: [1, 6, 8, 9, 18]
+[268] [80, 51, 207, 104] 442
+(314.6898275862069, 339.0016666666666) (173.44982758620688, 187.04166666666663)
+
+163 Tier 2 Extra-CoT’s 249 human votes imply 99.6% preference
+PDF and page text checked: [15]
+249 1
+
+164 Tier 2 Two DiNa-LRM backbone sizes differ from the developers’ specifications
+PDF and page text checked: [18, 19]
+7/2 12/5
+
+165 Tier 2 HetDP selects 10 + 6 layers from Table 10 but 8 + 8 from its code example
+PDF and page text checked: [18, 19, 20]
+22 2 0.4453986710707993 0.607933721058214 10 6 [ 15.74651764  28.41549324  98.33460085  -2.39859507 -13.04033852
+ -45.42173159]
+16 2 0.40662593096820654 0.4870290400800942 8 8 [ 31.68437409  39.29815824  50.6534609  -11.70458622  -8.33899239
+ -19.79548949]
+
+166 Tier 2 The introduction overstates two Bridge gains by 0.6 and 0.5 percentage points
+PDF and page text checked: [2, 6, 7]
+14.100000000000001 35.16209476309228
+5.900000000000006 12.215320910973098
+
+170 Tier 2 HPO Lemma 3.1 needs additional conditions for its variance identity
+PDF and page text checked: [3, 13, 14]
+1/4 0
+2/27 4/27
+
+171 Tier 2 Only four tasks overlap in R2VPO’s two ten-task figures
+PDF and page text checked: [20]
+['cartpoleswingup', 'cheetahrun', 'fingerspin', 'walkerrun'] ['hopperhop', 'humanoidrun', 'humanoidwalk', 'reachereasy', 'reacherhard', 'walkerwalk'] ['acrobotswingup', 'ballincup', 'cartpolebalance', 'cartpolebalancesparse', 'cartpoleswingupsparse', 'swimmerswimmer6']
+
+172 Tier 2 Opt-Verifier’s printed warehouse constraints make the example infeasible
+PDF and page text checked: [35, 36, 38]
+120 67
+
+189 Tier 2 WarmServe Eq. (2) weights the oldest error 512 times as heavily as the newest
+PDF and page text checked: [5]
+1/1023 512/1023 512
+scheduler, newest over oldest 512
+
+190 Tier 2 DC-Leap’s 128-window ablation gives two speed and accuracy pairs
+PDF and page text checked: [7, 8, 20, 21]
+4.526194144838214 0.28890600924498244 0.22999999999998977
+
+197 Tier 2 Six averages in EchoRL Table 1 rule out a common set of task weights
+PDF and page text checked: [7]
+[-265.6, -263.3, -268.0, -269.4, -268.9, -265.2, -276.7]
+unweighted 51.6 printed 51.9 gap -0.3
+unweighted 49.75 printed 49.9 gap -0.15
+
+209 Tier 2 Two defaults are given for the CKA regularization weight
+PDF and page text checked: [15, 17]
+1/20 3/2
+
+222 Tier 2 The stated rank-16 configuration does not reproduce Select to Think’s trainable counts
+PDF and page text checked: [5, 17, 19]
+494032768 8798208 9038849
+1543714304 18464768 18883073
+
+224 Tier 2 TimeRCD’s end-to-end timing tables differ by 29.58 ms at 10,000 steps
+PDF and page text checked: [34, 35]
+12.577981651376145 95.13761467889908
+5.336706889840404 40.36590112884391
+
+225 Tier 2 ReMoE Table 6 shows a 1.22-point HumanEval gain for CE-only
+PDF and page text checked: [8]
+61/50 61/50
+
+256 Tier 2 Table 5 overstates Hista’s 0.5B average gain by 0.2 points
+PDF and page text checked: [7]
+8/5 17/10 7/4
+
+258 Tier 2 CSD’s 173 steps imply a step ratio of about 3.33×
+PDF and page text checked: [7]
+3.3294797687861273 3.3530701754385968
+
+260 Tier 2 DramaSR-LRM gives two baseline accuracies for Lost
+PDF and page text checked: [2, 8, 9, 20]
+129/25 128/25
+
+262 Tier 2 MidSteer’s two judges reverse the baseline order for Dog → Cat
+PDF and page text checked: [29, 30, 46]
+1/5 -8/5
+
+274 Tier 2 All three short-sequence comparisons reverse under AGoQ’s stated throughput unit
+PDF and page text checked: [9]
+1.3319961653372547 1.162558985862008 24.92470879247576 13.982859178665642
+1.1660047376644322 1.0739504057255178 14.237055159565493 6.885830605516641
+1.055787068674298 1.0119111780436167 5.283931801167752 1.1770971901550964
+
+301 Tier 2 The gain without E-SCOT’s span constraint is 0.83 points
+PDF and page text checked: [8]
+123/100 83/100
+
+311 Tier 2 Two PhyScene3D means err in opposite directions
+PDF and page text checked: [6, 7, 17]
+unweighted 8.806 printed 8.87 gap -0.064
+unweighted 7.734 printed 7.56 gap 0.174
+
+312 Tier 2 The BitNet 3B OBQA entry differs from its source by 34.9 points
+PDF and page text checked: [7]
+276/5 703/14
+
+320 Tier 2 RSIR reports the Yelp Recall@20 gain as a Recall@10 gain
+PDF and page text checked: [6, 7, 15]
+6.476683937823835 10.187667560321723 7.14285714285714
+
+323 Tier 2 CDKA gains 7.38 points over KronA on HumanEval
+PDF and page text checked: [8]
+771/100 369/50
+
+324 Tier 2 LearniBridge’s 0.8308 ImageReward corresponds to a 6.17× speedup
+PDF and page text checked: [5, 6]
+6.16704288939052 6.2002000333388905
+
+334 Tier 2 The three Self-CriTeach training counts fall two examples short
+PDF and page text checked: [5, 19]
+5805
+
+366 Tier 2 No common weighting of the six metric ranks reproduces ViewMask’s table
+PDF and page text checked: [7]
+[Fraction(16, 3), Fraction(19, 6), Fraction(7, 2), Fraction(4, 1), Fraction(17, 3), Fraction(11, 2), Fraction(15, 2), Fraction(4, 3)] [42, 39, 40, 39, 39, 40]
+
+372 Tier 2 A pair of UniRTL area metrics cannot come from one prediction set under the stated formulas
+PDF and page text checked: [6, 15]
+97242729/100000000 0.97242729 0.51377271 0.7167984374982971
+
+378 Tier 2 OmniFit gives two defaults and two accuracy pairs on one page
+PDF and page text checked: [21]
+3/2 3/10
+
+411 Tier 2 ForceForget’s Van Gogh score falls below the formula’s rounding range
+PDF and page text checked: [7, 8]
+17/50 33/100 13/40
+
+414 Tier 2 Three SAC-Opt gains disagree with the baselines displayed in Table 5
+PDF and page text checked: [7, 15]
+41/10 4.437229437229437 21/10
+55/2 52.783109404990405 219/10
+67/10 12.835249042145595 9/5
+
+417 Tier 2 StructRTL assigns 8.17% to two node counts that differ by 43,032
+PDF and page text checked: [21, 22]
+43032 1.227180099040218 6.657539513873951
+
+441 Tier 2 The exponent printed for D₃ gives a nonintegrable density
+PDF and page text checked: [4, 19]
+1/100 18 333/500
+1/10000 198 333333/500000
+1/1000000 1998 333333333/500000000
+
+453 Tier 2 The comparator named in MA-RAG Table 14’s discussion is not the top baseline on either task
+PDF and page text checked: [22]
+13/5 23/10 23/10
+9/5 8/5 9/5
+
+477 Tier 2 DyCon’s appendix OLS row matches the main Ridge row in all six entries
+PDF and page text checked: [5, 8, 41]
+17/5
+
+478 Tier 2 VCG-Bench’s zero-score rule cannot reproduce two CodeXQA entries
+PDF and page text checked: [6, 8, 37]
+2081/20000 1/20000
+7027/20000 1/20000
+
+479 Tier 2 Multi-Task GRPO gives training-set sizes differing by a factor of ten
+PDF and page text checked: [6, 27]
+90000 9000
+
+480 Tier 2 Two Table 8 averages disagree with the eleven datasets
+PDF and page text checked: [38]
+unweighted 65.82272727272728 printed 64.22 gap 1.6027272727272728
+unweighted 90.84727272727272 printed 90.90 gap -0.05272727272727273
+statistical test column 64.22181818181818
+
+481 Tier 2 Two Yi-6B retain accuracies differ by 37.4 points under the same labels
+PDF and page text checked: [6, 16]
+158/5 187/5
+623/10 249/10
+
+482 Tier 2 NuTime ranks second on UEA-27 in Mantis Table 1
+PDF and page text checked: [7]
+[9, 8, 7, 6, 3, 5, 0, 4, 2, 1] 221/100
+
+483 Tier 2 Web research improves six of seven scores in Opt-Miner’s ablation
+PDF and page text checked: [8]
+[6.5, 7.3, 5.7, 8.0, -0.3, 4.8, 1.5]
+
+488 Tier 2 Two Tent accuracies on CIFAR100C differ by 0.09 percentage points
+PDF and page text checked: [7, 19]
+78671/100 52.44733333333333
+
+490 Tier 2 ALER Eq. (55) equates optimal subspace projection with coordinate selection
+PDF and page text checked: [32, 33]
+5/4 1
+
+1063 Tier 2 Equation (11) drops the conditional probabilities
+PDF and page text checked: [6]
+7 8
+
+1065 Tier 2 Figure 10 reverses the accuracy comparison between the recursion model and Transformer
+PDF and page text checked: [20, 21]
+Manual comparison. No arithmetic assertion.
+
+u53 Tier 2 Table 3 cannot come from one preference vote per person per clip
+PDF and page text checked: [8]
+[66, 198, 736] 91 [6, 18, 67]
+[66, 22, 912] 91 [6, 2, 83]
+
+330 Tier 3 Two different component counts are given for SAKE Figure 4
+PDF and page text checked: [16, 19]
+Manual comparison. No arithmetic assertion.
+
+368 Tier 3 Caracal Table 3 labels the cited 340M protocol as 345M
+PDF and page text checked: [7]
+Manual comparison. No arithmetic assertion.
+
+369 Tier 3 StableDRL’s opening Sudoku chart labels the comparator 0.1 point above Table 1
+PDF and page text checked: [1, 7]
+3/2 7/5
+
+380 Tier 3 The bibliography assigns the MHaluBench paper to ICLR
+PDF and page text checked: [2, 10]
+Manual comparison. No arithmetic assertion.
+
+1181 Tier 3 TaRO’s two failure examples appear in Figure 7 rather than Figure 6(b)
+PDF and page text checked: [14, 15, 16]
+Manual comparison. No arithmetic assertion.
+
+u12 Tier 3 The angle range omits its maximum, and two AI2D resolution bins overlap
+PDF and page text checked: [5, 15, 17]
+Maximum in turns: 1 Interior overlap: (255, 355)
+
+u65 Tier 3 Table 1 gives two values for one width
+Bibliographic exception. Read the caption locator in the report.
+Manual comparison. No arithmetic assertion.
+
+u109 Tier 3 Figure 5 swaps entropy and response length in its caption
+PDF and page text checked: [8]
+Manual comparison. No arithmetic assertion.
+
+u111 Tier 3 Two RULER budget reductions appear for the same accuracy target
+PDF and page text checked: [2, 8]
+RULER 99% bars (x, height), reduction %: [(122.94396209716797, 45.909820556640625), (129.8095245361328, 37.50506591796875)] 18.30709538126515
+
+370 Discussion Counterexamples to two global optimality hypotheses for FSQ
+PDF and page text checked: [3, 5, 6, 16]
+1 9677/7500
+loss upper, gain lower, net lower in B 101/400 318157211327528133/1024000000000000000 59597211327528133/1024000000000000000
+
+371 Discussion The optimal values in Claim 4.1 can stay apart even for standard Gaussian data
+PDF and page text checked: [5, 6, 7, 21]
+0.015835029465213236
+
+Findings: 70 Discussions: 2 Calculation blocks across both: 64
+Use the reports to check assumptions, transcriptions, proofs and inferences.
