@@ -1,0 +1,132 @@
+[
+ {
+  "id": "7Hwk0bvvKn",
+  "tier": 2,
+  "title": "FedLog: Personalized Federated Classification with Less Communication and More Flexibility",
+  "authors": "Haolin Yu, Guojun Zhang, Hongliang Li, Pascal Poupart",
+  "date": "April 2026",
+  "url": "https://openreview.net/forum?id=7Hwk0bvvKn",
+  "source": "https://cs.uwaterloo.ca/~ppoupart/publications/federated-learning/FedLog-Personalized-Federated-Classification-with-Less-Communication-and-More-Flexibility.pdf",
+  "sha256": "02ca4995e0c228474f6e09a30c9aed59b51dff0d74937fe66aee25c56caddc42",
+  "pages": 30,
+  "clips": [
+   [
+    1,
+    73,
+    267
+   ],
+   [
+    8,
+    256,
+    595
+   ],
+   [
+    21,
+    106,
+    451
+   ],
+   [
+    22,
+    71,
+    151
+   ]
+  ],
+  "zh": "FedLog 正文给出的全局步长上限是附录证明所支持上限的 K 倍",
+  "en": "FedLog gives a global step-size limit K times the one supported by its proof"
+ },
+ {
+  "id": "u4sfTcn6Tx",
+  "tier": 2,
+  "title": "When Perplexity Lies: Generation-Focused Distillation of Hybrid Sequence Models",
+  "authors": "Juan Gabriel Kostelec, Qinghai Guo",
+  "date": "October 2026",
+  "url": "https://openreview.net/forum?id=u4sfTcn6Tx",
+  "source": "https://arxiv.org/pdf/2603.26556v3",
+  "sha256": "b01b5b5de79e095f8d910b1beaf0b13e72f7a512469f1f91dae35470f6dc63a0",
+  "pages": 36,
+  "clips": [
+   [
+    1,
+    70,
+    214
+   ],
+   [
+    11,
+    489,
+    582
+   ],
+   [
+    34,
+    174,
+    660
+   ],
+   [
+    35,
+    341,
+    410
+   ],
+   [
+    20,
+    336,
+    696
+   ]
+  ],
+  "zh": "128K 下 5.16 倍的峰值吞吐量属于纯 Mamba2，混合模型最高为 2.62 倍",
+  "en": "The 5.16× peak throughput at 128K belongs to full Mamba2. The best hybrid reaches 2.62×"
+ },
+ {
+  "id": "bEmDvP0fdv",
+  "tier": 3,
+  "title": "Plain Transformers Can be Powerful Graph Learners",
+  "authors": "Liheng Ma, Soumyasundar Pal, Yingxue Zhang, Philip Torr, Mark Coates",
+  "date": "June 2026",
+  "url": "https://openreview.net/forum?id=bEmDvP0fdv",
+  "source": "https://arxiv.org/pdf/2504.12588v4",
+  "sha256": "38fa2458c93e63c695fc43c5ac51d441cfcfd4abab68efef849fc8e7d8759c6a",
+  "pages": 34,
+  "clips": [
+   [
+    1,
+    70,
+    219
+   ],
+   [
+    10,
+    74,
+    326
+   ]
+  ],
+  "zh": "PPGT 去掉 SPE 后，四项合计为 218，表中写成 234",
+  "en": "The four PPGT counts without SPE sum to 218, while the total reads 234"
+ },
+ {
+  "id": "uxb2jcCLxt",
+  "tier": 3,
+  "title": "SpikingMamba: Towards Energy-Efficient Large Language Models via Knowledge Distillation from Mamba",
+  "authors": "Yulong Huang, Jianxiong Tang, Chao Wang, Ziyi Wang, Jianguo Zhang, Zhichao Lu, Bojun Cheng, Luziwei Leng",
+  "date": "January 2026",
+  "url": "https://openreview.net/forum?id=uxb2jcCLxt",
+  "source": "https://arxiv.org/pdf/2510.04595v2",
+  "sha256": "9d5a6759f75e52b76e4ea0f79be3e765322e95bb58ec973a24f043cf1d3bf3c6",
+  "pages": 21,
+  "clips": [
+   [
+    1,
+    75,
+    412
+   ],
+   [
+    18,
+    199,
+    324
+   ],
+   [
+    20,
+    133,
+    310
+   ]
+  ],
+  "zh": "同一配置的能耗合计相差 0.0050，表 9 的数值超出舍入范围",
+  "en": "Energy totals for one configuration differ by 0.0050, beyond rounding in Table 9"
+ }
+]
