@@ -2,15 +2,15 @@
 
 [中文索引](README.md)　·　[Repository](../README.md)　·　[Verification](VERIFY.md)　·　[Bilingual data](confirmed.csv)　·　[Sources and hashes](sources.csv)
 
-This release contains **33 papers**. Each lists a Huawei affiliation in the byline and has at least one issue verifiable from the supplied evidence. Each paper counts once at its highest supported tier.
+This release contains **35 papers**. Each lists a Huawei affiliation in the byline and has at least one issue verifiable from the supplied evidence. Each paper counts once at its highest supported tier.
 
 The findings concern specific published statements. They do not establish intent or misconduct. Screening continues. The included count cannot estimate a venue-wide or institution-wide issue rate.
 
 | Tier | Papers |
 |---|---:|
 | I · A main claim needs revision or qualification | 1 |
-| II · Local substantive issue | 26 |
-| III · Label, citation or typographical issue | 6 |
+| II · Local substantive issue | 27 |
+| III · Label, citation or typographical issue | 7 |
 
 ## I · A main claim needs revision or qualification
 
@@ -46,6 +46,7 @@ The findings concern specific published statements. They do not establish intent
 | E073 | [Illuminating Unified Multimodal Model for Free-form Interleaved Text-Image Generation](reports/E073.md) | Table 1 puts the CoMM-Minigpt-5 average under Style Transfer and shifts the task scores | [PDF](papers/E073.pdf) · [Code](checks/E073.py) |
 | E075 | [EchoVLA: Robotic Vision-Language-Action Model with Synergistic Declarative Memory for Mobile Manipulation](reports/E075.md) | The 0.03 success rate in Table 5 cannot come from 20 binary trials | [PDF](papers/E075.pdf) · [Code](checks/E075.py) |
 | E078 | [SRUM: Fine-Grained Self-Rewarding for Unified Multimodal Models](reports/E078.md) | The 3D Spatial score trails the table leader, and the abstract’s overall comparison spans two modes | [PDF](papers/E078.pdf) · [Code](checks/E078.py) |
+| E079 | [Cross-Resolution Distribution Matching for Diffusion Distillation](reports/E079.md) | The YOSO average in Table 1 disagrees with its four HPS scores | [PDF](papers/E079.pdf) · [Code](checks/E079.py) |
 | E081 | [LESV: Language Embedded Sparse Voxel Fusion for Open-Vocabulary 3D Scene Understanding](reports/E081.md) | The ramen mIoU pair differs from Table 2, and the 19-class margin depends on the comparator | [PDF](papers/E081.pdf) · [Code](checks/E081.py) |
 | EX2349 | [Confidence-Based Mesh Extraction from 3D Gaussians](reports/EX2349.md) | RaDe-GS leads on one of the six ScanNet++ scenes | [PDF](papers/EX2349.pdf) · [Code](checks/EX2349.py) |
 
@@ -57,5 +58,6 @@ The findings concern specific published statements. They do not establish intent
 | E043 | [X-Stream: Exploring MLLMs as Multiplexers for Multi-Stream Understanding](reports/E043.md) | Cross-references for model capabilities, stream count and audio point to the wrong displays | [PDF](papers/E043.pdf) · [Code](checks/E043.py) |
 | E053 | [TriMotion: Modality-Agnostic Camera Control for Video Generation](reports/E053.md) | Table 1 links CamCloneMaster to a different paper in its video-to-video block | [PDF](papers/E053.pdf) · [Code](checks/E053.py) |
 | E066 | [CORE-V: Chain-Of-thought REasoning for Image Editing with Visual Interaction](reports/E066.md) | A question mark remains in the Depth Pro citation | [PDF](papers/E066.pdf) · [Code](checks/E066.py) |
+| E072 | [Your Data Manifold is Secretly a Reward Model: Shell-LCC for Text-to-Video Generation](reports/E072.md) | The reconstruction-only result is one row above the cited bottom row of Table 1 | [PDF](papers/E072.pdf) · [Code](checks/E072.py) |
 | E074 | [InstanceControl: Controllable Complex Image Generation without Instance Labeling](reports/E074.md) | Two comparison tables refer readers to CreatiDesign for CreatiLayout | [PDF](papers/E074.pdf) · [Code](checks/E074.py) |
 | E080 | [SEM-ROVER: Semantic Voxel-Guided Diffusion for Large-Scale Driving Scene Generation](reports/E080.md) | GEN3C, Waymo and PandaSet citations differ from publication records | [PDF](papers/E080.pdf) · [Code](checks/E080.py) |

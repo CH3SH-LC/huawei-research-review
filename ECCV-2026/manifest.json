@@ -2819,6 +2819,111 @@
   }
  },
  {
+  "id": "E079",
+  "uid": "H7B20BE046E38C9",
+  "venue": "ECCV",
+  "title": "Cross-Resolution Distribution Matching for Diffusion Distillation",
+  "authors": "Chen Feiyang; Hongpeng Pan; Haonan Xu; Xinyu Duan; Zhefeng Wang; Yang Yang",
+  "doi": "10.1007/978-3-032-37138-6_20",
+  "record": "https://doi.org/10.1007/978-3-032-37138-6_20",
+  "publisher_pdf": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9960.pdf",
+  "source": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9960.pdf",
+  "obtained": "2026-12-26T15:21:46+00:00",
+  "sha256": "a880e9412fd4b435d5022d73547b9e7e70da4ec624e09e6750a5d1bc50f9c105",
+  "pages": 18,
+  "size": 5912763,
+  "tier": 2,
+  "review": "reports/E079.md",
+  "paper": "papers/E079.pdf",
+  "check": "checks/E079.py",
+  "clips": [
+   {
+    "file": "evidence/E079/01-p1.png",
+    "page": 1,
+    "box": [
+     123.0,
+     104.0,
+     494.0,
+     238.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E079/02-p9.png",
+    "page": 9,
+    "box": [
+     123.0,
+     487.0,
+     495.0,
+     629.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E079/03-p10.png",
+    "page": 10,
+    "box": [
+     123.0,
+     323.0,
+     494.0,
+     550.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E079/04-p16.png",
+    "page": 16,
+    "box": [
+     123.0,
+     257.0,
+     493.0,
+     278.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ECCV 2026 PDF",
+    "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9960.pdf"
+   ],
+   [
+    "ECCV 2026 · publication record",
+    "https://doi.org/10.1007/978-3-032-37138-6_20"
+   ]
+  ],
+  "zh": {
+   "heading": "表 1 中 YOSO 的 HPS 均值与四个分项不符",
+   "aff": "第 1 页 Feiyang Chen、Hongpeng Pan、Haonan Xu、Xinyu Duan、Zhefeng Wang 的上标 1 对应 Huawei, Shanghai & Hangzhou, China。",
+   "where": "第 10 页表 1，PixArt-α 组 YOSO-512 行。另见第 9 页基线介绍和第 16 页文献 [13]。",
+   "finding": "Animation、Art、Painting、Photo 分别为 31.40、31.18、31.26、28.15，Average 写成 30.60。四项均值为 121.99/4 = 30.4975，按表内精度为 30.50。其余 15 行都与四项均值相差至多 0.005。",
+   "method": "即使每个分项和均值各允许 0.005 的舍入误差，也解释不了 0.1025 的差距。脚本还检验了同一骨干各行共用一组非负类别权重的解释。把四行的“均值减分项”按 17、35、−107、60 线性组合，四列结果最小为 2.20，超过合计舍入容差 2.19。",
+   "effect": "表中无法同时保留这些分项、均值和一致的加权规则。按四项等权修正均值不会改变此行与 RMD 的先后。另有一处基线名称不一致，正文和表中写 SDXL-Lighting，所引 [13] 为 SDXL-Lightning。",
+   "limits": "若某些方法在不同样本上另行汇总，需要交代口径。现有表格不能判定是分项还是均值录错。加权检验中四行依次是 PixArt-α 的 YOSO-512、Base Model-1024、DMD2 和 RMD。"
+  },
+  "en": {
+   "heading": "The YOSO average in Table 1 disagrees with its four HPS scores",
+   "aff": "On page 1, Feiyang Chen, Hongpeng Pan, Haonan Xu, Xinyu Duan and Zhefeng Wang carry superscript 1 for Huawei, Shanghai & Hangzhou, China.",
+   "where": "Page 10, Table 1, YOSO-512 under PixArt-α. Also see the baselines on page 9 and reference [13] on page 16.",
+   "finding": "Animation, Art, Painting and Photo score 31.40, 31.18, 31.26 and 28.15. The Average column gives 30.60. Their mean is 121.99/4 = 30.4975, or 30.50 at the printed precision. All 15 other rows are within 0.005 of their four-score mean.",
+   "method": "Allowing 0.005 for rounding each score and the average cannot explain a gap of 0.1025. The script also checks common nonnegative category weights for this backbone. Combining four rows of average-minus-score differences with coefficients 17, 35, −107 and 60 gives at least 2.20 in every column, above the combined rounding allowance of 2.19.",
+   "effect": "The scores and averages do not support a consistent weighting rule. Using the simple mean leaves YOSO below RMD. Separately, the text and table name a baseline SDXL-Lighting, while the cited paper [13] calls it SDXL-Lightning.",
+   "limits": "If methods used different sample mixes for aggregation, the report would need to specify that. The table alone cannot identify which entry is wrong. The four rows in the weighting check are PixArt-α YOSO-512, Base Model-1024, DMD2 and RMD, in that order."
+  }
+ },
+ {
   "id": "E081",
   "uid": "H7EB873591755A3",
   "venue": "ECCV",
@@ -3432,6 +3537,97 @@
    "method": "Locate Depth Pro on the page and compare the bracketed character with the numbers next to its neighbors.",
    "effect": "Readers cannot follow this citation number to a bibliography entry.",
    "limits": "This concerns the unresolved citation in this PDF. It does not identify which model version was used."
+  }
+ },
+ {
+  "id": "E072",
+  "uid": "H81F380532930CA",
+  "venue": "ECCV",
+  "title": "Your Data Manifold is Secretly a Reward Model: Shell-LCC for Text-to-Video Generation",
+  "authors": "Shihao Zhang; Yunzhi Li; Yuguang Yan; Junzhe Zhang; WEI ZHAO; Bohan Wang; Hanwang Zhang",
+  "doi": "10.1007/978-3-032-37314-4_8",
+  "record": "https://doi.org/10.1007/978-3-032-37314-4_8",
+  "publisher_pdf": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/12011.pdf",
+  "source": "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/12011.pdf",
+  "obtained": "2026-12-26T15:26:27+00:00",
+  "sha256": "6a3d7566091a65ea3db96eb7582e2df6d2bbd4a03de62ee830594b32f3d6b1ca",
+  "pages": 18,
+  "size": 14740830,
+  "tier": 3,
+  "review": "reports/E072.md",
+  "paper": "papers/E072.pdf",
+  "check": "checks/E072.py",
+  "clips": [
+   {
+    "file": "evidence/E072/01-p1.png",
+    "page": 1,
+    "box": [
+     60.0,
+     87.0,
+     557.0,
+     216.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E072/02-p9.png",
+    "page": 9,
+    "box": [
+     306.0,
+     97.0,
+     554.0,
+     272.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/E072/03-p10.png",
+    "page": 10,
+    "box": [
+     65.0,
+     150.0,
+     558.0,
+     251.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "ECCV 2026 PDF",
+    "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/12011.pdf"
+   ],
+   [
+    "Springer DOI",
+    "https://doi.org/10.1007/978-3-032-37314-4_8"
+   ]
+  ],
+  "zh": {
+   "heading": "仅用重建损失的结果在表 1 倒数第二行，正文指向末行",
+   "aff": "第 1 页署名单位 1 为 Huawei Central Research Institute。除 Yuguang Yan 标注 2 外，其余六位作者均标注 1。",
+   "where": "第 9 页表 1 的最后三行和第 10 页第 5.1 节讨论去掉局部约束的段落。",
+   "finding": "正文介绍仅用标准重建损失训练的对照实验，称表 1 末行显示判别准确率下降 9.5。末行实际是 Shell-LCC，准确率 91.4%。Recon Only 的 83.2% 在倒数第二行。",
+   "method": "对照训练 200 轮的三行。LCC 的 92.7% 减去 Recon Only 的 83.2%，恰好相差 9.5 个百分点。若按正文指向取末行，则是 92.7% − 91.4% = 1.3 个百分点。",
+   "effect": "按行号会把 Shell-LCC 与仅用重建损失的对照混淆。按方法名即可找到正文所述差值。",
+   "limits": "只确认表内定位错误。三个数值本身不需要改动，这一处也不能用来判断视频生成效果。"
+  },
+  "en": {
+   "heading": "The reconstruction-only result is one row above the cited bottom row of Table 1",
+   "aff": "Affiliation 1 on page 1 is Huawei Central Research Institute. Six authors carry this marker. Yuguang Yan carries marker 2.",
+   "where": "The last three rows of Table 1 on page 9 and the discussion of removing the local constraint in Section 5.1 on page 10.",
+   "finding": "The text describes training with the standard reconstruction loss alone and points to the bottom row for a drop of 9.5 in discrimination accuracy. The bottom row is Shell-LCC at 91.4%. Recon Only at 83.2% is the penultimate row.",
+   "method": "Compare the three 200-epoch results. LCC at 92.7% minus Recon Only at 83.2% gives 9.5 percentage points. Using the bottom row instead gives 92.7% − 91.4% = 1.3 points.",
+   "effect": "The row reference could lead readers to confuse Shell-LCC with the reconstruction-only baseline. Looking up the method by name recovers the stated difference.",
+   "limits": "The finding concerns the row reference alone. It requires no change to the three accuracy values and says nothing about the quality of generated videos."
   }
  },
  {
