@@ -2,9 +2,9 @@
 
 [全部逐篇索引 / All reviews](2026.md)　·　[双语清单 / Bilingual CSV](2026.csv)　·　[ICLR 首批复核范围 / Initial ICLR scope](#initial)
 
-本库目前收录 **388 篇**有可核实问题的论文。其中 **13 篇**的主要结论需要修正或补充条件，**338 篇**有局部实质问题，**37 篇**仅有标注、引文或排印问题。点开逐篇索引可查原文、核查过程和结论边界。
+本库目前收录 **389 篇**有可核实问题的论文。其中 **13 篇**的主要结论需要修正或补充条件，**339 篇**有局部实质问题，**37 篇**仅有标注、引文或排印问题。点开逐篇索引可查原文、核查过程和结论边界。
 
-This collection currently documents **388 papers** with verifiable issues. In **13**, a main claim needs revision or qualification. **338** have local substantive issues. **37** have only labeling, citation or typographical issues. The index links to each paper, its checks and the limits of the finding.
+This collection currently documents **389 papers** with verifiable issues. In **13**, a main claim needs revision or qualification. **339** have local substantive issues. **37** have only labeling, citation or typographical issues. The index links to each paper, its checks and the limits of the finding.
 
 每篇按影响最大的已核实事项计一次。仅凭会议作者登记、邮箱、经费或致谢不算华为署名。查核仍在进行，收录数不能估算整体问题率。这里不对动机或学术不端作认定。
 
@@ -28,6 +28,7 @@ Each paper counts once at its highest supported tier. Conference registration, e
 | EMNLP 2026 · 补查 / Supplement | [逐篇索引](EMNLP-2026-Supplement/README.md) | [Index](EMNLP-2026-Supplement/index.en.md) | 0 | 2 | 0 | 2 |
 | IJCAI 2026 | [逐篇索引](IJCAI-2026/README.md) | [Index](IJCAI-2026/index.en.md) | 0 | 3 | 0 | 3 |
 | Interspeech 2026 | [逐篇索引](Interspeech-2026/README.md) | [Index](Interspeech-2026/index.en.md) | 0 | 1 | 3 | 4 |
+| TACL 2026 | [逐篇索引](TACL-2026/README.md) | [Index](TACL-2026/index.en.md) | 0 | 1 | 0 | 1 |
 
 **ICLR 2026 首轮名单的 146 篇。** 原先提出问题的 132 篇中，90 篇有可核实问题。另查最初未出问题报告的 14 篇，12 篇有可核实问题。合计 29 篇无华为作者单位，117 篇有华为署名。其中 15 篇未确认问题，其余 102 篇里，5 篇涉及主要论断或核心方法（含一项有条件的判断），89 篇为局部实质问题，8 篇只涉及标注或排印。该名单在复核前已按线索筛选。后续从会议全量名单中新找到的论文另计。
 
