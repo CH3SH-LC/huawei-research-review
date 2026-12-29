@@ -10,8 +10,8 @@ Each paper counts once at its highest verified tier. The findings establish neit
 
 | Author status | I | II | III | Total |
 |---|---:|---:|---:|---:|
-| Other signed preprints | 3 | 154 | 39 | 196 |
-| All | 3 | 154 | 39 | 196 |
+| Other signed preprints | 3 | 158 | 40 | 201 |
+| All | 3 | 158 | 40 | 201 |
 
 I · A main claim needs revision or qualification
 
@@ -30,6 +30,7 @@ III · Label, citation or typographical issue
 | II | [Punctuation-aware Hybrid Trainable Sparse Attention for Large Language Models](reports/R260102819.md)<br>2601.02819v1 | Table 2 assigns 48.28 to dense inference alone, and equal weighting reverses the Top-K=4 ranking in Table 3 | [PDF](papers/R260102819.pdf) · [Code](checks/R260102819.py) |
 | II | [HAPS: Hierarchical LLM Routing with Joint Architecture and Parameter Search](reports/R260105903.md)<br>2601.05903v2 | HAPS’s 47.40 ± 0.90 is incompatible with 500 binary scores per seed and three seeds | [PDF](papers/R260105903.pdf) · [Code](checks/R260105903.py) |
 | II | [SmoothCLAP: Soft-Target Enhanced Contrastive Language\--Audio Pretraining for Affective Computing](reports/R260112591.md)<br>2601.12591v1 | Figure 2 gives ParaCLAP a UAR of 0.603 against 0.600 in the table and prose | [PDF](papers/R260112591.pdf) · [Code](checks/R260112591.py) |
+| II | [Accurate Simulation Pipeline for Passive Single-Photon Imaging](reports/R260112850.md)<br>2601.12850v1 | The mean dark count in Figure 4 is below 5% of either 700 nm mean total | [PDF](papers/R260112850.pdf) · [Code](checks/R260112850.py) |
 | II | [PROST-LLM: Progressively Enhancing the Speech-to-Speech Translation Capability in LLMs](reports/R260116618.md)<br>2601.16618v1 | Three BLEU comparisons differ from Table 1 | [PDF](papers/R260116618.pdf) · [Code](checks/R260116618.py) |
 | II | [How Does Personalized Memory Shape LLM Behavior? Benchmarking Rational Preference Utilization in Personalized Assistants](reports/R260116621.md)<br>2601.16621v1 | The GPT-4.1 plus RP-Reasoner micro accuracy in Table 11 falls below both groups | [PDF](papers/R260116621.pdf) · [Code](checks/R260116621.py) |
 | II | [Sparsity-Aware Low-Rank Representation for Efficient Fine-Tuning of Large Language Models](reports/R260116991.md)<br>2601.16991v3 | SALR trails SparseLoRA on one MMLU comparison and ties at the printed precision on another | [PDF](papers/R260116991.pdf) · [Code](checks/R260116991.py) |
@@ -86,6 +87,7 @@ III · Label, citation or typographical issue
 | II | [TurboVGGT: Fast Visual Geometry Reconstruction with Adaptive Alternating Attention](reports/R260514315.md)<br>2605.14315v2 | Fine-tuned VGGT has two inference times on 7-Scenes at stride 3 | [PDF](papers/R260514315.pdf) · [Code](checks/R260514315.py) |
 | II | [PSD: Pushing the Pareto Frontier of Diffusion LLMs via Parallel Speculative Decoding](reports/R260515609.md)<br>2605.15609v1 | Figure 3 shows a LoPA drop of about 0.99 percentage points on GSM8K where the text gives 2.0 | [PDF](papers/R260515609.pdf) · [Code](checks/R260515609.py) |
 | II | [XSearch: Explainable Code Search via Concept-to-Code Alignment](reports/R260516046.md)<br>2605.16046v2 | Table 5 lacks the specified control removing only type embeddings | [PDF](papers/R260516046.pdf) · [Code](checks/R260516046.py) |
+| II | [Latent Heuristic Search: Continuous Optimization for Automated Algorithm Design](reports/R260517137.md)<br>2605.17137v1 | The best reported packing and knapsack objectives depend on the test setting | [PDF](papers/R260517137.pdf) · [Code](checks/R260517137.py) |
 | II | [CAM-Bench: A Benchmark for Computational and Applied Mathematics in Lean](reports/R260517255.md)<br>2605.17255v1 | Kimi-k2.6’s 2.25% is incompatible with binary scoring over 778 files | [PDF](papers/R260517255.pdf) · [Code](checks/R260517255.py) |
 | II | [Fast and Stable Triangular Inversion for Delta-Rule Linear Transformers](reports/R260521325.md)<br>2605.21325v2 | The residual sign in Algorithm 6 can turn an exact inverse into an incorrect one | [PDF](papers/R260521325.pdf) · [Code](checks/R260521325.py) |
 | II | [Claw-Anything: Benchmarking Always-On Personal Assistants with Broader Access to User's Digital World](reports/R260526086.md)<br>2605.26086v1 | The Claude Sonnet 4.5 subgroup rates cannot yield 28.0% in Table 2 | [PDF](papers/R260526086.pdf) · [Code](checks/R260526086.py) |
@@ -164,6 +166,7 @@ III · Label, citation or typographical issue
 | II | [Compaction-Aware Reinforcement Learning For Ascend Triton Kernel Generation](reports/R261023950.md)<br>2610.23950v1 | Table 3 lacks the named reward ablation and differs from the text on the Level 2 starting count | [PDF](papers/R261023950.pdf) · [Code](checks/R261023950.py) |
 | II | [ReDT: Resolution-Decoupled Visual Geometry Transformer](reports/R261025517.md)<br>2610.25517v1 | The text reverses the sparse and dense 7-Scenes winners | [PDF](papers/R261025517.pdf) · [Code](checks/R261025517.py) |
 | II | [From Outcomes to Steps: Reliable Success-Aware Critic Learning for Long-Horizon Language Agents](reports/R261027623.md)<br>2610.27623v1 | Table 3’s two pass@4 scores average 62.71. Both the text and the table report 62.47. | [PDF](papers/R261027623.pdf) · [Code](checks/R261027623.py) |
+| II | [On-Policy Transition Distillation](reports/R261028048.md)<br>2610.28048v1 | Two LiveCodeBench pass rates in Table 1 cannot be obtained from 279 problems | [PDF](papers/R261028048.pdf) · [Code](checks/R261028048.py) |
 | II | [ECHO: Emergent Common-Mode Hidden Offsets Drive Vocabulary Collapse in Preference Optimization](reports/R261029410.md)<br>2610.29410v1 | Proposition 2 omits curvature from the pairwise logistic loss itself | [PDF](papers/R261029410.pdf) · [Code](checks/R261029410.py) |
 | II | [Coupled Guidance for Flow Matching](reports/R261040109.md)<br>2610.40109v1 | Coupled ΠGDM trails naive ΠGDM+ on some inpainting metrics | [PDF](papers/R261040109.pdf) · [Code](checks/R261040109.py) |
 | II | [Trainable Vector Quantization for Large Language Models](reports/R261041822.md)<br>2610.41822v1 | The Llama2-70B QuIP# pair runs counter to the reported advantage | [PDF](papers/R261041822.pdf) · [Code](checks/R261041822.py) |
@@ -173,6 +176,7 @@ III · Label, citation or typographical issue
 | II | [Where Autonomy Belongs: A Separation of Powers for Agentic Program Evolution](reports/R261115309.md)<br>2611.15309v2 | Two sample standard deviations in Table 11 fall below the three-run lower bound | [PDF](papers/R261115309.pdf) · [Code](checks/R261115309.py) |
 | II | [RegimeCouncil: Paired-Evidence Routing For Memory Conflict Governance In LLM Agents](reports/R261122113.md)<br>2611.22113v4 | The gain range in §4.4 omits the two-pass refresh results | [PDF](papers/R261122113.pdf) · [Code](checks/R261122113.py) |
 | II | [Context Has a Price: Adding and Removing Context for LLM Coding Agents under Prefix Caching](reports/R261122238.md)<br>2611.22238v2 | The 3.8-point gain is against XR, and two billing regimes lie outside the stated cost range | [PDF](papers/R261122238.pdf) · [Code](checks/R261122238.py) |
+| II | [Optimize the Cob, Then the Kernel: Optimizing Beam Search for Generative Recommendation Inference](reports/R261123339.md)<br>2611.23339v2 | End-to-end latency exceeds its components by 0.8 ms in Table I(e) | [PDF](papers/R261123339.pdf) · [Code](checks/R261123339.py) |
 | II | [From Rewarding What Models Say to How They Think: Attention Process Reward Model for LLM Reinforcement Learning](reports/R261130627.md)<br>2611.30627v1 | The explanation of Table 7 mixes two different ablation rows | [PDF](papers/R261130627.pdf) · [Code](checks/R261130627.py) |
 | II | [From Memory Access to Evidence Sufficiency: Diagnosing and Addressing Demand--Evidence Misalignment](reports/R261132088.md)<br>2611.32088v1 | Figure 4 leaves only 189 uncovered demands for 221 incomplete questions | [PDF](papers/R261132088.pdf) · [Code](checks/R261132088.py) |
 | II | [Navigating the Boolean Hypercube: Sharpness-Aware Minimization Directly in Discrete Loss Landscapes](reports/R261136343.md)<br>2611.36343v1 | The four-seed entropy near its ceiling cannot have the 5-bit standard deviation in Table 5 | [PDF](papers/R261136343.pdf) · [Code](checks/R261136343.py) |
@@ -185,6 +189,7 @@ III · Label, citation or typographical issue
 | III | [ICo3D: An Interactive Conversational 3D Virtual Human](reports/R260113148.md)<br>2601.13148v1 | Macron has the lowest Sync-E but ranks second in Sync-C | [PDF](papers/R260113148.pdf) · [Code](checks/R260113148.py) |
 | III | [Hebbian Learning with Global Direction](reports/R260121367.md)<br>2601.21367v1 | Table 1 cites a different source for DeepHebb than the text and Table 3 | [PDF](papers/R260121367.pdf) · [Code](checks/R260121367.py) |
 | III | [OVD: On-policy Verbal Distillation](reports/R260121968.md)<br>2601.21968v2 | Appendix D points to the wrong table for the bold entries in Table 12 | [PDF](papers/R260121968.pdf) · [Code](checks/R260121968.py) |
+| III | [Dispelling the Curse of Singularities in Neural Network Optimizations](reports/R260201308.md)<br>2602.01308v2 | Section 4.5 names four downstream tasks but Table 3 lists six | [PDF](papers/R260201308.pdf) · [Code](checks/R260201308.py) |
 | III | [Empowering Time Series Analysis with Large-Scale Multimodal Pretraining](reports/R260205646.md)<br>2602.05646v2 | Two baseline MAE entries in Table 15 differ from the equal-weight means over four horizons | [PDF](papers/R260205646.pdf) · [Code](checks/R260205646.py) |
 | III | [FeatureBench: Benchmarking Agentic Coding for Complex Feature Development](reports/R260210975.md)<br>2602.10975v1 | Table 11 names SWE-Bench in the caption but has no row for it | [PDF](papers/R260210975.pdf) · [Code](checks/R260210975.py) |
 | III | [LifeBench: A Benchmark for Long-Horizon Multi-Source Memory](reports/R260303781.md)<br>2603.03781v1 | The text presents the mean event count as a fixed total for every user | [PDF](papers/R260303781.pdf) · [Code](checks/R260303781.py) |

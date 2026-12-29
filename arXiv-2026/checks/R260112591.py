@@ -33,6 +33,22 @@ def check(pdf):
         assert result.quantize(D('0.001'))==D(target)
         print(rows,result)
 
+    p = pages[3]
+    assert 'FAU Aibo (2cl/de) .500 .470 526 .555' in p
+    assert 'ALC (2cl/de) .511 .473 .537 .541' in p
+    assert p.count('underline represents the second best') == 2
+    with fitz.open(pdf) as doc:
+        lines = [s['rect'] for s in doc[3].get_drawings() if 10<s['rect'].width<20 and s['rect'].height<1]
+    def under(t):
+        x,y,x1,y1 = next(a[:4] for a in words if a[4]==t and a[0]<300)
+        return any(abs(a-x)<1 and abs(b-y1)<1.5 and abs(c-x1)<1 for a,b,c,_ in lines)
+    for scores,marked,second in [(['.511','.473','.537','.541'],'.511','.537'),
+                                 (['.606','.594','.595','.574'],'.594','.595')]:
+        assert sorted(scores,key=D)[-2]==second
+        assert under(marked) and not under(second)
+        print('Underlined',marked,'second',second)
+    assert [p.split(m)[1].split()[0] for m in ('Wav2Vec2.0-Emo [4]','Wav2Vec2.0-L [25]','WavLM-L [26]','HuBERT-L [27]')]==['.606','.594','.595','.574']
+
 if __name__ == "__main__":
     paper = Path(__file__).resolve().parents[1] / "papers" / "R260112591.pdf"
     check(Path(sys.argv[1]) if len(sys.argv) > 1 else paper)

@@ -1089,6 +1089,20 @@
      2.2,
      2.2
     ]
+   },
+   {
+    "file": "evidence/R260112591/04-p4.png",
+    "page": 4,
+    "box": [
+     40.0,
+     268.0,
+     309.0,
+     390.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
    }
   ],
   "references": [
@@ -1115,11 +1129,143 @@
    "effect": "The gap is approximately 0.003 in the figure versus 0.006 in the table. SmoothCLAP still leads.",
    "limits": "This identifies a mismatch between the displayed counts and the quoted scores. Another run or an average over runs would require clarification. The check does not establish which represents the underlying experiment."
   },
+  "additional": [
+   {
+    "tier": 3,
+    "zh": {
+     "heading": "两项次优标记与分数排序不符",
+     "where": "第 4 页表 1 的 ALC 行和表 2 的 IEMOCAP 列。",
+     "finding": "两处题注均规定下划线标示次优。表 1 标了 CLAP 的 .511，实际次高是 ParaCLAP 的 .537。表 2 标了 Wav2Vec2.0-L 的 .594，实际次高是 WavLM-L 的 .595。",
+     "method": "表 1 在 .511、.473、.537、.541 中取第二高。表 2 在 .606、.594、.595、.574 中取第二高。将 PDF 的水平短线端点对准数字下沿，可核实标在哪里。",
+     "effect": "两组次优方法的标识需调整。",
+     "limits": "只核印出的排序和样式。两处最高分均未变。"
+    },
+    "en": {
+     "heading": "Two runner-up marks disagree with the score order",
+     "where": "Page 4, the ALC row of Table 1 and the IEMOCAP column of Table 2.",
+     "finding": "Both captions assign underlining to second place. Table 1 underlines CLAP at .511 while ParaCLAP ranks second at .537. Table 2 underlines Wav2Vec2.0-L at .594 while WavLM-L ranks second at .595.",
+     "method": "Take the second largest of .511, .473, .537, .541 and then of .606, .594, .595, .574. Match each short horizontal stroke in the PDF to the lower edge of its number.",
+     "effect": "The runner-up labels identify the wrong methods.",
+     "limits": "This checks the printed order and typography only. Both winning scores stand."
+    }
+   },
+   {
+    "tier": 3,
+    "zh": {
+     "heading": "FAU Aibo 二分类行的 UAR 印成 526",
+     "where": "第 4 页表 1 的 FAU Aibo (2cl/de) 行，ParaCLAP 列。",
+     "finding": "该格印为 526，同行其余三格为 .500、.470、.555。",
+     "method": "沿表头核对该格报告的是各类别召回率的算术平均，按本表比例口径应在 0 和 1 之间。",
+     "effect": "照抄 526 会使该格无法与其他系统直接比较。",
+     "limits": "排版上像是漏了小数点。无法只凭此表确认真实分数。"
+    },
+    "en": {
+     "heading": "The binary FAU Aibo row prints 526 as a UAR",
+     "where": "Page 4, Table 1, FAU Aibo (2cl/de), ParaCLAP column.",
+     "finding": "The entry reads 526. The other cells on this row are .500, .470 and .555.",
+     "method": "Follow the column header to unweighted average recall, a mean of class recalls bounded by 0 and 1 on this scale.",
+     "effect": "Copying the entry literally would prevent direct comparison with the other systems.",
+     "limits": "A decimal point appears to be missing. The table alone cannot establish the underlying score."
+    }
+   }
+  ],
   "version": "2601.12591v1",
   "stage": "preprint",
   "attestation_zh": "公开署名稿",
   "attestation_en": "author manuscript",
   "retrieval_url": "https://export.arxiv.org/pdf/2601.12591"
+ },
+ {
+  "id": "R260112850",
+  "uid": "H2D1CF6AB3C95EC",
+  "venue": "arXiv",
+  "title": "Accurate Simulation Pipeline for Passive Single-Photon Imaging",
+  "authors": "Aleksi Suonsivu; Lauri Salmela; Leevi Uosukainen; Edoardo Peretti; Radu Ciprian Bilcu; Giacomo Boracchi",
+  "doi": "10.48550/arxiv.2601.12850",
+  "record": "https://arxiv.org/abs/2601.12850v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2601.12850v1",
+  "source": "https://export.arxiv.org/pdf/2601.12850",
+  "obtained": "2026-12-26T20:09:16+00:00",
+  "sha256": "b144f25b92b263b0266c57d6cc59f4b97bcbc80f228e50bf0b4aa510e8ac8125",
+  "pages": 18,
+  "size": 4893035,
+  "tier": 2,
+  "review": "reports/R260112850.md",
+  "paper": "papers/R260112850.pdf",
+  "check": "checks/R260112850.py",
+  "clips": [
+   {
+    "file": "evidence/R260112850/01-p1.png",
+    "page": 1,
+    "box": [
+     46.0,
+     93.0,
+     562.0,
+     219.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260112850/02-p9.png",
+    "page": 9,
+    "box": [
+     306.0,
+     138.0,
+     576.0,
+     628.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260112850/03-p10.png",
+    "page": 10,
+    "box": [
+     43.0,
+     65.0,
+     310.0,
+     317.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2601.12850v1",
+    "https://arxiv.org/abs/2601.12850v1"
+   ]
+  ],
+  "zh": {
+   "heading": "图 4 的暗计数均值不足 700 nm 总计数均值的 5%",
+   "aff": "第 1 页 Aleksi Suonsivu、Lauri Salmela、Leevi Uosukainen、Radu Ciprian Bilcu 的单位 1 是 Huawei Technologies Finland Oy, Tampere, Finland。",
+   "where": "第 9 页右栏 SPAD512² 低照度实验说明，第 10 页图 4 及图注。",
+   "finding": "正文将 700 nm 下实测和仿真的探测计数主要归于暗计数。图 4 中相同积分条件下，无光实测暗计数的均值为 2.6，照明实测和仿真均值分别为 62 和 60。暗计数基线只有两者的约 4.19% 和 4.33%，无法支持其主导平均计数的解释。",
+   "method": "固定约 20 nW/cm² 的 700 nm 低照度设置。每个像素累计 10,000 帧，每帧 1 μs，总积分时间 0.01 s。图注报告的平均暗计数率 265 次/秒对应约 2.65 次，与 2.6 处于同一量级。仿真也按关闭快门时的测量估计暗计数率。即使将 2.6 上取到 2.65、60 下取到 59.5，比例仍不到 5%。",
+   "effect": "需要分别说明全体像素的平均计数和个别热像素的暗计数。后者可能很高，无法据此把整体计数的主要来源归于暗计数。",
+   "limits": "这里比较的是无光基线与照明总量。比值不等于逐次判定事件来源，也没有假设二值帧可精确线性分解。结论限于图 4 均值，不否定实测和仿真总量接近，也不涉及图 5 的高照度条件。"
+  },
+  "en": {
+   "heading": "The mean dark count in Figure 4 is below 5% of either 700 nm mean total",
+   "aff": "Affiliation 1 on page 1 is Huawei Technologies Finland Oy, Tampere, Finland for Aleksi Suonsivu, Lauri Salmela, Leevi Uosukainen and Radu Ciprian Bilcu.",
+   "where": "Page 9, right column on the low-light SPAD512² experiment, and page 10, Figure 4 and caption.",
+   "finding": "The text identifies dark counts as the main contributor to measured and simulated detections at 700 nm. Under the same integration conditions Figure 4 gives 2.6 as the measured mean in darkness, against 62 measured and 60 simulated under illumination. The dark baseline is about 4.19% and 4.33% of those totals, respectively. It does not support that interpretation of the means.",
+   "method": "Use the low-light setting at about 20 nW/cm² and 700 nm. Each pixel integrates 10,000 frames of 1 μs each, or 0.01 s. The caption’s mean dark count rate of 265 per second predicts about 2.65 counts, consistent in scale with 2.6. The simulation also estimates this rate from closed-shutter data. Even 2.65 divided by 59.5 remains below 5%.",
+   "effect": "The mean across pixels needs to be distinguished from individual hot pixels. Their high dark count rates cannot establish that dark counts dominate the overall mean.",
+   "limits": "The ratio compares a dark baseline with illuminated totals. It neither attributes individual detections nor assumes exact additivity in binary frames. This finding concerns the means in Figure 4. It does not challenge agreement between the measured and simulated totals or address the brighter setting in Figure 5."
+  },
+  "version": "2601.12850v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2601.12850"
  },
  {
   "id": "R260116618",
@@ -3421,6 +3567,48 @@
      2.2,
      2.2
     ]
+   },
+   {
+    "file": "evidence/R260210615/06-p11.png",
+    "page": 11,
+    "box": [
+     47.0,
+     185.0,
+     308.0,
+     323.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260210615/07-p11.png",
+    "page": 11,
+    "box": [
+     309.0,
+     687.0,
+     566.0,
+     733.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260210615/08-p12.png",
+    "page": 12,
+    "box": [
+     46.0,
+     66.0,
+     306.0,
+     160.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
    }
   ],
   "references": [
@@ -3451,6 +3639,27 @@
    "effect": "The two durations cannot support a speedup above 1000× for this example. In Figure 8(a), the solid blue series at 128 GPUs is near 1,000×, consistent with the order of magnitude of the reported speedup. The plot supplies neither of the two raw times, leaving the inconsistency unresolved.",
    "limits": "Only the arithmetic of this example is checked. Other workloads, configurations and aggregate speedups require separate checks. The numbers do not identify which entry needs correction. This review covers 2602.10615v1. A separate NSDI review uses a different PDF."
   },
+  "additional": [
+   {
+    "tier": 2,
+    "zh": {
+     "heading": "图 9(b) 的两个 1,024 GPU 数据点都超过正文的 100 KB 上限",
+     "where": "第 11 页图 9(b) 及右栏末，续至第 12 页 §7.1 首段。",
+     "finding": "正文引用图 9(b) 说 1,024 个 GPU 时数据库占用小于 100 KB。图中的 GPT 末点在 300 至 400 KB 之间，MoE 末点略高于 500 KB。",
+     "method": "按图中横轴最右侧的 1,024 刻度读取绿色圆点和蓝色菱形。脚本从原页嵌入图提取这一列的颜色位置，用纵轴 0 和 600 KB 的刻度线换算，分别约 367 和 507 KB。",
+     "effect": "图示结果不支持正文给出的容量上限。",
+     "limits": "仅给出按图估读的近似值。几 KB 的读图偏差或 KB 和 KiB 的差异都不能解释这一差距。没有据此质疑数据库可存入内存的判断。"
+    },
+    "en": {
+     "heading": "Both 1,024-GPU points in Figure 9(b) exceed the stated 100 KB bound",
+     "where": "Page 11 Figure 9(b) and the end of the right column, continuing on page 12 in Section 7.1.",
+     "finding": "Citing Figure 9(b), the text places database size below 100 KB at 1,024 GPUs. The GPT endpoint sits between 300 and 400 KB and the MoE endpoint just above 500 KB.",
+     "method": "Locate the green circle and blue diamond at the rightmost tick, 1,024. The script finds the colored marks in the embedded chart and scales their heights using the 0 and 600 KB lines, giving about 367 and 507 KB.",
+     "effect": "Neither plotted series supports the stated size bound.",
+     "limits": "These are estimates read from the chart. A few KB of reading uncertainty or a KB versus KiB convention cannot bridge the gap. This does not challenge the conclusion that the database can fit in memory."
+    }
+   }
+  ],
   "version": "2602.10615v1",
   "stage": "preprint",
   "attestation_zh": "公开署名稿",
@@ -8667,6 +8876,126 @@
   "attestation_zh": "公开署名稿",
   "attestation_en": "author manuscript",
   "retrieval_url": "https://export.arxiv.org/pdf/2605.16046"
+ },
+ {
+  "id": "R260517137",
+  "uid": "HC764752602356E",
+  "venue": "arXiv",
+  "title": "Latent Heuristic Search: Continuous Optimization for Automated Algorithm Design",
+  "authors": "Cheikh Ahmed; Mahdi Mostajabdaveh; Zirui Zhou",
+  "doi": "10.48550/arxiv.2605.17137",
+  "record": "https://arxiv.org/abs/2605.17137v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2605.17137v1",
+  "source": "https://export.arxiv.org/pdf/2605.17137",
+  "obtained": "2026-12-26T19:50:09+00:00",
+  "sha256": "9c05afc1fdfa2cd47ba3c5db195c9eafd6118e46821c5b27f8395036b79e180c",
+  "pages": 33,
+  "size": 6366563,
+  "tier": 2,
+  "review": "reports/R260517137.md",
+  "paper": "papers/R260517137.pdf",
+  "check": "checks/R260517137.py",
+  "clips": [
+   {
+    "file": "evidence/R260517137/01-p1.png",
+    "page": 1,
+    "box": [
+     58.0,
+     86.0,
+     528.0,
+     190.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260517137/02-p9.png",
+    "page": 9,
+    "box": [
+     63.0,
+     538.0,
+     540.0,
+     710.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260517137/03-p10.png",
+    "page": 10,
+    "box": [
+     54.0,
+     79.0,
+     535.0,
+     233.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260517137/04-p10.png",
+    "page": 10,
+    "box": [
+     59.0,
+     253.0,
+     537.0,
+     532.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260517137/05-p10.png",
+    "page": 10,
+    "box": [
+     55.0,
+     528.0,
+     534.0,
+     667.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2605.17137v1",
+    "https://arxiv.org/abs/2605.17137v1"
+   ]
+  ],
+  "zh": {
+   "heading": "装箱与背包的最优方法都随测试设置改变",
+   "aff": "第 1 页三位作者共同标注 Huawei Technologies Canada, Burnaby, Canada。",
+   "where": "第 9 页底部及第 10 页表 3、表 4 和 Results 段。",
+   "finding": "正文将在线装箱的最优目标值归给 MCTS-AHD，称其耗时明显更长。该方法只在 OBP-1k 用箱最少。OBP-5k 上，LHS 比它少用 13.28 个箱子，耗时却由 8.67 秒升到 18.97 秒。背包段称 ReEvo 最好，实际只有无相关组由它领先，弱相关组由 LHS 领先，强相关组由 LHS 和 FunSearch 并列第一。",
+   "method": "表 3 两种长度各用 10 个实例，目标越低越好。按 1k、5k 顺序，MCTS-AHD 与 LHS 分别为 421.14 对 422.60、2079.92 对 2066.64。两种长度等权，LHS 还少 5.91 个箱子。表 4 每类有 100 个实例，目标越高越好。ReEvo 与 LHS 分别为 410.87 对 409.98、128.16 对 133.27、159.36 对 162.05。按三类等权，LHS 高约 2.30。",
+   "effect": "按规模或相关性分别报告，才能看清何时 LHS 赢得目标值、为此用了多少时间。两处概括都遗漏了 LHS 的领先项。",
+   "limits": "仅比较各表报告的五个种子均值。等权结果用于检查一种可能的整体解释，原文没有给出其他汇总权重。数值排序不证明差异有统计显著性，也不改变路径规划两表的跨规模平均比较。"
+  },
+  "en": {
+   "heading": "The best reported packing and knapsack objectives depend on the test setting",
+   "aff": "All three authors list Huawei Technologies Canada, Burnaby, Canada on page 1.",
+   "where": "Bottom of page 9 and page 10, Tables 3 and 4 and the Results paragraph.",
+   "finding": "The text credits MCTS-AHD with the best online packing objective at substantially slower runtime. It uses the fewest bins only on OBP-1k. On OBP-5k LHS uses 13.28 fewer bins and takes 18.97 s against 8.67 s for MCTS-AHD. The text credits ReEvo with the best knapsack objective. It leads only in the uncorrelated family. LHS leads in the weakly correlated family and ties FunSearch for first in the strongly correlated one.",
+   "method": "Table 3 uses ten instances per length and minimizes bin count. MCTS-AHD and LHS score 421.14 versus 422.60 at 1k and 2079.92 versus 2066.64 at 5k. Equal weighting gives LHS 5.91 fewer bins. Table 4 maximizes value over 100 instances per family. ReEvo versus LHS gives 410.87 versus 409.98, 128.16 versus 133.27 and 159.36 versus 162.05. LHS leads by about 2.30 under equal weighting.",
+   "effect": "Stating the setting for each winner reveals when LHS leads and how much time it takes. Both summaries omit settings in which LHS leads.",
+   "limits": "This compares printed five-seed means. Equal weighting checks a possible reading of the overall claims. The text supplies no other weights. The rankings establish neither significance nor a change to the average routing comparisons."
+  },
+  "version": "2605.17137v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2605.17137"
  },
  {
   "id": "R260517255",
@@ -18613,6 +18942,102 @@
   "retrieval_url": "https://arxiv.org/pdf/2610.27623v1"
  },
  {
+  "id": "R261028048",
+  "uid": "H11D4028B9913B3",
+  "venue": "arXiv",
+  "title": "On-Policy Transition Distillation",
+  "authors": "Runyang You; Yongqi Li; Tiezheng Yu; Wenjie Li",
+  "doi": "10.48550/arxiv.2610.28048",
+  "record": "https://arxiv.org/abs/2610.28048v1",
+  "publisher_pdf": "https://arxiv.org/pdf/2610.28048v1",
+  "source": "https://export.arxiv.org/pdf/2610.28048",
+  "obtained": "2026-12-26T19:24:37+00:00",
+  "sha256": "2334e7558966db0502d87b2c45185e0e5e6cf8d258f4cb5e4deadefdb6324b95",
+  "pages": 17,
+  "size": 1835597,
+  "tier": 2,
+  "review": "reports/R261028048.md",
+  "paper": "papers/R261028048.pdf",
+  "check": "checks/R261028048.py",
+  "clips": [
+   {
+    "file": "evidence/R261028048/01-p1.png",
+    "page": 1,
+    "box": [
+     56.0,
+     68.0,
+     554.0,
+     165.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261028048/02-p6.png",
+    "page": 6,
+    "box": [
+     52.0,
+     79.0,
+     561.0,
+     335.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261028048/03-p15.png",
+    "page": 15,
+    "box": [
+     51.0,
+     326.0,
+     308.0,
+     621.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv PDF",
+    "https://arxiv.org/pdf/2610.28048v1"
+   ],
+   [
+    "arXiv · version record",
+    "https://arxiv.org/abs/2610.28048v1"
+   ]
+  ],
+  "zh": {
+   "heading": "表 1 有两项 LiveCodeBench 通过率无法由 279 道题的通过题数得到",
+   "aff": "第 1 页 Tiezheng Yu 的单位 2 为 Huawei Technologies Ltd.",
+   "where": "第 6 页表 1 的 Qwen3-4B（非思考模式）分组，LiveCodeBench 的 Pass 列。第 15 页附录 C.5 评测定义和 Coding 段。",
+   "finding": "附录把 Pass 定义为至少有一个答案正确的题目占比，LiveCodeBench v5 评测 279 题，每题 8 个答案。OPRD 的 44.32% 和 LayerOPD 的 43.71% 都不能由整数题数得到，即使考虑两位小数的舍入。",
+   "method": "OPRD 的相邻可能值为 123/279 和 124/279，即 44.09% 和 44.44%。LayerOPD 的相邻可能值为 121/279 和 122/279，即 43.37% 和 43.73%。同组 OPD 的 48.75% 可由 136/279 得到。脚本逐项检查该组六行，允许半个末位单位的舍入，其余四项均能找到相应整数。",
+   "effect": "这两项无法按给定分母复算。每题八次机会决定该题是否通过，不能直接把 2,232 次作答当作 Pass 的分母。",
+   "limits": "只核对该组的 Pass，不涉及逐答案平均正确率或其他分数。附录另述的分批协议针对 1.5B 参考结果。若 4B 使用了其他题目子集或跨次平均，需说明对应口径。"
+  },
+  "en": {
+   "heading": "Two LiveCodeBench pass rates in Table 1 cannot be obtained from 279 problems",
+   "aff": "Page 1 lists Tiezheng Yu at affiliation 2, Huawei Technologies Ltd.",
+   "where": "Page 6, Table 1, Qwen3-4B (non-thinking), LiveCodeBench Pass. Page 15, Appendix C.5, evaluation definitions and Coding paragraph.",
+   "finding": "Pass is the fraction of problems with at least one correct answer. LiveCodeBench v5 has 279 problems and eight responses per problem. Neither 44.32% for OPRD nor 43.71% for LayerOPD corresponds to an integer number of problems, allowing for two-decimal rounding.",
+   "method": "The adjacent OPRD possibilities are 123/279 and 124/279, or 44.09% and 44.44%. For LayerOPD, 121/279 and 122/279 give 43.37% and 43.73%. The OPD value of 48.75% in the same group is compatible with 136/279. The script checks all six rows in this group with half a last-place unit of rounding tolerance. The other four have matching integer counts.",
+   "effect": "These two entries cannot be reproduced with the stated denominator. Eight chances determine whether a problem passes. Counting all 2,232 responses would change the metric.",
+   "limits": "The check concerns these Pass entries only. The separate batching protocol in the appendix concerns 1.5B reference scores. A different subset or averaging over runs for 4B would require its own accounting."
+  },
+  "version": "2610.28048v1",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2610.28048"
+ },
+ {
   "id": "R261029410",
   "uid": "HD128B803289305",
   "venue": "arXiv",
@@ -19735,6 +20160,98 @@
   "attestation_zh": "公开署名稿",
   "attestation_en": "author manuscript",
   "retrieval_url": "https://export.arxiv.org/pdf/2611.22238"
+ },
+ {
+  "id": "R261123339",
+  "uid": "H6862D43739DE6A",
+  "venue": "arXiv",
+  "title": "Optimize the Cob, Then the Kernel: Optimizing Beam Search for Generative Recommendation Inference",
+  "authors": "Shing Wai Pun; Kai Wu; Pengfei Xia; Hui Zang; Wei Guo; Yong Liu",
+  "doi": "10.48550/arxiv.2611.23339",
+  "record": "https://arxiv.org/abs/2611.23339v2",
+  "publisher_pdf": "https://arxiv.org/pdf/2611.23339v2",
+  "source": "https://export.arxiv.org/pdf/2611.23339",
+  "obtained": "2026-12-26T19:20:12+00:00",
+  "sha256": "738ce6ddfbc740c8647292e53e7cb19a7514dad68d9c10ba824bb8a037d8ba55",
+  "pages": 8,
+  "size": 604826,
+  "tier": 2,
+  "review": "reports/R261123339.md",
+  "paper": "papers/R261123339.pdf",
+  "check": "checks/R261123339.py",
+  "clips": [
+   {
+    "file": "evidence/R261123339/01-p1.png",
+    "page": 1,
+    "box": [
+     38.0,
+     40.0,
+     575.0,
+     195.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261123339/02-p5.png",
+    "page": 5,
+    "box": [
+     302.0,
+     580.0,
+     576.0,
+     738.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R261123339/03-p6.png",
+    "page": 6,
+    "box": [
+     35.0,
+     38.0,
+     577.0,
+     431.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2611.23339v2",
+    "https://arxiv.org/pdf/2611.23339v2"
+   ]
+  ],
+  "zh": {
+   "heading": "表 I(e) 的端到端时延比分项之和多 0.8 毫秒",
+   "aff": "第 1 页 Shing Wai Pun、Kai Wu、Pengfei Xia、Hui Zang、Wei Guo、Yong Liu 共署 Huawei Technologies Co., Ltd.。",
+   "where": "第 5 页 A 节说明首个词元与其余两个词元的计时范围。第 6 页表 I 的表注给出加法关系，见子表 (e) 最后一行。",
+   "finding": "OpenOneRec-8B 在束宽 512、输入长度 1,024 时，Our Solution 行列出首个词元耗时 99.3 毫秒，后续解码耗时 146.3 毫秒。两者合计 245.6 毫秒，表中 E2E 为 246.4 毫秒。",
+   "method": "按表注明确指定的 TTFT 与 Decode Time 两列求和。即使各列按最近的 0.1 毫秒取整，分项之和至多为 245.70，合计值至少为 246.35。同表 Custom vLLM 的 100.3 加 139.3 恰为 239.6。",
+   "effect": "这一行无法同时满足表注和三项数值。按印出的合计或按分项相加，均慢于该表的 Custom vLLM。",
+   "limits": "仅凭表格无法判定哪个数值需要更正。另两列只计 NPU 时间。子表 (b) 中 1.7B 模型的约 25 倍加速另有数据支持。"
+  },
+  "en": {
+   "heading": "End-to-end latency exceeds its components by 0.8 ms in Table I(e)",
+   "aff": "Shing Wai Pun, Kai Wu, Pengfei Xia, Hui Zang, Wei Guo and Yong Liu share the Huawei Technologies Co., Ltd. affiliation on page 1.",
+   "where": "Section A on page 5 defines the intervals for the first token and the remaining two. See the caption of Table I and the last row of panel (e) on page 6.",
+   "finding": "For OpenOneRec-8B at beam width 512 and input length 1,024, the Our Solution row reports 99.3 ms to the first token and 146.3 ms for subsequent decoding. They sum to 245.6 ms, while the E2E cell reads 246.4 ms.",
+   "method": "Add TTFT and Decode Time as specified in the caption. Allowing rounding to the nearest 0.1 ms puts the sum at or below 245.70 ms and E2E at or above 246.35 ms. The Custom vLLM row gives 100.3 plus 139.3, matching 239.6 ms.",
+   "effect": "The three entries cannot all satisfy the caption. Both totals still place this row behind Custom vLLM in panel (e).",
+   "limits": "The table alone cannot identify which entry needs correction. The two NPU columns cover device time only. Panel (b) independently supports the roughly 25-fold speedup for the 1.7B model."
+  },
+  "version": "2611.23339v2",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2611.23339"
  },
  {
   "id": "R261130627",
@@ -21238,6 +21755,84 @@
   "retrieval_url": "https://arxiv.org/pdf/2601.21968v2"
  },
  {
+  "id": "R260201308",
+  "uid": "H83A10674477C3D",
+  "venue": "arXiv",
+  "title": "Dispelling the Curse of Singularities in Neural Network Optimizations",
+  "authors": "Hengjie Cao; Mengyi Chen; Yifeng Yang; Fang Dong; Ruijun Huang; Anrui Chen; Jixian Zhou; Mingzhi Dong; Yujiang Wang; Dongsheng Li; Wenyi Fang; Yuanyi Lin; Fan Wu; Li Shang",
+  "doi": "10.48550/arxiv.2602.01308",
+  "record": "https://arxiv.org/abs/2602.01308v2",
+  "publisher_pdf": "https://arxiv.org/pdf/2602.01308v2",
+  "source": "https://export.arxiv.org/pdf/2602.01308",
+  "obtained": "2026-12-26T20:07:41+00:00",
+  "sha256": "85a1690ef6c82c7073ae5549978bf4f7b7a5337e6ca94c07bb078377c529804f",
+  "pages": 35,
+  "size": 2323735,
+  "tier": 3,
+  "review": "reports/R260201308.md",
+  "paper": "papers/R260201308.pdf",
+  "check": "checks/R260201308.py",
+  "clips": [
+   {
+    "file": "evidence/R260201308/01-p1.png",
+    "page": 1,
+    "box": [
+     84.0,
+     91.0,
+     526.0,
+     257.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/R260201308/02-p9.png",
+    "page": 9,
+    "box": [
+     89.0,
+     177.0,
+     532.0,
+     443.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "arXiv 2602.01308v2",
+    "https://arxiv.org/abs/2602.01308v2"
+   ]
+  ],
+  "zh": {
+   "heading": "第 4.5 节称四项下游任务，表 3 列了六项",
+   "aff": "第 1 页 Wenyi Fang、Yuanyi Lin、FAN WU 的单位编号 5 对应 Huawei。",
+   "where": "第 9 页第 4.5 节 Comparable Accuracy 段及表 3。",
+   "finding": "正文说用训练 10 万步的 BERT-base 做了四项下游实验，并指向表 3。该表中每个 10 万步的设置都报告六项任务的准确率。",
+   "method": "排除 test loss 和两行 7 万步实验，按表头读取 CoLA、SST-2、MRPC、MNLI、QNLI、RTE。朴素基线及三个 PSS 学习率设置各有六个百分数。",
+   "effect": "按正文的任务数无法确定是否有两列应排除在比较之外。若六项都在比较范围内，需改正文计数。",
+   "limits": "只核 v2 的任务数。没有据此判断训练过程、各项准确率或方法优劣。"
+  },
+  "en": {
+   "heading": "Section 4.5 names four downstream tasks but Table 3 lists six",
+   "aff": "On page 1, affiliation 5 for Wenyi Fang, Yuanyi Lin and FAN WU is Huawei.",
+   "where": "Page 9, Section 4.5, Comparable Accuracy and Table 3.",
+   "finding": "The text describes experiments on four downstream tasks using BERT-base trained for 100k steps and refers to Table 3. Each 100k-step setting reports accuracy on six tasks.",
+   "method": "Exclude the test loss and both 70k-step rows. The task headers are CoLA, SST-2, MRPC, MNLI, QNLI and RTE. The naive baseline and all three PSS learning rates each have six percentage entries.",
+   "effect": "The prose leaves it unclear whether two columns should be excluded from the comparison. If all six count, the text needs a revised total.",
+   "limits": "This checks the task count in v2 only. It makes no inference about training, the measured accuracies or relative performance."
+  },
+  "version": "2602.01308v2",
+  "stage": "preprint",
+  "attestation_zh": "公开署名稿",
+  "attestation_en": "author manuscript",
+  "retrieval_url": "https://export.arxiv.org/pdf/2602.01308"
+ },
+ {
   "id": "R260205646",
   "uid": "H33C0689B69E7BF",
   "venue": "arXiv",
@@ -22455,7 +23050,7 @@
   "doi": "10.48550/arxiv.2606.28226",
   "record": "https://arxiv.org/abs/2606.28226v1",
   "publisher_pdf": "https://arxiv.org/pdf/2606.28226v1",
-  "source": "https://export.arxiv.org/pdf/2606.28226",
+  "source": "https://arxiv.org/pdf/2606.28226v1",
   "obtained": "2026-12-26T19:44:04+00:00",
   "sha256": "3bd7ddcfee1360a662d649abc1a9a1866016f4b7cc59d9baca281850b7e6db13",
   "pages": 34,
@@ -22564,7 +23159,7 @@
   "stage": "preprint",
   "attestation_zh": "公开署名稿",
   "attestation_en": "author manuscript",
-  "retrieval_url": "https://export.arxiv.org/pdf/2606.28226"
+  "retrieval_url": "https://arxiv.org/pdf/2606.28226v1"
  },
  {
   "id": "R260630248",
