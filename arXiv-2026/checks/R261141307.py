@@ -47,3 +47,16 @@ assert subevent==F(54,625) and alpha<subevent<bound
 assert 0<best<leader<1
 print('Both pairs tie in round two (nested event):',float(subevent),'scores',float(leader),float(best))
 print('Pruning probability at least',float(bound),'vs',float(alpha))
+
+
+assert '𝑏(𝑘) ∈[0, 1]' in p(4) and 'reverse-U quadratic function' in p(11) and 'peaks near 1' in p(11)
+assert '{10, 15, 20, 25, 30}' in p(11)
+with fitz.open(pdf) as d:
+ spans=[s for b in d[10].get_text('dict',flags=0,clip=fitz.Rect(494,351,526,375))['blocks'] for line in b['lines'] for s in line['spans']]
+ y={s['text']:s['origin'][1] for s in spans}
+ assert y['𝑘']<y['−']<y['ℓ'] and abs(y['1']-y['−'])<.3
+for length in (10,20,30):
+ k=length//2
+ value=1.5-(2*k/length-1)**2
+ print('Appendix E',length,k,value)
+ assert value>1

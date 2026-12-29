@@ -17,3 +17,9 @@ with fitz.open(pdf) as d:
  print(labels)
  assert len(labels)==10 and len(set(y for y,x,s in labels))==2
  assert [i for i,(_,_,s) in enumerate(labels) if s=='Time [2]']==[7]
+
+
+assert 'the four sides of a rectangular sheet' in p(4)
+assert 'm=1' in p(5) and 'Fmn = cos' in p(5) and 'πVmn' in p(5)
+assert 'V2n = rπ λ (D1mn + D2mn −rm) (25)' in p(5)
+print('Eq. (22) needs V1n at m=1, Eq. (25) gives V2n.')
