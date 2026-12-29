@@ -1,0 +1,85 @@
+{
+  "page": "https://www.isca-archive.org/interspeech_2026/fong26_interspeech.html",
+  "meta": [
+    {
+      "name": "citation_title",
+      "content": "Ada-Mic: Orientation-Adaptive and Robust Close-to-Mic Speech Detection on Smartphone Using Generalized Cross-Correlation Features"
+    },
+    {
+      "name": "citation_conference_title",
+      "content": "Proc. Interspeech 2026"
+    },
+    {
+      "name": "citation_publication_date",
+      "content": "2026"
+    },
+    {
+      "name": "citation_firstpage",
+      "content": "679"
+    },
+    {
+      "name": "citation_lastpage",
+      "content": "683"
+    },
+    {
+      "name": "citation_author",
+      "content": "Fong, Stuart"
+    },
+    {
+      "name": "citation_author",
+      "content": "Qiao, Sky"
+    },
+    {
+      "name": "citation_author",
+      "content": "Sun, Xuecong"
+    },
+    {
+      "name": "citation_author",
+      "content": "Nabavi, Seyed Shahabeddin"
+    },
+    {
+      "name": "citation_author",
+      "content": "Zhu, Huanzhang"
+    },
+    {
+      "name": "citation_author",
+      "content": "Zhu, Jinran"
+    },
+    {
+      "name": "citation_author",
+      "content": "Zhang, Siqi"
+    },
+    {
+      "name": "citation_author",
+      "content": "Hajavi, Amirhossein"
+    },
+    {
+      "name": "citation_author",
+      "content": "Nasiri, Rasoul Mohammadi"
+    },
+    {
+      "name": "citation_author",
+      "content": "Sun, Shuangliang"
+    },
+    {
+      "name": "citation_author",
+      "content": "Xiao, Longshuai"
+    },
+    {
+      "name": "citation_author",
+      "content": "Yu, Yuanhao"
+    },
+    {
+      "name": "citation_author",
+      "content": "Kezele, Irina"
+    },
+    {
+      "name": "citation_pdf_url",
+      "content": "https://www.isca-archive.org/interspeech_2026/fong26_interspeech.pdf"
+    },
+    {
+      "name": "citation_doi",
+      "content": "10.21437/Interspeech.2026-224"
+    }
+  ]
+}

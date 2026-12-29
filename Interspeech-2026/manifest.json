@@ -119,5 +119,52 @@
         "file": "evidence/S007-2.png"
       }
     ]
+  },
+  {
+    "code": "S009",
+    "tier": 3,
+    "title": "Ada-Mic: Orientation-Adaptive and Robust Close-to-Mic Speech Detection on Smartphone Using Generalized Cross-Correlation Features",
+    "issue_zh": "Ada-Mic 正文说各组 p 值见表 1，表中只标出是否达到显著性阈值",
+    "issue_en": "Ada-Mic points to individual p-values in Table 1, which shows only threshold decisions",
+    "pages": 5,
+    "file": "papers/S009.pdf",
+    "report": "reports/S009.md",
+    "sha256": "4b04e40cc8a42fd7795fd4ae5974f5f72c53b1e56015a8e4913d5624167d8ee7",
+    "doi": "10.21437/interspeech.2026-224",
+    "page": "https://www.isca-archive.org/interspeech_2026/fong26_interspeech.html",
+    "pdf_url": "https://www.isca-archive.org/interspeech_2026/fong26_interspeech.pdf",
+    "author_example": "Stuart Fong",
+    "evidence": [
+      {
+        "page": 1,
+        "rect": [
+          40,
+          75,
+          558,
+          214
+        ],
+        "file": "evidence/S009-0.png"
+      },
+      {
+        "page": 4,
+        "rect": [
+          40,
+          70,
+          557,
+          309
+        ],
+        "file": "evidence/S009-1.png"
+      },
+      {
+        "page": 4,
+        "rect": [
+          40,
+          520,
+          303,
+          577
+        ],
+        "file": "evidence/S009-2.png"
+      }
+    ]
   }
 ]

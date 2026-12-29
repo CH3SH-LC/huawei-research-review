@@ -2,7 +2,7 @@
 
 [中文索引](README.md) · [Offline reader](index.html) · [Verification](VERIFY.md) · [Sources](sources.csv) · [SHA-256](SHA256SUMS.txt)
 
-**3 papers, 19 PDF pages.** Tier 1 · 0　Tier 2 · 1　Tier 3 · 2
+**4 papers, 24 PDF pages.** Tier 1 · 0　Tier 2 · 1　Tier 3 · 3
 
 The PDFs come from ISCA Archive. Each paper explicitly lists a Huawei affiliation on the first page. Reports include original excerpts and the limits of each finding. No finding establishes intent or misconduct.
 
@@ -27,3 +27,9 @@ EmoInstruct-TTS: Dual-Path Instruction-Guided Emotional Speech Synthesis
 TurnGuide: Enhancing Meaningful Full Duplex Spoken Interactions via Dynamic Turn-Level Text-Speech Interleaving
 
 [PDF · 9 pp.](papers/S007.pdf) · [DOI](https://doi.org/10.21437/interspeech.2026-1141) · [ISCA Archive](https://www.isca-archive.org/interspeech_2026/cui26_interspeech.html)
+
+### S009 · [Ada-Mic points to individual p-values in Table 1, which shows only threshold decisions](reports/S009.md)
+
+Ada-Mic: Orientation-Adaptive and Robust Close-to-Mic Speech Detection on Smartphone Using Generalized Cross-Correlation Features
+
+[PDF · 5 pp.](papers/S009.pdf) · [DOI](https://doi.org/10.21437/interspeech.2026-224) · [ISCA Archive](https://www.isca-archive.org/interspeech_2026/fong26_interspeech.html)

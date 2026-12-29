@@ -2,7 +2,7 @@
 
 [English index](index.en.md) · [离线阅读器](index.html) · [核对方法](VERIFY.md) · [来源](sources.csv) · [文件指纹](SHA256SUMS.txt)
 
-**3 篇，原文共 19 页。** 一级 0 篇，二级 1 篇，三级 2 篇。
+**4 篇，原文共 24 页。** 一级 0 篇，二级 1 篇，三级 3 篇。
 
 随附 PDF 取自 ISCA Archive，首页均明确列出华为署名。点击问题标题可看中英报告、原文摘图和判断依据。复核只涉及列明的内容，不据此推断动机或认定学术不端。
 
@@ -27,3 +27,9 @@ EmoInstruct-TTS: Dual-Path Instruction-Guided Emotional Speech Synthesis
 TurnGuide: Enhancing Meaningful Full Duplex Spoken Interactions via Dynamic Turn-Level Text-Speech Interleaving
 
 [PDF · 9 pp.](papers/S007.pdf) · [DOI](https://doi.org/10.21437/interspeech.2026-1141) · [ISCA Archive](https://www.isca-archive.org/interspeech_2026/cui26_interspeech.html)
+
+### S009 · [Ada-Mic 正文说各组 p 值见表 1，表中只标出是否达到显著性阈值](reports/S009.md)
+
+Ada-Mic: Orientation-Adaptive and Robust Close-to-Mic Speech Detection on Smartphone Using Generalized Cross-Correlation Features
+
+[PDF · 5 pp.](papers/S009.pdf) · [DOI](https://doi.org/10.21437/interspeech.2026-224) · [ISCA Archive](https://www.isca-archive.org/interspeech_2026/fong26_interspeech.html)
