@@ -38,6 +38,12 @@ def check(pdf):
     assert 100*D('74.75')/D('83.05') < D('90.25')
     print('GraphRAG %',100*D('74.70')/D('83.10'))
 
+    assert 'The selected query is presented to the user' in pages[5]
+    assert 'reveal the same sequence to all methods' in pages[6]
+    assert 'all methods access the same revealed evidence' in pages[6]
+    assert 'active acquisition convert newly revealed evidence' in pages[18]
+    print('Compare query selection on p. 6 with shared sequence on p. 7 and attribution on p. 19.')
+
 if __name__ == "__main__":
     paper = Path(__file__).resolve().parents[1] / "papers" / "R261030611.pdf"
     check(Path(sys.argv[1]) if len(sys.argv) > 1 else paper)
