@@ -1,0 +1,5 @@
+https://github.com/XinXU-USTC/TATA/blob/67b32fd88aa07f3a476164c53ae575b55909486f/src/eval/evaluate.py#L85-L87
+src/eval/evaluate.py SHA256 0a794cfc2c36935f5bf1e0a2873c4a5bb85b789e526e47cb2aceaacc6664e9a8
+    # output mean of each column of scores
+    col_means= np.array(score_mat).mean(axis=0)
+    mean_score = list(np.round(col_means * 100, decimals=1))

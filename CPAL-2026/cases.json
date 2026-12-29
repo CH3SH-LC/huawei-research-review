@@ -1,0 +1,32 @@
+[
+ {
+  "id": "xu26a",
+  "tier": 2,
+  "title": "Teaching LLMs According to Their Aptitude: Adaptive Switching Between CoT and TIR for Mathematical Problem Solving",
+  "authors": "Xin Xu, Yan Xu, Tianhao Chen, Yuchen Yan, Chengwu Liu, Zaoyu Chen, Yufei Wang, Yichun Yin, Yasheng Wang, Qun Liu, Lu Yin",
+  "issue": "PMLR 328 (CPAL 2026), 1025–1048",
+  "url": "https://proceedings.mlr.press/v328/xu26a.html",
+  "source": "https://raw.githubusercontent.com/mlresearch/v328/main/assets/xu26a/xu26a.pdf",
+  "sha256": "eff094cfe082553fcce083a6c89ea6323628b0d116b6fac324d3815bc29e13fd",
+  "pages": 24,
+  "clips": [
+   [
+    1,
+    71,
+    233
+   ],
+   [
+    7,
+    65,
+    435
+   ],
+   [
+    21,
+    69,
+    318
+   ]
+  ],
+  "zh": "表 1 低报 GPT-Select 的准确率，Qwen2.5-3B 组的差距由 20.3 个百分点缩到约 5.9",
+  "en": "Table 1 understates GPT-Select accuracy, reducing the Qwen2.5-3B gap from 20.3 to about 5.9 points on recalculation"
+ }
+]
