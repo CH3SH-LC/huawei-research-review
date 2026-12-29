@@ -1,0 +1,149 @@
+[
+ {
+  "id": "DeepVerifier",
+  "tier": 2,
+  "title": "DeepVerifier: Learning to Update Test Sequences for Coverage-Guided Verification",
+  "authors": "Yuntao Lu, Chen Bai, Yuxuan Zhao, Ziyue Zheng, Yangdi Lyu, Mingyu Liu, Bei Yu",
+  "issue": "ACM TODAES 31(4), 70 (2026)",
+  "url": "https://doi.org/10.1145/3721133",
+  "source": "https://www.cse.cuhk.edu.hk/~byu/papers/J165-TODAES2026-DeepVerifier.pdf",
+  "sha256": "8c9f40d1f01c43688afe1366b69cb3523fee661e24fe5682cc9bdd784bb8294a",
+  "pages": 23,
+  "clips": [
+   [
+    1,
+    38,
+    76,
+    450,
+    239
+   ],
+   [
+    13,
+    38,
+    475,
+    448,
+    662
+   ],
+   [
+    14,
+    38,
+    41,
+    449,
+    111
+   ]
+  ],
+  "zh": "式（8）把正确和错误词元放在同等位置",
+  "en": "Equation (8) gives equal weight to correct and incorrect tokens"
+ },
+ {
+  "id": "HiePlace",
+  "tier": 2,
+  "title": "HiePlace: Efficient Hierarchical PCB Placement",
+  "authors": "Shanyi Li, Zhen Zhuang, Mingyu Liu, Weihua Sheng, Bei Yu, Tsung-Yi Ho",
+  "issue": "IEEE TCAD 45(1), January 2026",
+  "url": "https://doi.org/10.1109/tcad.2025.3580511",
+  "source": "https://www.cse.cuhk.edu.hk/~byu/papers/J156-TCAD2026-HiePlace.pdf",
+  "sha256": "09c69ab282df6fca087a76026a19ab330fdf21d87593152cde4af133ba2588bc",
+  "pages": 13,
+  "clips": [
+   [
+    1,
+    45,
+    568,
+    303,
+    739
+   ],
+   [
+    10,
+    54,
+    246
+   ],
+   [
+    10,
+    44,
+    340,
+    303,
+    680
+   ]
+  ],
+  "zh": "表 II 中十块可比电路板的合计成本高出 4%，与正文所述下降 18% 方向相反",
+  "en": "On ten comparable boards total cost rises by 4%, against a reported 18% drop"
+ },
+ {
+  "id": "BiSMO",
+  "tier": 2,
+  "title": "Efficient Bilevel Source Mask Optimization",
+  "authors": "Guojin Chen, Peng Xu, Hongquan He, Hao Geng, Bei Yu",
+  "issue": "IEEE TCAD 45(9), September 2026",
+  "url": "https://doi.org/10.1109/tcad.2025.3650385",
+  "source": "https://www.cse.cuhk.edu.hk/~byu/papers/J184-TCAD2026-SMO.pdf",
+  "sha256": "713e2e9ec1a915054d702defb8681e558e7ae59fc794f0bf1ebb2cda4fe943c3",
+  "pages": 12,
+  "clips": [
+   [
+    1,
+    44,
+    602,
+    304,
+    739
+   ],
+   [
+    8,
+    309,
+    536,
+    568,
+    683
+   ],
+   [
+    9,
+    47,
+    142,
+    565,
+    545
+   ]
+  ],
+  "zh": "BiSMO-RL 的两项误差下降约 31% 和 33%，低于正文的 45.6% 和 50.1%",
+  "en": "BiSMO-RL reduces the two errors by about 31% and 33%, below the stated 45.6% and 50.1%"
+ },
+ {
+  "id": "RankTuner",
+  "tier": 2,
+  "title": "RankTuner: When Design Tool Parameter Tuning Meets Preference Bayesian Optimization",
+  "authors": "Peng Xu, Su Zheng, Yuyang Ye, Chen Bai, Siyuan Xu, Hao Geng, Tsung-Yi Ho, Bei Yu",
+  "issue": "IEEE TCAD 45(7), July 2026",
+  "url": "https://doi.org/10.1109/tcad.2025.3628787",
+  "source": "https://www.cse.cuhk.edu.hk/~byu/papers/J181-TCAD2026-RankTuner.pdf",
+  "sha256": "3ba62852b0e48cbb00be2d592c823e1f4324c88098adcd2ceb635317f090227b",
+  "pages": 14,
+  "clips": [
+   [
+    1,
+    45,
+    579,
+    303,
+    737
+   ],
+   [
+    10,
+    51,
+    323
+   ],
+   [
+    10,
+    44,
+    324,
+    304,
+    717
+   ],
+   [
+    10,
+    310,
+    318,
+    566,
+    403
+   ]
+  ],
+  "zh": "表 II、III 中 36 个联合改善率都不符合印刷公式",
+  "en": "All 36 joint gains in Tables II and III differ from the printed products"
+ }
+]
