@@ -1,0 +1,163 @@
+[
+ {
+  "id": "A077",
+  "uid": "H0A0359C6C6CAAC",
+  "venue": "AAAI",
+  "title": "Arguing Residual Risk Acceptance for E2E AI Automated Driving Systems Using Black-Box Risk-Based Testing",
+  "authors": "Rasmus Adler; Ioannis Sorokos; Jan Reich; Thomas Muehlenstaedt; Sandro Nueesch; Raphael Fonte Boa Trindade",
+  "doi": "10.1609/aaaiss.v10i1.43408",
+  "record": "https://doi.org/10.1609/aaaiss.v10i1.43408",
+  "publisher_pdf": "https://ojs.aaai.org/index.php/AAAI-SS/article/download/43408/50967",
+  "source": "https://ojs.aaai.org/index.php/AAAI-SS/article/download/43408/50967",
+  "obtained": "2026-12-26T16:42:20+00:00",
+  "sha256": "dce7cf301f44e8f83f33ea633ce6e30d2ea8d6ac3ae5de50b4579cd1180ec0a5",
+  "pages": 9,
+  "size": 653676,
+  "tier": 3,
+  "review": "reports/A077.md",
+  "paper": "papers/A077.pdf",
+  "check": "checks/A077.py",
+  "clips": [
+   {
+    "file": "evidence/A077/01-p1.png",
+    "page": 1,
+    "box": [
+     43.0,
+     27.0,
+     569.0,
+     217.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A077/02-p1.png",
+    "page": 1,
+    "box": [
+     46.0,
+     458.0,
+     300.0,
+     498.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A077/03-p2.png",
+    "page": 2,
+    "box": [
+     44.0,
+     70.0,
+     302.0,
+     313.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A077/04-p3.png",
+    "page": 3,
+    "box": [
+     312.0,
+     178.0,
+     567.0,
+     233.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A077/05-p6.png",
+    "page": 6,
+    "box": [
+     46.0,
+     162.0,
+     302.0,
+     206.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A077/06-p7.png",
+    "page": 7,
+    "box": [
+     311.0,
+     453.0,
+     567.0,
+     495.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A077/07-p8.png",
+    "page": 8,
+    "box": [
+     311.0,
+     154.0,
+     567.0,
+     203.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   },
+   {
+    "file": "evidence/A077/08-p8.png",
+    "page": 8,
+    "box": [
+     311.0,
+     387.0,
+     567.0,
+     433.0
+    ],
+    "scale": [
+     2.2,
+     2.2
+    ]
+   }
+  ],
+  "references": [
+   [
+    "AAAI Fall Symposium 2026 · DOI",
+    "https://doi.org/10.1609/aaaiss.v10i1.43408"
+   ],
+   [
+    "出版方原件地址 / Publisher PDF address",
+    "https://ojs.aaai.org/index.php/AAAI-SS/article/download/43408/50967"
+   ]
+  ],
+  "zh": {
+   "heading": "FSS-26 秋季专题研讨会论文的导读把六个节号各写小了 1",
+   "aff": "第 1 页 Thomas Muehlenstaedt、Raphael Fonte Boa Trindade 的上标 2 对应 Huawei Technologies Duesseldorf GmbH，Sandro Nueesch 的上标 3 对应 Huawei Technologies Switzerland AG。",
+   "where": "AAAI Fall Symposium Series (FSS-26)，第 2 页左栏的全文导读及第 2、3、6、7、8 页各节标题。",
+   "finding": "导读依次把问题陈述、评估层级、论证、相关工作、局限与讨论、结论指向第 1–6 节。正文中第 1 节为引言，以上六部分的实际编号依次为 2–7。",
+   "method": "逐项对齐导读主题与正文节标题。例如导读把相关工作指向第 4 节，第 7 页标题为第 5 节。导读说结论在第 6 节，第 8 页的第 6 节讨论局限，结论是第 7 节。",
+   "effect": "按导读查找会提前一节，六处偏移方向一致。",
+   "limits": "本稿属于 FSS-26 秋季专题研讨会，单列于主会之外。这里只核交叉引用，未评价自动驾驶安全性或风险评估方法。"
+  },
+  "en": {
+   "heading": "Six section references in the FSS-26 symposium outline are each one section early",
+   "aff": "On page 1 Thomas Muehlenstaedt and Raphael Fonte Boa Trindade have affiliation 2, Huawei Technologies Duesseldorf GmbH. Sandro Nueesch has affiliation 3, Huawei Technologies Switzerland AG.",
+   "where": "AAAI Fall Symposium Series (FSS-26), outline in the left column on page 2 and headings on pages 2, 3, 6, 7 and 8.",
+   "finding": "The outline assigns the problem statement, assessment levels, argument, related work, limitations and discussion, and conclusion to Sections 1–6. Section 1 is the introduction. The six corresponding sections are numbered 2–7.",
+   "method": "Match each topic to its heading. The outline directs readers to Section 4 for related work, which is Section 5 on page 7. It places the conclusion in Section 6. On page 8 Section 6 covers limitations and Section 7 gives the conclusion.",
+   "effect": "Following any of the six links by number takes the reader one section early.",
+   "limits": "This is a separately identified FSS-26 Fall Symposium paper outside the main conference. Only cross-references were checked. No assessment of driving safety or risk methodology is made."
+  }
+ }
+]
