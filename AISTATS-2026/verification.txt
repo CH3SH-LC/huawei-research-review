@@ -1,0 +1,14 @@
+AISTATS 2026 · Offline checks
+
+salem26a Tier 1 Loss variation of one still precludes simultaneous sublinear regret and violation in general
+PDF and page text checked: [3, 4, 5, 6, 8, 19, 24, 25]
+Block lower bound 1/20. Per-round lower bound 1/60.
+Lemma 3: threshold and positive-probability value 18.210341452223098 30.864197222222224
+
+tiomoko26a Tier 1 Theorem 4.1 permits a uniform limit, and the error formula counts correct predictions
+PDF and page text checked: [3, 4, 5, 7, 14, 15]
+uniform support 9/20 9/10 variance 27/1600
+printed and actual error 0.8413447460685428 0.15865525393145716
+
+Findings: 2 Discussions: 0 Calculation blocks across both: 2
+Use the reports to check assumptions, transcriptions, proofs and inferences.

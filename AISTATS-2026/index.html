@@ -1,0 +1,99 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AISTATS 2026 · 华为署名论文复核 / Huawei affiliations</title><style>body{background:#f6f5f1;font:17px/1.72 system-ui,sans-serif;margin:auto;padding:4vmin;max-width:52rem;color:#1a2d38;overflow-wrap:anywhere}article{background:white;padding:clamp(1rem,4vw,2.45rem);margin:2.5rem 0;border-top:3px solid #256154}a{color:#145a69;text-underline-offset:3px}h1,h2,h3{line-height:1.35}h1{font-size:1.8rem}h2{font-size:1.4rem}pre{background:#f6f5f1;padding:.8rem;overflow:auto}section{padding-top:1.5rem}@media print{article{break-before:page}}</style></head><body><section id="zh" lang="zh"><h1>AISTATS 2026 · 华为署名论文复核</h1>
+<p><a href="#en">English index</a> · <a href="#zh">离线阅读</a> · <a href="VERIFY.md">核验方法</a> · <a href="confirmed.csv">问题清单</a> · <a href="sources.csv">题录与原件</a> · <a href="upstream.csv">作者源码 / Author code</a></p>
+<p>以 <a href="https://proceedings.mlr.press/v300/">PMLR 第 300 卷</a> 定稿为准。下列 2 篇的首页均有华为署名，每篇计入证据支持的最高等级。附完整 PDF 共 51 页。点击标题查看中英报告、原文定位和核验步骤。 对该卷 588 条记录逐份筛查 PDF 首页文本，复核候选作者与机构的对应关系。未对无匹配的 586 篇作内容判定。</p>
+<p>一级影响主要命题或证明，二级为局部实质问题，三级限于引文、标签或排印。分级只适用于报告列明的内容，不据此推断动机、学术不端或会议整体错误率。</p>
+<h2>一级 · 2</h2>
+<h3><a href="#zh-salem26a">损失变化总量为 1，仍无法同时保证次线性遗憾与次线性约束违反</a></h3>
+<p>Bandits in Flux: Adversarial Constraints in Dynamic Environments<br />
+salem26a · <a href="papers/salem26a.pdf">PDF</a> · <a href="https://proceedings.mlr.press/v300/salem26a.html">PMLR</a></p>
+<h3><a href="#zh-tiomoko26a">定理 4.1 的条件允许均匀分布极限，分类误差公式也反向计数</a></h3>
+<p>High-Dimensional Analysis of Bootstrap Ensemble Classifiers<br />
+tiomoko26a · <a href="papers/tiomoko26a.pdf">PDF</a> · <a href="https://proceedings.mlr.press/v300/tiomoko26a.html">PMLR</a></p>
+<article id="zh-salem26a"><a href="#zh">↑ 目录</a> · <a href="#en-salem26a">English</a> · <a href="reports/salem26a.md#verify">核验命令</a><h1>Bandits in Flux: Adversarial Constraints in Dynamic Environments</h1>
+<p>AISTATS 2026 · salem26a · <a href="https://proceedings.mlr.press/v300/salem26a.html">PMLR 300, pp. 4969-4977</a> · <a href="papers/salem26a.pdf">完整定稿 / Full paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v300/main/assets/salem26a/salem26a.pdf">来源 PDF / Source PDF</a> · <a href="https://openreview.net/forum?id=owSVNdQ3Hi">OpenReview</a></p>
+<p><strong>首页署名 / Affiliation, p. 1</strong>　Tareq Si Salem → Paris Research Center, Huawei Technologies</p>
+<p><strong>PDF 页序 / PDF pages</strong>　<a href="papers/salem26a.pdf#page=1">p. 1</a> · <a href="papers/salem26a.pdf#page=3">p. 3</a> · <a href="papers/salem26a.pdf#page=4">p. 4</a> · <a href="papers/salem26a.pdf#page=5">p. 5</a> · <a href="papers/salem26a.pdf#page=6">p. 6</a> · <a href="papers/salem26a.pdf#page=8">p. 8</a> · <a href="papers/salem26a.pdf#page=19">p. 19</a> · <a href="papers/salem26a.pdf#page=24">p. 24</a> · <a href="papers/salem26a.pdf#page=25">p. 25</a></p>
+<h2>损失变化总量为 1，仍无法同时保证次线性遗憾与次线性约束违反</h2>
+<p><strong>一级 · 主要理论命题或其证明需要限定</strong></p>
+<p>第 6 页定理 1 和第 8 页定理 2 的遗憾上界都取两项中的较小者。按第 4 页式（7），时间变化量 V_T 只统计损失向量 f_t 的变化。V_T = 1 时，两定理分别给出忽略对数因子后 T^(2/3) 和 T^(7/9) 量级的遗憾上界，且都给出 √T 量级的约束违反上界。下面构造一个两臂实例族。对任意策略，都能从中选出一个预先固定的序列，使式（4）的期望遗憾与式（5）的期望约束违反之和至少为 T/60。</p>
+<p>反例允许策略事先知道准确的路径长度、损失变化量和分组方式。它针对两条定理中单靠损失变化量就可得到的联合保证。这里的比较序列路径长是线性的，因此反例不能排除另行建立只依赖路径长度的上界。以下推导使用原文带符号的累积约束值。</p>
+<h3>两臂、三轮一组</h3>
+<p>取 T = 3B。设 q 为策略选第一臂的概率，分布为 (q,1−q)。每轮给定三个数 u、a、b，令损失向量 f = (0,b)，约束向量 g = (a(1−u),−au)。期望损失为 b(1−q)，约束值为 a(q−u)。所有 a、b 均为正，故当轮可行域为 q ≤ u，唯一最优选择是 q = u，正是第 4 页式（3）的逐轮比较对象。</p>
+<p>| 组内轮次 | u | a | b |
+| --- | --- | --- | --- |
+| 第 1 轮 | 1/4 | b | 1 |
+| 第 2 轮，情形甲 | 1/4 | 6/5 | 1 |
+| 第 2 轮，情形乙 | 3/4 | 4/5 | 1 |
+| 第 3 轮 | 3/4 | b | 1 |</p>
+<p>例外仅有全程首轮和末轮，两轮都把 a、b 同时设为 1/2。各组中轮的甲乙在游戏开始前独立等概率选定。第 3 页的反馈在选臂之后才揭示。所有损失在 [0,1] 内，约束各分量在 [−1,1] 内。始终选第二臂可保证 g ≤ −1/8，满足假设 1、2。</p>
+<p>按第 4 页式（6）、（7），相邻轮间只有损失的第二分量改变两次，每次变化 1/2，故 V_T = 1。比较分布的相邻距离为 2|Δu|，每组内部贡献 1，每两组之间再贡献 1，故 P_T = 2B−1。若按印刷上限计算至 T+1，令最后一轮重复即可。两项统计量对所有甲乙组合完全相同，按假设 3 预先告知策略也不会泄露中轮的选择。</p>
+<h3>为何至少有一项不能次线性增长</h3>
+<p>一轮内，期望遗憾为 b(u−q)，加上约束值后得到 (a−b)(q−u)。每组首尾轮均为零。给定中轮前的历史，策略选第一臂的概率 q 与尚未揭示的甲乙选择独立。两种情形等权平均给出</p>
+<pre><code>½ × [(q − 1/4)/5 − (q − 3/4)/5] = 1/20。
+</code></pre>
+<p>故 B 组平均总和为 B/20 = T/60。对全部事先固定的序列取平均能达到这个值，就至少有一个固定序列使策略自身的期望总和不低于它。其中至少一项不低于 T/120。对任意大的 B 都有这样的序列，与两项同时有次线性上界矛盾。</p>
+<h3>证明中失效的一步</h3>
+<p>第 24 页式（124）要求比较点逐轮可行。第 25 页式（135）却用损失向量的变化控制同一批次内不同时刻最优点的损失差。在一个内部组里，取第一轮的最优点 q = 1/4，到第三轮时它比当轮最优点 q = 3/4 多付 1/2。该组和相邻前一轮的损失向量都为 (0,1)，因此式（135）右侧为零。反向移用第三轮的点又会违反第一轮约束。这个问题出在可行域变化，与舍入无关。</p>
+<h3>独立核对引理 3</h3>
+<p>第 6 页式（17）及第 19 页引理 16 还声称对偶变量逐轮不超过 Ω。另取两臂固定损失 (0,1)、固定约束 (1,−1)，ρ = 1，T = 10⁸，γ = 10⁻⁴，η = μ = 1/(324·10⁴)。此时 Ω = ln(10⁴) + 3η + μ/2 + 9 ≈ 18.21034，满足 η ≤ Ω⁻²。第 5 页算法 1 将每臂概率下限设为 γ，故连续 T−1 轮选到第一臂的概率至少为 γ^(T−1) &gt; 0。该事件上，按第 10 行更新，λ_T = (T−1)μ ≈ 30.8642，超过 Ω。期望漂移不推出对每条轨迹的硬界。这个例子不反驳仅关于期望的界。</p>
+<pre>python verify.py salem26a</pre></article><article id="zh-tiomoko26a"><a href="#zh">↑ 目录</a> · <a href="#en-tiomoko26a">English</a> · <a href="reports/tiomoko26a.md#verify">核验命令</a><h1>High-Dimensional Analysis of Bootstrap Ensemble Classifiers</h1>
+<p>AISTATS 2026 · tiomoko26a · <a href="https://proceedings.mlr.press/v300/tiomoko26a.html">PMLR 300, pp. 712-720</a> · <a href="papers/tiomoko26a.pdf">完整定稿 / Full paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v300/main/assets/tiomoko26a/tiomoko26a.pdf">来源 PDF / Source PDF</a> · <a href="https://openreview.net/forum?id=HRNBXXmTwh">OpenReview</a></p>
+<p><strong>首页署名 / Affiliation, p. 1</strong>　Malik Tiomoko → Huawei Noah’s Ark Lab, France</p>
+<p><strong>PDF 页序 / PDF pages</strong>　<a href="papers/tiomoko26a.pdf#page=1">p. 1</a> · <a href="papers/tiomoko26a.pdf#page=3">p. 3</a> · <a href="papers/tiomoko26a.pdf#page=4">p. 4</a> · <a href="papers/tiomoko26a.pdf#page=5">p. 5</a> · <a href="papers/tiomoko26a.pdf#page=7">p. 7</a> · <a href="papers/tiomoko26a.pdf#page=14">p. 14</a> · <a href="papers/tiomoko26a.pdf#page=15">p. 15</a></p>
+<h2>定理 4.1 的条件允许均匀分布极限，分类误差公式也反向计数</h2>
+<p><strong>一级 · 主要理论命题或其证明需要限定</strong></p>
+<p>第 5 页定理 4.1 仅要求第 4 页假设 3.1、3.2，即同比例增长、样本独立和指数集中等。以下例子也符合第 14 页更窄的增长比例以及整矩阵集中条件。取 n = 2d，训练标签固定，−1 和 +1 各 d 个。每个样本独立取 Z 在 [1,2] 上均匀分布，置 x = yZ e₁，e₁ 为第一坐标单位向量。类均值为 ±(3/2)e₁，两类协方差均为 e₁e₁ᵀ/12。假设未规定满秩。将 Z 写为 1+Φ(G)，其中 G 为标准正态变量，Φ 为其分布函数。由于 Φ 的导数至多为 1/√(2π)，从独立标准正态数组到整矩阵 X 的映射在欧氏范数和 Frobenius 范数下有同样的利普希茨上界。第 14 页末说明了标准高斯的集中性及其在利普希茨变换下的保持性。单列和整矩阵因而都满足所需集中条件。</p>
+<p>按第 3 页取两个各含 d 个样本的重采样子集，正则系数均为 1。每个子集的权重向量只有第一坐标可能非零，值为 Z 的样本均值除以 1 加 Z² 的样本均值。原样本两项均值依大数定律趋于 3/2、7/3。给定原样本，均匀有放回抽样的两项均值条件方差均为 O(1/d)，故两个子集的系数都趋于 9/20。对独立正类测试点，平均分数因此依分布趋于 [9/20,9/10] 上的均匀分布。其方差 27/1600 大于零，支撑有界，排除了退化与非退化高斯极限。第 15 页 §10.2 另提零均值和单位协方差，不能把这两条后加条件当成定理前提。该反例限定主定理的适用范围，不否定专门的高斯数据分析。</p>
+<h3>正确率和误差率</h3>
+<p>第 4 页将正分数判为第 2 类。在阈值为 0、等先验、类均值 −1 与 1、标准差均为 1 的高斯例子中，错误率是第 1 类的右尾与第 2 类的左尾加权之和，约为 0.1587。第 5 页备注 4.1 却取相反两尾，得 0.8413，即正确率。即使纠正两尾，最佳阈值也未必在两个均值之间。将先验改成 0.9 和 0.1，令加权密度相等可得最优阈值 ln(9)/2 ≈ 1.099，大于 1。</p>
+<p>第 14 页称正确率为预测正确的比例，公式中指示函数却统计预测与真值不等。第 7 页链接的作者代码 <a href="https://github.com/hcherkaoui/optimal_bootstrap/blob/33fac5ad39a6f962004808087dc9a09dc036c26a/optm/theory.py#L18-L29">theory.py 第 18–29 行</a>将不等记为错误、相等记为正确。<a href="https://github.com/hcherkaoui/optimal_bootstrap/blob/33fac5ad39a6f962004808087dc9a09dc036c26a/optm/theory.py#L108-L115">第 108–115 行</a>对较大均值取左尾，对较小均值取右尾，在上述等先验例子中与正确的误差方向相符。静态对读不能确定论文出图所用版本。</p>
+<pre>python verify.py tiomoko26a</pre></article></section><section id="en" lang="en"><h1>AISTATS 2026 · Review of papers with Huawei affiliations</h1>
+<p><a href="#zh">中文索引</a> · <a href="#en">Offline edition</a> · <a href="VERIFY.md">Verification</a> · <a href="confirmed.csv">Findings</a> · <a href="sources.csv">Sources</a> · <a href="upstream.csv">作者源码 / Author code</a></p>
+<p>This review uses the final papers in <a href="https://proceedings.mlr.press/v300/">PMLR volume 300</a>. Each of the 2 papers lists a Huawei affiliation on its first page and appears once at its highest supported tier. The complete PDFs contain 51 pages in total. Select a finding to read the report, source locations and verification steps. The first-page text of each of the 588 records was screened for affiliations, followed by a check of the author–institution pairings. No substantive judgment is made on the 586 without a match.</p>
+<p>Tier 1 addresses a main claim or proof. Tier 2 covers a local substantive issue. Tier 3 covers citations, labels or typesetting. The scope is limited to the documented passages. No conclusions about intent, misconduct or venue-wide error rates follow.</p>
+<h2>Tier 1 · 2</h2>
+<h3><a href="#en-salem26a">Loss variation of one still precludes simultaneous sublinear regret and violation in general</a></h3>
+<p>Bandits in Flux: Adversarial Constraints in Dynamic Environments<br />
+salem26a · <a href="papers/salem26a.pdf">PDF</a> · <a href="https://proceedings.mlr.press/v300/salem26a.html">PMLR</a></p>
+<h3><a href="#en-tiomoko26a">Theorem 4.1 permits a uniform limit, and the error formula counts correct predictions</a></h3>
+<p>High-Dimensional Analysis of Bootstrap Ensemble Classifiers<br />
+tiomoko26a · <a href="papers/tiomoko26a.pdf">PDF</a> · <a href="https://proceedings.mlr.press/v300/tiomoko26a.html">PMLR</a></p>
+<article id="en-salem26a"><a href="#en">↑ Index</a> · <a href="#zh-salem26a">中文</a> · <a href="reports/salem26a.md#verify">Verification</a><h1>Bandits in Flux: Adversarial Constraints in Dynamic Environments</h1>
+<p>AISTATS 2026 · salem26a · <a href="https://proceedings.mlr.press/v300/salem26a.html">PMLR 300, pp. 4969-4977</a> · <a href="papers/salem26a.pdf">完整定稿 / Full paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v300/main/assets/salem26a/salem26a.pdf">来源 PDF / Source PDF</a> · <a href="https://openreview.net/forum?id=owSVNdQ3Hi">OpenReview</a></p>
+<p><strong>首页署名 / Affiliation, p. 1</strong>　Tareq Si Salem → Paris Research Center, Huawei Technologies</p>
+<p><strong>PDF 页序 / PDF pages</strong>　<a href="papers/salem26a.pdf#page=1">p. 1</a> · <a href="papers/salem26a.pdf#page=3">p. 3</a> · <a href="papers/salem26a.pdf#page=4">p. 4</a> · <a href="papers/salem26a.pdf#page=5">p. 5</a> · <a href="papers/salem26a.pdf#page=6">p. 6</a> · <a href="papers/salem26a.pdf#page=8">p. 8</a> · <a href="papers/salem26a.pdf#page=19">p. 19</a> · <a href="papers/salem26a.pdf#page=24">p. 24</a> · <a href="papers/salem26a.pdf#page=25">p. 25</a></p>
+<h2>Loss variation of one still precludes simultaneous sublinear regret and violation in general</h2>
+<p><strong>Tier 1 · Main theoretical claim or proof requires qualification</strong></p>
+<p>The regret bounds in Theorem 1 on p. 6 and Theorem 2 on p. 8 both take the smaller of two terms. Temporal variation V_T in Eq. (7) on p. 4 counts changes only in the loss vectors f_t. At V_T = 1, the respective regret bounds scale at most as T^(2/3) and T^(7/9) up to logarithms. Both violation bounds scale as √T up to logarithms. In the two-arm family below, every policy has a fixed, preselected sequence on which expected regret in Eq. (4) plus expected violation in Eq. (5) is at least T/60.</p>
+<p>The policy may know the precise path length, loss variation and block structure in advance. The counterexample addresses the joint guarantee obtained from loss variation alone. Its comparator path length grows linearly and therefore leaves open separate bounds based on path length. The calculation uses the paper’s signed cumulative constraint.</p>
+<h3>Two arms in blocks of three rounds</h3>
+<p>Take T = 3B. Let the policy play the first arm with probability q, using distribution (q,1−q). For numbers u, a and b choose losses f = (0,b) and constraints g = (a(1−u),−au). The expected loss is b(1−q) and the constraint value is a(q−u). Both a and b are positive. Feasibility requires q ≤ u. The unique per-round optimum is q = u, giving precisely the comparator in Eq. (3) on p. 4.</p>
+<p>| Position in block | u | a | b |
+| --- | --- | --- | --- |
+| First round | 1/4 | b | 1 |
+| Middle round, case A | 1/4 | 6/5 | 1 |
+| Middle round, case B | 3/4 | 4/5 | 1 |
+| Last round | 3/4 | b | 1 |</p>
+<p>Only the first and last rounds of the entire horizon differ from this table. Set a = b = 1/2 in both. Draw the middle cases independently with equal probabilities before play begins. The feedback model on p. 3 reveals the current observation after the policy acts. All losses are in [0,1] and both components of g are in [−1,1]. The second arm always gives g ≤ −1/8, satisfying the common strict feasibility requirement in Assumptions 1–2.</p>
+<p>For Eqs. (6) and (7) on p. 4 the second loss component changes twice by 1/2, so V_T = 1. The distance between successive comparator distributions is 2|Δu|, giving one unit inside each block and one at each block boundary. Thus P_T = 2B−1. To evaluate the printed sums through T+1, repeat the last round. Both statistics are identical across every sequence of middle cases. Giving them to the policy under Assumption 3 reveals no information about those cases.</p>
+<h3>Why the two bounds cannot hold together</h3>
+<p>The per-round expected regret is b(u−q). Adding the constraint value gives (a−b)(q−u), zero at either end of every block. Conditional on the history before a middle round, the policy’s q is independent of the hidden choice. The two cases average to</p>
+<pre><code>½ × [(q − 1/4)/5 − (q − 3/4)/5] = 1/20.
+</code></pre>
+<p>The sum averaged over the preselected sequences is B/20 = T/60. At least one fixed sequence therefore gives a sum of policy expectations at least this large, with at least one term at least T/120. Such sequences exist for arbitrarily large B, contradicting simultaneous sublinear upper bounds.</p>
+<h3>Where the proof fails</h3>
+<p>Equation (124) on p. 24 requires feasibility at each time. Equation (135) on p. 25 bounds the loss gap between optima at two times in a batch by changes in the loss vectors. Take an interior three-round block. Its first optimum q = 1/4 incurs 1/2 more loss in the third round than that round’s optimum q = 3/4. The loss vector is (0,1) throughout the block and the preceding round, so the right side of Eq. (135) is zero for this batch. Moving the third optimum back to the first round violates feasibility. The feasible sets have changed even though the losses have not.</p>
+<h3>A separate check of Lemma 3</h3>
+<p>Equation (17) on p. 6 and Lemma 16 on p. 19 also assert a uniform bound Ω on the dual iterates. Take constant losses (0,1), constraints (1,−1), ρ = 1, T = 10⁸, γ = 10⁻⁴ and η = μ = 1/(324·10⁴). Then Ω = ln(10⁴) + 3η + μ/2 + 9 ≈ 18.21034 and η ≤ Ω⁻². Algorithm 1 on p. 5 keeps each arm’s probability at least γ. Playing the first arm throughout the first T−1 rounds therefore has probability at least γ^(T−1) &gt; 0. On this event line 10 gives λ_T = (T−1)μ ≈ 30.8642, exceeding Ω. Expected drift cannot establish this pathwise bound. The example leaves expectation-only bounds open.</p>
+<pre>python verify.py salem26a</pre></article><article id="en-tiomoko26a"><a href="#en">↑ Index</a> · <a href="#zh-tiomoko26a">中文</a> · <a href="reports/tiomoko26a.md#verify">Verification</a><h1>High-Dimensional Analysis of Bootstrap Ensemble Classifiers</h1>
+<p>AISTATS 2026 · tiomoko26a · <a href="https://proceedings.mlr.press/v300/tiomoko26a.html">PMLR 300, pp. 712-720</a> · <a href="papers/tiomoko26a.pdf">完整定稿 / Full paper</a> · <a href="https://raw.githubusercontent.com/mlresearch/v300/main/assets/tiomoko26a/tiomoko26a.pdf">来源 PDF / Source PDF</a> · <a href="https://openreview.net/forum?id=HRNBXXmTwh">OpenReview</a></p>
+<p><strong>首页署名 / Affiliation, p. 1</strong>　Malik Tiomoko → Huawei Noah’s Ark Lab, France</p>
+<p><strong>PDF 页序 / PDF pages</strong>　<a href="papers/tiomoko26a.pdf#page=1">p. 1</a> · <a href="papers/tiomoko26a.pdf#page=3">p. 3</a> · <a href="papers/tiomoko26a.pdf#page=4">p. 4</a> · <a href="papers/tiomoko26a.pdf#page=5">p. 5</a> · <a href="papers/tiomoko26a.pdf#page=7">p. 7</a> · <a href="papers/tiomoko26a.pdf#page=14">p. 14</a> · <a href="papers/tiomoko26a.pdf#page=15">p. 15</a></p>
+<h2>Theorem 4.1 permits a uniform limit, and the error formula counts correct predictions</h2>
+<p><strong>Tier 1 · Main theoretical claim or proof requires qualification</strong></p>
+<p>Theorem 4.1 on p. 5 invokes Assumptions 3.1 and 3.2 on p. 4. This example also satisfies the narrower aspect ratio and whole-matrix concentration on p. 14. Let n = 2d and fix d training labels of each sign. Draw an independent Z uniformly on [1,2] for each example and set x = yZ e₁, where e₁ is the first coordinate vector. The means are ±(3/2)e₁ and both covariance matrices are e₁e₁ᵀ/12. Full rank is not required. Write Z = 1+Φ(G) with G standard normal and Φ its CDF. Its derivative is at most 1/√(2π), so the map from independent standard normal inputs to X has the same Lipschitz bound from Euclidean to Frobenius norm. Gaussian concentration and its preservation by Lipschitz maps, recalled at the bottom of p. 14, apply to both the columns and the entire matrix.</p>
+<p>Take two bootstrap replicates of size d with penalty 1 in the p. 3 formula. Only the first weight can be nonzero. It equals the sample mean of Z divided by one plus the sample mean of Z². In the original sample the two empirical moments converge to 3/2 and 7/3 by the law of large numbers. Conditional on the data, uniform resampling with replacement gives both empirical moments conditional variance O(1/d). Each replicate coefficient thus converges to 9/20. On an independent positive test point the averaged score converges in distribution to the uniform law on [9/20,9/10]. Its variance is 27/1600 and its support is bounded. Neither a degenerate nor a nondegenerate Gaussian has these properties. Section 10.2 on p. 15 mentions zero mean and identity covariance, which are absent from the theorem’s hypotheses. This limits the main theorem’s scope and leaves the special Gaussian analysis open.</p>
+<h3>Accuracy and error</h3>
+<p>Page 4 assigns positive scores to class 2. Take threshold 0, equal priors, Gaussian means −1 and 1, and both standard deviations 1. Errors combine the upper tail of class 1 and lower tail of class 2, giving about 0.1587. Remark 4.1 on p. 5 takes the opposite tails and gives 0.8413, the accuracy. Even after correcting the tails, the optimum need not lie between the means. With priors 0.9 and 0.1, equating the weighted densities gives the minimizing threshold ln(9)/2 ≈ 1.099, above 1.</p>
+<p>Page 14 describes accuracy as the proportion of correct predictions, yet its indicator counts unequal predictions and labels. In the code linked on p. 7, <a href="https://github.com/hcherkaoui/optimal_bootstrap/blob/33fac5ad39a6f962004808087dc9a09dc036c26a/optm/theory.py#L18-L29">theory.py lines 18–29</a> treat inequality as error and equality as accuracy. <a href="https://github.com/hcherkaoui/optimal_bootstrap/blob/33fac5ad39a6f962004808087dc9a09dc036c26a/optm/theory.py#L108-L115">Lines 108–115</a> use the lower tail at the higher mean and the upper tail at the lower mean. This agrees with the error calculation in the equal-prior example. Static inspection does not establish which revision produced the figures.</p>
+<pre>python verify.py tiomoko26a</pre></article></section></body></html>
