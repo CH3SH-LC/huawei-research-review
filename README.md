@@ -4,9 +4,9 @@
 
 [双语逐篇索引 / Bilingual index](2027.md)　·　[中文](ICLR-2027-AuthorVersions/README.md)　·　[English](ICLR-2027-AuthorVersions/index.en.md)　·　[CSV](2027.csv)
 
-限于作者明确提及 ICLR 2027 的版本。录用自述与投稿自述分列，均未计入下方 2026 年会议与期刊统计。
+限于作者在稿件、题录或公告中明确写明与 ICLR 2027 有关的署名稿。录用自述与投稿自述分列，均未计入下方 2026 年会议与期刊统计。
 
-This section covers versions that explicitly mention ICLR 2027. It separates author-reported acceptance from submission. The counts below exclude both groups.
+This section covers signed manuscripts that authors link to ICLR 2027 in a paper, publication record or announcement. It separates author-reported acceptance from submission. The counts below exclude both groups.
 
 ## 2026 年会议与期刊 / 2026 conferences and journals
 
