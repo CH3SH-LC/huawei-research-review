@@ -1,0 +1,9 @@
+{
+  "id": "H6A25693451891C",
+  "title": "TurboVGGT: Fast Visual Geometry Reconstruction with Adaptive Alternating Attention",
+  "sha": "0271ca37954c21e158398fc96a0a0543b799df15e80703ecccc422b8d83a6611",
+  "tier": 3,
+  "source": "https://neurips.cc/media/neurips-2026/Slides/151960.pdf",
+  "zh": "第 6 页把深度估计表标为相机位姿估计",
+  "en": "Slide 6 labels depth estimation as camera pose estimation"
+}

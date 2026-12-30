@@ -1,0 +1,9 @@
+{
+  "id": "H75A57A94DC4809",
+  "title": "PEARL: Solver-in-the-Loop Interactive Optimization Modeling from Natural Language",
+  "sha": "40a92e0ef4f7a74af508f08d8717110bf9beae16ade1d9804599d35f3dafd66b",
+  "tier": 2,
+  "source": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152032.png",
+  "zh": "两行 SIRL 宏平均偏低，32B 对比的领先幅度随之改变",
+  "en": "Two low SIRL macro averages change the margin over the 32B baseline"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "H6F5E2C9F786469",
+  "title": "S²MoE: Shared-Subspace Mixture of Sparse Experts for Model Merging",
+  "sha": "607fbe8ae02209d2117f196c14314dc916c8d873cd363f0032ab31c9ee2d441b",
+  "tier": 2,
+  "source": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152479.png",
+  "zh": "表 2 的 Weight Avg 行无法按共同列权重得到 0.391",
+  "en": "Shared column weights cannot reproduce 0.391 for Weight Avg in Table 2"
+}
