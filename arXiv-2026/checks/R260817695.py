@@ -20,3 +20,8 @@ assert 'Table 6 presents' in p(13) and 'UniPC' in p(13) and 'DPM++' in p(13)
 assert 'Table 6: Empirical analysis of lightweight substitution intervals. Methods ODE solver' in p(14)
 assert 'Table 7: Compatibility analysis results between MDD and efficient ODE solvers. Interval' in p(14)
 print('Table 6 lists solvers. Table 7 lists intervals.')
+
+
+assert 'MDD w/o rescaling' in p(12) and 'MMD without rescaling' in p(12)
+assert 'latency of MDD with SRDiffusion' in p(14) and 'DMC (Ours)' in p(14)
+print('Labels: table MDD vs prose MMD, prose MDD vs legend DMC')

@@ -28,3 +28,21 @@ c=1
 load=400
 assert F(load,c)==400
 print('One link, one path, load 400, capacity 1. Minimum MLU:',F(load,c))
+
+
+assert 'outperform the baseline at every scale' in p(14)
+with fitz.open(pdf) as doc:
+ pg=doc[13]
+ lines=pg.get_drawings()
+ ticks=[q['rect'].y0 for q in lines if 356<q['rect'].y0<357 and q['rect'].width>225 and q['rect'].height<.1]
+ assert len(ticks)==1
+ assert '30' in pg.get_text(clip=fitz.Rect(187,350,204,363))
+ ys={}
+ for q in lines:
+  box=q['rect']
+  if 214<box.x0<215 and 424<box.x1<425 and 250<box.y0<270:
+   r,g,b=q['color']
+   key='black' if max(r,g,b)<.25 else 'blue' if b>max(r,g) else 'red' if r>g else 'green'
+   ys[key]=q['items'][0][1].y
+ assert ys['black']<ticks[0]<min(ys['red'],ys['blue'])
+ print('Figure 5, 30% tick and y coordinates at n=10',ticks,ys)
