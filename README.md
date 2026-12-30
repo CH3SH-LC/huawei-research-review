@@ -1,5 +1,7 @@
 # 华为署名论文核查 / Reviews of Huawei-affiliated papers
 
+[核查进度与新增材料 / Review status and updates](PROGRESS.md)　·　[NeurIPS 2026 海报与幻灯片](NeurIPS-Presentations-2026/README.md)　·　[Posters and slides](NeurIPS-Presentations-2026/index.en.md)
+
 ## ICLR 2027 · 公开署名稿 / Public author manuscripts
 
 [双语逐篇索引 / Bilingual index](2027.md)　·　[中文](ICLR-2027-AuthorVersions/README.md)　·　[English](ICLR-2027-AuthorVersions/index.en.md)　·　[CSV](2027.csv)
@@ -20,9 +22,9 @@ This section covers signed manuscripts that authors link to ICLR 2027 in a paper
 
 The 2026 conference and journal index currently documents **531 papers** with verifiable issues. In **19**, a main claim needs revision or qualification. **441** have local substantive issues. **71** have only labeling, citation or typographical issues. The index links to each paper, its checks and the limits of the finding.
 
-每篇按影响最大的已核实事项计一次。仅凭会议作者登记、邮箱、经费或致谢不算华为署名。查核仍在进行，收录数不能估算整体问题率。这里不对动机或学术不端作认定。
+每篇按影响最大的已核实事项计一次。仅凭会议作者登记、邮箱、经费或致谢不算华为署名。核查尚未覆盖全部成果，收录数不能估算整体问题率。这里不对动机或学术不端作认定。
 
-Each paper counts once at its highest supported tier. Conference registration, email, funding and acknowledgments alone do not establish a byline affiliation. Review is ongoing. The counts cannot establish prevalence, intent or misconduct.
+Each paper counts once at its highest supported tier. Conference registration, email, funding and acknowledgments alone do not establish a byline affiliation. Coverage remains incomplete. The counts cannot establish prevalence, intent or misconduct.
 
 | 期刊或会议 / Venue | 中文 | English | I | II | III | 合计 / Total |
 |---|---|---|---:|---:|---:|---:|
